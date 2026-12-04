@@ -1,0 +1,1456 @@
+{
+ "source": {
+  "repo": "https://github.com/nomic-ai/aec-bench",
+  "commit": "3f50ae80516422138ea643236cf145f978245cbb",
+  "license": "Apache-2.0",
+  "paper": "https://arxiv.org/abs/2603.29199",
+  "data_host": "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/"
+ },
+ "counts": {
+  "USE": 17,
+  "MAYBE": 16,
+  "DISCARD": 3
+ },
+ "instances": [
+  {
+   "id": "easy-approved-accessories",
+   "decision": "DISCARD",
+   "reason": "GT says zero findings, but the Bobrick B-165 sheet states \"Type-430 stainless ... bright polished finish\" vs spec 2.02.C Type 304 and 2.03.A satin; the rejected sibling is marked NOT_MET for the same defect. A correct reviewer scores 0.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "10 28 00",
+   "trade": "Architectural (Div 10 specialties)",
+   "product": "Bobrick B-165 Series Channel-Frame Mirror",
+   "expected_determination": "approved",
+   "difficulty": "easy",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-approved-accessories",
+    "instruction": "data/aecbench/tasks/easy-approved-accessories/instruction.md",
+    "gt": "data/aecbench/tasks/easy-approved-accessories/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-approved-accessories/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-approved-accessories/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     365,
+     366
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-approved-accessories.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-approved-accessories/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-approved-casework",
+   "decision": "USE",
+   "reason": "Accuride 3832EC is BOD; 100 lb, full extension and soft close are all shown. Zero findings is defensible.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "06 41 00",
+   "trade": "Architectural (Div 06 casework)",
+   "product": "Accuride 3832EC Easy-Close Drawer Slide",
+   "expected_determination": "approved",
+   "difficulty": "easy",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 3,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-approved-casework",
+    "instruction": "data/aecbench/tasks/easy-approved-casework/instruction.md",
+    "gt": "data/aecbench/tasks/easy-approved-casework/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-approved-casework/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-approved-casework/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     166,
+     171
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-approved-casework.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-approved-casework/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-approved-painting",
+   "decision": "DISCARD",
+   "reason": "GT says zero findings, but the sheet's only VOC number is \"<50 g/L\" vs spec 2.2.C.1 5 g/L, and no MPI APL printout (1.4.A.1) is included; rr-painting is penalised for that same omission. A careful reviewer scores 0.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "09 91 23",
+   "trade": "Architectural (Div 09 finishes)",
+   "product": "Sherwin-Williams ProMar 200 Zero VOC Interior Latex Flat",
+   "expected_determination": "approved",
+   "difficulty": "easy",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-approved-painting",
+    "instruction": "data/aecbench/tasks/easy-approved-painting/instruction.md",
+    "gt": "data/aecbench/tasks/easy-approved-painting/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-approved-painting/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-approved-painting/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     525,
+     531
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-approved-painting.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-approved-painting/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-equal-accessories",
+   "decision": "MAYBE",
+   "reason": "GT1 cites 2.01.A but ASI is listed at 2.01.B.2 (exact-clause scoring is fragile); GT2 accepts a ~0.0375 in frame vs the spec's 0.05 in as MET_WITH_NOTE (debatable).",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "10 28 00",
+   "trade": "Architectural (Div 10 specialties)",
+   "product": "ASI 0620 Series Channel-Frame Mirror",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 2
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-equal-accessories",
+    "instruction": "data/aecbench/tasks/easy-equal-accessories/instruction.md",
+    "gt": "data/aecbench/tasks/easy-equal-accessories/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-equal-accessories/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-equal-accessories/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     365,
+     366
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-equal-accessories.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-equal-accessories/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-equal-casework",
+   "decision": "USE",
+   "reason": "Single MET_WITH_NOTE (alternate to BOD Accuride). GT misses: the 12 in slide extends only 10.2 in.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "06 41 00",
+   "trade": "Architectural (Div 06 casework)",
+   "product": "Knape & Vogt 8450FM Soft-Closing Drawer Slide",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 1,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 1
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-equal-casework",
+    "instruction": "data/aecbench/tasks/easy-equal-casework/instruction.md",
+    "gt": "data/aecbench/tasks/easy-equal-casework/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-equal-casework/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-equal-casework/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     166,
+     171
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-equal-casework.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-equal-casework/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-equal-painting",
+   "decision": "USE",
+   "reason": "Both MET_WITH_NOTEs valid (alternate to BOD; semi-gloss vs 3.7.E.1 gloss level 3). 2.2.A.2 would be an equally valid clause for the BOD note, so exact-clause scoring is fragile.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "09 91 23",
+   "trade": "Architectural (Div 09 finishes)",
+   "product": "Benjamin Moore Regal Select Premium Interior Paint & Primer Semi-Gloss 551",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 2
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-equal-painting",
+    "instruction": "data/aecbench/tasks/easy-equal-painting/instruction.md",
+    "gt": "data/aecbench/tasks/easy-equal-painting/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-equal-painting/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-equal-painting/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     525,
+     531
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-equal-painting.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-equal-painting/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-rejected-accessories",
+   "decision": "USE",
+   "reason": "4 clean NOT_METs (manufacturer, tempered vs annealed, 4 mm vs 1/4 in, bright vs satin); clauses correct. Caveat: \"4mm\" exists in the text layer only, not visible when rendered.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "10 28 00",
+   "trade": "Architectural (Div 10 specialties)",
+   "product": "Frost 941TG Stock Series Mirror, Tempered Glass",
+   "expected_determination": "rejected",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 4,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 4,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 1,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rejected-accessories",
+    "instruction": "data/aecbench/tasks/easy-rejected-accessories/instruction.md",
+    "gt": "data/aecbench/tasks/easy-rejected-accessories/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rejected-accessories/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-rejected-accessories/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     365,
+     366
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-rejected-accessories.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-rejected-accessories/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-rejected-casework",
+   "decision": "USE",
+   "reason": "3 numeric/feature NOT_METs (75 vs 100 lb, 3/4 vs full extension, self-close vs soft-close); clause numbers exact.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "06 41 00",
+   "trade": "Architectural (Div 06 casework)",
+   "product": "Grass Roller Slide System",
+   "expected_determination": "rejected",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 3,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 1,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rejected-casework",
+    "instruction": "data/aecbench/tasks/easy-rejected-casework/instruction.md",
+    "gt": "data/aecbench/tasks/easy-rejected-casework/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rejected-casework/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-rejected-casework/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     166,
+     171
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-rejected-casework.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-rejected-casework/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-rejected-painting",
+   "decision": "USE",
+   "reason": "VOC 450 vs 5 g/L (2.2.C) is a clean numeric fail. Debatable: MPI listing should be CANNOT_VERIFY (submittal is silent), and \"all schedules latex\" overstates it (3.7.B.1.a primer is alkyd).",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "09 91 23",
+   "trade": "Architectural (Div 09 finishes)",
+   "product": "Rust-Oleum Professional DTM Alkyd Enamel",
+   "expected_determination": "rejected",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 3,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rejected-painting",
+    "instruction": "data/aecbench/tasks/easy-rejected-painting/instruction.md",
+    "gt": "data/aecbench/tasks/easy-rejected-painting/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rejected-painting/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-rejected-painting/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     525,
+     531
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-rejected-painting.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-rejected-painting/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-rr-accessories",
+   "decision": "MAYBE",
+   "reason": "Labels correct but both findings are document-level (\"catalog, not product data\", \"no specific model\"); 114-page catalog.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "10 28 00",
+   "trade": "Architectural (Div 10 specialties)",
+   "product": "ASI Washroom Accessories Catalog",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 2,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 2,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 114,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rr-accessories",
+    "instruction": "data/aecbench/tasks/easy-rr-accessories/instruction.md",
+    "gt": "data/aecbench/tasks/easy-rr-accessories/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rr-accessories/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-rr-accessories/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     365,
+     366
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-rr-accessories.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-rr-accessories/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-rr-casework",
+   "decision": "MAYBE",
+   "reason": "1.4.B (installation instructions, not product data) is correct but document-level. 2.4.A \"spec requires side-mount\" is NOT in the spec (inferred from BOD only); the honest answer is CANNOT_VERIFY on load/extension/soft-close.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "06 41 00",
+   "trade": "Architectural (Div 06 casework)",
+   "product": "OI-4100T Concealed Undermount Slide",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 1,
+   "status_counts": {
+    "NOT_MET": 1,
+    "CANNOT_VERIFY": 1,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rr-casework",
+    "instruction": "data/aecbench/tasks/easy-rr-casework/instruction.md",
+    "gt": "data/aecbench/tasks/easy-rr-casework/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rr-casework/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-rr-casework/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     166,
+     171
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-rr-casework.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-rr-casework/submittal.pdf"
+   ]
+  },
+  {
+   "id": "easy-rr-painting",
+   "decision": "MAYBE",
+   "reason": "Submittal is an SDS, not a TDS: both findings are document-level and correct. GT misses that no VOC value is given.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "09 91 23",
+   "trade": "Architectural (Div 09 finishes)",
+   "product": "Sherwin-Williams ProMar 200 Zero VOC Interior Latex Eg-Shel",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "easy",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 1,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 2,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 10,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rr-painting",
+    "instruction": "data/aecbench/tasks/easy-rr-painting/instruction.md",
+    "gt": "data/aecbench/tasks/easy-rr-painting/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/easy-rr-painting/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/easy-rr-painting/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     525,
+     531
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/easy-rr-painting.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/easy-rr-painting/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-approved-hardware",
+   "decision": "MAYBE",
+   "reason": "Schlage L meets the lock requirements, but the package is locks-only, which is exactly what hard-rr-hardware is penalised for (1.03.E). Every instruction.md contains the rr-hardware findings as examples, which biases agents to flag this one.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 71 00",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "Schlage L Series Grade 1 Mortise Locks",
+   "expected_determination": "approved",
+   "difficulty": "hard",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 26,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-approved-hardware",
+    "instruction": "data/aecbench/tasks/hard-approved-hardware/instruction.md",
+    "gt": "data/aecbench/tasks/hard-approved-hardware/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-approved-hardware/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-approved-hardware/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     293,
+     304
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-approved-hardware.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-approved-hardware/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-approved-panelboard",
+   "decision": "MAYBE",
+   "reason": "Eaton catalog cites ANSI C37.81 / IBC-CBC-UBC seismic (Wyle Labs), never IEEE 344 (2.1.A), and never states bus material (2.1.H.1 tin-plated aluminum). Strict review gives 2 CANNOT_VERIFY, so the approved verifier scores 0. Keep for our own scoring with a corrected key.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "26 24 16",
+   "trade": "Electrical (Div 26)",
+   "product": "Eaton Pow-R-Line C Panelboard",
+   "expected_determination": "approved",
+   "difficulty": "hard",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 8,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-approved-panelboard",
+    "instruction": "data/aecbench/tasks/hard-approved-panelboard/instruction.md",
+    "gt": "data/aecbench/tasks/hard-approved-panelboard/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-approved-panelboard/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-approved-panelboard/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     893,
+     902
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-approved-panelboard.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-approved-panelboard/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-approved-vrf",
+   "decision": "USE",
+   "reason": "Not an approved case (gt=approved_as_noted, 4 findings): sound fields blank, ETL absent, 23 F vs 14 F min cooling NOT_MET, piping 540 vs 985 ft. The piping finding is debatable (540 is likely the longest run, which makes 2.1.H.4 591 ft the failing row). GT misses 2.1.H.5 and the 460 V unit on a 208 V building.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "23 81 29",
+   "trade": "Mechanical HVAC (Div 23)",
+   "product": "Daikin VRV IV Heat Recovery Outdoor Unit REYQ360TYDN",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 4,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 1,
+    "CANNOT_VERIFY": 3,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 3,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-approved-vrf",
+    "instruction": "data/aecbench/tasks/hard-approved-vrf/instruction.md",
+    "gt": "data/aecbench/tasks/hard-approved-vrf/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-approved-vrf/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-approved-vrf/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     525,
+     535
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-approved-vrf.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-approved-vrf/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-equal-hardware",
+   "decision": "USE",
+   "reason": "Two MET_WITH_NOTEs (closer models per hardware group 3.05; fire-rated UL 10C 1.06.C.1) are defensible. LCN is actually the owner standard (2.01.B.6), not an \"equal\". GT misses 4011 regular arm vs 2.04.A.2 parallel arm.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 71 00",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "LCN 4000 Series Surface Mounted Door Closers",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 2
+   },
+   "submittal_pages": 76,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-equal-hardware",
+    "instruction": "data/aecbench/tasks/hard-equal-hardware/instruction.md",
+    "gt": "data/aecbench/tasks/hard-equal-hardware/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-equal-hardware/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-equal-hardware/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     293,
+     304
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-equal-hardware.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-equal-hardware/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-equal-panelboard",
+   "decision": "USE",
+   "reason": "Square D NQ: \"Busbar Material Copper\" vs tin-plated aluminum (MET_WITH_NOTE vs NOT_MET is a judgement call); IEEE 344 absent, so CANNOT_VERIFY is correct. GT misses the 240 V max rating (cannot serve 480Y/277 panels).",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "26 24 16",
+   "trade": "Electrical (Div 26)",
+   "product": "Square D NQ Panelboard",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 1,
+    "MET_WITH_NOTE": 1
+   },
+   "submittal_pages": 3,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-equal-panelboard",
+    "instruction": "data/aecbench/tasks/hard-equal-panelboard/instruction.md",
+    "gt": "data/aecbench/tasks/hard-equal-panelboard/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-equal-panelboard/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-equal-panelboard/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     893,
+     902
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-equal-panelboard.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-equal-panelboard/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-equal-vrf",
+   "decision": "MAYBE",
+   "reason": "UK 50 Hz catalog. GT misses the decisive 380-415 V/50 Hz failure (2.1.G.1) and bundles three requirements into one CANNOT_VERIFY that are partly NOT_MET in the catalog (23 F, 541 ft).",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "23 81 29",
+   "trade": "Mechanical HVAC (Div 23)",
+   "product": "Mitsubishi Electric CITY MULTI VRF System",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 1,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 3,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 46,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-equal-vrf",
+    "instruction": "data/aecbench/tasks/hard-equal-vrf/instruction.md",
+    "gt": "data/aecbench/tasks/hard-equal-vrf/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-equal-vrf/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-equal-vrf/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     525,
+     535
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-equal-vrf.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-equal-vrf/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-rejected-hardware",
+   "decision": "MAYBE",
+   "reason": "2.01.B.3 (Schlage owner standard, no substitution) is right, but both 1.05 findings cite a clause that is only a list of standards; \"Grade\" is never in the section and the brochure never says Grade 3.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 71 00",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "Kwikset Residential Door Hardware",
+   "expected_determination": "rejected",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 4,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 4,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 13,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rejected-hardware",
+    "instruction": "data/aecbench/tasks/hard-rejected-hardware/instruction.md",
+    "gt": "data/aecbench/tasks/hard-rejected-hardware/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rejected-hardware/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-rejected-hardware/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     293,
+     304
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-rejected-hardware.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-rejected-hardware/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-rejected-panelboard",
+   "decision": "MAYBE",
+   "reason": "Real fails (residential load center, 1-phase 120/240; drawings E8.1/E8.2 show every panel 3PH 4W). But the phase finding cites 2.1, which has no phase requirement; GT product name HOM4080M200PQCVP does not match the document (HOM2040M100PC).",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "26 24 16",
+   "trade": "Electrical (Div 26)",
+   "product": "Square D Homeline Load Center HOM4080M200PQCVP",
+   "expected_determination": "rejected",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 2,
+    "CANNOT_VERIFY": 1,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rejected-panelboard",
+    "instruction": "data/aecbench/tasks/hard-rejected-panelboard/instruction.md",
+    "gt": "data/aecbench/tasks/hard-rejected-panelboard/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rejected-panelboard/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-rejected-panelboard/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     893,
+     902
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-rejected-panelboard.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-rejected-panelboard/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-rejected-vrf",
+   "decision": "USE",
+   "reason": "Heat pump vs 3-pipe heat recovery (1.1.A), a clean NOT_MET. GT misses single scroll compressor vs twin-rotary, and 13-step vs 64-step fan.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "23 81 29",
+   "trade": "Mechanical HVAC (Div 23)",
+   "product": "Carrier 38VMA VRF Heat Pump Outdoor Unit",
+   "expected_determination": "rejected",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 1,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 1,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rejected-vrf",
+    "instruction": "data/aecbench/tasks/hard-rejected-vrf/instruction.md",
+    "gt": "data/aecbench/tasks/hard-rejected-vrf/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rejected-vrf/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-rejected-vrf/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     525,
+     535
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-rejected-vrf.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-rejected-vrf/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-rr-hardware",
+   "decision": "DISCARD",
+   "reason": "All 3 findings say \"incomplete package\" (document-level) and two GT lines appear verbatim as the example output in every instruction.md (answer leakage). GT misses a real gap (Groups 04/05 call for 5BB1, not 5BB1HW).",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 71 00",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "Ives 5BB1HW Heavy Weight Ball Bearing Hinge",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 3,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 3,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 1,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rr-hardware",
+    "instruction": "data/aecbench/tasks/hard-rr-hardware/instruction.md",
+    "gt": "data/aecbench/tasks/hard-rr-hardware/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rr-hardware/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-rr-hardware/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     293,
+     304
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-rr-hardware.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-rr-hardware/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-rr-panelboard",
+   "decision": "USE",
+   "reason": "Siemens Canada brochure: no UL/NRTL/IEEE 344 anywhere, so the 3 CANNOT_VERIFYs are correct (1.4.A is document-level). The 2.1.L note overstates it: breaker kA ratings are given; the panel SCCR/listing is missing.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "26 24 16",
+   "trade": "Electrical (Div 26)",
+   "product": "Siemens P1 Ready to Assemble Panelboard",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 1,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 3,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 8,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rr-panelboard",
+    "instruction": "data/aecbench/tasks/hard-rr-panelboard/instruction.md",
+    "gt": "data/aecbench/tasks/hard-rr-panelboard/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rr-panelboard/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-rr-panelboard/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     893,
+     902
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-rr-panelboard.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-rr-panelboard/submittal.pdf"
+   ]
+  },
+  {
+   "id": "hard-rr-vrf",
+   "decision": "MAYBE",
+   "reason": "Only finding is document-level (\"installation manual\"), and \"cannot verify performance\" is wrong: the manual has data tables showing scroll compressors and 541/98 ft piping limits (NOT_MET).",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "23 81 29",
+   "trade": "Mechanical HVAC (Div 23)",
+   "product": "Carrier 38VMR VRF Heat Recovery System",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "hard",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 1,
+   "n_doc_level": 1,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 1,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 36,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rr-vrf",
+    "instruction": "data/aecbench/tasks/hard-rr-vrf/instruction.md",
+    "gt": "data/aecbench/tasks/hard-rr-vrf/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/hard-rr-vrf/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/hard-rr-vrf/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     525,
+     535
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/hard-rr-vrf.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/hard-rr-vrf/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-approved-firestop",
+   "decision": "USE",
+   "reason": "Hilti CFS-S SIL GG shows the UL classification mark, FS 0 / SD 25, VOC 48 g/L. Zero findings is defensible.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "07 84 13",
+   "trade": "Architectural/Life-safety (Div 07 fire)",
+   "product": "Hilti CFS-S SIL GG Firestop Silicone Sealant",
+   "expected_determination": "approved",
+   "difficulty": "medium",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 1,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-approved-firestop",
+    "instruction": "data/aecbench/tasks/medium-approved-firestop/instruction.md",
+    "gt": "data/aecbench/tasks/medium-approved-firestop/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-approved-firestop/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-approved-firestop/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     343,
+     347
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-approved-firestop.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-approved-firestop/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-approved-watercloset",
+   "decision": "MAYBE",
+   "reason": "Kohler K-96057 matches the spec (floor, top spud, flushometer, 1.28/1.6 gpf), but drawing P001 schedules WC-1 as \"FLOOR MOUNT, FLUSH TANK ... KOHLER HIGHLINE K-3519-0 (1.0 GPF)\": a spec-vs-drawing conflict the GT ignores.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "22 42 13.13",
+   "trade": "Plumbing (Div 22)",
+   "product": "Kohler Highcliff Ultra K-96057 Floor-Mount Flushometer Bowl",
+   "expected_determination": "approved",
+   "difficulty": "medium",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-approved-watercloset",
+    "instruction": "data/aecbench/tasks/medium-approved-watercloset/instruction.md",
+    "gt": "data/aecbench/tasks/medium-approved-watercloset/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-approved-watercloset/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-approved-watercloset/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     423,
+     426
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-approved-watercloset.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-approved-watercloset/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-approved-windows",
+   "decision": "MAYBE",
+   "reason": "Headline values match (CW-PG30, 0.09 cfm/sf, 3-1/2 in depth, IGU 3/4-1-1/4 in available), but the 4-page sheet has no CRF 50, hardware or weatherstrip data; a careful reviewer may raise CANNOT_VERIFY, which scores 0.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 53 13",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "VPI Quality Windows Endurance Series Single Hung",
+   "expected_determination": "approved",
+   "difficulty": "medium",
+   "verifier": "approved_zero_fp",
+   "n_findings": 0,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 4,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-approved-windows",
+    "instruction": "data/aecbench/tasks/medium-approved-windows/instruction.md",
+    "gt": "data/aecbench/tasks/medium-approved-windows/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-approved-windows/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-approved-windows/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     285,
+     291
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-approved-windows.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-approved-windows/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-equal-firestop",
+   "decision": "MAYBE",
+   "reason": "The 2.2 \"technology type\" note has no basis in the spec and cites a heading; 3M is a named manufacturer, not a substitute. The 2.1.A.2.a UL system-number note is fine.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "07 84 13",
+   "trade": "Architectural/Life-safety (Div 07 fire)",
+   "product": "3M Fire Barrier Sealant CP 25WB+",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 2
+   },
+   "submittal_pages": 4,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-equal-firestop",
+    "instruction": "data/aecbench/tasks/medium-equal-firestop/instruction.md",
+    "gt": "data/aecbench/tasks/medium-equal-firestop/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-equal-firestop/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-equal-firestop/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     343,
+     347
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-equal-firestop.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-equal-firestop/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-equal-watercloset",
+   "decision": "USE",
+   "reason": "One MET_WITH_NOTE (American Standard alternate to BOD Kohler). GT misses the sensor/piston flush valve vs 2.2.A lever/diaphragm.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "22 42 13.13",
+   "trade": "Plumbing (Div 22)",
+   "product": "American Standard Madera FloWise Floor-Mount Flushometer Bowl",
+   "expected_determination": "approved_as_noted",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 1,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 1
+   },
+   "submittal_pages": 5,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-equal-watercloset",
+    "instruction": "data/aecbench/tasks/medium-equal-watercloset/instruction.md",
+    "gt": "data/aecbench/tasks/medium-equal-watercloset/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-equal-watercloset/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-equal-watercloset/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     423,
+     426
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-equal-watercloset.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-equal-watercloset/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-rejected-firestop",
+   "decision": "USE",
+   "reason": "GE kitchen & bath silicone: no fire rating, wrong product type. The manufacturer finding is debatable (the list says \"not limited to\").",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "07 84 13",
+   "trade": "Architectural/Life-safety (Div 07 fire)",
+   "product": "GE Advanced Silicone 2 Kitchen & Bath Sealant",
+   "expected_determination": "rejected",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 3,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 5,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected-firestop",
+    "instruction": "data/aecbench/tasks/medium-rejected-firestop/instruction.md",
+    "gt": "data/aecbench/tasks/medium-rejected-firestop/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected-firestop/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-rejected-firestop/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     343,
+     347
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-rejected-firestop.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-rejected-firestop/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-rejected-watercloset",
+   "decision": "USE",
+   "reason": "Wall-hung vs floor-mounted (2.1.A), a clean NOT_MET. GT misses back spud vs top spud (2.1.A.2.h).",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "22 42 13.13",
+   "trade": "Plumbing (Div 22)",
+   "product": "Toto CT708EV Commercial Flushometer Wall-Hung Toilet",
+   "expected_determination": "rejected",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 1,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 1,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected-watercloset",
+    "instruction": "data/aecbench/tasks/medium-rejected-watercloset/instruction.md",
+    "gt": "data/aecbench/tasks/medium-rejected-watercloset/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected-watercloset/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-rejected-watercloset/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     423,
+     426
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-rejected-watercloset.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-rejected-watercloset/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-rejected-windows",
+   "decision": "USE",
+   "reason": "3 correct NOT_METs (R-PG35 vs CW, 0.14 vs 0.09 cfm/sf, Pella not listed). GT misses frame depth 3-1/4 in vs 3-1/2 in.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 53 13",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "Pella 250 Series Single-Hung Window",
+   "expected_determination": "rejected",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 3,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 49,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected-windows",
+    "instruction": "data/aecbench/tasks/medium-rejected-windows/instruction.md",
+    "gt": "data/aecbench/tasks/medium-rejected-windows/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected-windows/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-rejected-windows/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     285,
+     291
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-rejected-windows.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-rejected-windows/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-rejected2-windows",
+   "decision": "MAYBE",
+   "reason": "154-page Milgard architectural manual. The CW-class NOT_MET is unsupported (the manual states no class, so it should be CANNOT_VERIFY); frame depth 2-7/8 vs 3-1/2 and manufacturer are fine.",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 53 13",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "Milgard Trinsic V300 Series Single Hung Window",
+   "expected_determination": "rejected",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 4,
+   "n_doc_level": 1,
+   "status_counts": {
+    "NOT_MET": 3,
+    "CANNOT_VERIFY": 1,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 154,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected2-windows",
+    "instruction": "data/aecbench/tasks/medium-rejected2-windows/instruction.md",
+    "gt": "data/aecbench/tasks/medium-rejected2-windows/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rejected2-windows/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-rejected2-windows/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     285,
+     291
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-rejected2-windows.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-rejected2-windows/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-rr-firestop",
+   "decision": "USE",
+   "reason": "Hilti marketing brochure: CANNOT_VERIFY on product data (document-level) and on UL design listings (requirement-level). Text layer drops the \"fi\" ligature (\"irestop\"), a good test of our normalizer.",
+   "project": "UCCS Cybersecurity and Space Ecosystem Expansion",
+   "project_key": "uccs",
+   "spec_section": "07 84 13",
+   "trade": "Architectural/Life-safety (Div 07 fire)",
+   "product": "Hilti Electrical Firestop Solutions",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 2,
+   "n_doc_level": 1,
+   "status_counts": {
+    "NOT_MET": 0,
+    "CANNOT_VERIFY": 2,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 6,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rr-firestop",
+    "instruction": "data/aecbench/tasks/medium-rr-firestop/instruction.md",
+    "gt": "data/aecbench/tasks/medium-rr-firestop/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rr-firestop/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-rr-firestop/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/uccs-project-manual.pdf",
+    "spec_pages": [
+     343,
+     347
+    ],
+    "drawings_pdf": "data/aecbench/files/uccs-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-rr-firestop.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/uccs-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-rr-firestop/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-rr-watercloset",
+   "decision": "MAYBE",
+   "reason": "gt.json says \"rejected\" despite the rr name. Flushometer/spud findings are right per spec, but the drawings schedule a tank toilet, and the \"commercial application\" finding is judgement.",
+   "project": "Wenatchee Public Library Phase II Modernization",
+   "project_key": "wpl",
+   "spec_section": "22 42 13.13",
+   "trade": "Plumbing (Div 22)",
+   "product": "Kohler Wellworth K-3998 Two-Piece Toilet",
+   "expected_determination": "rejected",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 0,
+   "status_counts": {
+    "NOT_MET": 3,
+    "CANNOT_VERIFY": 0,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 2,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rr-watercloset",
+    "instruction": "data/aecbench/tasks/medium-rr-watercloset/instruction.md",
+    "gt": "data/aecbench/tasks/medium-rr-watercloset/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rr-watercloset/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-rr-watercloset/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/wpl-project-manual.pdf",
+    "spec_pages": [
+     423,
+     426
+    ],
+    "drawings_pdf": "data/aecbench/files/wpl-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-rr-watercloset.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/wpl-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-rr-watercloset/submittal.pdf"
+   ]
+  },
+  {
+   "id": "medium-rr-windows",
+   "decision": "MAYBE",
+   "reason": "Labels are document-level (brochure, no test reports) plus manufacturer. GT misses 3 NOT_METs visible in the brochure (R-PG class, 0.13-0.14 cfm, 3-1/4 in depth).",
+   "project": "OMD Raymond F. Rees Training Center - Enlisted Barracks EB6",
+   "project_key": "rees",
+   "spec_section": "08 53 13",
+   "trade": "Architectural (Div 08 openings)",
+   "product": "Pella 250 Series Vinyl Windows and Patio Doors",
+   "expected_determination": "revise_and_resubmit",
+   "difficulty": "medium",
+   "verifier": "recall_clause_status_kw",
+   "n_findings": 3,
+   "n_doc_level": 2,
+   "status_counts": {
+    "NOT_MET": 1,
+    "CANNOT_VERIFY": 2,
+    "MET_WITH_NOTE": 0
+   },
+   "submittal_pages": 28,
+   "paths": {
+    "task_dir": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rr-windows",
+    "instruction": "data/aecbench/tasks/medium-rr-windows/instruction.md",
+    "gt": "data/aecbench/tasks/medium-rr-windows/gt.json",
+    "verifier": "data/aecbench/raw/tasks/intraproject/submittal-review/medium-rr-windows/tests/test.sh",
+    "submittal_pdf": "data/aecbench/files/medium-rr-windows/submittal.pdf",
+    "spec_pdf": "data/aecbench/files/rees-project-manual.pdf",
+    "spec_pages": [
+     285,
+     291
+    ],
+    "drawings_pdf": "data/aecbench/files/rees-drawings.pdf",
+    "notes": "data/aecbench/notes/medium-rr-windows.md"
+   },
+   "source_urls": [
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-project-manual.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/rees-drawings.pdf",
+    "https://nomic-public-data.com/data/aec-bench-v1/submittal-review/medium-rr-windows/submittal.pdf"
+   ]
+  }
+ ]
+}
