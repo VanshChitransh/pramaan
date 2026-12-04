@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci && npm --prefix web ci",
+  "buildCommand": "npm --prefix web run build",
+  "outputDirectory": "web/dist",
+  "functions": {
+    "api/**/*.ts": { "maxDuration": 300, "includeFiles": "{data/leadtimes.csv,data/schedule.json,data/cache/**,node_modules/tesseract.js/src/**,node_modules/tesseract.js-core/*.{js,wasm},node_modules/@tesseract.js-data/eng/4.0.0_best_int/**}" }
+  },
+  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
+}

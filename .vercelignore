@@ -1,0 +1,19 @@
+# Upload only what the build + functions need. (With this file present the CLI ignores .gitignore, so secrets are listed again.)
+.env
+.env.*
+.spend/
+.git/
+node_modules/
+/web/node_modules/
+/web/dist/
+/mcp/
+/eval/
+/docs/
+/data/aecbench/
+/data/datasheets/
+/data/cases/
+/data/specs/
+/data/review/
+/data/scripts/
+**/.DS_Store
+/data/cases2/
