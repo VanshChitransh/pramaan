@@ -1,0 +1,65 @@
+[
+  {
+    "case_id": "GT01",
+    "spec_pdf": "data/cases2/specs/UKY_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/Kohler_500REOZVC_G5-394.pdf",
+    "equipment_type": "generator",
+    "split": "test2",
+    "description": "UKY 263213S01 (500 kW standby, Class F rise, 125 F radiator ambient) vs the real, unmodified Kohler 500REOZVC spec sheet G5-394. All natural: family sheet with several alternators and an options list.",
+    "submittal_composition": "real manufacturer PDF, unmodified"
+  },
+  {
+    "case_id": "GT02",
+    "spec_pdf": "data/cases2/specs/NU_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/GT02_Kohler_500REOZVC__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "generator",
+    "split": "test2",
+    "description": "Northwestern 26 3213 (Caterpillar only, no substitutions) vs Kohler 500REOZVC: typed configuration sheet + real G5-394 pages, page 2 (alternator/engine data) RASTERIZED. Natural: maker, controller not by engine maker; planted: battery, charger, silencer, tank, breaker, X''d, RS-232.",
+    "submittal_composition": "typed configuration sheet (planted values from Kohler's real option list) + real G5-394 pages 1-4, page 2 rasterized (scanned trap)"
+  },
+  {
+    "case_id": "AT01",
+    "spec_pdf": "data/cases2/specs/UDel_263600_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/AT01_ASCO_300__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transfer_switch",
+    "split": "test2",
+    "description": "UDel 26 36 00 (600 A, 100 kA available, bypass/isolation required) vs ASCO Series 300: short typed cover + real Technical Data pages 2-3 and brochure pages 4, 6, 8, 9. Natural gaps: no bypass/isolation in Series 300, specific-breaker WCR below 100 kA, standard exerciser not programmable.",
+    "submittal_composition": "typed cover (catalog number decoded from the real ordering page, no planted values) + real ASCO Pub. 1195 pages 2-3 + real brochure pages 4, 6, 8, 9"
+  },
+  {
+    "case_id": "AT02",
+    "spec_pdf": "data/cases2/specs/UFGS_263623_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/AT02_ASCO_300__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transfer_switch",
+    "split": "test2",
+    "description": "UFGS 26 36 23 Part 2 excerpt (400 A, four switched poles, 65 kA at 480 V, three-phase sensing on both sources) vs ASCO Series 300: typed cover + real Technical Data pages 2-3 with page 3 (WCR table) RASTERIZED + brochure pages 4, 6, 8. Natural: single-phase emergency sensing, breaker WCR 50 kA; planted: solid neutral on cover.",
+    "submittal_composition": "typed cover (one planted value: neutral code) + real ASCO Pub. 1195 pages 2-3 with page 3 rasterized (scanned trap) + real brochure pages 4, 6, 8"
+  },
+  {
+    "case_id": "AT03",
+    "spec_pdf": "data/cases2/specs/UDel_263600_B__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/AT03_ASCO_300_matrix__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transfer_switch",
+    "split": "test2",
+    "description": "UDel 26 36 00 (400 A 208 V, delayed transition, switched neutral, outdoor Type 4X lockable) vs a contractor's TWO-COLUMN compliance matrix ('requirement | offered') + real ASCO brochure pages 4, 6, 9, 11. Adversarial: matrix says 'Comply' on rows that deviate (solid neutral, Type 3R, standard exerciser) and takes an exception the literature contradicts.",
+    "submittal_composition": "typed two-column compliance matrix (contractor statements, several wrong) + real ASCO brochure pages 4, 6, 9, 11"
+  },
+  {
+    "case_id": "PB01",
+    "spec_pdf": "data/cases2/specs/Duke_262416_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/PB01_SquareD_NF__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "panelboard",
+    "split": "test2",
+    "description": "Duke 26 24 16 (copper bus, copper 200% neutral for computer loads, copper ground, 25% spare, door-in-door) vs Square D NF: typed panel data sheet + real Digest section 9 NF pages 28, 30, 31, 33, 35. Planted: aluminum bus/neutral/ground, 100% neutral, screw-on trim, 6 spaces of 42 (the aluminum ground bar is also the catalogue default).",
+    "submittal_composition": "typed panel data sheet (several planted selections, all real NF catalogue options) + real Square D Digest section 9 pages 28, 30, 31, 33, 35"
+  },
+  {
+    "case_id": "PB02",
+    "spec_pdf": "data/cases2/specs/Columbia_262416_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/PB02_SquareD_NQ__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "panelboard",
+    "split": "test2",
+    "description": "Columbia 26 24 16 (preferred GE/Siemens, bolt-on breakers, Yale S511 locks, 20% spare breakers) vs Square D NQ: typed panel data sheet + real Digest section 9 NQ pages 12, 15, 21, 23. Planted: QO plug-on breakers, standard lock, 4 spares of 42.",
+    "submittal_composition": "typed panel data sheet (planted selections from real NQ options) + real Square D Digest section 9 pages 12, 15, 21, 23"
+  }
+]

@@ -1,0 +1,150 @@
+SECTION 26 36 23
+
+AUTOMATIC TRANSFER SWITCHES
+02/26
+
+ (Test instantiation, hand-typed excerpt: PART 2 paragraphs 2.1 to 2.3 of UFGS 26 36 23 (February 2026)
+ with every bracket resolved for one fictional project. Notes to the specifier are omitted. PART 1, the
+ optional paragraphs not selected (2.1.9 to 2.1.13, 2.1.16, 2.1.17, 2.2 BP/IS, 2.4 to 2.5) and PART 3 are
+ not reproduced. Wording of the selected paragraphs is as published.)
+
+PART 2 PRODUCTS
+
+2.1 AUTOMATIC TRANSFER SWITCHES
+
+ Each automatic transfer switch must be rated and marked for total system transfer and have the
+ current and voltage ratings as indicated. Provide a switch operating mechanism that is electrically
+ operated, have quick-make, quick-break, load break contacts, and be mechanically held in both
+ positions. Switches utilizing circuit breakers are not acceptable.
+
+ Provide an ATS that is UL listed. ATS must be manufactured and tested in accordance with applicable
+ requirements of NEMA ICS 2, UL 1008 and UL 1066. ATS must conform to NFPA 110. Provide the ATS with
+ the following characteristics:
+
+ a. Voltage: 480 volts ac.
+ b. Amperage: 400 amps ac. Provide an ATS with a continuous load current rating of the switch rating.
+ c. Number of Phases: Three.
+ d. Number of Wires: Four.
+ e. Frequency: 60 Hz.
+ f. Poles: Four switched poles. One of the poles is the neutral.
+ g. ATS Withstand Current Rating: ATS must be rated to close on and withstand the available RMS
+    symmetrical short circuit current at the ATS terminals. The ATS must be listed in accordance with
+    UL 1008 for 3 cycle close and withstand ratings. Minimum UL listed close and withstand ratings at
+    480 VAC must be 65 kA.
+ h. Nonwelding Contacts: Provide contacts that are nonwelding at the available fault current rating.
+    Contacts must be suitable for repetitive power transfer switching.
+ i. Phase and Neutral Contacts: Provide contacts with silver alloy composition. Provide neutral
+    contacts with the same continuous current rating as main or phase contacts.
+ j. Configuration. Provide an ATS for use in legally required standby system described in NFPA 70.
+    Provide an ATS that is listed for emergency use.
+ k. ATS Configuration. Provide an open transition ATS. Neutral is to break and make with the phase
+    contacts.
+
+2.1.1 Undervoltage Sensing - Normal/Preferred Source
+
+ Undervoltage Sensing - Normal Source. Provide undervoltage sensing for each phase in the
+ normal/preferred source. Sense low phase-to-ground voltage on each phase. Provide sensing circuit
+ with adjustable dropout, 75-98 percent of nominal value and adjustable pickup, 85-100 percent of
+ nominal value. Factory set dropout value to 85 percent. Factory set pickup value to 90 percent.
+
+2.1.2 Adjustable Time Delay - Override Transfer
+
+ Adjustable Time Delay - Override Transfer. For override of normal-source voltage sensing to delay
+ transfer and engine starting signals. Engine starting control contacts with adjustable
+ commit-to-start delay circuit, 0.0-6.0 seconds. Factory set at 1 second.
+
+2.1.3 Voltage/Frequency Lockout Relay - Alternate/Emergency Source
+
+ Voltage/Frequency Lockout Relay. Three-phase sensing must be provided on the normal and emergency
+ source. Prevent premature transfer to alternate/emergency source. Provide pickup voltage that is
+ adjustable from 85-100 percent of nominal. Factory set for pickup at 90 percent. Provide pickup
+ frequency that is adjustable from 90-97 percent of nominal. Factor set frequency pickup for 95
+ percent.
+
+2.1.4 Adjustable Time Delay - Transfer to Alternate/Emergency Power Source
+
+ Adjustable Time Delay - Transfer to Alternate Power Source. Transfer to alternate power source time
+ delay for transfer switches as indicated, adjustable 0-5 minutes. Factory set to 0 seconds. ATS is
+ to monitor the frequency and voltage of alternate power source and transfer when frequency and
+ voltage are stabilized.
+
+2.1.5 Adjustable Time Delay- Re-transfer to Normal/Preferred Source
+
+ Adjustable Time Delay- Transfer to Source. Re-transfer to normal source time delay, adjustable 0-30
+ minutes. Factory set at 10 minutes. Time delay is automatically defeated upon loss or sustained
+ undervoltage of alternate power source, provided that normal source has been restored.
+
+2.1.6 Engine-Generator Exerciser
+
+ Exerciser. Solid-state, programmable-time switch exerciser to allow automatic starting of the
+ generator set, subsequent load transfer, retransfer of load and shuts down engine after a preset
+ cool-down period. Initiates exercise cycle at preset intervals adjustable from on a daily, weekly,
+ bi-weekly or monthly basis.. Running periods are adjustable from 10-30 minutes. Factory settings
+ are for 7-day exercise cycle, 20 minute running period and 5-minute cool-down period. Exerciser
+ features include the following:
+ a. Exerciser Transfer Selector Switch: Permits selection of exercise with and without load transfer
+    or dual independent exercisers that allow for unloaded and loaded schedule testing.
+ b. Push-button programming control with digital display of settings.
+ c. Integral battery operation of time switch when normal control power is not available.
+
+2.1.7 Engine Shutdown Time Delay
+
+ Engine Shutdown. Provide time delay that is adjustable from 0 to 5 minutes and is factory set at 5
+ minutes.
+
+2.1.8 Engine Starting Contacts
+
+ Provide 1 isolated normally closed and 1 isolated normally open contact that is rated 5 A at 250
+ VAC/30 VDC minimum.
+
+2.1.14 Unassigned Auxiliary Contacts
+
+ Provide two normally open and two normally closed, single-pole, double-throw auxiliary contacts for
+ each switch position rated at 10 amperes at 240 volts.
+
+2.1.15 Front Panel Devices
+
+ Provide devices mounted on cabinet front consisting of:
+ a. Mode selector switch with the following positions and associated functions. Selector switch can
+    be part of the microprocessor controller consisting of an LCD screen with a graphical interface
+    or as a stand-alone test switch. (1) TEST - Simulates loss of normal/preferred source system
+    operation. (2) NORMAL - Transfers system to normal/preferred source bypassing re-transfer time
+    delay.
+ b. Switch position indicating lights or graphical LCD display. Indicate source to which load is
+    connected.
+ c. Source-Available Monitor. Provide source-available indicating lights or graphical LCD display
+    monitor that is labeled to show when one or both sources of power are available.
+ d. Provide a transfer override switch. Override switch must bypass automatic transfer controls so
+    ATS will transfer and remain connected to generator power source, regardless of condition of
+    normal/preferred source. Provide an indicating light to show override status.
+ e. Lamp test button.
+
+2.1.18 In-Phase Monitor
+
+ Provide an in-phase monitor that consists of a factory-wired, internal relay that controls transfer
+ so it occurs only when the two sources are synchronized in phase. Relay compares phase relationship
+ and frequency difference between normal and emergency sources and initiates transfer when both
+ sources are within 5 electrical degrees, and only if transfer can be completed within 60 electrical
+ degrees. Transfer is initiated only if both sources are within 2 Hz of nominal frequency and 70
+ percent or more of nominal voltage.
+
+2.3 ENCLOSURE
+
+ Provide an enclosure that meets the following:
+ a. Provide ATS and accessories in a wall-mounted, ventilated NEMA 250, Type 1, smooth sheet metal
+    enclosure constructed in accordance with applicable requirements of NEMA ICS 6, UL 508, UL 1066,
+    and UL 1008. Provide door with suitable hinges, locking handle latch, and gasketed jamb. Provide at
+    least No. 14 metal gauge.
+ c. Provide thermostatically controlled heater within enclosure to prevent condensation over
+    temperature range stipulated in paragraph ENVIRONMENTAL CONDITIONS.
+
+PROJECT TRANSFER SWITCH SCHEDULE
+ (Added for this test instantiation: the values this section says are "indicated".)
+
+ Project: Pramaan Test Project - Hangar Support Facility 2 (fictional)
+ Tag: ATS-LR2 (legally required standby)
+ Rating: 400 A, 480Y/277 V, 3 phase, 4 wire, 60 Hz, four switched poles (switched neutral)
+ Available fault current at ATS terminals: 58 kA RMS symmetrical at 480 V; minimum listed rating 65 kA per 2.1.g
+ Supply side protection: molded case circuit breaker with instantaneous trip (no current-limiting fuses)
+ Transfer time delay to alternate source: 0 seconds (single ATS, no staggering)
+ Bypass/isolation switch: not required for this switch
