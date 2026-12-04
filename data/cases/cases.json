@@ -1,0 +1,149 @@
+[
+  {
+    "case_id": "SB01",
+    "spec_pdf": "data/cases/specs/UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "switchboard",
+    "split": "dev",
+    "description": "DEMO. UFGS 26 24 13 (2000 A, 65 kA, Type 1) vs Siemens FCII data sheet + 3 real catalogue pages. Mostly complies; planted 50 kA bracing and aluminum bus; natural CSA-not-UL listing.",
+    "submittal_composition": "typeset data sheet (values from Siemens catalogue section 11, two planted changes) + real catalogue pages 10-12"
+  },
+  {
+    "case_id": "SB02",
+    "spec_pdf": "data/cases/specs/UH_262413_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/SB02_IEM_UL891__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "switchboard",
+    "split": "test",
+    "description": "UH 26 24 13 (3000 A service entrance, 65 kA) vs IEM UL 891 data sheet + real IEM product sheet. Unlisted maker, density-sized bus (no heat-rise claim), group-mounted feeders.",
+    "submittal_composition": "typeset data sheet (values from IEM product sheet, some planted) + real IEM product sheet pages 1-2"
+  },
+  {
+    "case_id": "SB03",
+    "spec_pdf": "data/cases/specs/VA_262413_B__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/SB03_Siemens_SMP_scanned__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "switchboard",
+    "split": "test",
+    "description": "VA 26 24 13 Type II (rear accessible, 1600 A) vs Siemens SMP data sheet delivered as a skewed SCAN (no text layer) + 2 real catalogue pages. Many natural deviations: SMP is front-access, panel-mounted, max 1200 A.",
+    "submittal_composition": "typeset data sheet rasterized (skewed, noise; no text layer) + real catalogue pages 2-3"
+  },
+  {
+    "case_id": "SB04",
+    "spec_pdf": "data/cases/specs/TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/SB04_Siemens_FCI__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "switchboard",
+    "split": "dev",
+    "description": "Texas State 26 24 13 (2000 A, insulated copper bus, individually mounted) vs Siemens FCI data sheet whose cover says 2000 A but whose table says 1600 A (internal conflict) + real catalogue page 10.",
+    "submittal_composition": "typeset data sheet (internal 2000 A / 1600 A conflict planted) + real catalogue page 10"
+  },
+  {
+    "case_id": "SB05",
+    "spec_pdf": "data/cases/specs/UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/SB05_IEM_4000A__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "switchboard",
+    "split": "test",
+    "hidden": true,
+    "description": "HIDDEN. UFGS 26 24 13 (4000 A, 100 kA, Type 4X stainless) vs IEM data sheet with kAIC-vs-SCCR trap, 3R painted enclosure, series rating + real IEM pages.",
+    "submittal_composition": "typeset data sheet (several planted changes) + real IEM product sheet pages 1-2"
+  },
+  {
+    "case_id": "GN01",
+    "spec_pdf": "data/cases/specs/UH_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/Cummins_DFEK_500kW.pdf",
+    "equipment_type": "generator",
+    "split": "test",
+    "description": "UH 26 32 13 (500 kW standby, 8/12/16 cyl, BMEP <= 306 psi) vs the real, unmodified Cummins DFEK data sheet. Natural deviations (6 cylinders, BMEP 353 psi); many requirements absent.",
+    "submittal_composition": "real manufacturer PDF, unmodified"
+  },
+  {
+    "case_id": "GN02",
+    "spec_pdf": "data/cases/specs/UH_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/Cat_D500GC_LEHE2011.pdf",
+    "equipment_type": "generator",
+    "split": "dev",
+    "description": "UH 26 32 13 vs the real, unmodified Cat D500 GC spec sheet. Two voltage columns (480 V vs 600 V): the 600 V column would pass motor starting, the 480 V one fails.",
+    "submittal_composition": "real manufacturer PDF, unmodified"
+  },
+  {
+    "case_id": "GN03",
+    "spec_pdf": "data/cases/specs/TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/Generac_SD500_0197160SBY.pdf",
+    "equipment_type": "generator",
+    "split": "test",
+    "description": "Texas State 26 32 13 (Caterpillar/Cummins only) vs the real, unmodified Generac SD500 spec sheet. Good electrical performance, wrong maker, several items only as unselected options.",
+    "submittal_composition": "real manufacturer PDF, unmodified"
+  },
+  {
+    "case_id": "GN04",
+    "spec_pdf": "data/cases/specs/VA_263213_PRIME__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/Cummins_DFEK_500kW.pdf",
+    "equipment_type": "generator",
+    "split": "test",
+    "description": "VA 26 32 13 frozen to PRIME power 500 kW vs the real Cummins DFEK sheet: 500 kW is its STANDBY rating, prime is 455 kW (standby-vs-prime trap).",
+    "submittal_composition": "real manufacturer PDF, unmodified"
+  },
+  {
+    "case_id": "GN05",
+    "spec_pdf": "data/cases/specs/UH_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/GN05_Generac_SD500_no_p5__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "generator",
+    "split": "test",
+    "hidden": true,
+    "description": "HIDDEN. UH 26 32 13 vs the real Generac SD500 sheet with its ratings page (page 5) REMOVED. Fan speed 1,658 rpm is not engine speed.",
+    "submittal_composition": "real Generac SD500 spec sheet pages 1-4 and 6; page 5 (ratings, fuel, BMEP, piston speed) removed"
+  },
+  {
+    "case_id": "GN06",
+    "spec_pdf": "data/cases/specs/VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/GN06_Cat_D500GC__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "generator",
+    "split": "test",
+    "description": "VA 26 32 13 frozen to emergency standby 500 kW at 277/480 V vs a Cat D500 GC dealer data sheet that selects the 600 V column + real Cat spec sheet. Several planted performance deviations.",
+    "submittal_composition": "typeset dealer data sheet (values from Cat LEHE2011-07, several planted) + real Cat spec sheet pages 1-2"
+  },
+  {
+    "case_id": "TX01",
+    "spec_pdf": "data/cases/specs/SMU_26C_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/GEV_padmount_3ph.pdf",
+    "equipment_type": "transformer",
+    "split": "test",
+    "description": "SMU 26-C pad-mount (Cooper or approved equal, 55 C rise, FR3) vs the real, unmodified Prolec GE family brochure: mostly unselected options and missing data (NOT_SURE/MISSING heavy).",
+    "submittal_composition": "real manufacturer PDF, unmodified"
+  },
+  {
+    "case_id": "TX02",
+    "spec_pdf": "data/cases/specs/UH_261219_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/TX02_ProlecGE_padmount__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transformer",
+    "split": "test",
+    "description": "UH 26 12 19 pad-mount (12,500 V delta, loop feed, copper, mineral oil) vs a Prolec GE data sheet with several planted deviations + real GE brochure pages.",
+    "submittal_composition": "typeset data sheet (values chosen from GE brochure options, several planted) + real GE brochure pages 1-2"
+  },
+  {
+    "case_id": "TX03",
+    "spec_pdf": "data/cases/specs/UBC_261200_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/TX03_HPS_EnduraCoil__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transformer",
+    "split": "dev",
+    "description": "Near-clean pass. UBC 26 12 00 cast coil (1500/2250 kVA, 347/600 V) vs HPS EnduraCoil data sheet with real performance data + real brochure pages. One deviation (fan rating +33% vs +50%), two missing test values.",
+    "submittal_composition": "typeset data sheet (values from HPS brochure p.4/p.8, fan rating as published +33%) + real brochure pages 4, 5, 8"
+  },
+  {
+    "case_id": "TX04",
+    "spec_pdf": "data/cases/specs/NU_261200_DRY__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases/submittals/TX04_HPS_castresin_T3__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transformer",
+    "split": "test",
+    "hidden": true,
+    "description": "HIDDEN. Northwestern 26 1200 dry type (VPI Nomex 220 C, 115 C rise, +33% fans) vs HPS cast resin data sheet: tolerance trap (5.38% inside 5.75% +/-7.5%), unit-format trap (12.47 kV), planted BIL and fan rating.",
+    "submittal_composition": "typeset data sheet (HPS values, impedance and fan/BIL planted) + real brochure page 4"
+  },
+  {
+    "case_id": "TX05",
+    "spec_pdf": "data/cases/specs/UH_261219_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/ABB_linecard_pptr.pdf",
+    "equipment_type": "transformer",
+    "split": "dev",
+    "description": "Wrong-document trap. UH 26 12 19 pad-mount vs the real ABB transformer distributor line card (components and services, not a transformer data sheet): nearly everything MISSING.",
+    "submittal_composition": "real manufacturer PDF, unmodified"
+  }
+]

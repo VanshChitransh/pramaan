@@ -1,0 +1,279 @@
+NORTHWESTERN UNIVERSITY
+PROJECT NAME Pramaan Test Project - Data Hall 2 (fictional) FOR: Pramaan test
+JOB # 0001 ISSUED: 03/29/2017
+
+SECTION 26 1200 - MEDIUM-VOLTAGE TRANSFORMERS
+
+PART 1 - GENERAL
+
+1.1 RELATED DOCUMENTS
+
+      A. Drawings and general provisions of the Contract, including General and Supplementary
+           Conditions and Division 01 Specification Sections, apply to this Section.
+
+1.2 SUMMARY
+
+      A. This Section includes the following types of transformers with medium-voltage primaries:
+
+           1. Liquid-filled distribution and power transformers (indoor).
+           2. Dry type distribution and power transformers (indoor).
+           3. Pad-mounted, Liquid-filled transformers (outdoor).
+
+      B. Related Sections include the following:
+
+           1. Division 26 Section "Low Voltage Switchgear" for requirements for transformers that form
+                 a part of a unit substation.
+
+1.3 DEFINITIONS
+
+      A. NETA ATS: Acceptance Testing Specification.
+
+1.4 ACTION SUBMITTALS
+
+      A. Product Data: Include rated nameplate data, capacities, weights, dimensions, minimum
+           clearances, installed devices and features, location of each field connection, and performance
+           for each type and size of transformer indicated.
+
+      B. Material Safety Data Sheet (MSDS) for insulating fluid in liquid filled units.
+
+      C. Shop Drawings: Diagram power, signal, and control wiring.
+
+1.5 INFORMATIONAL SUBMITTALS
+
+      A. Coordination Drawings: Floor plans, drawn to scale, on which the following items are shown
+           and coordinated with each other, based on input from installers of the items involved:
+
+           1. Underground primary and secondary conduit stub-up location.
+           2. Dimensioned concrete base, outline of transformer, and required clearances.
+           3. Ground rod and grounding cable locations.
+
+MEDIUM-VOLTAGE TRANSFORMERS 26 1200 - 1
+NORTHWESTERN UNIVERSITY
+PROJECT NAME Pramaan Test Project - Data Hall 2 (fictional) FOR: Pramaan test
+JOB # 0001 ISSUED: 03/29/2017
+
+      B. Source quality-control test reports.
+
+      C. Field quality-control test reports.
+
+      D. Follow-up service reports.
+
+1.6 CLOSEOUT SUBMITTALS
+
+      A. Operation and Maintenance Data: For transformer and accessories to include in emergency,
+           operation, and maintenance manuals.
+
+1.7 QUALITY ASSURANCE
+
+      A. Product Options: Drawings indicate size, profiles, and dimensional requirements of
+           transformers and are based on the specific system indicated.
+
+      B. Electrical Components, Devices, and Accessories: Listed and labeled as defined in NFPA 70,
+           Article 100, by a testing agency acceptable to authorities having jurisdiction, and marked for
+           intended use.
+
+      C. Comply with IEEE C2.
+
+      D. Comply with DOE 2016 (dry type up to 35 kV primary and 2500 kVA).
+
+      E. Liquid filled: Comply with ANSI C57.12.10, ANSI C57.12.28.
+
+      F. Dry type: Comply with IEEE C57.12.01, ANSI C57.21.50, ANSI C57.12.51, IEEE C57.12.56,
+           IEEE C57.12.91, and IEEE C57.94.
+
+      G. Oil or dry type: IEEE C57.12.70 and IEEE C57.12.80.
+
+      H. Comply with NFPA 70.
+
+      I. Comply with FM Global requirements for liquid filled transformers.
+
+      J. Comply with most current edition of the Northwestern University Design Standards.
+
+1.8 DELIVERY, STORAGE, AND HANDLING
+
+      A. Store transformers protected from weather and so condensation will not form on or in units.
+           Provide temporary heating according to manufacturer's written instructions.
+
+1.9 PROJECT CONDITIONS
+
+      A. Interruption of Existing Electric Service: Do not
+           interrupt electric service to facilities occupied by The University or others unless
+           permitted under the following conditions and then only after arranging to provide
+           temporary electric service according to requirements indicated:
+
+MEDIUM-VOLTAGE TRANSFORMERS 26 1200 - 2
+NORTHWESTERN UNIVERSITY
+PROJECT NAME Pramaan Test Project - Data Hall 2 (fictional) FOR: Pramaan test
+JOB # 0001 ISSUED: 03/29/2017
+           1. Notify the University no fewer than two calendar weeks in advance of proposed
+                 interruption of electric service.
+           2. Indicate method of providing temporary utilities.
+           3. Do not proceed with interruption of electrical service without the University’s Chief
+                 Electrician’s written permission.
+           4. The University Lock-out/Tag-out procedures shall be used with Contractor
+                 controlled locks and tags.
+           5. Comply with NFPA 70E.
+
+      B. Installation Pathway: Remove and replace building components and structures to provide
+           pathway for moving transformers into place.
+
+      C. Product Selection for Restricted Space: Drawings indicate maximum dimensions for
+           transformers, including clearances between transformers and adjacent surfaces and other
+           items. Comply with indicated maximum dimensions.
+
+      D. Service Conditions: IEEE C37.121, usual service conditions except for the following:
+           
+
+           1. Exposure to significant solar radiation.
+           2. Exposure to fumes, vapors, or dust.
+           3. Exposure to hot and humid climate or to excessive moisture, including steam, salt spray,
+                 and dripping water.
+           4. Exposure to abnormal vibration, shock, or tilting.
+           5. Exposure to excessively high or low temperatures.
+           6. Unusual transportation or storage conditions.
+           7. Unusual grounding-resistance conditions.
+           8. Unusual space limitations.
+
+1.10 COORDINATION
+
+      A. Coordinate size and location of concrete bases. Cast anchor-bolt inserts into bases. Concrete,
+           reinforcement, and formwork requirements are specified in Division 03.
+
+      B. Coordinate installation of louvers, doors, spill retention areas, and sumps. Coordinate
+           installation so no piping or conduits are installed in space allocated for medium-voltage
+           transformers except those directly associated with transformers.
+
+PART 2 - PRODUCTS
+
+2.1 MANUFACTURERS
+
+      A. Manufacturers: Subject to compliance with requirements, provide products by one of the
+           following:
+
+           1. ABB.
+           2. Cooper Industries; Cooper Power Systems Division.
+           3. Cutler-Hammer.
+           4. GE Electrical Distribution & Control.
+           5. Square D; Schneider Electric.
+
+MEDIUM-VOLTAGE TRANSFORMERS 26 1200 - 3
+NORTHWESTERN UNIVERSITY
+PROJECT NAME Pramaan Test Project - Data Hall 2 (fictional) FOR: Pramaan test
+JOB # 0001 ISSUED: 03/29/2017
+
+                 
+
+
+
+2.3 DRY TYPE DISTRIBUTION AND POWER TRANSFORMERS
+
+      A. Description: NEMA and ANSI C57 compliant and UL 1062, 2-winding transformers installed
+           indoors, typically as part of a unit substation assembly. UL listed.
+
+      B. Primary terminations shall be designed for close coupling to an air terminal chamber provided with the transformer. Secondary
+           terminations shall be designed for close coupling to a switchboard section.
+
+      C. Cores shall be manufactured from non-aging, cold rolled, high permeability grain oriented
+           silicone steel.
+
+      D. High and Low Voltage windings shall be Copper.
+
+      E. Insulating System: Coils shall be insulated with 220º C Class H Nomex® insulation system.
+           Environmental protection shall be provided by vacuum pressure impregnation with polyester
+           resin (VPI).
+
+      F. Insulation Temperature Rise: 115º C, based on an average ambient temperature of 30º C over
+           24 hours with a maximum ambient temperature of 40º C. Insulation system shall be rated to
+           allow the transformer to be overloaded to the 150º C temperature rise, without decreasing rated
+           transformer life.
+
+      G. Surge Arresters: Distribution class, one for each primary phase; complying with IEEE C62.11 and NEMA LA 1; within high-voltage compartment.
+
+      H. Basic Impulse Level: 95 for 15 kV.
+
+      I. Full-Capacity Voltage Taps: Four nominal 2.5% taps, 2 above and 2 below rated primary
+           voltage; accessible by removing the enclosure panels.
+
+      J. Cooling System: Class OA/FA, self-cooled, and with forced-air-cooled rating. Fan cooling
+           package shall be provided for automatically increasing the kVA rating by 33% and include
+           auxiliary cooling equipment (fans), automatic controls to digitally monitor winding temperature
+           and ambient temperature. Form C contacts shall be provided to trip the transformer off-line for
+           excessive winding temperature. LED status indicating lights. A 4-20 mA analog signal shall be
+           provided for remote indication or for use with SCADA systems. Power shall be provided from an
+           internal fused control power transformer.
+
+      K. Heavy gauge, sheet steel NEMA 1 enclosure, ventilated, with removable panels for access to
+           taps. The complete case shall be capable of being knocked down to reduce size and weight for
+           rigging. Rubber vibration isolation pads shall be installed by the manufacturer between the core
+           and coil and the enclosure. Finish: manufacturer’s standard ANSI 61 paint finish.
+
+      L. Sound level may not exceed sound levels listed in NEMA TR 1, without fans operating.
+
+      M. Impedance: +/- 7-1/2%.
+
+MEDIUM-VOLTAGE TRANSFORMERS 26 1200 - 5
+NORTHWESTERN UNIVERSITY
+PROJECT NAME Pramaan Test Project - Data Hall 2 (fictional) FOR: Pramaan test
+JOB # 0001 ISSUED: 03/29/2017
+
+      N. Accessories: Grounding pads, lifting lugs, and provisions for jacking under base. Transformers
+           shall have a steel base and frame allowing use of pipe rollers in any direction, and an insulated,
+           low-voltage, neutral bushing with removable ground strap. Include the following additional
+           accessories:
+
+           1. Transformer Temperature Controller that monitors transformer windings and ambient
+                 temperature. The unit shall provide Fans, Alarm, and Trip output relays. Form C contacts
+                 shall be provided to trip the transformer off-line if the winding temperature exceeds the
+                 trip setting. A 4-20 mA analog signal shall be provided for remote indication or for use
+                 with SCADA systems. Control power shall be provided from internal control power
+                 transformer.
+           2. Ventilation grilles.
+           3. Provisions for rolling.
+           4. Core ground strap.
+           5. Two stainless steel ground pads.
+           6. Diagrammatic nameplate.
+           7. Alarm contacts for gages and thermometer listed above.
+           8. SCADA interface.
+
+
+
+2.5 NETWORK COMMUNICATIONS
+
+      A. Coordinate remote monitoring communication module package with the University’s SCADA
+           system for successful transmission and remote readout of monitoring data.
+
+      B. Connect remote monitoring communication modules to the University’s SCADA system through
+           appropriate network interface unit.
+
+      C. The manufacturer shall wire between all communications capable devices within the
+           transformer, including electronic meters, with the same protocol and wire to a set of easily
+           accessible terminal blocks.
+
+2.6 IDENTIFICATION DEVICES
+
+      A. Nameplates: Engraved, laminated-plastic or metal nameplate for each transformer, mounted
+           with corrosion-resistant screws. Nameplates and label products are specified in Division 26
+           Section "Identification for Electrical Systems."
+
+MEDIUM-VOLTAGE TRANSFORMERS 26 1200 - 7
+NORTHWESTERN UNIVERSITY
+PROJECT NAME Pramaan Test Project - Data Hall 2 (fictional) FOR: Pramaan test
+JOB # 0001 ISSUED: 03/29/2017
+
+2.7 SOURCE QUALITY CONTROL
+
+      A. Factory Tests: Perform design and routine tests according to standards specified for
+           components. Conduct transformer tests according to IEEE C57.12.90 for liquid filled
+           transformers and C57.12.91 for dry types.
+
+PART 3 - EXECUTION
+
+ (PART 3 is not reproduced in this test instantiation; it contains installation
+ and field-testing requirements only, no product requirements.)
+PROJECT TRANSFORMER SCHEDULE (Drawing E-603 - reproduced for this test)
+
+ Tag: T-3 (indoor dry type unit substation transformer, per 2.3)
+ Rating: 1500 kVA AA / 2000 kVA FA (fan cooled, +33%).
+ Primary: 12,470 V delta, 95 kV BIL. Secondary: 480Y/277 V.
+ Nominal impedance: 5.75%, tolerance +/- 7-1/2% (2.3.M).
+ Enclosure: NEMA 1 ventilated, indoor.

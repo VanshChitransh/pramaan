@@ -1,0 +1,293 @@
+SECTION 26 24 13
+
+SWITCHBOARDS
+08/21
+
+PART 1 GENERAL
+
+1.4 SUBMITTALS
+
+ Government approval is required for submittals with a "G" classification.
+ Submit the following in accordance with Section 01 33 00 SUBMITTAL
+ PROCEDURES:
+
+ SD-02 Shop Drawings
+     Switchboard Drawings; G
+
+ SD-03 Product Data
+     Switchboard; G
+
+ SD-06 Test Reports
+     Switchboard Design Tests; G
+     Switchboard Production Tests; G
+     Acceptance Checks and Tests; G
+
+ SD-10 Operation and Maintenance Data
+     Switchboard Operation and Maintenance, Data Package 5; G
+
+1.5 QUALITY ASSURANCE
+
+1.5.1 Product Data
+
+ Include manufacturer's information on each submittal for each component,
+ device and accessory provided with the switchboard including:
+
+ a. Circuit breaker type, interrupting rating, and trip devices, including
+    available settings.
+
+ b. Manufacturer's instruction manuals and published time-current curves
+    (in electronic format) of the main secondary breaker and largest
+    secondary feeder device.
+
+1.5.2 Switchboard Drawings
+
+ Include wiring diagrams and installation details of equipment indicating
+ proposed location, layout and arrangement, control panels, accessories,
+ piping, ductwork, and other items that must be shown to ensure a
+ coordinated installation. Include the nameplate data, size, and capacity
+ on submittal. Include the following:
+
+ a. One-line diagram including breakers, current transformers, and meters.
+
+ b. Outline drawings including front elevation, section views, footprint,
+    and overall dimensions.
+
+ c. Bus configuration including dimensions and ampere ratings of bus bars.
+
+ d. Markings and NEMA nameplate data.
+
+ e. Circuit breaker type, interrupting rating, and trip devices, including
+    available settings.
+
+1.5.3 Regulatory Requirements
+
+ In each of the publications referred to herein, consider the advisory
+ provisions to be mandatory, as though the word, "shall" or "must" had been
+ substituted for "should" wherever it appears. Provide equipment,
+ materials, installation, and workmanship in accordance with the mandatory
+ and advisory provisions of NFPA 70 unless more stringent requirements are
+ specified or indicated.
+
+1.5.4 Standard Products
+
+ Provide materials and equipment that are products of manufacturers
+ regularly engaged in the production of such products which are of equal
+ material, design and workmanship, and:
+
+ a. Have been in satisfactory commercial or industrial use for 2 years
+    prior to bid opening including applications of equipment and materials
+    under similar circumstances and of similar size.
+
+ b. Have been on sale on the commercial market through advertisements,
+    manufacturers' catalogs, or brochures during the 2-year period.
+
+1.5.4.2 Material and Equipment Manufacturing Date
+
+ Products manufactured more than one year prior to date of delivery to site
+ are not acceptable.
+
+1.7 WARRANTY
+
+ Provide equipment items that are supported by service organizations
+ reasonably convenient to the equipment installation in order to render
+ satisfactory service to the equipment on a regular and emergency basis
+ during the warranty period of the contract.
+
+PART 2 PRODUCTS
+
+2.1 PRODUCT COORDINATION
+
+ Products and materials not considered to be switchboards and related
+ accessories are specified in Section 33 71 02 UNDERGROUND ELECTRICAL
+ DISTRIBUTION, and Section 26 20 00 INTERIOR DISTRIBUTION SYSTEM.
+
+2.2 SWITCHBOARD
+
+ NEMA PB 2 and UL 891.
+
+2.2.1 Ratings
+
+ Provide equipment with the following ratings:
+
+ a. Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.
+
+ b. Continuous current rating of the main bus: {{MAIN_BUS}} amperes.
+
+ c. Short-circuit current rating: {{SCCR}} rms symmetrical amperes.
+
+ d. UL listed and labeled as service entrance equipment.
+
+2.2.2 Construction
+
+ Provide the following:
+
+ a. Switchboard: consisting of one or more vertical sections bolted
+    together to form a rigid assembly and front and rear aligned.
+
+ b. All circuit breakers: front accessible.
+
+ d. Front and rear aligned switchboards: rear accessible load
+    connections.
+
+ e. Where indicated, "space for future" or "space" means to include a
+    vertical bus provided behind a blank front cover. Where indicated,
+    "provision for future" means full hardware provided to mount a breaker
+    suitable for the location.
+
+ f. Completely factory engineered and assembled, including protective
+    devices and equipment indicated with necessary interconnections,
+    instrumentation, and control wiring.
+
+2.2.2.1 Enclosure
+
+ Provide the following:
+
+{{ENCLOSURE}}
+
+ e. Base: includes any part of enclosure that is within 75 mm 3 inches of
+    concrete pad.
+
+ g. Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust
+    inhibitor.
+
+2.2.2.2 Bus Bars
+
+ Provide the following:
+
+ a. Bus bars: copper with silver-plated contact surfaces.
+
+    (1) Phase bus bars: uninsulated.
+
+    (2) Neutral bus: rated 100 percent of the main bus continuous current
+        rating.
+
+ b. Make bus connections and joints with hardened steel bolts.
+
+ c. Main-bus (through bus): rated at the full ampacity of the main
+    throughout the switchboard.
+
+ d. Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus
+    secured to each vertical section along the entire length of the
+    switchboard.
+
+2.2.2.3 Main Section
+
+ Provide the main section consisting of an individually mounted fixed
+ insulated-case circuit breaker.
+
+2.2.2.4 Distribution Sections
+
+ Provide the distribution sections consisting of molded-case circuit
+ breakers as indicated.
+
+2.2.3 Protective Device
+
+ Provide main and branch protective devices as indicated.
+
+2.2.3.2 Insulated-Case Breaker
+
+ Provide the following:
+
+ a. UL 489. UL listed and labeled, 100 percent rated main breaker,
+    manually operated, low voltage, insulated-case circuit breaker, with a
+    short-circuit current rating of {{SCCR}} rms symmetrical amperes at
+    480 volts.
+
+ b. Breaker frame size: {{MAIN_BUS}} amperes.
+
+ c. Series rated circuit breakers are unacceptable.
+
+2.2.3.3 Molded-Case Circuit Breaker
+
+ Provide the following:
+
+ a. UL 489. UL listed and labeled, standard rated branch breakers,
+    manually operated, low voltage molded-case circuit breaker, with a
+    short-circuit current rating of {{SCCR}} rms symmetrical amperes at
+    480 volts.
+
+ b. Breaker frame size: as indicated.
+
+ c. Series rated circuit breakers are unacceptable.
+
+2.2.5 Electronic Trip Units
+
+ Equip main and distribution breakers with a solid-state tripping system
+ consisting of three current sensors and a microprocessor-based trip unit
+ that provides true rms sensing adjustable time-current circuit
+ protection. Include the following:
+
+ a. Current sensors ampere rating: the same as the breaker frame rating.
+
+ b. Trip unit ampere rating: as indicated.
+
+ c. Ground fault protection: residual type sensing.
+
+ d. Electronic trip units: provide additional features:
+
+    (1) Breakers: include long delay pick-up and time settings, and LED
+        indication of cause of circuit breaker trip.
+
+    (2) Main breakers: include short delay pick-up and time settings,
+        instantaneous settings and ground fault settings.
+
+    (8) For electronic trip units that are rated for or can be adjusted
+        to 1,200 amperes or higher, provide arc energy reduction
+        capability with an energy-reducing maintenance switch with local
+        status indicator.
+
+2.2.8 Heaters
+
+ Provide 120-volt heaters in each switchboard section. Provide heaters of
+ sufficient capacity to control moisture condensation in the section, 250
+ watts minimum, and controlled by a thermostat located in the section.
+ Provide industrial type thermostat, high limit, to maintain sections
+ within the range of 15 to 32 degrees C 60 to 90 degrees F. Obtain supply
+ voltage for the heaters from a control power transformer within the
+ switchboard.
+
+2.3 MANUFACTURER'S NAMEPLATE
+
+ Provide a nameplate on each item of equipment bearing the manufacturer's
+ name, address, model number, and serial number securely affixed in a
+ conspicuous place; the nameplate of the distributing agent is not
+ acceptable. This nameplate and method of attachment may be the
+ manufacturer's standard if it contains the required information.
+
+2.5 SOURCE QUALITY CONTROL
+
+2.5.2 Switchboard Design Tests
+
+ NEMA PB 2 and UL 891.
+
+2.5.2.1 Design Tests
+
+ Furnish documentation showing the results of design tests on a product of
+ the same series and rating as that provided by this specification.
+
+ a. Short-circuit current test.
+
+ b. Enclosure tests.
+
+ c. Dielectric test.
+
+2.5.3 Switchboard Production Tests
+
+ NEMA PB 2 and UL 891. Furnish reports which include results of production
+ tests performed on the actual equipment for this project. These tests
+ include:
+
+ a. 60-hertz dielectric tests.
+
+ b. Mechanical operation tests.
+
+ c. Electrical operation and control wiring tests.
+
+ d. Ground fault sensing equipment test.
+
+PART 3 EXECUTION
+
+ (PART 3 is not reproduced in this test instantiation; it contains no
+ product requirements.)
+
+-- End of Section --

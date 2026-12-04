@@ -1,0 +1,98 @@
+[
+ {
+  "case_id": "SB01",
+  "spec_pdf": "data/cases/specs/UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "switchboard"
+ },
+ {
+  "case_id": "SB02",
+  "spec_pdf": "data/cases/specs/UH_262413_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/SB02_IEM_UL891__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "switchboard"
+ },
+ {
+  "case_id": "SB03",
+  "spec_pdf": "data/cases/specs/VA_262413_B__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/SB03_Siemens_SMP_scanned__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "switchboard"
+ },
+ {
+  "case_id": "SB04",
+  "spec_pdf": "data/cases/specs/TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/SB04_Siemens_FCI__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "switchboard"
+ },
+ {
+  "case_id": "SB05",
+  "spec_pdf": "data/cases/specs/UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/SB05_IEM_4000A__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "switchboard"
+ },
+ {
+  "case_id": "GN01",
+  "spec_pdf": "data/cases/specs/UH_263213_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/datasheets/Cummins_DFEK_500kW.pdf",
+  "equipment_type": "generator"
+ },
+ {
+  "case_id": "GN02",
+  "spec_pdf": "data/cases/specs/UH_263213_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/datasheets/Cat_D500GC_LEHE2011.pdf",
+  "equipment_type": "generator"
+ },
+ {
+  "case_id": "GN03",
+  "spec_pdf": "data/cases/specs/TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/datasheets/Generac_SD500_0197160SBY.pdf",
+  "equipment_type": "generator"
+ },
+ {
+  "case_id": "GN04",
+  "spec_pdf": "data/cases/specs/VA_263213_PRIME__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/datasheets/Cummins_DFEK_500kW.pdf",
+  "equipment_type": "generator"
+ },
+ {
+  "case_id": "GN05",
+  "spec_pdf": "data/cases/specs/UH_263213_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/GN05_Generac_SD500_no_p5__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "generator"
+ },
+ {
+  "case_id": "GN06",
+  "spec_pdf": "data/cases/specs/VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/GN06_Cat_D500GC__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "generator"
+ },
+ {
+  "case_id": "TX01",
+  "spec_pdf": "data/cases/specs/SMU_26C_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/datasheets/GEV_padmount_3ph.pdf",
+  "equipment_type": "transformer"
+ },
+ {
+  "case_id": "TX02",
+  "spec_pdf": "data/cases/specs/UH_261219_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/TX02_ProlecGE_padmount__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "transformer"
+ },
+ {
+  "case_id": "TX03",
+  "spec_pdf": "data/cases/specs/UBC_261200_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/TX03_HPS_EnduraCoil__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "transformer"
+ },
+ {
+  "case_id": "TX04",
+  "spec_pdf": "data/cases/specs/NU_261200_DRY__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/cases/submittals/TX04_HPS_castresin_T3__SYNTHETIC-ALTERED.pdf",
+  "equipment_type": "transformer"
+ },
+ {
+  "case_id": "TX05",
+  "spec_pdf": "data/cases/specs/UH_261219_A__SYNTHETIC-ALTERED.pdf",
+  "submittal_pdf": "data/datasheets/ABB_linecard_pptr.pdf",
+  "equipment_type": "transformer"
+ }
+]

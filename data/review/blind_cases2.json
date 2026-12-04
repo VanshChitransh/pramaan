@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": "GT01",
+    "spec_pdf": "data/cases2/specs/UKY_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/datasheets/Kohler_500REOZVC_G5-394.pdf",
+    "equipment_type": "generator",
+    "split": "test2",
+    "description": "UKY 263213S01 generator standard (frozen to a 500 kW / 625 kVA 277/480 V project) vs a manufacturer generator-set specification sheet."
+  },
+  {
+    "case_id": "GT02",
+    "spec_pdf": "data/cases2/specs/NU_263213_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/GT02_Kohler_500REOZVC__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "generator",
+    "split": "test2",
+    "description": "Northwestern 26 3213 engine-generator standard (frozen to a 500 kW project) vs a generator-set submittal (data sheet plus manufacturer pages)."
+  },
+  {
+    "case_id": "AT01",
+    "spec_pdf": "data/cases2/specs/UDel_263600_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/AT01_ASCO_300__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transfer_switch",
+    "split": "test2",
+    "description": "UDel 26 36 00 transfer switch guideline (frozen to a 600 A, 480 V project) vs a transfer switch submittal (cover sheet plus manufacturer pages)."
+  },
+  {
+    "case_id": "AT02",
+    "spec_pdf": "data/cases2/specs/UFGS_263623_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/AT02_ASCO_300__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transfer_switch",
+    "split": "test2",
+    "description": "UFGS 26 36 23 automatic transfer switch Part 2 (frozen to a 400 A, 480 V project) vs a transfer switch submittal (cover sheet plus manufacturer pages)."
+  },
+  {
+    "case_id": "AT03",
+    "spec_pdf": "data/cases2/specs/UDel_263600_B__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/AT03_ASCO_300_matrix__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "transfer_switch",
+    "split": "test2",
+    "description": "UDel 26 36 00 transfer switch guideline (frozen to a 400 A, 208 V outdoor project) vs a contractor compliance matrix plus manufacturer pages."
+  },
+  {
+    "case_id": "PB01",
+    "spec_pdf": "data/cases2/specs/Duke_262416_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/PB01_SquareD_NF__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "panelboard",
+    "split": "test2",
+    "description": "Duke 26 24 16 panelboard standard (frozen to a 225 A 480Y/277 V panel) vs a panelboard submittal (data sheet plus manufacturer catalogue pages)."
+  },
+  {
+    "case_id": "PB02",
+    "spec_pdf": "data/cases2/specs/Columbia_262416_A__SYNTHETIC-ALTERED.pdf",
+    "submittal_pdf": "data/cases2/submittals/PB02_SquareD_NQ__SYNTHETIC-ALTERED.pdf",
+    "equipment_type": "panelboard",
+    "split": "test2",
+    "description": "Columbia 26 24 16 panelboard design requirements (frozen to a 225 A 208Y/120 V emergency panel) vs a panelboard submittal (data sheet plus manufacturer catalogue pages)."
+  }
+]
