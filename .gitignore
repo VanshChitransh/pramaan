@@ -1,0 +1,25 @@
+# deps / build
+node_modules/
+dist/
+.vercel/
+*.tsbuildinfo
+
+# secrets — never commit keys
+.env
+.env.*
+!.env.example
+
+# spend ledger (local cost tracking)
+.spend/
+
+# large/raw downloads and caches (curated PDFs in data/specs, data/datasheets etc. ARE committed)
+data/**/raw/
+data/**/cache/
+.cache/
+
+# misc
+.DS_Store
+*.log
+coverage/
+.vercel
+.env*
