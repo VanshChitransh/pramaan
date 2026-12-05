@@ -1,0 +1,237 @@
+{
+  "id": "hillier_reliable",
+  "title": "Hillier & Lieberman: Reliable Construction Co. (14 activities, 44 weeks)",
+  "source": {
+    "citation": "Hillier & Lieberman, Introduction to Operations Research, Chapter 22 'Project Management with PERT/CPM' (supplement chapter, McGraw-Hill), Reliable Construction Co.",
+    "url": "http://courses.washington.edu/inde310/Ch22_supplement.pdf",
+    "retrieved": "2026-12-05",
+    "page": "p. 22-3 Table 22.1 (inputs); p. 22-14 Table 22.3 (slack = LF - EF); critical path START-A-B-C-E-F-J-L-N-FINISH, 44 weeks"
+  },
+  "convention": "zero_based",
+  "activities": [
+    {
+      "id": "A",
+      "duration": 2,
+      "preds": []
+    },
+    {
+      "id": "B",
+      "duration": 4,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "duration": 10,
+      "preds": [
+        {
+          "id": "B",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "duration": 6,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "duration": 4,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "duration": 7,
+      "preds": [
+        {
+          "id": "D",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "duration": 9,
+      "preds": [
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "G",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "duration": 7,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "duration": 8,
+      "preds": [
+        {
+          "id": "F",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "I",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "K",
+      "duration": 4,
+      "preds": [
+        {
+          "id": "J",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "L",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "J",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "M",
+      "duration": 2,
+      "preds": [
+        {
+          "id": "H",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "N",
+      "duration": 6,
+      "preds": [
+        {
+          "id": "K",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "L",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "published": {
+    "finish": 44,
+    "acts": {
+      "A": {
+        "TF": 0
+      },
+      "B": {
+        "TF": 0
+      },
+      "C": {
+        "TF": 0
+      },
+      "D": {
+        "TF": 4
+      },
+      "E": {
+        "TF": 0
+      },
+      "F": {
+        "TF": 0
+      },
+      "G": {
+        "TF": 4
+      },
+      "H": {
+        "TF": 4
+      },
+      "I": {
+        "TF": 2
+      },
+      "J": {
+        "TF": 0
+      },
+      "K": {
+        "TF": 1
+      },
+      "L": {
+        "TF": 0
+      },
+      "M": {
+        "TF": 4
+      },
+      "N": {
+        "TF": 0
+      }
+    },
+    "critical_paths": [
+      [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "J",
+        "L",
+        "N"
+      ]
+    ]
+  },
+  "published_errors": [],
+  "notes": "Table 22.3 also gives 'On critical path?' = Yes exactly for the zero-slack rows; checked through critical_paths."
+}

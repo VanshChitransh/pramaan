@@ -1,0 +1,11 @@
+id,name,duration,predecessors,item_id,equipment_type,item_description,order_date,approval_date
+M0,Notice to proceed,0,,,,,,
+A10,Foundations and equipment pads,30,M0,,,,,
+A20,Building shell and roof,60,A10,,,,,
+A30,Electrical rough-in,25,A20 SS+20,,,,,
+GEN-INS,Set generators on pads,8,A10 FS+40,GEN,diesel generator,"3,000 kW diesel standby generator",2026-12-01,
+SWGR-INS,Install 480 V switchboards,10,"A30; A20",SWGR,low voltage switchboard,"4000 A 480 V switchboard",,2027-01-15
+UPS-INS,Install UPS modules,6,A30,UPS,ups,"1,000 kVA UPS",,
+A50,Cable pull and terminations,20,"SWGR-INS; GEN-INS FF+5; UPS-INS",,,,,
+A60,Pre-functional checks,10,A50,,,,,
+M90,Energization,0,A60,,,,,

@@ -1,0 +1,110 @@
+{
+  "id": "hegazy_pdm",
+  "title": "Hegazy (University of Waterloo) 'Solved Example': PDM with SS=2 and FF=2",
+  "source": {
+    "citation": "Tarek Hegazy, 'Critical-Path Analysis for Network Scheduling', course notes (University of Waterloo, CIVE 596), 'Solved Example'",
+    "url": "https://www.civil.uwaterloo.ca/tarek/596/part3.pdf",
+    "page": "p. 50 (PDF page 4)",
+    "retrieved": "2026-12-05"
+  },
+  "convention": "zero_based",
+  "activities": [
+    {
+      "id": "A",
+      "duration": 3
+    },
+    {
+      "id": "B",
+      "duration": 3,
+      "preds": [
+        {
+          "id": "A",
+          "type": "SS",
+          "lag": 2
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "duration": 4,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "duration": 6,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "B",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "D",
+          "type": "FF",
+          "lag": 2
+        }
+      ]
+    }
+  ],
+  "input_notes": [
+    "Links read from the figure and its annotations: A->B SS=2 ('0+2=2'), A->C FS, A->D FS, B->E FS, C->E FS, D->E FF=2 ('12-2=10'). ES(E) annotation '5, 7 or (9+2-5)' and LF(A) annotation '4 or 3 or (4-2+3)' confirm the link types."
+  ],
+  "published": {
+    "finish": 12,
+    "acts": {
+      "A": {
+        "ES": 0,
+        "EF": 3,
+        "LS": 0,
+        "LF": 3
+      },
+      "B": {
+        "ES": 2,
+        "EF": 5,
+        "LS": 4,
+        "LF": 7
+      },
+      "C": {
+        "ES": 3,
+        "EF": 7,
+        "LS": 3,
+        "LF": 7
+      },
+      "D": {
+        "ES": 3,
+        "EF": 9,
+        "LS": 4,
+        "LF": 10
+      },
+      "E": {
+        "ES": 7,
+        "EF": 12,
+        "LS": 7,
+        "LF": 12
+      }
+    }
+  },
+  "published_errors": []
+}

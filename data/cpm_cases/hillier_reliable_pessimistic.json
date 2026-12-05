@@ -1,0 +1,192 @@
+{
+  "id": "hillier_reliable_pessimistic",
+  "title": "Hillier & Lieberman: Reliable Construction Co. with every activity at its pessimistic estimate (path lengths, Table 22.5)",
+  "source": {
+    "citation": "Hillier & Lieberman, Introduction to Operations Research, Chapter 22 'Project Management with PERT/CPM' (supplement chapter, McGraw-Hill), Reliable Construction Co.",
+    "url": "http://courses.washington.edu/inde310/Ch22_supplement.pdf",
+    "retrieved": "2026-12-05",
+    "page": "p. 22-16 Table 22.4 (pessimistic estimates p); p. 22-17 Table 22.5 (path lengths with pessimistic durations: longest A-B-C-D-G-H-M = 70 weeks)"
+  },
+  "convention": "zero_based",
+  "activities": [
+    {
+      "id": "A",
+      "duration": 3,
+      "preds": []
+    },
+    {
+      "id": "B",
+      "duration": 8,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "duration": 18,
+      "preds": [
+        {
+          "id": "B",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "duration": 10,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "duration": 10,
+      "preds": [
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "duration": 11,
+      "preds": [
+        {
+          "id": "D",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "duration": 17,
+      "preds": [
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "G",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "duration": 9,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "duration": 9,
+      "preds": [
+        {
+          "id": "F",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "I",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "K",
+      "duration": 4,
+      "preds": [
+        {
+          "id": "J",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "L",
+      "duration": 7,
+      "preds": [
+        {
+          "id": "J",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "M",
+      "duration": 3,
+      "preds": [
+        {
+          "id": "H",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "N",
+      "duration": 9,
+      "preds": [
+        {
+          "id": "K",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "L",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "published": {
+    "finish": 70,
+    "critical_paths": [
+      [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "H",
+        "M"
+      ]
+    ]
+  },
+  "published_errors": [],
+  "notes": "Shows the critical path MOVES when durations change (44-week path A-B-C-E-F-J-L-N becomes 69 weeks; A-B-C-D-G-H-M becomes 70). This is the merge effect the Monte Carlo must capture."
+}

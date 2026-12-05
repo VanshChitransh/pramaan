@@ -1,0 +1,68 @@
+{
+  "id": "hendrickson_10_4b_SS2",
+  "title": "Hendrickson Example 10-4: two 5-day activities linked SS+2",
+  "source": {
+    "citation": "Chris Hendrickson, Project Management for Construction, 2nd ed. (Carnegie Mellon University, free online), Chapter 10",
+    "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+    "retrieved": "2026-12-05",
+    "page": "Section 10.7, Example 10-4"
+  },
+  "convention": "zero_based",
+  "activities": [
+    {
+      "id": "0",
+      "duration": 0
+    },
+    {
+      "id": "1",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "0",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "1",
+          "type": "SS",
+          "lag": 2
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "duration": 0,
+      "preds": [
+        {
+          "id": "2",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "published": {
+    "finish": 7,
+    "acts": {
+      "1": {
+        "ES": 0,
+        "EF": 5
+      },
+      "2": {
+        "ES": 2,
+        "EF": 7
+      },
+      "3": {
+        "ES": 7,
+        "EF": 7
+      }
+    }
+  },
+  "published_errors": []
+}

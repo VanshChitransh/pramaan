@@ -1,0 +1,347 @@
+{
+  "id": "hendrickson_10_5",
+  "title": "Hendrickson, Project Management for Construction, Example 10-5: scheduling with leads, lags and windows (FS/SS/FF/SF, 11 activities)",
+  "source": {
+    "citation": "Chris Hendrickson, Project Management for Construction, 2nd ed. (Carnegie Mellon University, free online), Chapter 10, Section 10.7, Example 10-5, Tables 10-10, 10-11 (inputs) and 10-12 (answers)",
+    "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+    "page": "Chapter 10, Example 10-5, Table 10-12",
+    "retrieved": "2026-12-05"
+  },
+  "convention": "zero_based",
+  "activities": [
+    {
+      "id": "0",
+      "duration": 0
+    },
+    {
+      "id": "1",
+      "duration": 2,
+      "preds": [
+        {
+          "id": "0",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "0",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "duration": 4,
+      "earliest_start": 2,
+      "preds": [
+        {
+          "id": "1",
+          "type": "SS",
+          "lag": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "duration": 3,
+      "preds": [
+        {
+          "id": "0",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "1",
+          "type": "SF",
+          "lag": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "2",
+          "type": "SS",
+          "lag": 2
+        },
+        {
+          "id": "2",
+          "type": "FF",
+          "lag": 2
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "duration": 6,
+      "earliest_start": 6,
+      "preds": [
+        {
+          "id": "1",
+          "type": "FS",
+          "lag": 2
+        },
+        {
+          "id": "3",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "duration": 2,
+      "preds": [
+        {
+          "id": "4",
+          "type": "SS",
+          "lag": 2
+        },
+        {
+          "id": "5",
+          "type": "FS",
+          "lag": 1
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "duration": 4,
+      "preds": [
+        {
+          "id": "4",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "5",
+          "type": "SS",
+          "lag": 3
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "6",
+          "type": "FF",
+          "lag": 4
+        },
+        {
+          "id": "7",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "duration": 0,
+      "preds": [
+        {
+          "id": "8",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "9",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "input_notes": [
+    "Earliest-start windows (WES) from Table 10-10: activity 3 = 2, activity 6 = 6 -> earliest_start.",
+    "Latest-finish windows (WLF) from Table 10-10: activities 5, 6, 9 = 16. They equal the project finish (16), so they bind nothing; the engine has no WLF input and the test asserts finish = 16 so this stays true.",
+    "Table 10-11 lists 17 links; activities 2 and 5 have both SS+2 and FF+2."
+  ],
+  "published": {
+    "finish": 16,
+    "acts": {
+      "0": {
+        "ES": 0,
+        "LS": 0,
+        "TF": 0
+      },
+      "1": {
+        "ES": 0,
+        "LS": 0,
+        "TF": 0
+      },
+      "2": {
+        "ES": 0,
+        "LS": 1,
+        "TF": 1
+      },
+      "3": {
+        "ES": 0,
+        "LS": 2,
+        "TF": 2
+      },
+      "4": {
+        "ES": 0,
+        "LS": 6,
+        "TF": 6
+      },
+      "5": {
+        "ES": 2,
+        "LS": 3,
+        "TF": 1
+      },
+      "6": {
+        "ES": 6,
+        "LS": 6,
+        "TF": 0
+      },
+      "7": {
+        "ES": 8,
+        "LS": 9,
+        "TF": 1
+      },
+      "8": {
+        "ES": 5,
+        "LS": 12,
+        "TF": 7
+      },
+      "9": {
+        "ES": 11,
+        "LS": 11,
+        "TF": 0
+      },
+      "10": {
+        "ES": 16,
+        "LS": 16,
+        "TF": 0
+      }
+    },
+    "text_values": {
+      "EF": {
+        "1": 2,
+        "2": 5,
+        "3": 6,
+        "4": 3,
+        "5": 7,
+        "6": 12,
+        "7": 10,
+        "8": 9,
+        "9": 16
+      },
+      "LF": {
+        "9": 16,
+        "8": 16,
+        "7": 11,
+        "6": 12,
+        "5": 8,
+        "4": 9,
+        "3": 6,
+        "2": 6,
+        "1": 2,
+        "0": 0
+      }
+    },
+    "critical": [
+      "0",
+      "1",
+      "6",
+      "9",
+      "10"
+    ]
+  },
+  "published_errors": [
+    {
+      "field": "acts.3.ES",
+      "published": 0,
+      "correct": 2,
+      "why": "Table 10-12 lists ES(3) = 0, but the book's own forward pass (same page) computes ES(3) = Max{0; WES(3)=2; ES(1)+SS(1,3)=1} = 2. Then TF(3) = LS 2 - ES 2 = 0, not 2."
+    },
+    {
+      "field": "acts.3.TF",
+      "published": 2,
+      "correct": 0,
+      "why": "follows from ES(3) = 2 (above)."
+    },
+    {
+      "field": "acts.1.LS",
+      "published": 0,
+      "correct": 1,
+      "why": "The book's backward pass for LF(1) adds the SUCCESSOR's duration on the SS link: 'LS(3) - SS(1,3) + D(3)'. Its own Table 10-9 formula is LS(j) - SS(k,j) + D(k), i.e. the activity's OWN duration: LS(3) 2 - 1 + D(1) 2 = 3, so LF(1) = min(16, LS(6)-2 = 4, 3, LF(4)-1+D(1) = 11) = 3, LS(1) = 1."
+    },
+    {
+      "field": "acts.1.TF",
+      "published": 0,
+      "correct": 1,
+      "why": "follows from LS(1) = 1. Activity 1 is not critical: activity 3 is held by its window (WES 2), not by activity 1."
+    },
+    {
+      "field": "text_values.LF.1",
+      "published": 2,
+      "correct": 3,
+      "why": "see acts.1.LS."
+    },
+    {
+      "field": "acts.4.LS",
+      "published": 6,
+      "correct": 7,
+      "why": "Same slip: the book computes LF(4) with 'LS(7) - SS(4,7) + D(7)' = 9 - 2 + 2 = 9. Table 10-9's formula uses D(4) = 3: 9 - 2 + 3 = 10, so LF(4) = min(16, LS(8)-0 = 12, 10) = 10 and LS(4) = 7."
+    },
+    {
+      "field": "acts.4.TF",
+      "published": 6,
+      "correct": 7,
+      "why": "follows from LS(4) = 7."
+    },
+    {
+      "field": "text_values.LF.4",
+      "published": 9,
+      "correct": 10,
+      "why": "see acts.4.LS."
+    },
+    {
+      "field": "acts.0.LS",
+      "published": 0,
+      "correct": 1,
+      "why": "Knock-on of the two slips above: LF(0) = min(LS(1) 1, LS(2) 1, LS(4) 7) = 1, so the start activity has 1 day of float. Nothing ties the start to the critical chain because activity 3 is held by its window WES(3) = 2, not by its predecessor."
+    },
+    {
+      "field": "acts.0.TF",
+      "published": 0,
+      "correct": 1,
+      "why": "follows from LS(0) = 1."
+    },
+    {
+      "field": "text_values.LF.0",
+      "published": 0,
+      "correct": 1,
+      "why": "see acts.0.LS."
+    },
+    {
+      "field": "critical",
+      "published": [
+        "0",
+        "1",
+        "6",
+        "9",
+        "10"
+      ],
+      "correct": [
+        "3",
+        "6",
+        "9",
+        "10"
+      ],
+      "why": "With the corrected ES(3) = 2 and LS(1) = 1, the zero-float set is 3, 6, 9, 10. Activity 3 has zero float because of its window (the book itself notes zero float can come from a window rather than the critical path)."
+    }
+  ],
+  "notes": "The book's LF(5) and LF(2) lines also use the successor's duration on SS links (LS(8)-3+D(8), LS(5)-2+D(5)) but the minimum is set by another link (LF(5): LS(7)-1 = 8) or D(2) = D(5) = 5, so those published values are still right. The ES/LS/TF table otherwise matches the corrected computation."
+}

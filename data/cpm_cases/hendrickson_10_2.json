@@ -1,0 +1,187 @@
+{
+  "id": "hendrickson_10_2",
+  "title": "Hendrickson Example 10-2: nine-activity project (site work), activity-on-branch converted to activity-on-node",
+  "source": {
+    "citation": "Chris Hendrickson, Project Management for Construction, 2nd ed. (Carnegie Mellon University, free online), Chapter 10",
+    "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+    "retrieved": "2026-12-05",
+    "page": "Section 10.3, Example 10-2, Table 10-2 (inputs), Table 10-3 (ES, LF, LS); Section 10.4 text (activity D: total float 11, free float 10)"
+  },
+  "convention": "zero_based",
+  "activities": [
+    {
+      "id": "A",
+      "duration": 4,
+      "preds": []
+    },
+    {
+      "id": "B",
+      "duration": 3,
+      "preds": []
+    },
+    {
+      "id": "C",
+      "duration": 8,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "duration": 7,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "duration": 9,
+      "preds": [
+        {
+          "id": "B",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "duration": 12,
+      "preds": [
+        {
+          "id": "B",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "duration": 2,
+      "preds": [
+        {
+          "id": "D",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "D",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "duration": 6,
+      "preds": [
+        {
+          "id": "F",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "G",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "input_notes": [
+    "The book draws it activity-on-branch with events 0-5; every activity's predecessors are exactly the activities ending at its start event (no dummies), so the AON network is identical."
+  ],
+  "published": {
+    "finish": 30,
+    "acts": {
+      "A": {
+        "ES": 0,
+        "LS": 0,
+        "LF": 4
+      },
+      "B": {
+        "ES": 0,
+        "LS": 9,
+        "LF": 12
+      },
+      "C": {
+        "ES": 4,
+        "LS": 4,
+        "LF": 12
+      },
+      "D": {
+        "ES": 4,
+        "LS": 15,
+        "LF": 22,
+        "TF": 11,
+        "FF": 10
+      },
+      "E": {
+        "ES": 12,
+        "LS": 13,
+        "LF": 22
+      },
+      "F": {
+        "ES": 12,
+        "LS": 12,
+        "LF": 24
+      },
+      "G": {
+        "ES": 21,
+        "LS": 22,
+        "LF": 24
+      },
+      "H": {
+        "ES": 21,
+        "LS": 25,
+        "LF": 30
+      },
+      "I": {
+        "ES": 24,
+        "LS": 24,
+        "LF": 30
+      }
+    },
+    "critical": [
+      "A",
+      "C",
+      "F",
+      "I"
+    ]
+  },
+  "published_errors": []
+}

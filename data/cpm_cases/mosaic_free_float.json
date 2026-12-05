@@ -1,0 +1,119 @@
+{
+  "id": "mosaic_free_float",
+  "title": "Mosaic (Weaver) free-float example: activities U, V, W (FS+2, SS+5)",
+  "source": {
+    "citation": "Patrick Weaver, 'Basic CPM Calculations', Core Scheduling Papers #7, Mosaic Project Services (CC BY 3.0)",
+    "url": "https://www.praxisframework.org/files/weaver-schedule-calculations.pdf",
+    "retrieved": "2026-12-05",
+    "page": "p. 18 'Free Float' figure and calculations (FF V = 2, U = 0, W = 0)"
+  },
+  "convention": "one_based_start_of_day",
+  "activities": [
+    {
+      "id": "P",
+      "duration": 5
+    },
+    {
+      "id": "U",
+      "duration": 11,
+      "preds": [
+        {
+          "id": "P",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "duration": 8,
+      "preds": [
+        {
+          "id": "P",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "W",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "V",
+          "type": "SS",
+          "lag": 5
+        }
+      ]
+    },
+    {
+      "id": "X",
+      "duration": 1,
+      "preds": [
+        {
+          "id": "U",
+          "type": "FS",
+          "lag": 2
+        },
+        {
+          "id": "V",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "Y",
+      "duration": 1,
+      "preds": [
+        {
+          "id": "V",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "W",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "input_notes": [
+    "The figure is a fragment: P = the predecessor box (EFT 5), X = upper successor (EST 19), Y = lower successor (EST 16). P's EST 1 and the 1-day durations of X and Y are OUR assumptions to close the network; they do not affect any early date or free float checked here.",
+    "Late dates are not checked: they depend on the fragment's unseen successors. (The figure's U LFT 21 is not consistent with X LST 22 and an FS+2 link, which would give 19, so U must have another unseen successor.)"
+  ],
+  "published": {
+    "acts": {
+      "U": {
+        "ES": 6,
+        "EF": 16,
+        "FF": 0
+      },
+      "V": {
+        "ES": 6,
+        "EF": 13,
+        "FF": 2
+      },
+      "W": {
+        "ES": 11,
+        "EF": 15,
+        "FF": 0
+      },
+      "X": {
+        "ES": 19
+      },
+      "Y": {
+        "ES": 16
+      }
+    }
+  },
+  "published_errors": [
+    {
+      "field": "acts.V.FF",
+      "published": 2,
+      "correct": 0,
+      "why": "The paper defines free float as delay 'without delaying the earliest start of any succeeding activity', but computes V's free float from its finish-side successor only (16 - [0+1] - 13 = 2). V also drives W through SS+5: W's EST 11 = V's EST 6 + 5 (the figure itself shows this). Delaying V by 1 day moves W by 1 day, so by the paper's own definition FF(V) = 0. Our engine takes free float as the minimum slack over ALL outgoing links (FS, SS, FF, SF), which gives 0. We have not checked what a commercial tool reports here."
+    }
+  ]
+}

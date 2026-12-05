@@ -1,0 +1,164 @@
+{
+  "id": "hendrickson_10_3",
+  "title": "Hendrickson Example 10-3: seven-activity fabrication project with a dummy activity X",
+  "source": {
+    "citation": "Chris Hendrickson, Project Management for Construction, 2nd ed. (Carnegie Mellon University, free online), Chapter 10",
+    "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+    "retrieved": "2026-12-05",
+    "page": "Section 10.4, Example 10-3, Table 10-4 (inputs), Table 10-5 (event times; project 32 days), Table 10-6 (ES, LS, free float, total float)"
+  },
+  "convention": "zero_based",
+  "activities": [
+    {
+      "id": "A",
+      "duration": 6,
+      "preds": []
+    },
+    {
+      "id": "B",
+      "duration": 1,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "duration": 8,
+      "preds": []
+    },
+    {
+      "id": "D",
+      "duration": 5,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "duration": 9,
+      "preds": [
+        {
+          "id": "B",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "X",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "duration": 12,
+      "preds": [
+        {
+          "id": "D",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "duration": 3,
+      "preds": [
+        {
+          "id": "F",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "X",
+      "duration": 0,
+      "preds": [
+        {
+          "id": "C",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "input_notes": [
+    "Dummy X (duration 0, C -> X -> E) is kept as a zero-duration activity so the published row for X can be checked too.",
+    "Table 10-6's independent-float column is not checked: it is an activity-on-branch event measure with no standard AON equivalent."
+  ],
+  "published": {
+    "finish": 32,
+    "acts": {
+      "A": {
+        "ES": 0,
+        "LS": 1,
+        "FF": 0,
+        "TF": 1
+      },
+      "B": {
+        "ES": 6,
+        "LS": 7,
+        "FF": 1,
+        "TF": 1
+      },
+      "C": {
+        "ES": 0,
+        "LS": 0,
+        "FF": 0,
+        "TF": 0
+      },
+      "D": {
+        "ES": 8,
+        "LS": 12,
+        "FF": 4,
+        "TF": 4
+      },
+      "E": {
+        "ES": 8,
+        "LS": 8,
+        "FF": 0,
+        "TF": 0
+      },
+      "F": {
+        "ES": 17,
+        "LS": 17,
+        "FF": 0,
+        "TF": 0
+      },
+      "G": {
+        "ES": 29,
+        "LS": 29,
+        "FF": 0,
+        "TF": 0
+      },
+      "X": {
+        "ES": 8,
+        "LS": 8,
+        "FF": 0,
+        "TF": 0
+      }
+    },
+    "critical": [
+      "C",
+      "E",
+      "F",
+      "G",
+      "X"
+    ]
+  },
+  "published_errors": []
+}

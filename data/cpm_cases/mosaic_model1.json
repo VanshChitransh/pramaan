@@ -1,0 +1,169 @@
+{
+  "id": "mosaic_model1",
+  "title": "Mosaic (Weaver) 'PDM Analysis - Model 1, Standard PDM': FS, SS, FF and SF links with lag drag",
+  "source": {
+    "citation": "Patrick Weaver, 'Basic CPM Calculations', Core Scheduling Papers #7, Mosaic Project Services (CC BY 3.0)",
+    "url": "https://www.praxisframework.org/files/weaver-schedule-calculations.pdf",
+    "retrieved": "2026-12-05",
+    "page": "p. 20 'Model 1 - Standard PDM Analysis' (network figure with EST/EFT/LST/LFT/total float per activity); link formulas pp. 7-10"
+  },
+  "convention": "one_based_start_of_day",
+  "activities": [
+    {
+      "id": "A",
+      "duration": 3
+    },
+    {
+      "id": "B",
+      "duration": 8,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "duration": 4,
+      "preds": [
+        {
+          "id": "B",
+          "type": "SS",
+          "lag": 3
+        },
+        {
+          "id": "B",
+          "type": "FF",
+          "lag": 3
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "duration": 10,
+      "preds": [
+        {
+          "id": "A",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "F",
+          "type": "SF",
+          "lag": 2
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "duration": 8,
+      "preds": [
+        {
+          "id": "B",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "duration": 8,
+      "preds": [
+        {
+          "id": "C",
+          "type": "SS",
+          "lag": 3
+        },
+        {
+          "id": "C",
+          "type": "FF",
+          "lag": 3
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "duration": 2,
+      "preds": [
+        {
+          "id": "D",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "E",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "F",
+          "type": "FS",
+          "lag": 0
+        }
+      ]
+    }
+  ],
+  "input_notes": [
+    "Links read from the p. 20 figure: A->B FS; B->C SS+3 and FF+3 (a 'ladder'); C->F SS+3 and FF+3; A->D FS; F->D SF+2 (start of F to finish of D); B->E FS; D, E, F -> G FS.",
+    "Mosaic uses the software convention 'start of day 1 / end of day N': EST = our ES + 1, EFT = our EF, LST = our LS + 1, LFT = our LF. The test converts.",
+    "The text on p. 21 says D's early timing in Model 1 is 'controlled by the SF +3 link from F'; the figure shows SF +2 and EFT 15 = EST(F) 14 + (2 - 1), so the figure's +2 is used (the '+3' in the prose is a typo; it does not change any published number)."
+  ],
+  "published": {
+    "finish": 23,
+    "acts": {
+      "A": {
+        "ES": 1,
+        "EF": 3,
+        "LS": 1,
+        "LF": 3,
+        "TF": 0
+      },
+      "B": {
+        "ES": 4,
+        "EF": 11,
+        "LS": 4,
+        "LF": 11,
+        "TF": 0
+      },
+      "C": {
+        "ES": 11,
+        "EF": 14,
+        "LS": 11,
+        "LF": 14,
+        "TF": 0
+      },
+      "D": {
+        "ES": 6,
+        "EF": 15,
+        "LS": 12,
+        "LF": 21,
+        "TF": 6
+      },
+      "E": {
+        "ES": 12,
+        "EF": 19,
+        "LS": 14,
+        "LF": 21,
+        "TF": 2
+      },
+      "F": {
+        "ES": 14,
+        "EF": 21,
+        "LS": 14,
+        "LF": 21,
+        "TF": 0
+      },
+      "G": {
+        "ES": 22,
+        "EF": 23,
+        "LS": 22,
+        "LF": 23,
+        "TF": 0
+      }
+    }
+  },
+  "published_errors": [],
+  "notes": "Model 2 on the same page (interruptible / 'event focused' activities) gives different dates and is NOT reproduced: Pramaan, like default Primavera/MS Project settings, treats activities as contiguous."
+}
