@@ -1,0 +1,1770 @@
+{
+  "compliance": {
+    "item_id": "26 24 13",
+    "spec_section": "26 24 13",
+    "equipment_type": "Switchboards",
+    "findings": [
+      {
+        "req": {
+          "id": "R01",
+          "article_ref": "2.2",
+          "attribute": "industry standard - NEMA PB 2",
+          "operator": "=",
+          "value": "NEMA PB 2",
+          "quote": "NEMA PB 2 and UL 891.",
+          "page": 2
+        },
+        "verdict": "NOT_SURE",
+        "submitted": {
+          "value": "NEMA",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 2,
+            "quote": "are built to NEMA and CSA, C22.2 #31 and EEMAC, G8.2 standards (up to 4000A).",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "NEMA PB 2 and UL 891.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "model says COMPLIES (\"NEMA\"); code says NEMA PB2 is not written in the evidence",
+        "confidence": 0,
+        "reason_if_not_sure": "The quoted evidence does not name the required standard."
+      },
+      {
+        "req": {
+          "id": "R02",
+          "article_ref": "2.2",
+          "attribute": "industry standard - UL 891",
+          "operator": "=",
+          "value": "UL 891",
+          "quote": "NEMA PB 2 and UL 891.",
+          "page": 2
+        },
+        "verdict": "NOT_SURE",
+        "submitted": {
+          "value": "UL Standard 891",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 3,
+            "quote": "Operating temperatures are in accordance with CSA Standard C22.2 #31 and UL Standard 891.",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "NEMA PB 2 and UL 891.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "model says COMPLIES (\"UL Standard 891\"); code says the quote names the standard but does not say the product is listed / complies",
+        "confidence": 0,
+        "reason_if_not_sure": "The quote mentions the standard in another context (not a listing or compliance statement for the product)."
+      },
+      {
+        "req": {
+          "id": "R03",
+          "article_ref": "2.2.1.a",
+          "attribute": "voltage rating",
+          "operator": "=",
+          "value": 480,
+          "unit": "V",
+          "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+          "page": 2
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "480Y/277 V AC",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "System 480Y/277 V AC, 3 phase, 4 wire, 60 Hz",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "480Y/277 V = 480Y/277 V required",
+        "confidence": 0.95
+      },
+      {
+        "req": {
+          "id": "R04",
+          "article_ref": "2.2.1.a",
+          "attribute": "system phases and wiring",
+          "operator": "=",
+          "value": 4,
+          "unit": "wire",
+          "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+          "page": 2
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "3 phase, 4 wire",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "System 480Y/277 V AC, 3 phase, 4 wire, 60 Hz",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "4-wire = 4-wire required",
+        "confidence": 0.95
+      },
+      {
+        "req": {
+          "id": "R05",
+          "article_ref": "2.2.1.b",
+          "attribute": "main bus continuous current rating",
+          "operator": "=",
+          "value": 2000,
+          "unit": "A",
+          "quote": "Continuous current rating of the main bus: 2000 amperes.",
+          "page": 2
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "2000 A",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Main bus continuous rating 2000 A",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "Continuous current rating of the main bus: 2000 amperes.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "2,000 A ≥ 2,000 A required",
+        "confidence": 0.95
+      },
+      {
+        "req": {
+          "id": "R06",
+          "article_ref": "2.2.1.c",
+          "attribute": "short-circuit current rating",
+          "operator": "=",
+          "value": 65000,
+          "unit": "A",
+          "quote": "Short-circuit current rating: 65,000 rms symmetrical amperes.",
+          "page": 2
+        },
+        "verdict": "DEVIATES",
+        "submitted": {
+          "value": "50,000 A rms symmetrical",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Short-circuit rating (bus bracing) 50,000 A rms symmetrical",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "Short-circuit current rating: 65,000 rms symmetrical amperes.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "required short-circuit (withstand) rating 65,000 A; offered bus bracing 50,000 A (model reads it as a deviation)",
+        "confidence": 0.75,
+        "verified": true
+      },
+      {
+        "req": {
+          "id": "R07",
+          "article_ref": "2.2.1.d",
+          "attribute": "service entrance listing",
+          "operator": "=",
+          "value": "UL listed and labeled as service entrance equipment",
+          "quote": "UL listed and labeled as service entrance equipment.",
+          "page": 2
+        },
+        "verdict": "MISSING",
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "UL listed and labeled as service entrance equipment.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "The submittal does not indicate UL listing or labeling for service entrance equipment.",
+        "confidence": 0.85
+      },
+      {
+        "req": {
+          "id": "R08",
+          "article_ref": "2.2.2.a",
+          "attribute": "switchboard section alignment",
+          "operator": "=",
+          "value": "front and rear aligned",
+          "quote": "Switchboard: consisting of one or more vertical sections bolted together to form a rigid assembly and front and rear aligned.",
+          "page": 2
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "front and rear aligned",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Assembly Sentron FCII, free standing, front and rear aligned, rear accessible",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "Switchboard: consisting of one or more vertical sections bolted together to form a rigid assembly and front and rear aligned.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Submittal specifies front and rear aligned vertical sections.",
+        "confidence": 0.72
+      },
+      {
+        "req": {
+          "id": "R09",
+          "article_ref": "2.2.2.b",
+          "attribute": "circuit breaker accessibility",
+          "operator": "=",
+          "value": "front accessible",
+          "quote": "All circuit breakers: front accessible.",
+          "page": 2
+        },
+        "verdict": "NOT_SURE",
+        "submitted": {
+          "value": "Main device Insulated case circuit breaker, 2000 A frame, individually",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Main device Insulated case circuit breaker, 2000 A frame, individually",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "All circuit breakers: front accessible.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "model says not stated, but p.1 has \"Main device Insulated case circuit breaker, 2000 A frame, individually\"",
+        "confidence": 0,
+        "reason_if_not_sure": "The submittal text mentions this property; a person should read that line before calling it missing."
+      },
+      {
+        "req": {
+          "id": "R10",
+          "article_ref": "2.2.2.d",
+          "attribute": "load connections accessibility",
+          "operator": "=",
+          "value": "rear accessible load connections",
+          "quote": "Front and rear aligned switchboards: rear accessible load connections.",
+          "page": 2
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "rear accessible",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Assembly Sentron FCII, free standing, front and rear aligned, rear accessible",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 2,
+          "quote": "Front and rear aligned switchboards: rear accessible load connections.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Submittal confirms rear accessibility for connections.",
+        "confidence": 0.72
+      },
+      {
+        "req": {
+          "id": "R11",
+          "article_ref": "2.2.2.1.a",
+          "attribute": "enclosure type",
+          "operator": "=",
+          "value": [
+            "NEMA 1"
+          ],
+          "quote": "Enclosure: NEMA ICS 6 Type 1.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "NEMA Type 1 (EEMAC 1)",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Enclosure NEMA Type 1 (EEMAC 1), indoor",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Enclosure: NEMA ICS 6 Type 1.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "NEMA 1 = NEMA 1 required",
+        "confidence": 0.95
+      },
+      {
+        "req": {
+          "id": "R12",
+          "article_ref": "2.2.2.1.g",
+          "attribute": "paint color",
+          "operator": "=",
+          "value": "ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor",
+          "quote": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "ANSI 61 light gray over phosphate pretreatment",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Finish ANSI 61 light gray over phosphate pretreatment",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Submittal specifies ANSI 61 light gray finish.",
+        "confidence": 0.74
+      },
+      {
+        "req": {
+          "id": "R13",
+          "article_ref": "2.2.2.2.a",
+          "attribute": "bus bar material and plating",
+          "operator": "=",
+          "value": "copper with silver-plated contact surfaces",
+          "quote": "Bus bars: copper with silver-plated contact surfaces.",
+          "page": 3
+        },
+        "verdict": "DEVIATES",
+        "submitted": {
+          "value": "Tin-plated aluminum",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Bus material Tin-plated aluminum",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Bus bars: copper with silver-plated contact surfaces.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "The submitted bus material is tin-plated aluminum instead of copper with silver-plated contact surfaces.",
+        "confidence": 0.75,
+        "verified": true
+      },
+      {
+        "req": {
+          "id": "R14",
+          "article_ref": "2.2.2.2.a.1",
+          "attribute": "phase bus insulation",
+          "operator": "=",
+          "value": "uninsulated",
+          "quote": "Phase bus bars: uninsulated.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "Bare (uninsulated)",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Phase bus Bare (uninsulated)",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Phase bus bars: uninsulated.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Submittal specifies bare (uninsulated) phase bus.",
+        "confidence": 0.75
+      },
+      {
+        "req": {
+          "id": "R15",
+          "article_ref": "2.2.2.2.a.2",
+          "attribute": "neutral bus rating",
+          "operator": "=",
+          "value": 100,
+          "unit": "%",
+          "quote": "Neutral bus: rated 100 percent of the main bus continuous current rating.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "100% rated",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Neutral bus 100% rated",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Neutral bus: rated 100 percent of the main bus continuous current rating.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "100 % = 100 % required",
+        "confidence": 0.93
+      },
+      {
+        "req": {
+          "id": "R16",
+          "article_ref": "2.2.2.2.d",
+          "attribute": "ground bus size and material",
+          "operator": "=",
+          "value": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchboard",
+          "quote": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchboard.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "1/4 x 2 in copper, full length of switchboard",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Ground bus 1/4 x 2 in copper, full length of switchboard",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchboard.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Submitted ground bus is 1/4 x 2 in copper along the full length of the switchboard.",
+        "confidence": 0.74
+      },
+      {
+        "req": {
+          "id": "R17",
+          "article_ref": "2.2.2.3",
+          "attribute": "main section breaker type and mounting",
+          "operator": "=",
+          "value": "individually mounted fixed insulated-case circuit breaker",
+          "quote": "Provide the main section consisting of an individually mounted fixed insulated-case circuit breaker.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "Insulated case circuit breaker, 2000 A frame, individually mounted, fixed",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Main device Insulated case circuit breaker, 2000 A frame, individually mounted, fixed",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Provide the main section consisting of an individually mounted fixed insulated-case circuit breaker.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Main device is an individually mounted, fixed insulated-case circuit breaker.",
+        "confidence": 0.72
+      },
+      {
+        "req": {
+          "id": "R18",
+          "article_ref": "2.2.3.2.a",
+          "attribute": "main breaker rating percentage and operation",
+          "operator": "=",
+          "value": 100,
+          "unit": "%",
+          "quote": "UL 489. UL listed and labeled, 100 percent rated main breaker, manually operated, low voltage, insulated-case circuit breaker, with a short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "100% rated, manually operated",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Main breaker rating 100% rated, manually operated",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "UL 489. UL listed and labeled, 100 percent rated main breaker, manually operated, low voltage, insulated-case circuit breaker, with a short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "100 % = 100 % required",
+        "confidence": 0.93
+      },
+      {
+        "req": {
+          "id": "R19",
+          "article_ref": "2.2.3.2.a",
+          "attribute": "main breaker interrupting rating",
+          "operator": "=",
+          "value": 65000,
+          "unit": "A",
+          "quote": "short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "page": 3
+        },
+        "verdict": "DEVIATES",
+        "submitted": {
+          "value": "50 kA at 480 V",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Main breaker interrupting rating 50 kA at 480 V",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "required short-circuit (withstand) rating 65,000 A; offered interrupting rating 50,000 A (model reads it as a deviation)",
+        "confidence": 0.74,
+        "verified": true
+      },
+      {
+        "req": {
+          "id": "R20",
+          "article_ref": "2.2.3.2.b",
+          "attribute": "main breaker frame size",
+          "operator": "=",
+          "value": 2000,
+          "unit": "A",
+          "quote": "Breaker frame size: 2000 amperes.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "2000 A frame",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Main device Insulated case circuit breaker, 2000 A frame, individually mounted, fixed",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Breaker frame size: 2000 amperes.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "2,000 A ≥ 2,000 A required",
+        "confidence": 0.93
+      },
+      {
+        "req": {
+          "id": "R21",
+          "article_ref": "2.2.3.2.c",
+          "attribute": "series ratings",
+          "operator": "=",
+          "value": "Series rated circuit breakers are unacceptable",
+          "quote": "Series rated circuit breakers are unacceptable.",
+          "page": 3
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "None - all devices fully rated",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Series ratings None - all devices fully rated",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 3,
+          "quote": "Series rated circuit breakers are unacceptable.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Submittal confirms no series ratings are used and all devices are fully rated.",
+        "confidence": 0.75
+      },
+      {
+        "req": {
+          "id": "R22",
+          "article_ref": "2.2.3.3.a",
+          "attribute": "branch breaker rating type",
+          "operator": "=",
+          "value": "standard rated branch breakers",
+          "quote": "UL 489. UL listed and labeled, standard rated branch breakers, manually operated, low voltage molded-case circuit breaker, with a short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "page": 4
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "standard rated",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Feeder breakers Molded case circuit breakers, standard rated, individually mounted",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 4,
+          "quote": "UL 489. UL listed and labeled, standard rated branch breakers, manually operated, low voltage molded-case circuit breaker, with a short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Branch feeder breakers are standard rated.",
+        "confidence": 0.72
+      },
+      {
+        "req": {
+          "id": "R23",
+          "article_ref": "2.2.3.3.a",
+          "attribute": "branch breaker interrupting rating",
+          "operator": "=",
+          "value": 65000,
+          "unit": "A",
+          "quote": "short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "page": 4
+        },
+        "verdict": "DEVIATES",
+        "submitted": {
+          "value": "50 kA at 480 V",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Feeder breaker interrupting rating 50 kA at 480 V",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 4,
+          "quote": "short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "required short-circuit (withstand) rating 65,000 A; offered interrupting rating 50,000 A (model reads it as a deviation)",
+        "confidence": 0.74,
+        "verified": true
+      },
+      {
+        "req": {
+          "id": "R24",
+          "article_ref": "2.2.5",
+          "attribute": "electronic trip unit sensing",
+          "operator": "=",
+          "value": "true rms sensing adjustable time-current circuit protection",
+          "quote": "Equip main and distribution breakers with a solid-state tripping system consisting of three current sensors and a microprocessor-based trip unit that provides true rms sensing adjustable time-current circuit protection.",
+          "page": 4
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "true rms",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Trip units Electronic, true rms; LSIG on main, LSI on feeders",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 4,
+          "quote": "Equip main and distribution breakers with a solid-state tripping system consisting of three current sensors and a microprocessor-based trip unit that provides true rms sensing adjustable time-current circuit protection.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Trip units feature electronic true rms sensing.",
+        "confidence": 0.74
+      },
+      {
+        "req": {
+          "id": "R25",
+          "article_ref": "2.2.5.c",
+          "attribute": "ground fault sensing type",
+          "operator": "=",
+          "value": "residual type sensing",
+          "quote": "Ground fault protection: residual type sensing.",
+          "page": 4
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "Residual sensing on main breaker",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Ground fault sensing Residual sensing on main breaker",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 4,
+          "quote": "Ground fault protection: residual type sensing.",
+          "verified": true,
+          "match": "exact",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Residual sensing is provided on the main breaker.",
+        "confidence": 0.75
+      },
+      {
+        "req": {
+          "id": "R26",
+          "article_ref": "2.2.5.d.2",
+          "attribute": "main breaker trip settings",
+          "operator": "=",
+          "value": "short delay pick-up and time settings, instantaneous settings and ground fault settings",
+          "quote": "Main breakers: include short delay pick-up and time settings, instantaneous settings and ground fault settings.",
+          "page": 4
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "LSIG on main",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Trip units Electronic, true rms; LSIG on main, LSI on feeders",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 4,
+          "quote": "Main breakers: include short delay pick-up and time settings, instantaneous settings and ground fault settings.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "LSIG provides Long delay, Short delay, Instantaneous, and Ground fault settings on the main breaker.",
+        "confidence": 0.74
+      },
+      {
+        "req": {
+          "id": "R27",
+          "article_ref": "2.2.5.d.8",
+          "attribute": "arc energy reduction",
+          "operator": "=",
+          "value": "For electronic trip units that are rated for or can be adjusted to 1,200 amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.",
+          "quote": "For electronic trip units that are rated for or can be adjusted to 1,200 amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.",
+          "page": 4
+        },
+        "verdict": "DEVIATES",
+        "submitted": {
+          "value": "Not included",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Arc energy reduction Not included",
+            "verified": true,
+            "match": "exact",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 4,
+          "quote": "For electronic trip units that are rated for or can be adjusted to 1,200 amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "Arc energy reduction is omitted ('Not included') even though the main breaker is rated 2000 A (1200 A or higher).",
+        "confidence": 0.74,
+        "verified": true
+      },
+      {
+        "req": {
+          "id": "R28",
+          "article_ref": "2.2.8",
+          "attribute": "space heaters",
+          "operator": "=",
+          "value": 120,
+          "unit": "V",
+          "quote": "Provide 120-volt heaters in each switchboard section. Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat located in the section.",
+          "page": 4
+        },
+        "verdict": "COMPLIES",
+        "submitted": {
+          "value": "120 V, 250 W per section, thermostat controlled, supplied from internal CPT",
+          "source": {
+            "doc": "SB01_Siemens_FCII__SYNTHETIC-ALTERED.pdf",
+            "page": 1,
+            "quote": "Space heaters 120 V, 250 W per section, thermostat controlled, supplied from internal CPT",
+            "verified": true,
+            "match": "normalized",
+            "url": "/sample/submittal.pdf"
+          }
+        },
+        "spec_source": {
+          "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+          "page": 4,
+          "quote": "Provide 120-volt heaters in each switchboard section. Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat located in the section.",
+          "verified": true,
+          "match": "normalized",
+          "url": "/sample/spec.pdf"
+        },
+        "comparison_text": "120 V ≥ 120 V required",
+        "confidence": 0.91
+      }
+    ],
+    "summary": {
+      "complies": 19,
+      "deviates": 5,
+      "missing": 1,
+      "not_sure": 3,
+      "coverage": 0.89
+    },
+    "not_checkable": [
+      {
+        "article_ref": "1.4",
+        "text": "Government approval is required for submittals with a \"G\" classification. Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:",
+        "page": 1,
+        "reason": "Administrative submittal procedure requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.4",
+        "text": "SD-02 Shop Drawings\nSwitchboard Drawings; G",
+        "page": 1,
+        "reason": "Submittal listing requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.4",
+        "text": "SD-03 Product Data\nSwitchboard; G",
+        "page": 1,
+        "reason": "Submittal listing requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.4",
+        "text": "SD-06 Test Reports\nSwitchboard Design Tests; G\nSwitchboard Production Tests; G\nAcceptance Checks and Tests; G",
+        "page": 1,
+        "reason": "Submittal listing requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.4",
+        "text": "SD-10 Operation and Maintenance Data\nSwitchboard Operation and Maintenance, Data Package 5; G",
+        "page": 1,
+        "reason": "Submittal listing requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.1.a",
+        "text": "Include manufacturer's information on each submittal for each component, device and accessory provided with the switchboard including:\na. Circuit breaker type, interrupting rating, and trip devices, including available settings.",
+        "page": 1,
+        "reason": "Submittal content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.1.b",
+        "text": "b. Manufacturer's instruction manuals and published time-current curves (in electronic format) of the main secondary breaker and largest secondary feeder device.",
+        "page": 1,
+        "reason": "Submittal content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.2",
+        "text": "Include wiring diagrams and installation details of equipment indicating proposed location, layout and arrangement, control panels, accessories, piping, ductwork, and other items that must be shown to ensure a coordinated installation.",
+        "page": 1,
+        "reason": "Shop drawing content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.2.a",
+        "text": "a. One-line diagram including breakers, current transformers, and meters.",
+        "page": 1,
+        "reason": "Shop drawing content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.2.b",
+        "text": "b. Outline drawings including front elevation, section views, footprint, and overall dimensions.",
+        "page": 1,
+        "reason": "Shop drawing content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.2.c",
+        "text": "c. Bus configuration including dimensions and ampere ratings of bus bars.",
+        "page": 1,
+        "reason": "Shop drawing content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.2.d",
+        "text": "d. Markings and NEMA nameplate data.",
+        "page": 1,
+        "reason": "Shop drawing content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.2.e",
+        "text": "e. Circuit breaker type, interrupting rating, and trip devices, including available settings.",
+        "page": 1,
+        "reason": "Shop drawing content requirement.",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.4.a",
+        "text": "Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.",
+        "page": 2,
+        "reason": "Manufacturer prior experience qualification",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.4.b",
+        "text": "Have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period.",
+        "page": 2,
+        "reason": "Manufacturer prior marketing qualification",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.5.4.2",
+        "text": "Products manufactured more than one year prior to date of delivery to site are not acceptable.",
+        "page": 2,
+        "reason": "Delivery / manufacturing date administrative requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "1.7",
+        "text": "Provide equipment items that are supported by service organizations reasonably convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract.",
+        "page": 2,
+        "reason": "Warranty service administrative requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.2.2.e",
+        "text": "Where indicated, \"space for future\" or \"space\" means to include a vertical bus provided behind a blank front cover.",
+        "page": 2,
+        "reason": "Provision required only where indicated on drawings",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.2.2.e",
+        "text": "Where indicated, \"provision for future\" means full hardware provided to mount a breaker suitable for the location.",
+        "page": 2,
+        "reason": "Provision required only where indicated on drawings",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.2.2.4",
+        "text": "Provide the distribution sections consisting of molded-case circuit breakers as indicated.",
+        "page": 3,
+        "reason": "Specific breaker arrangements and sizes are as indicated on drawings",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.2.3",
+        "text": "Provide main and branch protective devices as indicated.",
+        "page": 3,
+        "reason": "Main and branch devices are as indicated on drawings",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.2.3.3.b",
+        "text": "Breaker frame size: as indicated.",
+        "page": 4,
+        "reason": "Value is as indicated on drawings",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.2.5.b",
+        "text": "Trip unit ampere rating: as indicated.",
+        "page": 4,
+        "reason": "Value is as indicated on drawings",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.5.2",
+        "text": "NEMA PB 2 and UL 891.",
+        "page": 4,
+        "reason": "needs a test report, not a product data sheet",
+        "needs": "test_report"
+      },
+      {
+        "article_ref": "2.5.2",
+        "text": "NEMA PB 2 and UL 891.",
+        "page": 4,
+        "reason": "needs a test report, not a product data sheet",
+        "needs": "test_report"
+      },
+      {
+        "article_ref": "2.5.2.1",
+        "text": "Furnish documentation showing the results of design tests on a product of the same series and rating as that provided by this specification.",
+        "page": 4,
+        "reason": "needs a test report, not a product data sheet",
+        "needs": "test_report"
+      },
+      {
+        "article_ref": "2.5.2.1.a",
+        "text": "a. Short-circuit current test.",
+        "page": 4,
+        "reason": "needs a test report, not a product data sheet",
+        "needs": "test_report"
+      },
+      {
+        "article_ref": "2.5.2.1.b",
+        "text": "b. Enclosure tests.",
+        "page": 4,
+        "reason": "needs a test report, not a product data sheet",
+        "needs": "test_report"
+      },
+      {
+        "article_ref": "2.5.2.1.c",
+        "text": "c. Dielectric test.",
+        "page": 5,
+        "reason": "Design test report submittal requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.5.3",
+        "text": "NEMA PB 2 and UL 891. Furnish reports which include results of production tests performed on the actual equipment for this project.",
+        "page": 5,
+        "reason": "Production test report documentation requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.5.3",
+        "text": "NEMA PB 2 and UL 891. Furnish reports which include results of production tests performed on the actual equipment for this project.",
+        "page": 5,
+        "reason": "Production test report documentation requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.5.3.a",
+        "text": "a. 60-hertz dielectric tests.",
+        "page": 5,
+        "reason": "Production test report requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.5.3.b",
+        "text": "b. Mechanical operation tests.",
+        "page": 5,
+        "reason": "Production test report requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.5.3.c",
+        "text": "c. Electrical operation and control wiring tests.",
+        "page": 5,
+        "reason": "Production test report requirement",
+        "needs": "none"
+      },
+      {
+        "article_ref": "2.5.3.d",
+        "text": "d. Ground fault sensing equipment test.",
+        "page": 5,
+        "reason": "Production test report requirement",
+        "needs": "none"
+      }
+    ],
+    "cost_usd": 0.136624,
+    "latency_ms": 81603,
+    "cached": true,
+    "disposition": {
+      "decision": "Revise and resubmit",
+      "reason": "9 blocking item(s): 4 critical deviation(s), 4 critical row(s) not shown or unclear, 1 performance deviation(s).",
+      "counts": {
+        "critical": {
+          "deviates": 4,
+          "unverified": 4
+        },
+        "major": {
+          "deviates": 1,
+          "unverified": 0
+        },
+        "minor": {
+          "deviates": 0,
+          "unverified": 0
+        }
+      },
+      "comments": [
+        {
+          "n": 1,
+          "severity": "critical",
+          "class": "enclosure / ingress",
+          "verdict": "NOT_SURE",
+          "blocking": true,
+          "article_ref": "2.2",
+          "attribute": "industry standard - NEMA PB 2",
+          "action": "Clarify: the evidence does not settle this. Confirm in writing which option/value is supplied, with the page that shows it.",
+          "finding": "model says COMPLIES (\"NEMA\"); code says NEMA PB2 is not written in the evidence | The quoted evidence does not name the required standard.",
+          "spec": {
+            "quote": "NEMA PB 2 and UL 891.",
+            "page": 2,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "are built to NEMA and CSA, C22.2 #31 and EEMAC, G8.2 standards (up to 4000A).",
+            "page": 2,
+            "verified": true
+          }
+        },
+        {
+          "n": 2,
+          "severity": "critical",
+          "class": "listing / certification",
+          "verdict": "NOT_SURE",
+          "blocking": true,
+          "article_ref": "2.2",
+          "attribute": "industry standard - UL 891",
+          "action": "Clarify: the evidence does not settle this. Confirm in writing which option/value is supplied, with the page that shows it.",
+          "finding": "model says COMPLIES (\"UL Standard 891\"); code says the quote names the standard but does not say the product is listed / complies | The quote mentions the standard in another context (not a listing or compliance statement for the product).",
+          "spec": {
+            "quote": "NEMA PB 2 and UL 891.",
+            "page": 2,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "Operating temperatures are in accordance with CSA Standard C22.2 #31 and UL Standard 891.",
+            "page": 3,
+            "verified": true
+          }
+        },
+        {
+          "n": 3,
+          "severity": "critical",
+          "class": "current / ampacity",
+          "verdict": "DEVIATES",
+          "blocking": true,
+          "article_ref": "2.2.1.c",
+          "attribute": "short-circuit current rating",
+          "action": "Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.",
+          "finding": "required short-circuit (withstand) rating 65,000 A; offered bus bracing 50,000 A (model reads it as a deviation)",
+          "spec": {
+            "quote": "Short-circuit current rating: 65,000 rms symmetrical amperes.",
+            "page": 2,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "Short-circuit rating (bus bracing) 50,000 A rms symmetrical",
+            "page": 1,
+            "verified": true
+          }
+        },
+        {
+          "n": 4,
+          "severity": "critical",
+          "class": "listing / certification",
+          "verdict": "MISSING",
+          "blocking": true,
+          "article_ref": "2.2.1.d",
+          "attribute": "service entrance listing",
+          "action": "Provide data: the submittal does not state this. Resubmit product data showing it.",
+          "finding": "The submittal does not indicate UL listing or labeling for service entrance equipment.",
+          "spec": {
+            "quote": "UL listed and labeled as service entrance equipment.",
+            "page": 2,
+            "verified": true
+          }
+        },
+        {
+          "n": 5,
+          "severity": "critical",
+          "class": "protection / grounding",
+          "verdict": "NOT_SURE",
+          "blocking": true,
+          "article_ref": "2.2.2.b",
+          "attribute": "circuit breaker accessibility",
+          "action": "Clarify: the evidence does not settle this. Confirm in writing which option/value is supplied, with the page that shows it.",
+          "finding": "model says not stated, but p.1 has \"Main device Insulated case circuit breaker, 2000 A frame, individually\" | The submittal text mentions this property; a person should read that line before calling it missing.",
+          "spec": {
+            "quote": "All circuit breakers: front accessible.",
+            "page": 2,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "Main device Insulated case circuit breaker, 2000 A frame, individually",
+            "page": 1,
+            "verified": true
+          }
+        },
+        {
+          "n": 6,
+          "severity": "critical",
+          "class": "interrupting / withstand / SCCR",
+          "verdict": "DEVIATES",
+          "blocking": true,
+          "article_ref": "2.2.3.2.a",
+          "attribute": "main breaker interrupting rating",
+          "action": "Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.",
+          "finding": "required short-circuit (withstand) rating 65,000 A; offered interrupting rating 50,000 A (model reads it as a deviation)",
+          "spec": {
+            "quote": "short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+            "page": 3,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "Main breaker interrupting rating 50 kA at 480 V",
+            "page": 1,
+            "verified": true
+          }
+        },
+        {
+          "n": 7,
+          "severity": "critical",
+          "class": "interrupting / withstand / SCCR",
+          "verdict": "DEVIATES",
+          "blocking": true,
+          "article_ref": "2.2.3.3.a",
+          "attribute": "branch breaker interrupting rating",
+          "action": "Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.",
+          "finding": "required short-circuit (withstand) rating 65,000 A; offered interrupting rating 50,000 A (model reads it as a deviation)",
+          "spec": {
+            "quote": "short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+            "page": 4,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "Feeder breaker interrupting rating 50 kA at 480 V",
+            "page": 1,
+            "verified": true
+          }
+        },
+        {
+          "n": 8,
+          "severity": "critical",
+          "class": "current / ampacity",
+          "verdict": "DEVIATES",
+          "blocking": true,
+          "article_ref": "2.2.5.d.8",
+          "attribute": "arc energy reduction",
+          "action": "Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.",
+          "finding": "Arc energy reduction is omitted ('Not included') even though the main breaker is rated 2000 A (1200 A or higher).",
+          "spec": {
+            "quote": "For electronic trip units that are rated for or can be adjusted to 1,200 amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.",
+            "page": 4,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "Arc energy reduction Not included",
+            "page": 1,
+            "verified": true
+          }
+        },
+        {
+          "n": 9,
+          "severity": "major",
+          "class": "type / material / construction",
+          "verdict": "DEVIATES",
+          "blocking": true,
+          "article_ref": "2.2.2.2.a",
+          "attribute": "bus bar material and plating",
+          "action": "Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.",
+          "finding": "The submitted bus material is tin-plated aluminum instead of copper with silver-plated contact surfaces.",
+          "spec": {
+            "quote": "Bus bars: copper with silver-plated contact surfaces.",
+            "page": 3,
+            "verified": true
+          },
+          "submittal": {
+            "quote": "Bus material Tin-plated aluminum",
+            "page": 1,
+            "verified": true
+          }
+        }
+      ],
+      "letter": "# Submittal review response\n\n- Spec section: 26 24 13 (Switchboards)\n- Product: the submitted product\n- **Decision: REVISE AND RESUBMIT**\n- Basis: 9 blocking item(s): 4 critical deviation(s), 4 critical row(s) not shown or unclear, 1 performance deviation(s).\n\n## Comments\n\n1. [CRITICAL, blocking] Spec 2.2 (industry standard - NEMA PB 2): NOT_SURE.\n   - Spec: \"NEMA PB 2 and UL 891.\" (p.2)\n   - Submittal: \"are built to NEMA and CSA, C22.2 #31 and EEMAC, G8.2 standards (up to 4000A).\" (p.2)\n   - Finding: model says COMPLIES (\"NEMA\"); code says NEMA PB2 is not written in the evidence | The quoted evidence does not name the required standard.\n   - Action: Clarify: the evidence does not settle this. Confirm in writing which option/value is supplied, with the page that shows it.\n2. [CRITICAL, blocking] Spec 2.2 (industry standard - UL 891): NOT_SURE.\n   - Spec: \"NEMA PB 2 and UL 891.\" (p.2)\n   - Submittal: \"Operating temperatures are in accordance with CSA Standard C22.2 #31 and UL Standard 891.\" (p.3)\n   - Finding: model says COMPLIES (\"UL Standard 891\"); code says the quote names the standard but does not say the product is listed / complies | The quote mentions the standard in another context (not a listing or compliance statement for the product).\n   - Action: Clarify: the evidence does not settle this. Confirm in writing which option/value is supplied, with the page that shows it.\n3. [CRITICAL, blocking] Spec 2.2.1.c (short-circuit current rating): DEVIATES.\n   - Spec: \"Short-circuit current rating: 65,000 rms symmetrical amperes.\" (p.2)\n   - Submittal: \"Short-circuit rating (bus bracing) 50,000 A rms symmetrical\" (p.1)\n   - Finding: required short-circuit (withstand) rating 65,000 A; offered bus bracing 50,000 A (model reads it as a deviation)\n   - Action: Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.\n4. [CRITICAL, blocking] Spec 2.2.1.d (service entrance listing): MISSING.\n   - Spec: \"UL listed and labeled as service entrance equipment.\" (p.2)\n   - Submittal: not stated\n   - Finding: The submittal does not indicate UL listing or labeling for service entrance equipment.\n   - Action: Provide data: the submittal does not state this. Resubmit product data showing it.\n5. [CRITICAL, blocking] Spec 2.2.2.b (circuit breaker accessibility): NOT_SURE.\n   - Spec: \"All circuit breakers: front accessible.\" (p.2)\n   - Submittal: \"Main device Insulated case circuit breaker, 2000 A frame, individually\" (p.1)\n   - Finding: model says not stated, but p.1 has \"Main device Insulated case circuit breaker, 2000 A frame, individually\" | The submittal text mentions this property; a person should read that line before calling it missing.\n   - Action: Clarify: the evidence does not settle this. Confirm in writing which option/value is supplied, with the page that shows it.\n6. [CRITICAL, blocking] Spec 2.2.3.2.a (main breaker interrupting rating): DEVIATES.\n   - Spec: \"short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.\" (p.3)\n   - Submittal: \"Main breaker interrupting rating 50 kA at 480 V\" (p.1)\n   - Finding: required short-circuit (withstand) rating 65,000 A; offered interrupting rating 50,000 A (model reads it as a deviation)\n   - Action: Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.\n7. [CRITICAL, blocking] Spec 2.2.3.3.a (branch breaker interrupting rating): DEVIATES.\n   - Spec: \"short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.\" (p.4)\n   - Submittal: \"Feeder breaker interrupting rating 50 kA at 480 V\" (p.1)\n   - Finding: required short-circuit (withstand) rating 65,000 A; offered interrupting rating 50,000 A (model reads it as a deviation)\n   - Action: Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.\n8. [CRITICAL, blocking] Spec 2.2.5.d.8 (arc energy reduction): DEVIATES.\n   - Spec: \"For electronic trip units that are rated for or can be adjusted to 1,200 amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.\" (p.4)\n   - Submittal: \"Arc energy reduction Not included\" (p.1)\n   - Finding: Arc energy reduction is omitted ('Not included') even though the main breaker is rated 2000 A (1200 A or higher).\n   - Action: Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.\n9. [MAJOR, blocking] Spec 2.2.2.2.a (bus bar material and plating): DEVIATES.\n   - Spec: \"Bus bars: copper with silver-plated contact surfaces.\" (p.3)\n   - Submittal: \"Bus material Tin-plated aluminum\" (p.1)\n   - Finding: The submitted bus material is tin-plated aluminum instead of copper with silver-plated contact surfaces.\n   - Action: Revise: the submitted value does not meet the spec. Resubmit a product that does, or a formal substitution/deviation request.\n\nGenerated by Pramaan from the row-by-row check; every quote above is copied from the documents. A reviewer signs off; this is a draft."
+    }
+  },
+  "lead_time": {
+    "item_id": "LVS",
+    "equipment_type": "switchgear_lv",
+    "weeks": {
+      "p10": 25,
+      "p50": 46,
+      "p90": 75
+    },
+    "clock_start": "unstated",
+    "drivers": [
+      "4 publishers, 5 rows: schneider, dpr, skanska, tdproducts",
+      "size 5000 A is above the largest published band (4000 A); using unsized rows only",
+      "open-ended source",
+      "mixed clocks: schneider = after_approval; dpr/skanska/tdproducts = unstated"
+    ],
+    "sources": [
+      {
+        "doc": "Schneider Electric Lead Time Guide, November 2026 edition (published 11/03/26)",
+        "row": "SE-02",
+        "url": "https://www.se.com/us/en/download/document/Monthly_Lead/",
+        "quote": "LVDO | A 50 Weeks | B 50 Weeks | C 50 Weeks | D 50 Weeks | F 50 Weeks",
+        "verified": true
+      },
+      {
+        "doc": "Schneider Electric Lead Time Guide, November 2026 edition (published 11/03/26)",
+        "row": "SE-03",
+        "url": "https://www.se.com/us/en/download/document/Monthly_Lead/",
+        "quote": "OEM Semi-Assembled (A8, B8) | 45 Weeks",
+        "verified": true
+      },
+      {
+        "doc": "DPR Construction, Q4 2026 Market Conditions Report (posted 2026-11-03)",
+        "row": "DPR-03",
+        "url": "https://www.dpr.com/view/q4-2026-market-conditions-report",
+        "quote": "37 weeks for switchgear and switchboards",
+        "verified": true
+      },
+      {
+        "doc": "Skanska USA Building, Fall 2026 Construction Market Trends, Supply Chain page (release dated 2026-11-19)",
+        "row": "SK-04",
+        "url": "https://interactive.usa.skanska.com/fall-2026-construction-market-trends/supply-chain",
+        "quote": "Lead times for electrical gear increased over the past quarter, specifically for medium- and low-voltage switchgear, which now exceed 52 weeks.",
+        "verified": true
+      },
+      {
+        "doc": "T&D Products, Inc. (manufacturer representatives) Equipment Lead Times sheet dated 12/11/2025",
+        "row": "TD-03",
+        "url": "https://www.tdproducts.com/wp-content/uploads/2024/11/TDP-Lead-Times-12-11-25.pdf",
+        "quote": "LV Switchgear (UL 891, UL1558) | 35-40 weeks",
+        "verified": true
+      }
+    ],
+    "status": "OK"
+  },
+  "risk": {
+    "item_id": "LVS",
+    "activity_id": "LVS-INS",
+    "required_on_site": "2028-05-06",
+    "latest_safe_arrival": "2028-10-22",
+    "total_float_days": 169,
+    "free_float_days": 0,
+    "on_critical_path": false,
+    "clock_note": "lead-time clock start not stated by the sources; counted from submittal approval (the later, conservative anchor)",
+    "expected_arrival": {
+      "p10": "2027-10-11",
+      "p50": "2028-03-06",
+      "p90": "2028-09-25"
+    },
+    "slip_days": {
+      "p50": 0,
+      "p90": 142
+    },
+    "milestone_slip_days": {
+      "p10": 0,
+      "p50": 0,
+      "p90": 0
+    },
+    "lead_days": {
+      "p10": 196,
+      "p50": 343,
+      "p90": 546
+    },
+    "risk_level": "MEDIUM",
+    "risk_rule": "P90 arrival 142 d late > 0 d free float (follow-on work moves)",
+    "p_miss": 0.047,
+    "expected_milestone_slip_days": 0.6,
+    "cost_of_delay_usd": {
+      "p50": 0,
+      "p90": 0
+    },
+    "cost_of_delay_range_usd": {
+      "p50": {
+        "low": 0,
+        "high": 0
+      },
+      "p90": {
+        "low": 0,
+        "high": 0
+      }
+    },
+    "cost_basis": "sourced_upper_end",
+    "arrival_state": {
+      "p10": "ON_TIME",
+      "p50": "ON_TIME",
+      "p90": "LATE_BUT_SAFE"
+    },
+    "explanation": "LVS is installed by LVS-INS: required on site 2028-05-06, 169 days total float (0 free). Lead time 25/46/75 weeks (P10/P50/P90) from submittal approval (clock not stated by sources; conservative), plus 21 days for a resubmittal because the submittal DEVIATES. Arrival: P10 2027-10-11 (208 days before ROS; on time); P50 2028-03-06 (61 days before ROS; on time); P90 2028-09-25 (142 days after ROS; late but safe: float absorbs it, M170 (Energization / IST complete) holds, but follow-on work moves (only 0 days free float)). Breaking point: arriving after 2028-10-22 moves M170 (Energization / IST complete); 5% chance of that (P(miss)), expected slip 0.6 d, P90 slip 0 d. Risk MEDIUM: P90 arrival 142 d late > 0 d free float (follow-on work moves).",
+    "sources": [
+      {
+        "doc": "Schneider Electric Lead Time Guide, November 2026 edition (published 11/03/26)",
+        "row": "SE-02",
+        "url": "https://www.se.com/us/en/download/document/Monthly_Lead/",
+        "quote": "LVDO | A 50 Weeks | B 50 Weeks | C 50 Weeks | D 50 Weeks | F 50 Weeks",
+        "verified": true
+      },
+      {
+        "doc": "Schneider Electric Lead Time Guide, November 2026 edition (published 11/03/26)",
+        "row": "SE-03",
+        "url": "https://www.se.com/us/en/download/document/Monthly_Lead/",
+        "quote": "OEM Semi-Assembled (A8, B8) | 45 Weeks",
+        "verified": true
+      },
+      {
+        "doc": "DPR Construction, Q4 2026 Market Conditions Report (posted 2026-11-03)",
+        "row": "DPR-03",
+        "url": "https://www.dpr.com/view/q4-2026-market-conditions-report",
+        "quote": "37 weeks for switchgear and switchboards",
+        "verified": true
+      },
+      {
+        "doc": "Skanska USA Building, Fall 2026 Construction Market Trends, Supply Chain page (release dated 2026-11-19)",
+        "row": "SK-04",
+        "url": "https://interactive.usa.skanska.com/fall-2026-construction-market-trends/supply-chain",
+        "quote": "Lead times for electrical gear increased over the past quarter, specifically for medium- and low-voltage switchgear, which now exceed 52 weeks.",
+        "verified": true
+      },
+      {
+        "doc": "T&D Products, Inc. (manufacturer representatives) Equipment Lead Times sheet dated 12/11/2025",
+        "row": "TD-03",
+        "url": "https://www.tdproducts.com/wp-content/uploads/2024/11/TDP-Lead-Times-12-11-25.pdf",
+        "quote": "LV Switchgear (UL 891, UL1558) | 35-40 weeks",
+        "verified": true
+      },
+      {
+        "doc": "SubmittalKit, Submittal resubmittal rates (updated 2026-10-28) — data/value_numbers.md C3",
+        "url": "https://submittalkit.com/learn/submittal-resubmittal-rates",
+        "quote": "25.4 percent of decided reviews (91 of 358) came back for resubmittal, and the median review took 21 days.",
+        "verified": true
+      },
+      {
+        "doc": "STL Partners press release 2025-03-27",
+        "url": "https://stlpartners.com/press/delays-in-data-centre-construction/",
+        "quote": "Delays in data centre construction can cost developers as much as USD14.2 million per month. This calculation is based on a typical 60 MW data centre in the US.",
+        "verified": true
+      }
+    ],
+    "status": "OK",
+    "monte_carlo": {
+      "independent": {
+        "method": "Monte Carlo, 2000 draws, seed 20261205, independent lead times, piecewise-linear CDF through P10/P50/P90 (same as the per-item P(miss))",
+        "n": 2000,
+        "seed": 20261205,
+        "correlation": "independent",
+        "distribution": "piecewise",
+        "items_sampled": [
+          "MVS",
+          "PMT",
+          "LVS",
+          "GEN",
+          "UPS",
+          "ATS"
+        ],
+        "items_at_schedule_assumption": [
+          "STS"
+        ],
+        "p_milestone_slips": 0.738,
+        "p_milestone_slips_se": 0.01,
+        "slip_days": {
+          "mean": 167.1,
+          "p50": 156,
+          "p80": 328,
+          "p90": 387,
+          "p95": 411
+        },
+        "per_item": [
+          {
+            "item_id": "MVS",
+            "p_past_breaking_point": 0.504,
+            "p_miss_analytic": 0.5,
+            "share_of_slips_driven": 0.519
+          },
+          {
+            "item_id": "PMT",
+            "p_past_breaking_point": 0.121,
+            "p_miss_analytic": 0.116,
+            "share_of_slips_driven": 0.044
+          },
+          {
+            "item_id": "LVS",
+            "p_past_breaking_point": 0.045,
+            "p_miss_analytic": 0.047,
+            "share_of_slips_driven": 0.019
+          },
+          {
+            "item_id": "GEN",
+            "p_past_breaking_point": 0.396,
+            "p_miss_analytic": 0.371,
+            "share_of_slips_driven": 0.415
+          },
+          {
+            "item_id": "UPS",
+            "p_past_breaking_point": 0,
+            "p_miss_analytic": 0,
+            "share_of_slips_driven": 0
+          },
+          {
+            "item_id": "ATS",
+            "p_past_breaking_point": 0.015,
+            "p_miss_analytic": 0.018,
+            "share_of_slips_driven": 0.003
+          }
+        ]
+      },
+      "comonotonic": {
+        "method": "Monte Carlo, 2000 draws, seed 20261205, comonotonic lead times, piecewise-linear CDF through P10/P50/P90 (same as the per-item P(miss))",
+        "n": 2000,
+        "seed": 20261205,
+        "correlation": "comonotonic",
+        "distribution": "piecewise",
+        "items_sampled": [
+          "MVS",
+          "PMT",
+          "LVS",
+          "GEN",
+          "UPS",
+          "ATS"
+        ],
+        "items_at_schedule_assumption": [
+          "STS"
+        ],
+        "p_milestone_slips": 0.516,
+        "p_milestone_slips_se": 0.011,
+        "slip_days": {
+          "mean": 111.4,
+          "p50": 15,
+          "p80": 268,
+          "p90": 337,
+          "p95": 395
+        },
+        "per_item": [
+          {
+            "item_id": "MVS",
+            "p_past_breaking_point": 0.516,
+            "p_miss_analytic": 0.5,
+            "share_of_slips_driven": 0.826
+          },
+          {
+            "item_id": "PMT",
+            "p_past_breaking_point": 0.123,
+            "p_miss_analytic": 0.116,
+            "share_of_slips_driven": 0
+          },
+          {
+            "item_id": "LVS",
+            "p_past_breaking_point": 0.048,
+            "p_miss_analytic": 0.047,
+            "share_of_slips_driven": 0
+          },
+          {
+            "item_id": "GEN",
+            "p_past_breaking_point": 0.381,
+            "p_miss_analytic": 0.371,
+            "share_of_slips_driven": 0.174
+          },
+          {
+            "item_id": "UPS",
+            "p_past_breaking_point": 0,
+            "p_miss_analytic": 0,
+            "share_of_slips_driven": 0
+          },
+          {
+            "item_id": "ATS",
+            "p_past_breaking_point": 0.014,
+            "p_miss_analytic": 0.018,
+            "share_of_slips_driven": 0
+          }
+        ]
+      }
+    }
+  },
+  "alternatives": [],
+  "discovery": {
+    "query": "Switchboards 65 kA 480 V 2000 A 120 V NEMA PB 2 UL 891 datasheet | Switchboards 65 kA 480 V 2000 A product data sheet pdf",
+    "queries": [
+      "Switchboards 65 kA 480 V 2000 A 120 V NEMA PB 2 UL 891 datasheet",
+      "Switchboards 65 kA 480 V 2000 A product data sheet pdf [OEM sites for switchboard]"
+    ],
+    "considered": [
+      {
+        "url": "https://www.larsonelectronics.com/images/product/Specsheet/322029.PDF",
+        "title": "2000A Switchboard w/ 2000A Main Circuit Breaker - 480Y/277 3PH, 4W, 60Hz - NEMA 3R",
+        "status": "rejected",
+        "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://www.larsonelectronics.com/images/product/Specsheet/322029.PDF"
+      },
+      {
+        "url": "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+        "title": "Switchboards",
+        "status": "rejected",
+        "reason": "screened out before any LLM: 52 pages: a catalogue or guide, not a product datasheet (limit 40)",
+        "maker": "Siemens",
+        "pages": 52
+      },
+      {
+        "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/magnum-ds-switchgear-technical-data-td01901001e.pdf",
+        "title": "Magnum DS metal-enclosed-low-voltage switchgear technical data",
+        "status": "rejected",
+        "reason": "screened out before any LLM: does not mention switchboard on its first pages (wrong equipment type?)",
+        "maker": "Eaton",
+        "pages": 40
+      },
+      {
+        "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+        "title": "Volume 2—Commercial Distribution V2-T4-1",
+        "status": "rejected",
+        "reason": "screened out before any LLM: 41 pages: a catalogue or guide, not a product datasheet (limit 40)",
+        "maker": "Eaton",
+        "pages": 41
+      },
+      {
+        "url": "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=9UtBoNin%2FRAAZ6sLMBpP7SMq2%2FtYzF61POCritCw6j15r5uUqUi8iD7pI63zYuvx",
+        "title": "SB SWITCHBOARD",
+        "status": "rejected",
+        "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+        "maker": "ABB",
+        "pages": 76
+      },
+      {
+        "url": "https://bitsink.io/assets/docs/BITSINK-1200A-Switchboard-Datasheet.pdf",
+        "title": "BITSINK 1200 A Switchboard — Technical Data Sheet",
+        "status": "rejected",
+        "reason": "passed the screen but ranked below the top 2 checked",
+        "pages": 2
+      },
+      {
+        "url": "https://www.mouser.lt/datasheet/3/5917/9/SF17_Sect13.pdf",
+        "title": "Switchboards",
+        "status": "rejected",
+        "reason": "manufacturer/model not identified in the datasheet",
+        "pages": 26
+      },
+      {
+        "url": "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+        "title": "Switchboard MaxSB",
+        "status": "rejected",
+        "reason": "does not verifiably meet 2.2.1.c short-circuit current rating (NOT_SURE)",
+        "maker": "ABB",
+        "pages": 12
+      }
+    ],
+    "cost_usd": 0.11315900000000001,
+    "latency_ms": 71504,
+    "cached": false
+  },
+  "status": "NOT_SURE",
+  "total_cost_usd": 0.113159,
+  "total_latency_ms": 71991
+}

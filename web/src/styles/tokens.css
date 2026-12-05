@@ -1,0 +1,157 @@
+/* Colours are the Sahay palette, copied EXACTLY from tarani/website/src/styles/tokens.css
+   (same names, same hex). Pramaan's extra roles below are aliases onto that palette, not new hues.
+   Light is the only default. Dark is a manual toggle (html[data-theme="dark"], see ThemeToggle.tsx). */
+
+@layer tokens {
+  :root {
+    color-scheme: light;
+
+    /* Deck colours */
+    --cream: #f6eedf;
+    --cream2: #efe3cc;
+    --indigo: #22235a;
+    --indigo2: #2e3075;
+    --terra: #b4532f; /* 4.3:1 on cream: large text and decoration only */
+    --terra-ink: #9e4426; /* small terracotta text, 5.5:1 on cream */
+    --turmeric: #e0a030; /* decoration, or text on indigo (6.3:1). Never text on cream. */
+    --leaf: #4c7a3b;
+    --leaf-ink: #3f6831;
+    --muted: #6e6155;
+    --dash: rgb(180 83 47 / 38%);
+    --dash-on-dark: rgb(246 238 223 / 55%);
+
+    /* Older names, mapped onto the deck */
+    --charcoal-950: #191a44;
+    --charcoal-900: #1d1e4e;
+    --charcoal-800: var(--indigo);
+    --charcoal-700: var(--indigo2);
+    --charcoal-600: #4a4878;
+    --charcoal-300: #d6c4a4;
+    --charcoal-200: #e5d6bb;
+    --charcoal-100: var(--cream2);
+    --charcoal-50: #f2e8d4;
+
+    --yellow-700: #7a4f0a;
+    --yellow-500: var(--turmeric);
+    --yellow-300: #ebbf66;
+    --yellow-200: #f5dca6;
+    --yellow-100: #faeed3;
+
+    /* Sindoor: stop, blocked, high risk. */
+    --sindoor-700: #b42318;
+    --sindoor-100: #f8dcd2;
+
+    /* Neem: done, verified. */
+    --neem-700: var(--leaf-ink);
+    --neem-100: #e3ecd8;
+
+    /* Paper and ink */
+    --kagaz: var(--cream);
+    --white: #fffaf1;
+    --ink: #2a2320;
+    --ink-muted: var(--muted);
+    --rule: #e2d2b4;
+    --rose-ink: var(--terra-ink);
+
+    /* The other apps drawn inside the phone mockups stay neutral, so the overlay stands out. */
+    --app-bg: #f4f4f2;
+    --app-surface: #ffffff;
+    --app-ink: #1a1a1a;
+    --app-muted: #6b6b6b;
+    --app-line: #e2e2e0;
+
+    /* Pramaan roles, mapped onto the Sahay palette above */
+    --card: var(--white);
+    --panel: var(--indigo);
+    --on-panel: var(--cream);
+    --on-primary: var(--cream);
+    --ok-ink: var(--neem-700);
+    --ok-bg: var(--neem-100);
+    --bad-ink: var(--sindoor-700);
+    --bad-bg: var(--sindoor-100);
+    --warn-ink: var(--yellow-700);
+    --warn-bg: var(--yellow-100);
+    --unsure-ink: var(--charcoal-600);
+    --unsure-bg: var(--charcoal-200);
+    --series-ours: var(--indigo);
+    --series-base: var(--charcoal-300);
+    --grid: var(--rule);
+
+    --font-sans: "Mukta", system-ui, "Segoe UI", Arial, sans-serif;
+    --font-display: "Tiro Devanagari Hindi", Georgia, serif;
+    --font-accent: "Yatra One", var(--font-display);
+    --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+    --step--1: 0.9375rem;
+    --step-0: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+    --step-1: clamp(1.1875rem, 1.1rem + 0.4vw, 1.4375rem);
+    --step-2: clamp(1.5rem, 1.36rem + 0.6vw, 1.875rem);
+    --step-3: clamp(2.25rem, 1.8rem + 2.2vw, 3.75rem);
+
+    --wght-text: 400;
+    --wght-medium: 500;
+    --wght-bold: 600;
+    --lh-heading: 1.1;
+    --lh-text: 1.55;
+    --measure: 62ch;
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+    --space-8: 4rem;
+    --space-section: clamp(4rem, 2.6rem + 5.6vw, 7.25rem);
+
+    --container: 78rem;
+    --gutter: clamp(1rem, 0.6rem + 2.2vw, 3rem);
+
+    --radius-control: 10px;
+    --radius-panel: 14px;
+    --radius-stage: clamp(1rem, 2.4vw, 1.75rem);
+
+    --pattern-dots: radial-gradient(circle at 12px 12px, var(--turmeric) 2px, transparent 2.5px) 0 0 / 24px 24px;
+    --border-band:
+      linear-gradient(45deg, transparent 35%, var(--turmeric) 35% 65%, transparent 65%) 0 0 / 20px 10px,
+      linear-gradient(-45deg, transparent 35%, var(--turmeric) 35% 65%, transparent 65%) 0 0 / 20px 10px,
+      var(--panel);
+
+    --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+    --dur-1: 160ms;
+  }
+
+  /* Manual dark mode only. Re-stepped for a dark surface; light is never replaced automatically. */
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --cream: #15162f;
+    --cream2: #1c1d3d;
+    --card: #202147;
+    --indigo: #dcdcff; /* headings become light */
+    --indigo2: #c4c5f5;
+    --panel: #0e0f24;
+    --on-panel: #f6eedf;
+    --terra: #e58a62;
+    --terra-ink: #eb9873;
+    --leaf-ink: #9cc98a;
+    --ink: #ece3d2;
+    --muted: #b2a792;
+    --rule: #34365f;
+    --dash: rgb(229 138 98 / 40%);
+    --on-primary: #15162f;
+
+    --ok-ink: #a7d595;
+    --ok-bg: #233a22;
+    --bad-ink: #ffab9c;
+    --bad-bg: #4a1f1c;
+    --warn-ink: #f2c66d;
+    --warn-bg: #3d2e10;
+    --unsure-ink: #c9c5f2;
+    --unsure-bg: #2c2b55;
+
+    --series-ours: #e0a030;
+    --series-base: #5d5f86;
+    --grid: #34365f;
+  }
+}
