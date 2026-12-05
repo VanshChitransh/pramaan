@@ -1,0 +1,29 @@
+{
+  "name": "pramaan-mcp",
+  "version": "0.1.0",
+  "description": "Pramaan MCP server (stdio): construction submittal compliance, lead time, delivery risk and verified alternatives \u2014 every answer cited.",
+  "type": "module",
+  "bin": {
+    "pramaan-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild cli.ts --bundle --platform=node --target=node24 --format=esm --outfile=dist/cli.js --external:tesseract.js --external:@tesseract.js-data/eng --banner:js=\"import { createRequire as __pramaanCreateRequire } from 'node:module'; const require = __pramaanCreateRequire(import.meta.url);\" && mkdir -p data && cp ../data/leadtimes.csv ../data/schedule.json data/",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "tesseract.js": "^7.0.0",
+    "@tesseract.js-data/eng": "^1.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
