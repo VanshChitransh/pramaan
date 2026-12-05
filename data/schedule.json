@@ -1,0 +1,845 @@
+{
+ "_label": "FICTIONAL SAMPLE SCHEDULE for demo/testing. Not a real project. Durations marked 'planner assumption' are illustrative. Re-based 2026-12-05 (integration agent): the planner fields (order dates = *-SUB lags, baseline lead times = *-FAB durations) now reflect what a planner ordering today would assume: every item's baseline lead time = today's market P50 from data/leadtimes.csv (v3 method), long-lead items ordered at project authorization (day 0), MV switchgear gated by design freeze (day 240), ATS ordered just in time on a vendor's 16-week quote (below the market's 21-week median). Before this, the baselines were bid-time guesses (e.g. MVS 44 wk vs today's 49) and with the 2026-12-05 lead-time data almost every item was late (Monte Carlo P(milestone slips) 97%) and no late-but-safe item was left. Site-work durations, links, lead-time data and the CPM code were NOT changed. See docs/learn/leadtime-and-risk.md (Kestrel re-base).",
+ "project": {
+  "name": "Project Kestrel (fictional) - 60 MW data hall, electrical & power package",
+  "it_load_mw": 60,
+  "start_date": "2027-02-01",
+  "calendar": "calendar_days (7-day week, no holidays). Day N = start_date + N days. Lags are FS lags in calendar days.",
+  "milestone_id": "M170",
+  "energization_milestone_id": "M120",
+  "cost_of_delay": {
+   "usd_per_month": 14200000,
+   "basis_mw": 60,
+   "usd_per_day": 466849,
+   "day_conversion": "usd_per_day = usd_per_month x 12 / 365",
+   "source": {
+    "url": "https://stlpartners.com/press/delays-in-data-centre-construction/",
+    "quote": "Delays in data centre construction can cost developers as much as USD14.2 million per month.",
+    "quote2": "This calculation is based on a typical 60 MW data centre in the US.",
+    "published": "2025-03-27",
+    "note": "STL Partners model estimate (consultancy), not an audited figure; the per-day value is our arithmetic."
+   }
+  },
+  "baseline_finish_day": 820,
+  "baseline_milestone_date": "2029-05-01",
+  "energization_baseline_date": "2029-02-24",
+  "date_convention": "ES/EF/LS/LF are elapsed-day offsets from start_date. An activity with ES=s and duration d starts on date start+s and is finished by date start+s+d (exclusive finish; the next FS successor can start that same date). Milestones have d=0.",
+  "notes": [
+   "Risk engine should (a) substitute each item's P50/P90 into its *-FAB duration one at a time for attribution, and (b) all at once for the combined forecast; when several items slip, the combined slip is NOT the sum.",
+   "Lead-time clock anchors: after_approval -> starts at *-SUB finish (release); ARO -> starts at *-SUB start (PO date); unstated -> treated as after_approval (later, conservative) and flagged.",
+   "Required-on-site (ROS) = baseline early start of the item's *-INS activity; latest safe arrival = late start of *-INS. Late = forecast arrival > ROS. Late-but-safe = ROS < arrival <= latest safe. Milestone slips when arrival > latest safe."
+  ]
+ },
+ "activities": [
+  {
+   "id": "M000",
+   "name": "Project start: owner authorizes long-lead electrical procurement",
+   "duration_days": 0,
+   "predecessors": [],
+   "duration_basis": "milestone",
+   "type": "milestone"
+  },
+  {
+   "id": "M005",
+   "name": "Construction notice to proceed (NTP)",
+   "duration_days": 0,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 120
+    }
+   ],
+   "duration_basis": "milestone; 120-day lag = owner buys long-lead gear before the GC mobilizes ('procure before they design' pattern, Capacity Media 2026-10-15)",
+   "type": "milestone"
+  },
+  {
+   "id": "A010",
+   "name": "Site prep, foundations & equipment yard pads",
+   "duration_days": 100,
+   "predecessors": [
+    {
+     "id": "M005",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "A020",
+   "name": "Building structure & envelope to dry-in (incl. electrical rooms)",
+   "duration_days": 240,
+   "predecessors": [
+    {
+     "id": "A010",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "A030",
+   "name": "Ductbanks, grounding & yard conduit",
+   "duration_days": 110,
+   "predecessors": [
+    {
+     "id": "A010",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "A040",
+   "name": "Utility: substation, service & backfeed availability (by utility, external)",
+   "duration_days": 680,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced); external party"
+  },
+  {
+   "id": "MVS-SUB",
+   "name": "MVS: PO, submittal prep & engineer review/approval",
+   "duration_days": 56,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 240
+    }
+   ],
+   "duration_basis": "35 d vendor prep (assumption) + 21 d review = median review time in 13 logs, SubmittalKit (https://submittalkit.com/learn/submittal-resubmittal-rates)"
+  },
+  {
+   "id": "MVS-FAB",
+   "name": "MVS: manufacture & ship (lead time; clock starts at release after approval)",
+   "duration_days": 343,
+   "predecessors": [
+    {
+     "id": "MVS-SUB",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "baseline lead time 49 wk (planner assumption, re-based 2026-12-05: PO at day 240: MV gear can't be released before the utility's fault study and the one-line are frozen (design-gated). Baseline lead = today's market P50, so the planner has no buffer on the critical path); market P10/P50/P90 21/49/97 wk on 2026-12-05"
+  },
+  {
+   "id": "MVS-INS",
+   "name": "Set, anchor & terminate MV switchgear",
+   "duration_days": 30,
+   "predecessors": [
+    {
+     "id": "MVS-FAB",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "A030",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)",
+   "ros_for": "MVS"
+  },
+  {
+   "id": "PMT-SUB",
+   "name": "PMT: PO, submittal prep & engineer review/approval",
+   "duration_days": 56,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "35 d vendor prep (assumption) + 21 d review = median review time in 13 logs, SubmittalKit (https://submittalkit.com/learn/submittal-resubmittal-rates)"
+  },
+  {
+   "id": "PMT-FAB",
+   "name": "PMT: manufacture & ship (lead time; clock starts at release after approval)",
+   "duration_days": 343,
+   "predecessors": [
+    {
+     "id": "PMT-SUB",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "baseline lead time 49 wk (planner assumption, re-based 2026-12-05: ordered at project authorization (day 0), baseline lead = today's market P50); market P10/P50/P90 23/49/84 wk on 2026-12-05"
+  },
+  {
+   "id": "PMT-INS",
+   "name": "Set pad-mount transformers & make up MV terminations",
+   "duration_days": 35,
+   "predecessors": [
+    {
+     "id": "PMT-FAB",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "A030",
+     "type": "FS",
+     "lag_days": 7
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)",
+   "ros_for": "PMT"
+  },
+  {
+   "id": "LVS-SUB",
+   "name": "LVS: PO, submittal prep & engineer review/approval",
+   "duration_days": 56,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "35 d vendor prep (assumption) + 21 d review = median review time in 13 logs, SubmittalKit (https://submittalkit.com/learn/submittal-resubmittal-rates)"
+  },
+  {
+   "id": "LVS-FAB",
+   "name": "LVS: manufacture & ship (lead time; clock starts at release after approval)",
+   "duration_days": 322,
+   "predecessors": [
+    {
+     "id": "LVS-SUB",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "baseline lead time 46 wk (planner assumption, re-based 2026-12-05: ordered at project authorization (day 0), baseline lead = today's market P50); market P10/P50/P90 25/46/75 wk on 2026-12-05"
+  },
+  {
+   "id": "LVS-INS",
+   "name": "Set LV switchgear in electrical rooms",
+   "duration_days": 40,
+   "predecessors": [
+    {
+     "id": "LVS-FAB",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "A020",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)",
+   "ros_for": "LVS"
+  },
+  {
+   "id": "GEN-SUB",
+   "name": "GEN: PO, submittal prep & engineer review/approval",
+   "duration_days": 56,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "35 d vendor prep (assumption) + 21 d review = median review time in 13 logs, SubmittalKit (https://submittalkit.com/learn/submittal-resubmittal-rates)"
+  },
+  {
+   "id": "GEN-FAB",
+   "name": "GEN: manufacture & ship (lead time; clock starts at release after approval)",
+   "duration_days": 490,
+   "predecessors": [
+    {
+     "id": "GEN-SUB",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "baseline lead time 70 wk (planner assumption, re-based 2026-12-05: ordered at project authorization (day 0), baseline lead = today's market P50; sources span a very wide range, so even day-0 ordering leaves real risk); market P10/P50/P90 30/70/140 wk on 2026-12-05"
+  },
+  {
+   "id": "GEN-INS",
+   "name": "Set generators, fuel & exhaust systems",
+   "duration_days": 45,
+   "predecessors": [
+    {
+     "id": "GEN-FAB",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "A030",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)",
+   "ros_for": "GEN"
+  },
+  {
+   "id": "UPS-SUB",
+   "name": "UPS: PO, submittal prep & engineer review/approval",
+   "duration_days": 56,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "35 d vendor prep (assumption) + 21 d review = median review time in 13 logs, SubmittalKit (https://submittalkit.com/learn/submittal-resubmittal-rates)"
+  },
+  {
+   "id": "UPS-FAB",
+   "name": "UPS: manufacture & ship (lead time; clock starts at release after approval)",
+   "duration_days": 259,
+   "predecessors": [
+    {
+     "id": "UPS-SUB",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "baseline lead time 37 wk (planner assumption, re-based 2026-12-05: ordered at project authorization (day 0), baseline lead = today's market P50); market P10/P50/P90 17/37/66 wk on 2026-12-05"
+  },
+  {
+   "id": "UPS-INS",
+   "name": "Install UPS & battery cabinets",
+   "duration_days": 40,
+   "predecessors": [
+    {
+     "id": "UPS-FAB",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "A020",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)",
+   "ros_for": "UPS"
+  },
+  {
+   "id": "ATS-SUB",
+   "name": "ATS: PO, submittal prep & engineer review/approval",
+   "duration_days": 56,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 332
+    }
+   ],
+   "duration_basis": "35 d vendor prep (assumption) + 21 d review = median review time in 13 logs, SubmittalKit (https://submittalkit.com/learn/submittal-resubmittal-rates)"
+  },
+  {
+   "id": "ATS-FAB",
+   "name": "ATS: manufacture & ship (lead time; clock starts at release after approval)",
+   "duration_days": 112,
+   "predecessors": [
+    {
+     "id": "ATS-SUB",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "baseline lead time 16 wk (planner assumption, re-based 2026-12-05: ordered just in time on the vendor's quoted 16 weeks, below today's market P50 (21 wk): late at P50 but inside its float (the late-but-safe item)); market P10/P50/P90 10/21/44 wk on 2026-12-05"
+  },
+  {
+   "id": "ATS-INS",
+   "name": "Install & wire ATS",
+   "duration_days": 20,
+   "predecessors": [
+    {
+     "id": "ATS-FAB",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "LVS-INS",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)",
+   "ros_for": "ATS"
+  },
+  {
+   "id": "STS-SUB",
+   "name": "STS: PO, submittal prep & engineer review/approval",
+   "duration_days": 56,
+   "predecessors": [
+    {
+     "id": "M000",
+     "type": "FS",
+     "lag_days": 200
+    }
+   ],
+   "duration_basis": "35 d vendor prep (assumption) + 21 d review = median review time in 13 logs, SubmittalKit (https://submittalkit.com/learn/submittal-resubmittal-rates)"
+  },
+  {
+   "id": "STS-FAB",
+   "name": "STS: manufacture & ship (lead time; clock starts at release after approval)",
+   "duration_days": 112,
+   "predecessors": [
+    {
+     "id": "STS-SUB",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "baseline lead time 16 wk (planner assumption, re-based 2026-12-05: unchanged: no public lead-time source for STS, so the 16 wk is still an unsourced bid assumption and the engine answers NOT_SURE)"
+  },
+  {
+   "id": "STS-INS",
+   "name": "Install static transfer switches",
+   "duration_days": 15,
+   "predecessors": [
+    {
+     "id": "STS-FAB",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "UPS-INS",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)",
+   "ros_for": "STS"
+  },
+  {
+   "id": "A100",
+   "name": "MV & LV feeders: pull, terminate, megger",
+   "duration_days": 60,
+   "predecessors": [
+    {
+     "id": "MVS-INS",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "PMT-INS",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "LVS-INS",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "C110",
+   "name": "Relay testing & NETA acceptance testing (L2/L3 electrical)",
+   "duration_days": 25,
+   "predecessors": [
+    {
+     "id": "A100",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "M120",
+   "name": "Permanent power energization (utility backfeed)",
+   "duration_days": 0,
+   "predecessors": [
+    {
+     "id": "C110",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "A040",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "milestone",
+   "type": "milestone"
+  },
+  {
+   "id": "C130",
+   "name": "L3 generator start-up & load-bank test",
+   "duration_days": 20,
+   "predecessors": [
+    {
+     "id": "GEN-INS",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "ATS-INS",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "C140",
+   "name": "L3 UPS start-up & battery discharge test",
+   "duration_days": 15,
+   "predecessors": [
+    {
+     "id": "UPS-INS",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "STS-INS",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "M120",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "C150",
+   "name": "L4 functional performance testing (electrical systems)",
+   "duration_days": 30,
+   "predecessors": [
+    {
+     "id": "C130",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "C140",
+     "type": "FS",
+     "lag_days": 0
+    },
+    {
+     "id": "M120",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "C160",
+   "name": "L5 integrated systems test (IST)",
+   "duration_days": 21,
+   "predecessors": [
+    {
+     "id": "C150",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "planner assumption (fictional project; typical order of magnitude, not sourced)"
+  },
+  {
+   "id": "M170",
+   "name": "Energization / IST complete: hall ready for service (contract milestone)",
+   "duration_days": 0,
+   "predecessors": [
+    {
+     "id": "C160",
+     "type": "FS",
+     "lag_days": 0
+    }
+   ],
+   "duration_basis": "milestone",
+   "type": "milestone"
+  }
+ ],
+ "procured_items": [
+  {
+   "item_id": "MVS",
+   "description": "15 kV metal-clad MV switchgear (2 main lineups)",
+   "equipment_type": "switchgear_mv",
+   "size": {
+    "value": 15,
+    "unit": "kV"
+   },
+   "quantity": 2,
+   "po_activity": "MVS-SUB",
+   "po_lag_days_from_project_start": 240,
+   "approval_activity": "MVS-SUB",
+   "fab_activity": "MVS-FAB",
+   "ros_activity": "MVS-INS",
+   "baseline_lead_time_weeks": 49,
+   "baseline_clock_start": "after_approval",
+   "baseline": {
+    "release_day": 296,
+    "release_date": "2027-11-24",
+    "po_day": 240,
+    "po_date": "2027-09-29",
+    "planned_arrival_day": 639,
+    "planned_arrival_date": "2028-11-01",
+    "required_on_site_day": 639,
+    "required_on_site_date": "2028-11-01",
+    "latest_safe_arrival_day": 639,
+    "latest_safe_arrival_date": "2028-11-01",
+    "total_float_days": 0,
+    "on_critical_path": true
+   },
+   "design_check": {
+    "late_if_lead_time_weeks_gt": 49,
+    "slips_milestone_if_lead_time_weeks_gt": 49,
+    "anchor": "weeks counted from release_day (after_approval clock). For an ARO clock count from po_day instead: thresholds become (day - po_day)/7.",
+    "milestone_slip_days_formula": "max(0, anchor_day + ceil(LT_weeks*7) - latest_safe_arrival_day), one item at a time, all else at baseline",
+    "role": "CRITICAL: on the critical path with zero float and a baseline equal to the market P50 (49 wk), so it is a coin flip whether the milestone moves."
+   },
+   "planner_note": "PO at day 240: MV gear can't be released before the utility's fault study and the one-line are frozen (design-gated). Baseline lead = today's market P50, so the planner has no buffer on the critical path"
+  },
+  {
+   "item_id": "PMT",
+   "description": "3,000 kVA pad-mount transformers, 13.8 kV-480 V",
+   "equipment_type": "transformer_padmount",
+   "size": {
+    "value": 3000,
+    "unit": "kVA"
+   },
+   "quantity": 20,
+   "po_activity": "PMT-SUB",
+   "po_lag_days_from_project_start": 0,
+   "approval_activity": "PMT-SUB",
+   "fab_activity": "PMT-FAB",
+   "ros_activity": "PMT-INS",
+   "baseline_lead_time_weeks": 49,
+   "baseline_clock_start": "after_approval",
+   "baseline": {
+    "release_day": 56,
+    "release_date": "2027-03-29",
+    "po_day": 0,
+    "po_date": "2027-02-01",
+    "planned_arrival_day": 399,
+    "planned_arrival_date": "2028-03-06",
+    "required_on_site_day": 399,
+    "required_on_site_date": "2028-03-06",
+    "latest_safe_arrival_day": 634,
+    "latest_safe_arrival_date": "2028-10-27",
+    "total_float_days": 235,
+    "on_critical_path": false
+   },
+   "design_check": {
+    "late_if_lead_time_weeks_gt": 49,
+    "slips_milestone_if_lead_time_weeks_gt": 82.57,
+    "anchor": "weeks counted from release_day (after_approval clock). For an ARO clock count from po_day instead: thresholds become (day - po_day)/7.",
+    "milestone_slip_days_formula": "max(0, anchor_day + ceil(LT_weeks*7) - latest_safe_arrival_day), one item at a time, all else at baseline",
+    "role": "ON_TIME at P50 (market 49 wk); misses only if the lead time exceeds 82.57 wk."
+   },
+   "planner_note": "ordered at project authorization (day 0), baseline lead = today's market P50"
+  },
+  {
+   "item_id": "LVS",
+   "description": "480 V LV drawout switchgear (main-tie-main), 5000 A",
+   "equipment_type": "switchgear_lv",
+   "size": {
+    "value": 5000,
+    "unit": "A"
+   },
+   "quantity": 10,
+   "po_activity": "LVS-SUB",
+   "po_lag_days_from_project_start": 0,
+   "approval_activity": "LVS-SUB",
+   "fab_activity": "LVS-FAB",
+   "ros_activity": "LVS-INS",
+   "baseline_lead_time_weeks": 46,
+   "baseline_clock_start": "after_approval",
+   "baseline": {
+    "release_day": 56,
+    "release_date": "2027-03-29",
+    "po_day": 0,
+    "po_date": "2027-02-01",
+    "planned_arrival_day": 378,
+    "planned_arrival_date": "2028-02-14",
+    "required_on_site_day": 460,
+    "required_on_site_date": "2028-05-06",
+    "latest_safe_arrival_day": 629,
+    "latest_safe_arrival_date": "2028-10-22",
+    "total_float_days": 169,
+    "on_critical_path": false
+   },
+   "design_check": {
+    "late_if_lead_time_weeks_gt": 57.71,
+    "slips_milestone_if_lead_time_weeks_gt": 81.86,
+    "anchor": "weeks counted from release_day (after_approval clock). For an ARO clock count from po_day instead: thresholds become (day - po_day)/7.",
+    "milestone_slip_days_formula": "max(0, anchor_day + ceil(LT_weeks*7) - latest_safe_arrival_day), one item at a time, all else at baseline",
+    "role": "ON_TIME at P50 (market 46 wk); misses only if the lead time exceeds 81.86 wk."
+   },
+   "planner_note": "ordered at project authorization (day 0), baseline lead = today's market P50"
+  },
+  {
+   "item_id": "GEN",
+   "description": "3,000 kW diesel standby generators",
+   "equipment_type": "generator_diesel",
+   "size": {
+    "value": 3000,
+    "unit": "kW"
+   },
+   "quantity": 20,
+   "po_activity": "GEN-SUB",
+   "po_lag_days_from_project_start": 0,
+   "approval_activity": "GEN-SUB",
+   "fab_activity": "GEN-FAB",
+   "ros_activity": "GEN-INS",
+   "baseline_lead_time_weeks": 70,
+   "baseline_clock_start": "after_approval",
+   "baseline": {
+    "release_day": 56,
+    "release_date": "2027-03-29",
+    "po_day": 0,
+    "po_date": "2027-02-01",
+    "planned_arrival_day": 546,
+    "planned_arrival_date": "2028-07-31",
+    "required_on_site_day": 546,
+    "required_on_site_date": "2028-07-31",
+    "latest_safe_arrival_day": 704,
+    "latest_safe_arrival_date": "2029-01-05",
+    "total_float_days": 158,
+    "on_critical_path": false
+   },
+   "design_check": {
+    "late_if_lead_time_weeks_gt": 70,
+    "slips_milestone_if_lead_time_weeks_gt": 92.57,
+    "anchor": "weeks counted from release_day (after_approval clock). For an ARO clock count from po_day instead: thresholds become (day - po_day)/7.",
+    "milestone_slip_days_formula": "max(0, anchor_day + ceil(LT_weeks*7) - latest_safe_arrival_day), one item at a time, all else at baseline",
+    "role": "ON_TIME at P50 (market 70 wk); misses only if the lead time exceeds 92.57 wk."
+   },
+   "planner_note": "ordered at project authorization (day 0), baseline lead = today's market P50; sources span a very wide range, so even day-0 ordering leaves real risk"
+  },
+  {
+   "item_id": "UPS",
+   "description": "1,250 kVA static UPS modules with batteries",
+   "equipment_type": "ups",
+   "size": {
+    "value": 1250,
+    "unit": "kVA"
+   },
+   "quantity": 40,
+   "po_activity": "UPS-SUB",
+   "po_lag_days_from_project_start": 0,
+   "approval_activity": "UPS-SUB",
+   "fab_activity": "UPS-FAB",
+   "ros_activity": "UPS-INS",
+   "baseline_lead_time_weeks": 37,
+   "baseline_clock_start": "after_approval",
+   "baseline": {
+    "release_day": 56,
+    "release_date": "2027-03-29",
+    "po_day": 0,
+    "po_date": "2027-02-01",
+    "planned_arrival_day": 315,
+    "planned_arrival_date": "2027-12-13",
+    "required_on_site_day": 460,
+    "required_on_site_date": "2028-05-06",
+    "latest_safe_arrival_day": 699,
+    "latest_safe_arrival_date": "2028-12-31",
+    "total_float_days": 239,
+    "on_critical_path": false
+   },
+   "design_check": {
+    "late_if_lead_time_weeks_gt": 57.71,
+    "slips_milestone_if_lead_time_weeks_gt": 91.86,
+    "anchor": "weeks counted from release_day (after_approval clock). For an ARO clock count from po_day instead: thresholds become (day - po_day)/7.",
+    "milestone_slip_days_formula": "max(0, anchor_day + ceil(LT_weeks*7) - latest_safe_arrival_day), one item at a time, all else at baseline",
+    "role": "ON_TIME at P50 (market 37 wk); misses only if the lead time exceeds 91.86 wk."
+   },
+   "planner_note": "ordered at project authorization (day 0), baseline lead = today's market P50"
+  },
+  {
+   "item_id": "ATS",
+   "description": "4000 A bypass-isolation automatic transfer switches",
+   "equipment_type": "ats",
+   "size": {
+    "value": 4000,
+    "unit": "A"
+   },
+   "quantity": 10,
+   "po_activity": "ATS-SUB",
+   "po_lag_days_from_project_start": 332,
+   "approval_activity": "ATS-SUB",
+   "fab_activity": "ATS-FAB",
+   "ros_activity": "ATS-INS",
+   "baseline_lead_time_weeks": 16,
+   "baseline_clock_start": "after_approval",
+   "baseline": {
+    "release_day": 388,
+    "release_date": "2028-02-24",
+    "po_day": 332,
+    "po_date": "2027-12-30",
+    "planned_arrival_day": 500,
+    "planned_arrival_date": "2028-06-15",
+    "required_on_site_day": 500,
+    "required_on_site_date": "2028-06-15",
+    "latest_safe_arrival_day": 729,
+    "latest_safe_arrival_date": "2029-01-30",
+    "total_float_days": 229,
+    "on_critical_path": false
+   },
+   "design_check": {
+    "late_if_lead_time_weeks_gt": 16,
+    "slips_milestone_if_lead_time_weeks_gt": 48.71,
+    "anchor": "weeks counted from release_day (after_approval clock). For an ARO clock count from po_day instead: thresholds become (day - po_day)/7.",
+    "milestone_slip_days_formula": "max(0, anchor_day + ceil(LT_weeks*7) - latest_safe_arrival_day), one item at a time, all else at baseline",
+    "role": "LATE_BUT_SAFE: the planner used the vendor's 16 wk; at the market P50 (21 wk) it arrives after its required-on-site date but inside its 229 days of total float."
+   },
+   "planner_note": "ordered just in time on the vendor's quoted 16 weeks, below today's market P50 (21 wk): late at P50 but inside its float (the late-but-safe item)"
+  },
+  {
+   "item_id": "STS",
+   "description": "800 A static transfer switches (rack-level dual-cord feed)",
+   "equipment_type": "sts",
+   "size": {
+    "value": 800,
+    "unit": "A"
+   },
+   "quantity": 40,
+   "po_activity": "STS-SUB",
+   "po_lag_days_from_project_start": 200,
+   "approval_activity": "STS-SUB",
+   "fab_activity": "STS-FAB",
+   "ros_activity": "STS-INS",
+   "baseline_lead_time_weeks": 16,
+   "baseline_clock_start": "unstated",
+   "baseline": {
+    "release_day": 256,
+    "release_date": "2027-10-15",
+    "po_day": 200,
+    "po_date": "2027-08-20",
+    "planned_arrival_day": 368,
+    "planned_arrival_date": "2028-02-04",
+    "required_on_site_day": 500,
+    "required_on_site_date": "2028-06-15",
+    "latest_safe_arrival_day": 739,
+    "latest_safe_arrival_date": "2029-02-09",
+    "total_float_days": 239,
+    "on_critical_path": false
+   },
+   "design_check": {
+    "late_if_lead_time_weeks_gt": 34.86,
+    "slips_milestone_if_lead_time_weeks_gt": 69,
+    "anchor": "weeks counted from release_day (after_approval clock). For an ARO clock count from po_day instead: thresholds become (day - po_day)/7.",
+    "milestone_slip_days_formula": "max(0, anchor_day + ceil(LT_weeks*7) - latest_safe_arrival_day), one item at a time, all else at baseline",
+    "role": "NOT_SURE: no public lead-time source for static transfer switches with more than one publisher, so the lead-time engine answers NOT_SURE (the 16 wk baseline is an unsourced bid assumption)."
+   },
+   "planner_note": "unchanged: no public lead-time source for STS, so the 16 wk is still an unsourced bid assumption and the engine answers NOT_SURE"
+  }
+ ]
+}
