@@ -1,0 +1,757 @@
+{
+  "item_id": "26 24 13 · Eaton",
+  "spec_section": "26 24 13",
+  "equipment_type": "Switchboards",
+  "manufacturer": "Eaton",
+  "findings": [
+    {
+      "req": {
+        "id": "M",
+        "article_ref": "3.01.E",
+        "attribute": "manufacturer",
+        "operator": "in",
+        "value": "Square D, Siemens Energy, Cutler Hammer or Eaton, or General Electric",
+        "quote": "Acceptable breaker element manufacturers:\n 1. Square D\n 2. Siemens Energy\n 3. Cutler Hammer or Eaton\n 4. General Electric",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Eaton",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 1,
+          "quote": "Eaton\nPanelboards and switchboards",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Acceptable breaker element manufacturers:\n 1. Square D\n 2. Siemens Energy\n 3. Cutler Hammer or Eaton\n 4. General Electric",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Eaton is a listed manufacturer (Cutler Hammer or Eaton)",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "2.A",
+        "attribute": "enclosure construction",
+        "operator": "=",
+        "value": "deadfront construction",
+        "quote": "Switchboard shall be deadfront construction, rated 600V and shall operate on a 480/277 or\n 208/120 volt, three-phase, solidly grounded wye, 60 Hz system.",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "deadfront covers",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 3,
+          "quote": "CLEAR VISION\nRe-engineered deadfront covers\nOffers full visibility to breaker faceplate information, accessibility to the trip unit, and breaker status via optional breaker contact viewing windows without having to remove the dead front cover.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Switchboard shall be deadfront construction, rated 600V and shall operate on a 480/277 or\n 208/120 volt, three-phase, solidly grounded wye, 60 Hz system.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal confirms deadfront switchboard construction.",
+      "confidence": 0.72
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "2.A",
+        "attribute": "maximum voltage rating",
+        "operator": "=",
+        "value": 600,
+        "unit": "V",
+        "quote": "Switchboard shall be deadfront construction, rated 600V and shall operate on a 480/277 or\n 208/120 volt, three-phase, solidly grounded wye, 60 Hz system.",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "600 Vac",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "Maximum voltage\n600 Vac\n600 Vdc 2 W",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Switchboard shall be deadfront construction, rated 600V and shall operate on a 480/277 or\n 208/120 volt, three-phase, solidly grounded wye, 60 Hz system.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "600 V ≤ 600 V required",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "2.A",
+        "attribute": "system voltage",
+        "operator": "=",
+        "value": 277,
+        "unit": "V",
+        "quote": "System: 480/277 volts, three-phase, 4-wire, solidly grounded wye, 60 Hz.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "600 Vac maximum",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "Maximum voltage\n600 Vac\n600 Vdc 2 W",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "System: 480/277 volts, three-phase, 4-wire, solidly grounded wye, 60 Hz.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "equipment rated 600 V max ≥ 277 V system voltage required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.A",
+        "attribute": "system frequency",
+        "operator": "=",
+        "value": "60 Hz",
+        "quote": "Switchboard shall be deadfront construction, rated 600V and shall operate on a 480/277 or\n 208/120 volt, three-phase, solidly grounded wye, 60 Hz system.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Switchboard shall be deadfront construction, rated 600V and shall operate on a 480/277 or\n 208/120 volt, three-phase, solidly grounded wye, 60 Hz system.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not explicitly state the 60 Hz operating frequency.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.A",
+        "attribute": "design standards",
+        "operator": "=",
+        "value": "NEMA, ANSI, and IEEE",
+        "quote": "The switchboard shall be\n designed\n in accordance with the latest NEMA, ANSI, and IEEE standards applicable to this equipment.",
+        "page": 1
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "The bottom line: The PRL1X is designed for 240 Vac and below lighting and appliance applications.",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "The bottom line: The PRL1X is designed for 240 Vac and below lighting and appliance applications.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The switchboard shall be\n designed\n in accordance with the latest NEMA, ANSI, and IEEE standards applicable to this equipment.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model says not stated, but p.2 has \"The bottom line: The PRL1X is designed for 240 Vac and below lighting and appliance applications.\"",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal text mentions this property; a person should read that line before calling it missing."
+    },
+    {
+      "req": {
+        "id": "M",
+        "article_ref": "2.B.1",
+        "attribute": "power meter manufacturer and model",
+        "operator": "in",
+        "value": "Electro Industries Shark meter",
+        "quote": "Must be approved Electro Industries Shark meter, with\n appropriate MODBUS to BACnet gateway.",
+        "page": 1
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Power Xpert metering",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "Complete line of Power Xpert metering options are available",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Must be approved Electro Industries Shark meter, with\n appropriate MODBUS to BACnet gateway.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Power Xpert metering is not among the listed manufacturers (Square D, Siemens Energy, Cutler Hammer or Eaton, General Electric) and the spec allows no equal",
+      "confidence": 0.93,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.B.1",
+        "attribute": "meter communication gateway",
+        "operator": "=",
+        "value": "MODBUS to BACnet gateway",
+        "quote": "Must be approved Electro Industries Shark meter, with\n appropriate MODBUS to BACnet gateway.",
+        "page": 1
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "built-in communications, energy metering and breaker health diagnostics for safer, more reliable systems.",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 3,
+          "quote": "built-in communications, energy metering and breaker health diagnostics for safer, more reliable systems.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Must be approved Electro Industries Shark meter, with\n appropriate MODBUS to BACnet gateway.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model says not stated, but p.3 has \"built-in communications, energy metering and breaker health diagnostics for safer, more reliable systems.\"",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal text mentions this property; a person should read that line before calling it missing."
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.C.1",
+        "attribute": "bus material",
+        "operator": "=",
+        "value": "copper",
+        "quote": "The bus shall be insulated copper with a current density of 1000A/ in 2.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The bus shall be insulated copper with a current density of 1000A/ in 2.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal catalog does not state the bus material.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.C.1",
+        "attribute": "bus current density",
+        "operator": "=",
+        "value": "1000A/in²",
+        "quote": "The bus shall be insulated copper with a current density of 1000A/ in 2.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The bus shall be insulated copper with a current density of 1000A/ in 2.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not state the bus current density.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.C.1",
+        "attribute": "bus insulation rating",
+        "operator": "=",
+        "value": "Class B (130°C)",
+        "quote": "The insulation\n shall be\n class B (130 degree C) rated material.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The insulation\n shall be\n class B (130 degree C) rated material.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not state the bus insulation rating or temperature class.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.C.1",
+        "attribute": "bus connection accessibility",
+        "operator": "=",
+        "value": "rear accessible",
+        "quote": "Bus connections (including the tie bus) shall be\n accessible\n from the rear of the switchboard.",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Front and/or rear accessible",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "• Front and/or rear accessible",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Bus connections (including the tie bus) shall be\n accessible\n from the rear of the switchboard.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The PRLX switchboard provides rear accessible bus connections.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "2.C.1",
+        "attribute": "short-circuit bus bracing",
+        "operator": "=",
+        "value": 65000,
+        "unit": "A",
+        "quote": "Short circuit rating (maximum available fault current): 65,000 amperes\n RMS symmetrical.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "65 kAIC standard bus bracing",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "• 65 kAIC standard bus bracing; optional 100 or 200 kAIC",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Short circuit rating (maximum available fault current): 65,000 amperes\n RMS symmetrical.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The PRLX switchboard includes 65 kAIC standard bus bracing, meeting the 65,000 A requirement. [code's own reading, not used to overrule (the spec text names more than one kind of rating): model says COMPLIES (\"65 kAIC standard bus bracing\"); code says NOT_SURE: required bus bracing 65,000 A; offered interrupting rating 65,000 A]",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "2.C.2",
+        "attribute": "ground bus",
+        "operator": "=",
+        "value": "through the length of each section",
+        "quote": "Provide a ground bus through the length of each section of the switchboard.",
+        "page": 1
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Ground fault protection and alarm ● ●",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 5,
+          "quote": "Ground fault protection and alarm ● ●",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Provide a ground bus through the length of each section of the switchboard.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "model says not stated, but p.5 has \"Ground fault protection and alarm ● ●\"",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal text mentions this property; a person should read that line before calling it missing."
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "2.D",
+        "attribute": "mimic bus",
+        "operator": "=",
+        "value": "black laminated plastic strips securely attached on the front panels",
+        "quote": "Designer shall require the manufacturer to provide a mimic bus. Show bussing, connections and\n devices in single line form using black laminated plastic strips securely attached on the front\n panels\n of the switchboard.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Designer shall require the manufacturer to provide a mimic bus. Show bussing, connections and\n devices in single line form using black laminated plastic strips securely attached on the front\n panels\n of the switchboard.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not show or specify a mimic bus.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R16",
+        "article_ref": "2.E",
+        "attribute": "main device mounting",
+        "operator": "=",
+        "value": "individually mounted and compartmented",
+        "quote": "Main and Tie section devices shall be individually mounted and compartmented.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Main and Tie section devices shall be individually mounted and compartmented.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not confirm individually mounted and compartmented construction for main devices.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R17",
+        "article_ref": "2.F",
+        "attribute": "distribution section devices mounting",
+        "operator": "=",
+        "value": "individually mounted and compartmented",
+        "quote": "Distribution section devices shall be individually mounted and compartmented.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Distribution section devices shall be individually mounted and compartmented.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not confirm individually mounted and compartmented construction for distribution devices.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R18",
+        "article_ref": "Drawing E-601",
+        "attribute": "main bus ampacity",
+        "operator": "=",
+        "value": 2000,
+        "unit": "A",
+        "quote": "Main bus: 2000 amperes, copper.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "6000 A main bus",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "Maximum amperage\n6000 A main bus",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Main bus: 2000 amperes, copper.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "6,000 A ≥ 2,000 A required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R19",
+        "article_ref": "Drawing E-601",
+        "attribute": "main circuit breaker rating",
+        "operator": "=",
+        "value": "2000 A circuit breaker, individually mounted",
+        "quote": "Main device: 2000 A circuit breaker, individually mounted.",
+        "page": 4
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Power Defense molded case circuit breakers",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "• Includes Power Defense molded case circuit breakers",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_262413_C__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Main device: 2000 A circuit breaker, individually mounted.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The brochure states Power Defense breakers are included, but does not provide a specific 2000 A individually mounted main breaker selection.",
+      "confidence": 0,
+      "reason_if_not_sure": "The brochure states Power Defense breakers are included, but does not provide a specific 2000 A individually mounted main breaker selection."
+    }
+  ],
+  "summary": {
+    "complies": 7,
+    "deviates": 1,
+    "missing": 7,
+    "not_sure": 4,
+    "coverage": 0.79
+  },
+  "not_checkable": [
+    {
+      "article_ref": "2.B",
+      "text": "The electrical engineer shall use discretion in application of fuses or circuit breakers in the switchboard.",
+      "page": 1,
+      "reason": "Design instruction to the electrical engineer",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.B",
+      "text": "Coordinate location of metering requirements with Texas State University staff.",
+      "page": 1,
+      "reason": "Administrative coordination requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.H",
+      "text": "Mount switchboard on 4” housekeeping pad",
+      "page": 2,
+      "reason": "Field installation requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.I",
+      "text": "Switchboard shall be designed with future spaces (15% minimum) equipped with breakers and such that the future additions may be readily made in the field.",
+      "page": 2,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "3.01.A",
+      "text": "Electrical Engineer shall show equipment room layout, drawn to scale, indicating location of equipment and busway routing for interconnection.",
+      "page": 2,
+      "reason": "Design/drawing execution requirement for Engineer",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.B",
+      "text": "Engineer shall label the switchboard consistently on the single-line diagram and the room layout indicative of Texas State University-San Marcos’ labeling scheme.",
+      "page": 2,
+      "reason": "Design/drawing requirement for Engineer",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.C",
+      "text": "Single-line diagram shall indicate board size and required short circuit rating.",
+      "page": 2,
+      "reason": "Design/drawing requirement for Engineer",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.D",
+      "text": "Engineer shall furnish a detailed specification indicating detailed control wiring, meter requirements and special construction requirements not outlined in the design standard.",
+      "page": 2,
+      "reason": "Design standard direction to Engineer",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.F",
+      "text": "The insulation shall be class B (130 degree C) rated material.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.F",
+      "text": "The insulation shall be class B (130 degree C) rated material.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.F",
+      "text": "Bus connections (including the tie bus) shall be accessible from the rear of the switchboard.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.F",
+      "text": "All busing shall be braced for the maximum available fault current.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.G",
+      "text": "Neutral bars shall be full capacity rated.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.G.1",
+      "text": "Provide a ground bus through the length of each section of the switchboard.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.H",
+      "text": "Designer shall require the manufacturer to provide a mimic bus.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.H",
+      "text": "Show bussing, connections and devices in single line form using black laminated plastic strips securely attached on the front panels of the switchboard.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.I",
+      "text": "Main and Tie section devices shall be individually mounted and compartmented.",
+      "page": 2,
+      "reason": "PART 3 execution clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.J",
+      "text": "Distribution section devices shall be individually mounted and compartmented.",
+      "page": 3,
+      "reason": "PART 3 execution/design requirement clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.K",
+      "text": "Auxiliary section devices shall be individually mounted and compartmented.",
+      "page": 3,
+      "reason": "PART 3 execution/design requirement clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.L",
+      "text": "Mount switchboard on 4” housekeeping pad with suitable angle iron embedded in concrete to allow for proper alignment and anchoring as recommended by the manufacturer.",
+      "page": 3,
+      "reason": "PART 3 installation/field work requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.L",
+      "text": "Mount switchboard on 4” housekeeping pad with suitable angle iron embedded in concrete to allow for proper alignment and anchoring as recommended by the manufacturer.",
+      "page": 3,
+      "reason": "PART 3 installation/field work requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.M",
+      "text": "Future provisions: Switchboard shall be designed with future spaces (15% minimum) equipped with breakers and such that the future additions may be readily made in the field.",
+      "page": 3,
+      "reason": "PART 3 execution/design requirement clause",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.N",
+      "text": "Electrical Engineer shall show equipment room layout, drawn to scale, indicating location of equipment and bus way routing for interconnection.",
+      "page": 3,
+      "reason": "Engineer design instruction; not checkable on equipment submittal",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.O",
+      "text": "Engineer shall label the switchboard consistently on the single-line diagram and the room layout indicative of Texas State University-San Marcos’ labeling scheme.",
+      "page": 3,
+      "reason": "Engineer design instruction; not checkable on equipment submittal",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.P",
+      "text": "Single-line diagram shall indicate board size and required short circuit rating.",
+      "page": 3,
+      "reason": "Engineer design instruction; not checkable on equipment submittal",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.01.Q",
+      "text": "Engineer shall furnish a detailed specification indicating detailed control wiring, meter requirements and special construction requirements not outlined in the design standard.",
+      "page": 3,
+      "reason": "Engineer design instruction; not checkable on equipment submittal",
+      "needs": "none"
+    },
+    {
+      "article_ref": "E-601",
+      "text": "Tag: MDS-1 (main distribution switchboard)",
+      "page": 4,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "E-601",
+      "text": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped with breakers.",
+      "page": 4,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "E-601",
+      "text": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped with breakers.",
+      "page": 4,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "E-601",
+      "text": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped with breakers.",
+      "page": 4,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    }
+  ],
+  "cost_usd": 0.022008,
+  "latency_ms": 31101
+}

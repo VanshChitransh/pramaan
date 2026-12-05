@@ -1,0 +1,900 @@
+{
+  "item_id": "26 32 13 · Caterpillar",
+  "spec_section": "26 32 13",
+  "equipment_type": "Diesel Engine Generators",
+  "manufacturer": "Caterpillar",
+  "findings": [
+    {
+      "req": {
+        "id": "R01",
+        "article_ref": "1.02.B",
+        "attribute": "applicable standard - NEMA MG 1",
+        "operator": "=",
+        "value": "NEMA Standards Publication MG 1",
+        "quote": "The equipment and installation shall meet the requirements of all applicable sections of NEMA Standards Publication MG 1, latest revision.",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "NEMA MG1-22,NEMA MG1-33",
+        "source": {
+          "doc": "pubdirect",
+          "page": 3,
+          "quote": "NEMA MG1-22,NEMA MG1-33",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The equipment and installation shall meet the requirements of all applicable sections of NEMA Standards Publication MG 1, latest revision.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists compliance with NEMA MG1-22 and NEMA MG1-33.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "1.02.F",
+        "attribute": "total harmonic distortion",
+        "operator": "=",
+        "value": "shall not exceed 5%",
+        "quote": "The Total Harmonic Distortion (THD v) for the output voltage, from no load to full linear load, shall not exceed 5% and no single harmonic shall exceed 3%.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The Total Harmonic Distortion (THD v) for the output voltage, from no load to full linear load, shall not exceed 5% and no single harmonic shall exceed 3%.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Output voltage total harmonic distortion is not stated in the submittal.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "1.02.F",
+        "attribute": "single harmonic distortion",
+        "operator": "=",
+        "value": "shall not exceed 3%",
+        "quote": "shall not exceed 5% and no single harmonic shall exceed 3%.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "shall not exceed 5% and no single harmonic shall exceed 3%.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Maximum single harmonic distortion is not stated in the submittal.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "1.02.G",
+        "attribute": "telephone influence factor",
+        "operator": "=",
+        "value": "less than 50",
+        "quote": "The Telephone Influence Factor (TIF) shall be less than 50 per NEMA MG 1.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The Telephone Influence Factor (TIF) shall be less than 50 per NEMA MG 1.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Telephone influence factor is not provided in the submittal.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "1.02.H",
+        "attribute": "factory paint finish",
+        "operator": "=",
+        "value": "Sherwin Williams 6108 Latte",
+        "quote": "The complete System shall be factory painted Sherwin Williams 6108 Latte.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "The complete System shall be factory painted Sherwin Williams 6108 Latte.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not confirm factory paint in Sherwin Williams 6108 Latte.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "M",
+        "article_ref": "2.01",
+        "attribute": "manufacturer",
+        "operator": "in",
+        "value": "Caterpillar, Cummins",
+        "quote": "Acceptable Manufacturers: Caterpillar, Cummins",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Caterpillar",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "© 2015 Caterpillar All Rights Reserved",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Acceptable Manufacturers: Caterpillar, Cummins",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Caterpillar is a listed manufacturer (Caterpillar)",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.01.A.1",
+        "attribute": "service rating type",
+        "operator": "=",
+        "value": "stand-by service",
+        "quote": "Diesel engine: the motor/generator unit shall be rated as a stand-by service for handling 120% of critical loads.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "STANDBY",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "Rating Type: STANDBY",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Diesel engine: the motor/generator unit shall be rated as a stand-by service for handling 120% of critical loads.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The unit is rated for standby service.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.01.A.1",
+        "attribute": "power factor",
+        "operator": "=",
+        "value": "0.8",
+        "quote": "Further criteria for the system are a 0.8 power factor, three phase, 60 cycle.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "0.8 Power Factor",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "500 ekW/ 625 kVA/ 60 Hz/ 1800 rpm/ 480 V/ 0.8 Power Factor",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Further criteria for the system are a 0.8 power factor, three phase, 60 cycle.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The generator set is rated at 0.8 power factor.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.01.A.1",
+        "attribute": "number of phases",
+        "operator": "=",
+        "value": "three phase",
+        "quote": "Further criteria for the system are a 0.8 power factor, three phase, 60 cycle.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "752 amps",
+        "source": {
+          "doc": "pubdirect",
+          "page": 2,
+          "quote": "Current 752 amps",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Further criteria for the system are a 0.8 power factor, three phase, 60 cycle.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "A current rating of 752 A at 480 V and 625 kVA corresponds to three-phase operation.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.01.A.1",
+        "attribute": "frequency",
+        "operator": "=",
+        "value": "60 cycle",
+        "quote": "Further criteria for the system are a 0.8 power factor, three phase, 60 cycle.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "60 Hz",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "60 Hz/ 1800 rpm/ 480 V",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Further criteria for the system are a 0.8 power factor, three phase, 60 cycle.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The operating frequency is 60 Hz.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.01.A.4",
+        "attribute": "fuel storage tank capacity",
+        "operator": "=",
+        "value": "250 gallon",
+        "quote": "250 gallon, double-walled storage tank mounted between skids.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "250 gallon, double-walled storage tank mounted between skids.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "A 250-gallon fuel tank is not included in the submittal.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.01.A.4",
+        "attribute": "fuel storage tank construction",
+        "operator": "=",
+        "value": "double-walled",
+        "quote": "250 gallon, double-walled storage tank mounted between skids.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "250 gallon, double-walled storage tank mounted between skids.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The double-walled tank specification is missing from the submittal.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "2.01.A.6",
+        "attribute": "engine fuel type",
+        "operator": "=",
+        "value": "diesel",
+        "quote": "Engine shall be diesel fueled four cycle, water-cooled, with mounted radiator, fan and water pump.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "diesel fuel",
+        "source": {
+          "doc": "pubdirect",
+          "page": 2,
+          "quote": "number 2 diesel fuel with 35° API and LHV of 18,390 btu/lb.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Engine shall be diesel fueled four cycle, water-cooled, with mounted radiator, fan and water pump.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The engine operates on diesel fuel.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "2.01.A.6",
+        "attribute": "engine cycle",
+        "operator": "=",
+        "value": "four cycle",
+        "quote": "Engine shall be diesel fueled four cycle, water-cooled, with mounted radiator, fan and water pump.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Engine shall be diesel fueled four cycle, water-cooled, with mounted radiator, fan and water pump.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not explicitly indicate four-cycle operation.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "2.01.A.6",
+        "attribute": "engine cooling type",
+        "operator": "=",
+        "value": "water-cooled",
+        "quote": "Engine shall be diesel fueled four cycle, water-cooled, with mounted radiator, fan and water pump.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "26.9 L 7.1 gal",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "Engine Coolant Capacity 26.9 L 7.1 gal",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Engine shall be diesel fueled four cycle, water-cooled, with mounted radiator, fan and water pump.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The unit includes liquid engine coolant capacity and jacket water heat rejection.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R16",
+        "article_ref": "2.01.A.6",
+        "attribute": "operating speed",
+        "operator": "=",
+        "value": 1800,
+        "unit": "rpm",
+        "quote": "A rating of continuous horsepower at the operating speed of no more than 1800 RPM shall be developed to drive the generator continuously without overload.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "1800 rpm",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "60 Hz/ 1800 rpm/ 480 V",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "A rating of continuous horsepower at the operating speed of no more than 1800 RPM shall be developed to drive the generator continuously without overload.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "1,800 rpm ≤ 1,800 rpm required",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R17",
+        "article_ref": "2.01.A.6",
+        "attribute": "battery charging alternator",
+        "operator": "=",
+        "value": "24-volt, DC",
+        "quote": "Engine shall have a 24-volt, DC, battery charging alternator with transistorized voltage regulator.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Engine shall have a 24-volt, DC, battery charging alternator with transistorized voltage regulator.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not state or detail the 24V DC battery charging alternator.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R18",
+        "article_ref": "2.01.A.9",
+        "attribute": "enclosure type",
+        "operator": "=",
+        "value": "weatherproof metal housing",
+        "quote": "Motor/generator shall be enclosed in a weatherproof metal housing.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Motor/generator shall be enclosed in a weatherproof metal housing.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not include a weatherproof enclosure.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R19",
+        "article_ref": "2.01.A.11",
+        "attribute": "block heater",
+        "operator": "=",
+        "value": "2500 watt, 208 volt, single phase",
+        "quote": "Provide tank type insertion block heaters, 2500 watt, 208 volt, single phase.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Provide tank type insertion block heaters, 2500 watt, 208 volt, single phase.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Engine block heaters are not shown or specified in the submittal.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "M",
+        "article_ref": "2.02",
+        "attribute": "alternator manufacturer",
+        "operator": "in",
+        "value": "Onan, Kohler, Cummins",
+        "quote": "Acceptable Manufacturers: Onan, Kohler, Cummins",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "LC6124G",
+        "source": {
+          "doc": "pubdirect",
+          "page": 2,
+          "quote": "Frame Size LC6124G",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Acceptable Manufacturers: Onan, Kohler, Cummins",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "LC6124G is not among the listed manufacturers (Caterpillar, Cummins) and the spec allows no equal",
+      "confidence": 0.95,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R21",
+        "article_ref": "2.02.C",
+        "attribute": "alternator temperature rise",
+        "operator": "=",
+        "value": "shall not exceed 80° C with a 40° C ambient",
+        "quote": "Actual temperature rise measured by the resistance method at full load of KW/KVA shall not exceed 80° C with a 40° C ambient.",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "105 ° C",
+        "source": {
+          "doc": "pubdirect",
+          "page": 2,
+          "quote": "Temperature Rise 105 ° C",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Actual temperature rise measured by the resistance method at full load of KW/KVA shall not exceed 80° C with a 40° C ambient.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submitted temperature rise is 105 °C, which exceeds the maximum limit of 80 °C.",
+      "confidence": 0.74,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R22",
+        "article_ref": "2.02.G",
+        "attribute": "main circuit breaker",
+        "operator": "=",
+        "value": "molded case thermal-magnetic circuit breaker",
+        "quote": "The AC output leads of the alternator shall be brought out to a main molded case thermal-magnetic circuit breaker of suitable voltage and continuous and interrupting current rating.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "The AC output leads of the alternator shall be brought out to a main molded case thermal-magnetic circuit breaker of suitable voltage and continuous and interrupting current rating.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not include a main molded case circuit breaker.",
+      "confidence": 0.81
+    },
+    {
+      "req": {
+        "id": "R23",
+        "article_ref": "PROJECT GENERATOR SCHEDULE",
+        "attribute": "standby power rating (kW)",
+        "operator": "=",
+        "value": 500000,
+        "unit": "kW",
+        "quote": "Rating: 500 kW / 625 kVA standby at 0.8 power factor.",
+        "page": 10
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "500 ekW",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "Genset Power Rating with Fan @ 0.8 Power Factor 500 ekW",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 10,
+        "quote": "Rating: 500 kW / 625 kVA standby at 0.8 power factor.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "500 kW ≥ 500 kW required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R24",
+        "article_ref": "PROJECT GENERATOR SCHEDULE",
+        "attribute": "standby power rating (kVA)",
+        "operator": "=",
+        "value": 625000,
+        "unit": "kVA",
+        "quote": "Rating: 500 kW / 625 kVA standby at 0.8 power factor.",
+        "page": 10
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "625 kVA",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "Genset Power Rating 625 kVA",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 10,
+        "quote": "Rating: 500 kW / 625 kVA standby at 0.8 power factor.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "625 kVA ≥ 625 kVA required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R25",
+        "article_ref": "PROJECT GENERATOR SCHEDULE",
+        "attribute": "output voltage",
+        "operator": "=",
+        "value": "480Y/277 volts",
+        "quote": "Output: 480Y/277 volts, three phase, 4-wire, 60 Hz.",
+        "page": 10
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "480 V",
+        "source": {
+          "doc": "pubdirect",
+          "page": 1,
+          "quote": "60 Hz/ 1800 rpm/ 480 V",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 10,
+        "quote": "Output: 480Y/277 volts, three phase, 4-wire, 60 Hz.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal lists 480 V but does not specify a 4-wire 480Y/277 V wye configuration.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists 480 V but does not specify a 4-wire 480Y/277 V wye configuration."
+    },
+    {
+      "req": {
+        "id": "R26",
+        "article_ref": "PROJECT GENERATOR SCHEDULE",
+        "attribute": "circuit breaker rating",
+        "operator": "=",
+        "value": "800 A, 3-pole, thermal-magnetic",
+        "quote": "Main line circuit breaker: 800 A, 3-pole, thermal-magnetic.",
+        "page": 10
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "TXST_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 10,
+        "quote": "Main line circuit breaker: 800 A, 3-pole, thermal-magnetic.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "An 800 A, 3-pole circuit breaker is not shown in the submittal.",
+      "confidence": 0.85
+    }
+  ],
+  "summary": {
+    "complies": 11,
+    "deviates": 2,
+    "missing": 12,
+    "not_sure": 1,
+    "coverage": 0.96
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.01.A",
+      "text": "This standard provides general guidance concerning the specific preferences of Texas State University for Diesel Engine Generators (Emergency Electrical Power Supply).",
+      "page": 1,
+      "reason": "Administrative standard scope statement; not a submittal checkable item.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.01.B",
+      "text": "However, unless there is adequate written justification, it is expected that these guidelines will govern the design and specifications for Texas State University projects.",
+      "page": 1,
+      "reason": "Administrative design guideline preference statement; not checkable on product submittals.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.02.E",
+      "text": "A torsional analysis shall be calculated by the manufacturer of the engine-generator set to verify freedom from torsional stresses within plus or minus 10% of rated speed, with results submitted to the Owner for approval as specified herein.",
+      "page": 1,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.01.A.5",
+      "text": "Performance of electrical plant series shall be certified by Independent Testing Laboratory as to plants full power rating, stability and voltage and frequency response.",
+      "page": 2,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.04.A.1",
+      "text": "emergency feeder from Texas State University’s existing 480 volt, 4 wire grounded wye emergency system.",
+      "page": 4,
+      "reason": "Execution / distribution system interface item.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.04.A.2",
+      "text": "Emergency power shall be provided for the following: All stairwell lighting Fixtures in corridors and public areas that are considered “night lighting” Elevator lighting Egress lighting",
+      "page": 4,
+      "reason": "Project electrical design and load allocation item.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.04.A.3",
+      "text": "Fire Alarm System Communication system Sump pumps Stairwell pressurization fans",
+      "page": 4,
+      "reason": "Project electrical design and load allocation item.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.04.A.4",
+      "text": "A keyed selector switch shall be located on the ground floor allowing rescue personnel to select any elevator in the bank.",
+      "page": 4,
+      "reason": "Field installed control device.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.04.A.6",
+      "text": "All buildings shall have a U.L. approved “Master Label” lightning protection system.",
+      "page": 4,
+      "reason": "Building lightning protection system specification, not generator equipment.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.04.A.7",
+      "text": "Fire pumps shall be connected to the emergency system per applicable codes.",
+      "page": 4,
+      "reason": "Project electrical design and connection requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.06.C",
+      "text": "After completing of system installation, manufacturer’s representative shall demonstrate to the owner or owner’s representative, operation of the system.",
+      "page": 6,
+      "reason": "Field demonstration post installation",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.06.C",
+      "text": "Manufacturers representative shall certify in WRITING, to the Owner, that work was supervised, approved, and in accordance with these specifications.",
+      "page": 6,
+      "reason": "Post-installation manufacturer written certification",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.08.H",
+      "text": "The full load continuous duty rating, the normal and emergency source voltage, and the number of poles shall be as shown on the plans.",
+      "page": 7,
+      "reason": "Value is only as shown on the plans",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.08.H",
+      "text": "The full load continuous duty rating, the normal and emergency source voltage, and the number of poles shall be as shown on the plans.",
+      "page": 7,
+      "reason": "Value is only as shown on the plans",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.08.H",
+      "text": "The full load continuous duty rating, the normal and emergency source voltage, and the number of poles shall be as shown on the plans.",
+      "page": 7,
+      "reason": "Value is only as shown on the plans",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.09.A",
+      "text": "System shall be guaranteed, (equipment and wiring) free from inherent mechanical or electrical defects for one year from date of acceptance.",
+      "page": 9,
+      "reason": "Warranty requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.09.A",
+      "text": "Manufacturer shall furnish, at no additional cost to owner, a one-year WRITTEN CONTRACT effective from date of acceptance, for maintenance and inspection services of manufacturer’s equipment",
+      "page": 9,
+      "reason": "Administrative service contract requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.09.A",
+      "text": "with minimum of two inspections during contract year.",
+      "page": 9,
+      "reason": "Post-acceptance maintenance service requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.09.B",
+      "text": "Upon request, the manufacturer shall provide a notarized letter certifying compliance with all the requirements of this specification.",
+      "page": 9,
+      "reason": "Administrative certification submission requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.10.A",
+      "text": "Unit shall be given a complete shop test before shipment.",
+      "page": 9,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.10.A",
+      "text": "It shall be installed on job site under supervision of manufacturer’s representative",
+      "page": 9,
+      "reason": "Field execution and installation supervision requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.10.A",
+      "text": "and such tests as deemed necessary by these specifications and by the architect, shall run to prove performance of the unit.",
+      "page": 9,
+      "reason": "Field testing requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.10.A",
+      "text": "Owner’s authorized representative shall be instructed in the operation and maintenance of the unit.",
+      "page": 9,
+      "reason": "Owner training requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.10.A",
+      "text": "Complete unit, including control and alarm systems shall be certified in writing.",
+      "page": 9,
+      "reason": "Administrative written certification requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.10.B",
+      "text": "Contractor is to provide a full tank (250 gallons) minimum, of diesel fuel prior to acceptance of unit by owner.",
+      "page": 9,
+      "reason": "Field contractor supply/fueling execution requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.10.E",
+      "text": "Standby/Emergency Generator set shall be located no less than 100 ft. downwind of any fresh air intakes, based on the normal prevailing wind direction in the area.",
+      "page": 9,
+      "reason": "Site layout/installation location requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.10.F",
+      "text": "the enclosure itself must provide internal room around the generator set of five (5) feet on all sides.",
+      "page": 9,
+      "reason": "Building enclosure dimension/layout requirement",
+      "needs": "none"
+    }
+  ],
+  "cost_usd": 0.055638,
+  "latency_ms": 85949
+}

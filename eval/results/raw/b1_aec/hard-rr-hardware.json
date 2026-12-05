@@ -1,0 +1,120 @@
+{
+ "system": "b1",
+ "case_id": "hard-rr-hardware",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.035403,
+ "latency_ms": 57697,
+ "meta": {
+  "tokens_in": 7614,
+  "tokens_out": 7918,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.01.B.1",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Ives (IVE), Bommer, McKinney, or Stanley",
+   "spec_quote": "Hinges: \nIves (IVE)\nBommer, McKinney, \nStanley",
+   "spec_page": 3,
+   "submitted_value": "Ives",
+   "submittal_quote": "Ives • Architectural hardware products",
+   "submittal_page": 1,
+   "note": "The submitted product is manufactured by Ives, an acceptable specified manufacturer."
+  },
+  {
+   "article_ref": "1.06.C.1",
+   "attribute": "positive pressure fire test standard",
+   "verdict": "COMPLIES",
+   "required_value": "UL10C and UBC7-2",
+   "spec_quote": "Where “S Labeled” positive pressure is required, provide hardware, including gasketing, that meets UBC7-2 and UL10C testing standards.",
+   "spec_page": 3,
+   "submitted_value": "UL 10C Listed for steel only (3 hour)",
+   "submittal_quote": "UL 10C Listed for steel only (3 hour)",
+   "submittal_page": 1,
+   "note": "The hinge is UL 10C listed for steel doors up to 3 hours."
+  },
+  {
+   "article_ref": "2.07.A",
+   "attribute": "template units",
+   "verdict": "COMPLIES",
+   "required_value": "template-produced units",
+   "spec_quote": "Templates: Except for hinges and pivots to be installed entirely (both leaves) into wood doors and frames, provide only template-produced units.",
+   "spec_page": 5,
+   "submitted_value": "Meets ANSI/BHMA 156.7 for template hinge dimensions",
+   "submittal_quote": "Meets ANSI/BHMA 156.7 for template hinge dimensions",
+   "submittal_page": 1,
+   "note": "The hinge complies with ANSI/BHMA 156.7 standard for template hinge dimensions."
+  },
+  {
+   "article_ref": "2.07.B",
+   "attribute": "screws",
+   "verdict": "COMPLIES",
+   "required_value": "Phillips flat-head or machine screws for installation of units, except furnish Phillips flat-head or wood screws for installation of units into wood",
+   "spec_quote": "Furnish Phillips flat-head or machine screws for installation of units, except furnish Phillips flat-head or wood screws for installation of units into wood.",
+   "spec_page": 5,
+   "submitted_value": "12-24 x 1/2 UFPHMS, 12 x 1 1/4 FPHWS",
+   "submittal_quote": "Packed with fasteners for hollow metal and wood doors\n - 12-24 x 1⁄2 UFPHMS, 12 x 1 1⁄4 FPHWS",
+   "submittal_page": 1,
+   "note": "Packed with flat Phillips head machine screws for metal doors and flat Phillips wood screws for wood doors."
+  },
+  {
+   "article_ref": "2.07.D",
+   "attribute": "mortise mounting",
+   "verdict": "COMPLIES",
+   "required_value": "fully mortised",
+   "spec_quote": "Butts shall be fully mortised.",
+   "spec_page": 5,
+   "submitted_value": "full mortise hinge",
+   "submittal_quote": "5 Knuckle, ball bearing, heavy weight full mortise hinge",
+   "submittal_page": 1,
+   "note": "The submitted model is a full mortise hinge."
+  },
+  {
+   "article_ref": "2.07.E.3",
+   "attribute": "hinge pins for exterior doors",
+   "verdict": "NOT_SURE",
+   "required_value": "Non-removable pins",
+   "spec_quote": "Exterior Doors: Non-removable pins.",
+   "spec_page": 5,
+   "submitted_value": "NRP Non-removable pin",
+   "submittal_quote": "NRP Non-removable pin",
+   "submittal_page": 1,
+   "note": "Non-removable pin is offered as an option, but the submittal does not indicate whether it is selected."
+  },
+  {
+   "article_ref": "2.07.E.4",
+   "attribute": "hinge pins for interior doors",
+   "verdict": "MISSING",
+   "required_value": "Non-rising pins",
+   "spec_quote": "Interior Doors: Non-rising pins.",
+   "spec_page": 5,
+   "note": "The submittal does not specify whether standard pins are non-rising."
+  },
+  {
+   "article_ref": "3.05",
+   "attribute": "hinge dimensions",
+   "verdict": "NOT_SURE",
+   "required_value": "4.5 X 4.5",
+   "spec_quote": "6 EA HINGE 5BB1HW 4.5 X 4.5 652 IVE",
+   "spec_page": 8,
+   "submitted_value": "4.5 x 4.5",
+   "submittal_quote": "4.5 x 4.5 114 x 114 0.180",
+   "submittal_page": 1,
+   "note": "The submittal lists multiple sizes including 4.5 x 4.5 without designating which size is being supplied."
+  },
+  {
+   "article_ref": "3.05",
+   "attribute": "finish",
+   "verdict": "NOT_SURE",
+   "required_value": "652",
+   "spec_quote": "6 EA HINGE 5BB1HW 4.5 X 4.5 652 IVE",
+   "spec_page": 8,
+   "submitted_value": "652 Satin Chrome Steel US26D",
+   "submittal_quote": "652 Satin Chrome Steel US26D",
+   "submittal_page": 1,
+   "note": "The submittal lists finish 652 among multiple finish options but does not indicate the selected finish."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "system": "b0",
+ "case_id": "GN03",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "2.01.A.10",
+   "attribute": "type flapper exhaust caps",
+   "required_value": "24 volt",
+   "spec_quote": "traps in riser and gravity type flapper exhaust caps, 24 volt starting circuits, battery",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.01.A.11",
+   "attribute": "insertion block heaters watt",
+   "required_value": "208 volt",
+   "spec_quote": "11. Provide tank type insertion block heaters, 2500 watt, 208 volt, single phase.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.01.A.13",
+   "attribute": "voltage amperage output",
+   "required_value": "5 amperes",
+   "spec_quote": "voltage. Amperage output shall be not less than 5 amperes.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.02.C",
+   "attribute": "exceed",
+   "required_value": "80° C",
+   "spec_quote": "shall not exceed 80° C with a 40° C ambient.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.02.C",
+   "attribute": "exceed",
+   "required_value": "40° C",
+   "spec_quote": "shall not exceed 80° C with a 40° C ambient.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.04.A.1",
+   "attribute": "texas state university existing",
+   "required_value": "480 volt",
+   "spec_quote": "from Texas State University’s existing 480 volt, 4 wire grounded wye emergency system.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.08.C",
+   "attribute": "open close load current",
+   "required_value": "600 percent",
+   "spec_quote": "open and close on load current to 600 percent of rated at 0.40-0.50 power factor in accordance",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.08.E.1",
+   "attribute": "endurance operations",
+   "required_value": "200 percent",
+   "spec_quote": "1. Endurance: Minimum of 6000 operations at 200 percent of rated current.",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.08.E.2",
+   "attribute": "overload operations",
+   "required_value": "600 percent",
+   "spec_quote": "2. Overload: Minimum of 50 operations at 600 percent of rated current.",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.08.I.7",
+   "attribute": "when switch normal position",
+   "required_value": "10AMP",
+   "spec_quote": "7. Auxiliary pilot contact closed when the switch is in the normal position (10AMP).",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.08.I.8",
+   "attribute": "when switch emergency position",
+   "required_value": "10AMP",
+   "spec_quote": "8. Auxiliary pilot contact closed when the switch is in the emergency position (10AMP).",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 401
+}

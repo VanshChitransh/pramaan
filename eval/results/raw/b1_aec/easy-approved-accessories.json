@@ -1,0 +1,261 @@
+{
+ "system": "b1",
+ "case_id": "easy-approved-accessories",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.12246675,
+ "latency_ms": 215220,
+ "meta": {
+  "tokens_in": 2934,
+  "tokens_out": 32071,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.01.A",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Bobrick Washroom Equipment, Inc.",
+   "spec_quote": "Basis of Design: Bobrick Washroom Equipment, Inc..",
+   "spec_page": 1,
+   "submitted_value": "Bobrick Washroom Equipment, Inc.",
+   "submittal_quote": "Framed Mirror shall be Model B-165 _______________ (insert width and height) of Bobrick Washroom Equipment, Inc.",
+   "submittal_page": 2,
+   "note": "The submitted product is manufactured by Bobrick Washroom Equipment, Inc., meeting the basis of design."
+  },
+  {
+   "article_ref": "2.02.C",
+   "attribute": "stainless steel sheet type",
+   "verdict": "DEVIATES",
+   "required_value": "Type 304",
+   "spec_quote": "Stainless Steel Sheet: ASTM A666, Type 304.",
+   "spec_page": 1,
+   "submitted_value": "Type-430",
+   "submittal_quote": "Frame — Type-430 stainless steel, 1/2\" x 1/2\" x 3/8\" (13 x 13 x 9.5mm) channel with 1/4\" (6mm) return at rear for Snap Locking Design",
+   "submittal_page": 2,
+   "note": "The mirror frame is fabricated from Type-430 stainless steel rather than Type 304."
+  },
+  {
+   "article_ref": "2.02.C",
+   "attribute": "stainless steel sheet standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM A666",
+   "spec_quote": "Stainless Steel Sheet: ASTM A666, Type 304.",
+   "spec_page": 1,
+   "note": "The submittal does not indicate compliance with ASTM A666."
+  },
+  {
+   "article_ref": "2.02.E",
+   "attribute": "mirror glass type",
+   "verdict": "COMPLIES",
+   "required_value": "Annealed float glass",
+   "spec_quote": "Mirror Glass: Annealed float glass, ASTM C1036 Type I, Class 1, Quality Q2, with silvering, protective and physical characteristics complying with ASTM C1503.",
+   "spec_page": 1,
+   "submitted_value": "select float glass",
+   "submittal_quote": "Mirror — No. 1 quality, 1/4\" (6mm) select float glass: selected for silvering, electrolytically copper-plated by the galvanic process",
+   "submittal_page": 2,
+   "note": "The submittal provides select float glass, which is standard annealed float glass."
+  },
+  {
+   "article_ref": "2.02.E",
+   "attribute": "mirror glass standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM C1036 Type I, Class 1, Quality Q2",
+   "spec_quote": "Mirror Glass: Annealed float glass, ASTM C1036 Type I, Class 1, Quality Q2, with silvering, protective and physical characteristics complying with ASTM C1503.",
+   "spec_page": 1,
+   "note": "The submittal does not state compliance with ASTM C1036 Type I, Class 1, Quality Q2."
+  },
+  {
+   "article_ref": "2.02.E",
+   "attribute": "mirror silvering standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM C1503",
+   "spec_quote": "with silvering, protective and physical characteristics complying with ASTM C1503.",
+   "spec_page": 1,
+   "note": "The submittal does not reference ASTM C1503."
+  },
+  {
+   "article_ref": "2.03.A",
+   "attribute": "stainless steel finish",
+   "verdict": "DEVIATES",
+   "required_value": "Satin finish",
+   "spec_quote": "Stainless Steel: Satin finish, unless otherwise noted.",
+   "spec_page": 1,
+   "submitted_value": "bright polished finish",
+   "submittal_quote": "all exposed surfaces shall have bright polished finish.",
+   "submittal_page": 2,
+   "note": "The submittal provides a bright polished finish instead of the specified satin finish."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "frame material",
+   "verdict": "COMPLIES",
+   "required_value": "Stainless steel",
+   "spec_quote": "Framed Mirrors: Stainless steel framed, 1/4 inch thick annealed float glass; ASTM C1036.",
+   "spec_page": 2,
+   "submitted_value": "Type-430 stainless steel",
+   "submittal_quote": "Frame — Type-430 stainless steel, 1/2\" x 1/2\" x 3/8\" (13 x 13 x 9.5mm) channel",
+   "submittal_page": 2,
+   "note": "The mirror frame is constructed of stainless steel."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "glass thickness",
+   "verdict": "COMPLIES",
+   "required_value": "1/4 inch",
+   "spec_quote": "Framed Mirrors: Stainless steel framed, 1/4 inch thick annealed float glass; ASTM C1036.",
+   "spec_page": 2,
+   "submitted_value": "1/4\" (6mm)",
+   "submittal_quote": "Mirror — No. 1 quality, 1/4\" (6mm) select float glass: selected for silvering",
+   "submittal_page": 2,
+   "note": "The submittal provides 1/4 inch (6mm) thick glass as required."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "glass standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM C1036",
+   "spec_quote": "Framed Mirrors: Stainless steel framed, 1/4 inch thick annealed float glass; ASTM C1036.",
+   "spec_page": 2,
+   "note": "The submittal does not state compliance with ASTM C1036."
+  },
+  {
+   "article_ref": "2.04.F.1.a",
+   "attribute": "mirror size - Senior Leaders Quarters",
+   "verdict": "NOT_SURE",
+   "required_value": "36 by 48 inches",
+   "spec_quote": "Location: Senior Leaders Quarters: 36 by 48 inches.",
+   "spec_page": 2,
+   "submitted_value": "Special-order sizes available on request",
+   "submittal_quote": "Special-order sizes available on request.",
+   "submittal_page": 1,
+   "note": "36 by 48 inches is not listed in the standard sizes table, and the special order model dimensions are not indicated."
+  },
+  {
+   "article_ref": "2.04.F.1.b",
+   "attribute": "mirror size - Restrooms",
+   "verdict": "COMPLIES",
+   "required_value": "18 by 30 inches",
+   "spec_quote": "Location: Restrooms 18 by 30 inches.",
+   "spec_page": 2,
+   "submitted_value": "18'' (46cm) x 30'' (76cm)",
+   "submittal_quote": "B-165 1830 18'' (46cm) 30'' (76cm)",
+   "submittal_page": 1,
+   "note": "The submittal lists standard model B-165 1830 with dimensions 18 inches by 30 inches."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame profile",
+   "verdict": "DEVIATES",
+   "required_value": "angle shapes",
+   "spec_quote": "Frame: 0.05 inchangle shapes, with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "submitted_value": "channel",
+   "submittal_quote": "Mirror shall have a one-piece type-430 stainless steel channel frame",
+   "submittal_page": 2,
+   "note": "The submittal provides a channel frame rather than angle shapes."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame thickness",
+   "verdict": "MISSING",
+   "required_value": "0.05 inch",
+   "spec_quote": "Frame: 0.05 inchangle shapes, with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "note": "The submittal does not state the metal thickness for the frame."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame corners",
+   "verdict": "NOT_SURE",
+   "required_value": "mitered and welded and ground corners",
+   "spec_quote": "with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "submitted_value": "90° mitered corners",
+   "submittal_quote": "Mirror shall have a one-piece type-430 stainless steel channel frame, with 90° mitered corners",
+   "submittal_page": 2,
+   "note": "The submittal states 90 degree mitered corners but does not confirm if they are welded and ground."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "hanging system",
+   "verdict": "COMPLIES",
+   "required_value": "tamperproof hanging system",
+   "spec_quote": "with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "submitted_value": "Locking devices secure mirror to concealed wall hanger",
+   "submittal_quote": "Locking devices secure mirror to concealed wall hanger. Locking devices may be unlocked by inserting two flat blade screwdrivers behind each side of mirror near the bottom or under the bottom of the mirror and pulling mirror bottom forward and then up.",
+   "submittal_page": 2,
+   "note": "The submittal features concealed wall hangers with locking devices requiring tools to release, providing a tamperproof hanging system."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame finish",
+   "verdict": "DEVIATES",
+   "required_value": "satin finish",
+   "spec_quote": "tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "submitted_value": "bright polished finish",
+   "submittal_quote": "all exposed surfaces shall have bright polished finish.",
+   "submittal_page": 2,
+   "note": "The frame finish is bright polished instead of the required satin finish."
+  },
+  {
+   "article_ref": "2.04.F.3",
+   "attribute": "backing size",
+   "verdict": "COMPLIES",
+   "required_value": "Full-mirror sized",
+   "spec_quote": "Backing: Full-mirror sized, minimum 0.03 inch galvanized steel sheet and nonabsorptive filler material.",
+   "spec_page": 2,
+   "submitted_value": "full-size",
+   "submittal_quote": "The back shall be protected by full-size, shock-absorbing, water-resistant, nonabrasive, polyethylene padding. Galvanized steel back shall have integral horizontal hanging brackets",
+   "submittal_page": 2,
+   "note": "The submittal provides full-size padding and a galvanized steel back."
+  },
+  {
+   "article_ref": "2.04.F.3",
+   "attribute": "backing material",
+   "verdict": "COMPLIES",
+   "required_value": "galvanized steel sheet",
+   "spec_quote": "Backing: Full-mirror sized, minimum 0.03 inch galvanized steel sheet and nonabsorptive filler material.",
+   "spec_page": 2,
+   "submitted_value": "Galvanized steel back",
+   "submittal_quote": "Galvanized steel back has integral horizontal hanging brackets near the top for hanging the mirror and near the bottom to prevent the bottom of the mirror from pulling away from the wall.",
+   "submittal_page": 2,
+   "note": "The submittal confirms the mirror backing is made of galvanized steel."
+  },
+  {
+   "article_ref": "2.04.F.3",
+   "attribute": "backing thickness",
+   "verdict": "MISSING",
+   "required_value": "minimum 0.03 inch",
+   "spec_quote": "minimum 0.03 inch galvanized steel sheet and nonabsorptive filler material.",
+   "spec_page": 2,
+   "note": "The submittal does not state the thickness or gauge of the galvanized steel back."
+  },
+  {
+   "article_ref": "2.04.F.3",
+   "attribute": "backing filler material",
+   "verdict": "COMPLIES",
+   "required_value": "nonabsorptive filler material",
+   "spec_quote": "minimum 0.03 inch galvanized steel sheet and nonabsorptive filler material.",
+   "spec_page": 2,
+   "submitted_value": "water-resistant, nonabrasive, polyethylene padding",
+   "submittal_quote": "The back shall be protected by full-size, shock-absorbing, water-resistant, nonabrasive, polyethylene padding.",
+   "submittal_page": 2,
+   "note": "Water-resistant polyethylene padding satisfies the requirement for nonabsorptive filler material."
+  },
+  {
+   "article_ref": "2.04.F.4",
+   "attribute": "product model",
+   "verdict": "COMPLIES",
+   "required_value": "Bobrick B-165",
+   "spec_quote": "Product: Bobrick B-165",
+   "spec_page": 2,
+   "submitted_value": "Model B-165",
+   "submittal_quote": "Framed Mirror shall be Model B-165 _______________ (insert width and height) of Bobrick Washroom Equipment, Inc.",
+   "submittal_page": 2,
+   "note": "The submittal is for Bobrick Model B-165."
+  }
+ ]
+}

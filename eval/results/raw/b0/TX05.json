@@ -1,0 +1,95 @@
+{
+ "system": "b0",
+ "case_id": "TX05",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "2.2.A.3",
+   "attribute": "Hz",
+   "required_value": "60 Hz",
+   "spec_quote": "3. 60 Hz.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.A.5",
+   "attribute": "riser transformer kva ratings",
+   "required_value": "1500 kVA",
+   "spec_quote": "5. Refer to riser for transformer kVA ratings (1500 kVA, see schedule).",
+   "spec_page": 2,
+   "verdict": "DEVIATES",
+   "submitted_value": "160 kVA",
+   "submittal_quote": "ratings 50-160 kVA, up to",
+   "submittal_page": 3
+  },
+  {
+   "article_ref": "2.2.A.6",
+   "attribute": "voltage",
+   "required_value": "12,500 volts",
+   "spec_quote": "6. Voltage 12,500 volts, delta primary (verify campus distribution voltage prior to",
+   "spec_page": 2,
+   "verdict": "DEVIATES",
+   "submitted_value": "36 kV",
+   "submittal_quote": "36 kV/Low voltage: typically",
+   "submittal_page": 4
+  },
+  {
+   "article_ref": "2.2.A.9",
+   "attribute": "V",
+   "required_value": "480 volts",
+   "spec_quote": "9. 277/480 volts wye secondary.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.A.11",
+   "attribute": "V",
+   "required_value": "95 KV",
+   "spec_quote": "11. 95 KV BIL primary",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.A.12",
+   "attribute": "V",
+   "required_value": "30 KV",
+   "spec_quote": "12. 30 KV BIL secondary",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.A.16",
+   "attribute": "lightning arrestors provide transformers",
+   "required_value": "10 KV",
+   "spec_quote": "16. Lightning Arrestors: Provide transformers with 10 KV primary side lightning",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.B.2",
+   "attribute": "terminology including supplement",
+   "required_value": "12.80a",
+   "spec_quote": "2. Terminology, C57.12.80, including Supplement C57.12.80a (latest revision).",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.I",
+   "attribute": "primary section equipped six",
+   "required_value": "200 amp",
+   "spec_quote": "I. The incoming primary section shall be equipped with six 200 amp bushing wells in",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.L",
+   "attribute": "lightning arrestors provide transformers",
+   "required_value": "10 KV",
+   "spec_quote": "L. Lightning Arrestors: Provide transformers with 10 KV primary side lightning arrestors",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 42
+}

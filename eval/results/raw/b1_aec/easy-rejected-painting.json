@@ -1,0 +1,108 @@
+{
+ "system": "b1",
+ "case_id": "easy-rejected-painting",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.040143,
+ "latency_ms": 70791,
+ "meta": {
+  "tokens_in": 5534,
+  "tokens_out": 9598,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.1.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "Sherwin-Williams Company",
+   "spec_quote": "1. Sherwin-Williams Company; “Pro-Mar 200 Zero VOC “.",
+   "spec_page": 3,
+   "submitted_value": "Rust-Oleum Corporation",
+   "submittal_quote": "Rust-Oleum Corporation\n11 Hawthorn Parkway\nVernon Hills, Illinois 60061",
+   "submittal_page": 2,
+   "note": "The submittal is from Rust-Oleum Corporation, but the specification indicates manufacturer options include but are not limited to Sherwin-Williams."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "MPI listing",
+   "verdict": "MISSING",
+   "required_value": "Listed in MPI Approved Products Lists",
+   "spec_quote": "MPI Standards: Products shall comply with MPI standards indicated and shall be listed in its \"MPI Approved Products Lists.\"",
+   "spec_page": 3,
+   "note": "The submittal does not state listing in the MPI Approved Products List or compliance with MPI standards."
+  },
+  {
+   "article_ref": "2.2.A.1",
+   "attribute": "product line grade",
+   "verdict": "COMPLIES",
+   "required_value": "Manufacturer's premium or professional product line",
+   "spec_quote": "Provide products from manufacturer's premium or professional product line.",
+   "spec_page": 3,
+   "submitted_value": "Professional",
+   "submittal_quote": "Rust-Oleum® Professional DTM Alkyd Enamels are oil-modified alkyds with excellent rust prevention when applied directly to metal.",
+   "submittal_page": 1,
+   "note": "The submitted product belongs to Rust-Oleum's Professional product line."
+  },
+  {
+   "article_ref": "2.2.A.2",
+   "attribute": "basis of design",
+   "verdict": "NOT_SURE",
+   "required_value": "Sherwin Williams pro-mar 200 Zero VOC, or equal",
+   "spec_quote": "Basis of Design: Sherwin Williams pro-mar 200 Zero VOC, or equal.",
+   "spec_page": 3,
+   "submitted_value": "Rust-Oleum® Professional DTM Alkyd Enamel",
+   "submittal_quote": "Rust-Oleum® Professional DTM Alkyd Enamels are oil-modified alkyds with excellent rust prevention when applied directly to metal.",
+   "submittal_page": 1,
+   "note": "An alternate product is submitted as an equal and requires engineer/architect substitution approval."
+  },
+  {
+   "article_ref": "2.2.C.1",
+   "attribute": "VOC content limit - flat paints and coatings",
+   "verdict": "DEVIATES",
+   "required_value": "5 g/L",
+   "spec_quote": "1. Flat Paints and Coatings: 5 g/L.",
+   "spec_page": 3,
+   "submitted_value": "<450 g/l (3.75 lbs./gal.)",
+   "submittal_quote": "Volatile Organic Compounds <450 g/l (3.75 lbs./gal.)",
+   "submittal_page": 2,
+   "note": "The submitted flat enamels have a VOC content of <450 g/L, exceeding the specification maximum limit of 5 g/L."
+  },
+  {
+   "article_ref": "2.2.C.2",
+   "attribute": "VOC content limit - nonflat paints and coatings",
+   "verdict": "DEVIATES",
+   "required_value": "5 g/L",
+   "spec_quote": "2. Nonflat Paints and Coatings: 5 g/L.",
+   "spec_page": 3,
+   "submitted_value": "<450 g/l (3.75 lbs./gal.)",
+   "submittal_quote": "Volatile Organic Compounds <450 g/l (3.75 lbs./gal.)",
+   "submittal_page": 2,
+   "note": "The submitted nonflat enamels have a VOC content of <450 g/L, exceeding the specification maximum limit of 5 g/L."
+  },
+  {
+   "article_ref": "2.2.C.3",
+   "attribute": "VOC content limit - primers, sealers, and undercoaters",
+   "verdict": "DEVIATES",
+   "required_value": "50 g/L",
+   "spec_quote": "3. Primers, Sealers, and Undercoaters: 50 g/L.",
+   "spec_page": 3,
+   "submitted_value": "<450 g/l (3.75 lbs./gal.)",
+   "submittal_quote": "Volatile Organic Compounds <450 g/l (3.75 lbs./gal.)",
+   "submittal_page": 2,
+   "note": "The submitted primers have a VOC content of <450 g/L, exceeding the specification maximum limit of 50 g/L."
+  },
+  {
+   "article_ref": "2.2.C.4",
+   "attribute": "VOC content limit - rust-preventive coatings",
+   "verdict": "DEVIATES",
+   "required_value": "100 g/L",
+   "spec_quote": "4. Rust-Preventive Coatings: 100 g/L.",
+   "spec_page": 3,
+   "submitted_value": "<450 g/l (3.75 lbs./gal.)",
+   "submittal_quote": "Volatile Organic Compounds <450 g/l (3.75 lbs./gal.)",
+   "submittal_page": 2,
+   "note": "The submitted rust-preventive coatings have a VOC content of <450 g/L, exceeding the specification maximum limit of 100 g/L."
+  }
+ ]
+}

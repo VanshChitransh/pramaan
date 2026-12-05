@@ -1,0 +1,1190 @@
+{
+  "item_id": "26 32 13 · Rehlko",
+  "spec_section": "26 32 13",
+  "equipment_type": "engine-driven generator set",
+  "manufacturer": "Rehlko",
+  "findings": [
+    {
+      "req": {
+        "id": "M",
+        "article_ref": "1.4.A",
+        "attribute": "manufacturer",
+        "operator": "in",
+        "value": "Caterpillar Tractor Company, Cummins Power Generation/Onan Corporation, Detroit Diesel Allison Division, Kohler Company, Stewart & Stevenson, or Waukesha-Pearce Industries",
+        "quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following: 1. Caterpillar Tractor Company. 2. Cummins Power Generation/Onan Corporation.. 3. Detroit Diesel Allison Division. 4. Kohler Company. 5. Stewart & Stevenson. 6. Waukesha-Pearce Industries.",
+        "page": 1
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Rehlko",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "Manufacturer Rehlko",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following: 1. Caterpillar Tractor Company. 2. Cummins Power Generation/Onan Corporation.. 3. Detroit Diesel Allison Division. 4. Kohler Company. 5. Stewart & Stevenson. 6. Waukesha-Pearce Industries.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists Rehlko (formerly Kohler Power Systems), but the brand is not explicitly listed as Kohler Company in the submittal.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists Rehlko (formerly Kohler Power Systems), but the brand is not explicitly listed as Kohler Company in the submittal."
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "1.4.B",
+        "attribute": "NFPA 110 compliance",
+        "operator": "=",
+        "value": "Comply with NFPA 110",
+        "quote": "NEC and NFPA Compliance: Comply with applicable portions of the NEC (NFPA 70)... and NFPA 110, \"Emergency and Standby Power Systems\".",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "NFPA 110",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 4,
+          "quote": "Generator set meets NEMA MG1, BS5000, ISO, DIN EN, and IEC standards, NFPA 110.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "NEC and NFPA Compliance: Comply with applicable portions of the NEC (NFPA 70)... and NFPA 110, \"Emergency and Standby Power Systems\".",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "NFPA 110 stated in the evidence",
+      "confidence": 0.91
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "1.4.C",
+        "attribute": "IEEE compliance",
+        "operator": "=",
+        "value": "Comply with applicable IEEE standards pertaining to generator construction",
+        "quote": "IEEE Compliance: Comply with applicable Institute of Electrical and Electronics Engineers, Inc. (IEEE) standards pertaining to generator construction.",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "IEEE",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 3,
+          "quote": "NEMA MG1, IEEE, and ANSI standards compliance for temperature rise and motor starting.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "IEEE Compliance: Comply with applicable Institute of Electrical and Electronics Engineers, Inc. (IEEE) standards pertaining to generator construction.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal confirms compliance with IEEE standards.",
+      "confidence": 0.72
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "1.4.D",
+        "attribute": "emissions compliance",
+        "operator": "=",
+        "value": "Comply with applicable EPA Tier Levels for Non-Road Engines",
+        "quote": "Emissions Compliance: The generator set engine shall comply with all applicable Texas Commission on Environmental Quality (TCEQ) Regulations and Requirements for Houston-Galveston and shall comply with all applicable EPA Tier Levels for Non-Road Engines",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Tier 2 EPA-Certified",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "Emission Optimized -Tier 2 EPA-Certified for Stationary Emergency Applications",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Emissions Compliance: The generator set engine shall comply with all applicable Texas Commission on Environmental Quality (TCEQ) Regulations and Requirements for Houston-Galveston and shall comply with all applicable EPA Tier Levels for Non-Road Engines",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The engine is EPA Tier 2 certified for stationary emergency applications.",
+      "confidence": 0.72
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.1.C",
+        "attribute": "standby capacity (kW)",
+        "operator": "=",
+        "value": 500000,
+        "unit": "kW",
+        "quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "4000 kW",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "Standby: kW 4000",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model says DEVIATES (\"4000 kW\"); code says COMPLIES: 4,000 kW ≥ 500 kW required (direction assumed >=)",
+      "confidence": 0.3,
+      "verified": false,
+      "unverified_reason": "Possible deviation, check this: The model's verdict and code's computed verdict disagree; both readings are shown, a person should decide."
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.1.C",
+        "attribute": "standby capacity (kVA)",
+        "operator": "=",
+        "value": 625000,
+        "unit": "kVA",
+        "quote": "rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "5000 kVA",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "kVA 5000",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model says DEVIATES (\"5000 kVA\"); code says COMPLIES: 5,000 kVA ≥ 625 kVA required (direction assumed >=)",
+      "confidence": 0.3,
+      "verified": false,
+      "unverified_reason": "Possible deviation, check this: The model's verdict and code's computed verdict disagree; both readings are shown, a person should decide."
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.1.C",
+        "attribute": "power factor",
+        "operator": "=",
+        "value": "0.8-PF",
+        "quote": "500 kW and 625 kVA at 0.8-PF",
+        "page": 3
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "0.8 power factor",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "RATINGS: All three-phase units are rated at 0.8 power factor.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "500 kW and 625 kVA at 0.8-PF",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal confirms a 0.8 power factor rating.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.1.C",
+        "attribute": "output current",
+        "operator": "=",
+        "value": "752 amperes",
+        "quote": "with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "209 to 694 Amps",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "kW kVA Amps kW kVA Amps KH09370TO4D 2400/4160 3 60 4000 5000 694",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model proposed DEVIATES (\"209 to 694 Amps\"); evidence not found on the cited page",
+      "confidence": 0.3,
+      "verified": false,
+      "unverified_reason": "Possible deviation, check this: evidence not found on the cited page: the value \"209 to 694 Amps\" is not written in its quote."
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.1.C",
+        "attribute": "output voltage",
+        "operator": "=",
+        "value": "480Y/277 volt",
+        "quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "4160 V, 6600 V, 12470 V, 13200 V, 13800 V",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "Voltage 4160 V, 6600 V, 12470 V, 13200 V, 13800 V",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal offers medium-voltage configurations (4160 V through 13800 V) and does not provide 480Y/277 V.",
+      "confidence": 0.72,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.1.C",
+        "attribute": "phase",
+        "operator": "=",
+        "value": "3-phase",
+        "quote": "480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "page": 3
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "3",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "2400/4160 3 60 4000 5000 694",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submitted unit is 3-phase.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.1.C",
+        "attribute": "frequency",
+        "operator": "=",
+        "value": 60,
+        "unit": "Hz",
+        "quote": "480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "page": 3
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "60 Hz",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "Ratings Range 60 Hz",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "60 Hz = 60 Hz required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.1.C.2",
+        "attribute": "alternator excitation",
+        "operator": "=",
+        "value": "Permanent magnet generator (PMG) or equal",
+        "quote": "A permanent magnet generator (PMG) or equal shall provide excitation power to the automatic voltage regulator",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Brushless, Permanent-Magnet Pilot Exciter",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 3,
+          "quote": "Exciter type Brushless, Permanent-Magnet Pilot Exciter",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "A permanent magnet generator (PMG) or equal shall provide excitation power to the automatic voltage regulator",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The generator includes a permanent-magnet pilot exciter.",
+      "confidence": 0.7
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "2.1.D",
+        "attribute": "engine cylinder configuration",
+        "operator": "=",
+        "value": "8, 12, or 16 cylinder",
+        "quote": "Diesel Engine: Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+        "page": 4
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "20-V",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Cylinder arrangement 20-V",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Diesel Engine: Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submitted engine has 20 cylinders, failing the 8, 12, or 16 cylinder requirement.",
+      "confidence": 0.74,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "2.1.D",
+        "attribute": "engine operating cycle",
+        "operator": "=",
+        "value": 0.066667,
+        "unit": "s",
+        "quote": "Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "4-Cycle",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Engine: type 4-Cycle, Turbocharged, Intercooled",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "0.067 s = 0.067 s required",
+      "confidence": 0.91
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "2.1.D",
+        "attribute": "engine aspiration",
+        "operator": "=",
+        "value": "turbocharged/aftercooled or normally aspirated",
+        "quote": "turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Turbocharged, Intercooled",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Engine: type 4-Cycle, Turbocharged, Intercooled",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The engine is turbocharged and intercooled (aftercooled).",
+      "confidence": 0.72
+    },
+    {
+      "req": {
+        "id": "R16",
+        "article_ref": "2.1.D",
+        "attribute": "engine cooling method",
+        "operator": "=",
+        "value": "water-cooled with mounted water pump",
+        "quote": "water-cooled with mounted water pump",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "water cooled",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 4,
+          "quote": "Industrial water cooled internal combustion Engine",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "water-cooled with mounted water pump",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The engine is water-cooled.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R17",
+        "article_ref": "2.1.D.2",
+        "attribute": "battery charging alternator voltage",
+        "operator": "=",
+        "value": 24,
+        "unit": "V",
+        "quote": "Battery Charging: Belt-driven engine alternator; 24 volt negative ground 35 amp dc, with transistorized voltage regulator.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Negative ground, 24 Volts (DC)",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 3,
+          "quote": "Battery charging alternator: Ground (negative/positive) Negative Volts (DC) 24",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Battery Charging: Belt-driven engine alternator; 24 volt negative ground 35 amp dc, with transistorized voltage regulator.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "24 V = 24 V required",
+      "confidence": 0.91
+    },
+    {
+      "req": {
+        "id": "R18",
+        "article_ref": "2.1.D.2",
+        "attribute": "battery charging alternator amperage",
+        "operator": "=",
+        "value": 35,
+        "unit": "A",
+        "quote": "24 volt negative ground 35 amp dc, with transistorized voltage regulator.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "140 Ampere",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 3,
+          "quote": "Ampere rating 140",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "24 volt negative ground 35 amp dc, with transistorized voltage regulator.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The provided 140 A output exceeds the required 35 A minimum rating. [code's own reading, not used to overrule (the spec does not say whether more or less is acceptable): model says COMPLIES (\"140 Ampere\"); code says DEVIATES: 140 A ≠ 35 A required (direction assumed =)]",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R19",
+        "article_ref": "2.1.D.3",
+        "attribute": "governor type",
+        "operator": "=",
+        "value": "electronic speed-sensing governor capable of isochronous frequency regulation from no load to full rated load",
+        "quote": "Governor: Electronic speed-sensing governor capable of isochronous frequency regulation from no load to full rated load.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "KODEC Electronic Control, Isochronous",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Governor: type, make/model KODEC Electronic Control Frequency regulation, no-load to full-load Isochronous",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Governor: Electronic speed-sensing governor capable of isochronous frequency regulation from no load to full rated load.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The governor is electronic and provides isochronous frequency regulation from no-load to full-load.",
+      "confidence": 0.72
+    },
+    {
+      "req": {
+        "id": "R20",
+        "article_ref": "2.1.D.7",
+        "attribute": "fuel type",
+        "operator": "=",
+        "value": 2,
+        "unit": "diesel",
+        "quote": "Diesel Fuel System: Recommended No. 2 diesel fuel.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "#2 Diesel ULSD/HVO/RD",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Recommended fuel #2 Diesel ULSD/HVO/RD",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Diesel Fuel System: Recommended No. 2 diesel fuel.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "2 diesel = 2 diesel required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R21",
+        "article_ref": "2.1.D.7",
+        "attribute": "maximum full-load fuel consumption",
+        "operator": "=",
+        "value": "not exceed 35.0 gph",
+        "quote": "Average fuel consumption at full load shall not exceed 35.0 gph.",
+        "page": 4
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "280.0 gal./hr",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "Fuel Consumption, L/hr (gal./hr) 100% at Standby 1060 (280.0)",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Average fuel consumption at full load shall not exceed 35.0 gph.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Full load fuel consumption is 280.0 gph, vastly exceeding the specified maximum of 35.0 gph.",
+      "confidence": 0.72,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R22",
+        "article_ref": "2.1.D.8",
+        "attribute": "cooling system maximum ambient temperature",
+        "operator": "=",
+        "value": "122°F maximum ambient temperature",
+        "quote": "Engine-driven pusher type cooling fan shall be sized to maintain safe operation at 122°F maximum ambient temperature.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "50 °C (122 °F)",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Ambient temperature, °C (°F) 50 (122)",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Engine-driven pusher type cooling fan shall be sized to maintain safe operation at 122°F maximum ambient temperature.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The radiator system is rated for 50°C (122°F) ambient temperature.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R23",
+        "article_ref": "2.1.D.8",
+        "attribute": "maximum radiator static pressure restriction",
+        "operator": "=",
+        "value": 0.5,
+        "unit": "in",
+        "quote": "Airflow restriction from static pressure at the radiator discharge shall not be more than 0.5\" of water.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "0.125 kPa (0.5 in. H2O)",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Max. restriction of cooling air, intake and discharge side of radiator, kPa (in. H2O) 0.125 (0.5)",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Airflow restriction from static pressure at the radiator discharge shall not be more than 0.5\" of water.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "0.5 in ≤ 0.5 in required",
+      "confidence": 0.91
+    },
+    {
+      "req": {
+        "id": "R24",
+        "article_ref": "2.1.E",
+        "attribute": "one step load pickup",
+        "operator": "=",
+        "value": 100,
+        "unit": "%",
+        "quote": "The diesel engine-generator set shall be capable of picking up 100% of nameplate kW and power factor, less applicable derating factors, in one step with the engine-generator set at operating temperature",
+        "page": 5
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "100%",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 1,
+          "quote": "One Step Load Acceptance 100%",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "The diesel engine-generator set shall be capable of picking up 100% of nameplate kW and power factor, less applicable derating factors, in one step with the engine-generator set at operating temperature",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "100 % = 100 % required",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R25",
+        "article_ref": "2.1.E.3",
+        "attribute": "engine speed",
+        "operator": "=",
+        "value": 1800,
+        "unit": "rpm",
+        "quote": "The rpm of the engine shall not exceed 1800 rpm and the engine piston speed shall not exceed 2000'per minute.",
+        "page": 5
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "1800 rpm",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 2,
+          "quote": "Rated rpm 1800",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "The rpm of the engine shall not exceed 1800 rpm and the engine piston speed shall not exceed 2000'per minute.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "1,800 rpm ≤ 1,800 rpm required",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R26",
+        "article_ref": "2.1.G",
+        "attribute": "generator construction poles",
+        "operator": "=",
+        "value": 4,
+        "unit": "pole",
+        "quote": "Generator: Generator shall be 4-pole, revolving field type, brushless, dynamically balanced, skewed laminated, two thirds pitch wound, rotating rectifier exciter",
+        "page": 5
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "4-Pole",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 3,
+          "quote": "Type 4-Pole, Rotating-Field",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Generator: Generator shall be 4-pole, revolving field type, brushless, dynamically balanced, skewed laminated, two thirds pitch wound, rotating rectifier exciter",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "4-pole = 4-pole required",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R27",
+        "article_ref": "2.1.G",
+        "attribute": "generator winding pitch",
+        "operator": "=",
+        "value": "two thirds pitch wound",
+        "quote": "skewed laminated, two thirds pitch wound, rotating rectifier exciter",
+        "page": 5
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "two-thirds pitch windings",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 3,
+          "quote": "Superior voltage waveform from two-thirds pitch windings and skewed stator.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "skewed laminated, two thirds pitch wound, rotating rectifier exciter",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The alternator features two-thirds pitch windings.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R28",
+        "article_ref": "2.1.G.1",
+        "attribute": "insulation class",
+        "operator": "=",
+        "value": "NEMA Class F or better",
+        "quote": "NEMA Class F or better insulation as defined by NEMA MG1.65.",
+        "page": 5
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Class H",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 3,
+          "quote": "Insulation system Class H, Synthetic, Non-hygroscopic",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "NEMA Class F or better insulation as defined by NEMA MG1.65.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Class H insulation exceeds the required Class F rating.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R29",
+        "article_ref": "2.1.G.5",
+        "attribute": "generator space heater",
+        "operator": "=",
+        "value": "120 volt, single phase space heater",
+        "quote": "A 120 volt, single phase space heater shall be provided to prevent condensation in the generator.",
+        "page": 5
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Generator Heater",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 4,
+          "quote": "Generator Heater",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "A 120 volt, single phase space heater shall be provided to prevent condensation in the generator.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "A generator heater is included as a standard feature, but voltage and phase specifications are not indicated.",
+      "confidence": 0,
+      "reason_if_not_sure": "A generator heater is included as a standard feature, but voltage and phase specifications are not indicated."
+    },
+    {
+      "req": {
+        "id": "R30",
+        "article_ref": "2.1.K.6",
+        "attribute": "in-skid fuel tank capacity",
+        "operator": "=",
+        "value": 1000,
+        "unit": "gal",
+        "quote": "In Skid Diesel Fuel Tank: Each generator set shall be provided with a UL 2085 listed manufacturer's standard in skid fuel transfer day tank. The tank shall be 1,000 gallons capacity, factory-installed in the generator set skid base",
+        "page": 9
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "0 gal",
+        "source": {
+          "doc": "g5593.pdf",
+          "page": 5,
+          "quote": "Fuel tank capacity, L (gal.) 0",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_263213_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "In Skid Diesel Fuel Tank: Each generator set shall be provided with a UL 2085 listed manufacturer's standard in skid fuel transfer day tank. The tank shall be 1,000 gallons capacity, factory-installed in the generator set skid base",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "0 gal ≠ 1,000 gal required",
+      "confidence": 0.93,
+      "verified": true
+    }
+  ],
+  "summary": {
+    "complies": 21,
+    "deviates": 7,
+    "missing": 0,
+    "not_sure": 2,
+    "coverage": 0.93
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.2.A",
+      "text": "Provide standby engine-driven generator set work as shown, scheduled,\nindicated, and as specified.",
+      "page": 1,
+      "reason": "Scope statement referencing drawings and schedules",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.E.1",
+      "text": "The entire generator system shall be assembled on the factory test bed and shall be submitted to the full factory standard test",
+      "page": 2,
+      "reason": "Factory testing requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.E.1",
+      "text": "System shall be tested at 0.8 pf.",
+      "page": 2,
+      "reason": "Factory testing requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.E.1",
+      "text": "A strip chart recording shall be made of each unit to verify frequency, voltage transient, and output power.",
+      "page": 2,
+      "reason": "Factory testing record submittal requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.E.2",
+      "text": "The reporting form for the factory test shall be submitted to the Engineer for review with the Shop Drawings submittal",
+      "page": 2,
+      "reason": "Submittal procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.E.2",
+      "text": "the Engineer shall be notified a minimum of one month prior to the factory test so that an Owner's Representative can witness the test.",
+      "page": 2,
+      "reason": "Administrative notice requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.E.2",
+      "text": "These tests shall be conducted in Houston, Texas, or Contractor shall pay for air fare, accommodations, and similar expenses, so that the Owner's Representative can witness the test.",
+      "page": 2,
+      "reason": "Administrative / commercial requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.F",
+      "text": "The performance tests of the generating set series shall be in accordance with procedures certified by an independent testing laboratory.",
+      "page": 2,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "1.4.F.4",
+      "text": "Torsigraph analysis per MIL-STD-705B, Method 504.2.",
+      "page": 2,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "1.4.G",
+      "text": "engaged in the production of engine- alternator sets and associated controls for a minimum of 10 years, so there is one source of supply and responsibility.",
+      "page": 2,
+      "reason": "Manufacturer qualifications requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.H",
+      "text": "All equipment bearing a manufacturer's guarantee, such as electrical equipment, devices, components, and similar items, shall be construed to have a 5 year parts, travel, and labor guarantee to the Owner by the manufacturer.",
+      "page": 2,
+      "reason": "Warranty requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1",
+      "text": "A written description of the system operation (written the this specification format) with all exceptions and/or deviations clearly hi-lited or identified.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative item.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2",
+      "text": "Completely identified and marked catalog cuts of all associated equipment and devices, with all non-applicable items crossed out, and applicable equipment or devices clearly hi-lited or identified.",
+      "page": 3,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3",
+      "text": "A written description of the maximum \"starting\" and \"running\" kVAs and kWs of the system equipment (charts and graphs will not be acceptable).",
+      "page": 3,
+      "reason": "Submittal documentation requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.4",
+      "text": "A floor plan sketch complete with a dimensional description of the standby electric power system and associated equipment, locating the system equipment and accessories within the allotted space.",
+      "page": 3,
+      "reason": "Submittal drawings requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5",
+      "text": "Interconnection wiring diagrams to indicate terminal connections between the remote alarm annunciator panel and the electric set.",
+      "page": 3,
+      "reason": "Submittal drawing requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.6",
+      "text": "Complete bill of material for all equipment.",
+      "page": 3,
+      "reason": "Submittal administrative item.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.7",
+      "text": "Complete warranty information as specified.",
+      "page": 3,
+      "reason": "Warranty/admin submittal.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.8",
+      "text": "A notarized letter from the system supplier certifying compliance with all requirements of this Specification.",
+      "page": 3,
+      "reason": "Administrative certification letter.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.9",
+      "text": "Performance test as specified in Paragraph 1.04/E of this Section.",
+      "page": 3,
+      "reason": "Submittal test documentation.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.10",
+      "text": "Additional information as required in Section 16002.",
+      "page": 3,
+      "reason": "Administrative cross-reference to another section.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.A",
+      "text": "The standby generator set(s) shall be stored at the factory until they must be shipped to the job site to prevent building construction delay.",
+      "page": 3,
+      "reason": "Storage and handling procedure.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.B",
+      "text": "The standby generator set(s) shall be crated and covered to protect it from damage during shipment and subsequent storage at the job site.",
+      "page": 3,
+      "reason": "Packaging, shipping, and storage handling procedure.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.1.H",
+      "text": "Breaker frame and trip ratings shall be as shown on the drawings.",
+      "page": 6,
+      "reason": "Ratings are only indicated as shown on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.1.H",
+      "text": "Circuit breaker manufacturer and type for all breakers serving emergency and standby loads shall match the project electrical gear package to provide compatibility for selective coordination required by the NEC.",
+      "page": 6,
+      "reason": "Dependent on project-specific electrical gear package selection.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.1.I.7",
+      "text": "A light beam oscilloscope test for the specific generator set, by model and serial number shall be provided for the two step loads listed hereinbelow. Certified test results shall be reported via a strip chart recorder and submitted with generator factory test results.",
+      "page": 6,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.1.I.7.a",
+      "text": "0% to 25% kW load at 0.4 lagging PF.",
+      "page": 6,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.1.I.7.b",
+      "text": "0% to 50% kW load at 0.4 lagging PF.",
+      "page": 6,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.1.J",
+      "text": "The top of the instrument panel shall not be more than 6'-6\" above finished floor.",
+      "page": 7,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.1.K.1",
+      "text": "located as shown on the Drawings",
+      "page": 8,
+      "reason": "Value is only as shown on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.1.K.7",
+      "text": "Provisions for stub up of electrical and fuel connections shall be within the footprint of the generator set base rails.",
+      "page": 9,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    }
+  ],
+  "cost_usd": 0.035891,
+  "latency_ms": 54841
+}

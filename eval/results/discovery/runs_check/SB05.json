@@ -1,0 +1,163 @@
+{
+  "case_id": "SB05",
+  "split": "hidden",
+  "equipment_type": "Switchboards",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R07 short-circuit current rating",
+    "R08 service entrance rating",
+    "R09 enclosure type",
+    "R10 enclosure material",
+    "R13 bus bars material",
+    "R14 bus contact surfaces plating",
+    "R16 main breaker rating percentage",
+    "R20 series rating acceptability",
+    "R23 space heaters wattage"
+  ],
+  "before_query": "Switchboards 100000 A 480 V 3 phase 4 wire copper silver-plated datasheet",
+  "before": [
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:ac958a69-a1ee-45e7-95f6-152fe9153d31/s11-switchboards.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/switchboards-low-voltage-TB01500003E-specification-guide.pdf"
+  ],
+  "queries": [
+    "Switchboards 100 kA 480 V 4000 A 120 V copper silver-plated datasheet",
+    "Switchboards 100 kA 480 V 4000 A product data sheet pdf [OEM sites for switchboard]"
+  ],
+  "considered": [
+    {
+      "url": "https://datasheet.wiki/datasheet/industrialtechnologyproducts/SWITCHBOARD_MAXSB.pdf",
+      "title": "SWITCHBOARD_MAXSB - ABB",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 429 for https://datasheet.wiki/datasheet/industrialtechnologyproducts/SWITCHBOARD_MAXSB.pdf"
+    },
+    {
+      "url": "https://www.vertiv.com/4a9221/globalassets/shared/vertiv-powerboard-go_installer-guide_na-en_r1125.pdf",
+      "title": "PowerBoard Go\n Installer/User Guide",
+      "status": "rejected",
+      "reason": "screened out before any LLM: an installation / O&M manual, not a product datasheet",
+      "maker": "Vertiv",
+      "pages": 38
+    },
+    {
+      "url": "https://library.e.abb.com/public/36a1e57f670f437ab4a8f22d9fd4cf00/12_BuyLog_Switchboards.pdf?x-sign=hknvyGcisCkbWXOyHpskI8r6JCAnrUWV7fpaJ65JSPt%2BoMdYrhYRUYwsTlOectLz",
+      "title": "— Switchboards",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://library.e.abb.com/public/36a1e57f670f437ab4a8f22d9fd4cf00/12_BuyLog_Switchboards.p",
+      "maker": "ABB"
+    },
+    {
+      "url": "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=1uuHRndWnuQGdxIU%2Bu85fZjOsvdrkEBk091pWT7H5g2CzQe68uQ%2BjkasYvCn4Coa",
+      "title": "SB SWITCHBOARD",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "ABB",
+      "pages": 76
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+      "title": "Volume 2—Commercial Distribution V2-T4-1",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 41 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 41
+    },
+    {
+      "url": "https://www.vertiv.com/4a921f/globalassets/shared/vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+      "title": "Vertiv™ PowerBoard Go",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.1.c short-circuit current rating (NOT_SURE)",
+      "maker": "Vertiv",
+      "pages": 1
+    },
+    {
+      "url": "https://gwmodular.com/datasheets/GW-Modular-UL891-Sales-Sheet.pdf",
+      "title": "GW Modular - UL 891 Switchboards",
+      "status": "rejected",
+      "reason": "manufacturer/model not identified in the datasheet",
+      "pages": 2
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf",
+      "title": "Pow-R-Line XD switchboard product aid",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.1.c short-circuit current rating (NOT_SURE)",
+      "maker": "Eaton",
+      "pages": 4
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.079363,
+  "gemini_usd": 0.079363,
+  "seconds": 118.8,
+  "sub_pages": 3,
+  "spec_pages": 5,
+  "checks": {
+    "https://www.vertiv.com/4a921f/globalassets/shared/vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf": {
+      "summary": {
+        "complies": 3,
+        "deviates": 2,
+        "missing": 4,
+        "not_sure": 5,
+        "coverage": 0.64
+      },
+      "usd": 0.038774249999999455,
+      "failing": {
+        "R07 short-circuit current rating": "NOT_SURE",
+        "R08 service entrance rating": "MISSING",
+        "R09 enclosure type": "DEVIATES",
+        "R10 enclosure material": "MISSING",
+        "R13 bus bars material": "NOT_SURE",
+        "R14 bus contact surfaces plating": "NOT_SURE",
+        "R16 main breaker rating percentage": "not checked",
+        "R20 series rating acceptability": "not checked",
+        "R23 space heaters wattage": "MISSING"
+      }
+    },
+    "https://gwmodular.com/datasheets/GW-Modular-UL891-Sales-Sheet.pdf": {
+      "summary": {
+        "complies": 4,
+        "deviates": 5,
+        "missing": 2,
+        "not_sure": 4,
+        "coverage": 0.73
+      },
+      "usd": 0.017676749999999686,
+      "failing": {
+        "R07 short-circuit current rating": "NOT_SURE",
+        "R08 service entrance rating": "MISSING",
+        "R09 enclosure type": "DEVIATES",
+        "R10 enclosure material": "DEVIATES",
+        "R13 bus bars material": "COMPLIES",
+        "R14 bus contact surfaces plating": "DEVIATES",
+        "R16 main breaker rating percentage": "not checked",
+        "R20 series rating acceptability": "not checked",
+        "R23 space heaters wattage": "not checked"
+      }
+    },
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf": {
+      "summary": {
+        "complies": 6,
+        "deviates": 2,
+        "missing": 3,
+        "not_sure": 3,
+        "coverage": 0.79
+      },
+      "usd": 0.022911749999998676,
+      "failing": {
+        "R07 short-circuit current rating": "NOT_SURE",
+        "R08 service entrance rating": "MISSING",
+        "R09 enclosure type": "DEVIATES",
+        "R10 enclosure material": "DEVIATES",
+        "R13 bus bars material": "NOT_SURE",
+        "R14 bus contact surfaces plating": "NOT_SURE",
+        "R16 main breaker rating percentage": "COMPLIES",
+        "R20 series rating acceptability": "not checked",
+        "R23 space heaters wattage": "MISSING"
+      }
+    }
+  },
+  "submittal": {},
+  "gemini_ledger_after": 22.122792999999973
+}

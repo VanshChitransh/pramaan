@@ -1,0 +1,240 @@
+{
+ "system": "b1",
+ "case_id": "hard-approved-vrf",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.0262125,
+ "latency_ms": 37552,
+ "meta": {
+  "tokens_in": 8170,
+  "tokens_out": 5356,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.3.A",
+   "attribute": "listing agency",
+   "verdict": "COMPLIES",
+   "required_value": "ETL (Engineering Testing Laboratory)",
+   "spec_quote": "Units shall be listed by ETL (Engineering Testing Laboratory) and be evaluated in accordance with UL standard 1995, 4th. edition.",
+   "spec_page": 1,
+   "submitted_value": "ETL LISTED C US",
+   "submittal_quote": "ETL LISTED C US",
+   "submittal_page": 1,
+   "note": "The submittal displays the ETL Listed C-US certification mark."
+  },
+  {
+   "article_ref": "1.3.A",
+   "attribute": "evaluation standard",
+   "verdict": "MISSING",
+   "required_value": "UL standard 1995, 4th edition",
+   "spec_quote": "Units shall be listed by ETL (Engineering Testing Laboratory) and be evaluated in accordance with UL standard 1995, 4th. edition.",
+   "spec_page": 1,
+   "note": "The submittal shows the ETL mark but does not reference UL standard 1995, 4th edition."
+  },
+  {
+   "article_ref": "1.3.B",
+   "attribute": "AHRI listing",
+   "verdict": "COMPLIES",
+   "required_value": "Listed in AHRI directory",
+   "spec_quote": "Units shall be listed in the AHRI directory.",
+   "spec_page": 1,
+   "submitted_value": "AHRI CERTIFIED",
+   "submittal_quote": "AHRI CERTIFIED",
+   "submittal_page": 1,
+   "note": "The submittal indicates AHRI certification with the AHRI certified mark."
+  },
+  {
+   "article_ref": "1.3.C",
+   "attribute": "efficiency testing standard",
+   "verdict": "MISSING",
+   "required_value": "AHRI 1230 Standard",
+   "spec_quote": "All units shall meet the Federal minimum efficiency standards and be tested per AHRI 1230 Standard.",
+   "spec_page": 1,
+   "note": "Testing standard AHRI 1230 is not mentioned on the cut sheet."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "outdoor unit type",
+   "verdict": "COMPLIES",
+   "required_value": "Factory-assembled, single-piece, air-cooled outdoor unit",
+   "spec_quote": "General: Factory-assembled, single-piece, air-cooled outdoor unit.",
+   "spec_page": 2,
+   "submitted_value": "Heat Recovery",
+   "submittal_quote": "30-Ton VRV-IV Heat Recovery Unit - 460V",
+   "submittal_page": 1,
+   "note": "The submitted unit is a VRV-IV air-cooled heat recovery modular unit."
+  },
+  {
+   "article_ref": "2.1.A.1",
+   "attribute": "maximum sound pressure rating (3-module cooling)",
+   "verdict": "MISSING",
+   "required_value": "68.0 dBA",
+   "spec_quote": "For 3-module systems the sound pressure level shall not exceed 68.0 dBA and 70.0 dBA. Sound pressure ratings are measured at a distance of 3 ft out and 4 ½ ft up from the side of the outdoor unit.",
+   "spec_page": 2,
+   "note": "The sound pressure field on page 2 of the submittal is left blank."
+  },
+  {
+   "article_ref": "2.1.A.1",
+   "attribute": "maximum sound pressure rating (3-module heating)",
+   "verdict": "MISSING",
+   "required_value": "70.0 dBA",
+   "spec_quote": "For 3-module systems the sound pressure level shall not exceed 68.0 dBA and 70.0 dBA. Sound pressure ratings are measured at a distance of 3 ft out and 4 ½ ft up from the side of the outdoor unit.",
+   "spec_page": 2,
+   "note": "The sound pressure rating field on page 2 of the submittal is left blank."
+  },
+  {
+   "article_ref": "2.1.A.4",
+   "attribute": "cooling minimum ambient operating temperature",
+   "verdict": "DEVIATES",
+   "required_value": "14 F dry bulb",
+   "spec_quote": "The outdoor unit shall be capable of operating in cooling mode down to 14 F dry bulb ambient air temperature and down to -4 F wet bulb ambient air temperature in heating.",
+   "spec_page": 2,
+   "submitted_value": "23 - 122 °F DB",
+   "submittal_quote": "Cooling Operation Range (°F DB): 23 - 122",
+   "submittal_page": 3,
+   "note": "The standard cooling operating range lower limit is 23 F DB, which fails the required 14 F DB minimum."
+  },
+  {
+   "article_ref": "2.1.A.4",
+   "attribute": "heating minimum ambient operating temperature",
+   "verdict": "COMPLIES",
+   "required_value": "-4 F wet bulb",
+   "spec_quote": "The outdoor unit shall be capable of operating in cooling mode down to 14 F dry bulb ambient air temperature and down to -4 F wet bulb ambient air temperature in heating.",
+   "spec_page": 2,
+   "submitted_value": "-13 - 60 °F WB",
+   "submittal_quote": "Heating Operation Range (°F WB): -13 - 60",
+   "submittal_page": 3,
+   "note": "The unit can provide heating down to -13 F WB, exceeding the required -4 F WB minimum."
+  },
+  {
+   "article_ref": "2.1.B.4",
+   "attribute": "display interface",
+   "verdict": "COMPLIES",
+   "required_value": "LED display for setup and diagnostics",
+   "spec_quote": "The outdoor unit control panel shall include a sliding window to access adjustable controls and an LED display for setup and diagnostics.",
+   "spec_page": 2,
+   "submitted_value": "Digital display",
+   "submittal_quote": "Digital display on the unit for improved and faster configuration, commissioning, and troubleshooting.",
+   "submittal_page": 1,
+   "note": "A digital display is provided on the unit for configuration and troubleshooting."
+  },
+  {
+   "article_ref": "2.1.B.5",
+   "attribute": "cabinet salt spray test resistance",
+   "verdict": "MISSING",
+   "required_value": "500-hour salt spray test per Federal Test Standard No. 141 (method 6061)",
+   "spec_quote": "Unit cabinet shall be capable of withstanding 500-hour salt spray test per Federal Test Standard No. 141 (method 6061).",
+   "spec_page": 2,
+   "note": "The submittal cites 1000-hour salt spray rating for the coil fin coating, but does not provide cabinet salt spray performance."
+  },
+  {
+   "article_ref": "2.1.D.1",
+   "attribute": "compressor type",
+   "verdict": "NOT_SURE",
+   "required_value": "Inverter-driven twin rotary compressors",
+   "spec_quote": "Each outdoor unit module shall be equipped with two or three inverter-driven twin rotary compressors with full-range control to an accuracy of ±0.1 Hz.",
+   "spec_page": 3,
+   "submitted_value": "Inverter",
+   "submittal_quote": "Compressor Type Inverter",
+   "submittal_page": 2,
+   "note": "Submittal specifies inverter compressors but does not confirm if they are twin rotary or verify ±0.1 Hz control accuracy."
+  },
+  {
+   "article_ref": "2.1.D.5",
+   "attribute": "refrigerant type",
+   "verdict": "COMPLIES",
+   "required_value": "R-410A",
+   "spec_quote": "Motor shall be suitable for operation in an R-410A refrigerant atmosphere.",
+   "spec_page": 3,
+   "submitted_value": "R-410A",
+   "submittal_quote": "Refrigerant Type: R-410A",
+   "submittal_page": 3,
+   "note": "The unit uses R-410A refrigerant."
+  },
+  {
+   "article_ref": "2.1.E.2",
+   "attribute": "coil configuration",
+   "verdict": "COMPLIES",
+   "required_value": "4-sided",
+   "spec_quote": "The coil configuration shall be 4-sided and fully separated from the machine compartment for more effective heat transfer and sound isolation.",
+   "spec_page": 3,
+   "submitted_value": "wraps around on all 4 sides",
+   "submittal_quote": "Heat exchanger coil wraps around on all 4 sides of the unit to increase the surface area/efficiency",
+   "submittal_page": 1,
+   "note": "The coil configuration wraps around on all 4 sides as required."
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "coil fin finish",
+   "verdict": "DEVIATES",
+   "required_value": "Factory-applied corrosion resistant blue-fin finish",
+   "spec_quote": "The coil fins shall have a factory-applied corrosion resistant blue-fin finish.",
+   "spec_page": 3,
+   "submitted_value": "Ultra gold fin coating",
+   "submittal_quote": "Ultra gold fin coating with a salt spray test rating of 1000 hours provides superior corrosion resistance for applications near seacoasts and other corrosive environments",
+   "submittal_page": 1,
+   "note": "The submittal provides an Ultra gold fin coating instead of the specified blue-fin finish."
+  },
+  {
+   "article_ref": "2.1.G.1",
+   "attribute": "power supply voltage",
+   "verdict": "COMPLIES",
+   "required_value": "208/230-3-60 or 460-3-60 (V-Ph-Hz)",
+   "spec_quote": "All sizes shall utilize 208/230-3-60 or 460-3-60 (V-Ph-Hz) field power supply.",
+   "spec_page": 4,
+   "submitted_value": "460 / 60 / 3",
+   "submittal_quote": "Power Supply (V/Hz/Ph): 460 / 60 / 3",
+   "submittal_page": 2,
+   "note": "The power supply is 460V, 3-phase, 60Hz, matching one of the specified options."
+  },
+  {
+   "article_ref": "2.1.H.2",
+   "attribute": "maximum total connected refrigerant line length",
+   "verdict": "COMPLIES",
+   "required_value": "985 ft (actual)",
+   "spec_quote": "The unit shall be capable of operating with maximum connected refrigerant line lengths of 985 ft (actual).",
+   "spec_page": 4,
+   "submitted_value": "3,280 ft. total",
+   "submittal_quote": "Design flexibility with long piping lengths up to 3,280 ft. total and 100 ft. vertical separation between indoor units",
+   "submittal_page": 1,
+   "note": "Total piping length capability of 3,280 ft exceeds the 985 ft requirement."
+  },
+  {
+   "article_ref": "2.1.H.3",
+   "attribute": "maximum vertical elevation outdoor to lowest indoor unit",
+   "verdict": "COMPLIES",
+   "required_value": "165 ft",
+   "spec_quote": "The outdoor unit shall have the ability to operate with a maximum height of 165 ft. between the outdoor and the lowest indoor unit.",
+   "spec_page": 4,
+   "submitted_value": "295 ft",
+   "submittal_quote": "Max. Pipe Length (Vertical) (ft): 295",
+   "submittal_page": 3,
+   "note": "The maximum vertical pipe length of 295 ft exceeds the required 165 ft."
+  },
+  {
+   "article_ref": "2.1.H.5",
+   "attribute": "maximum vertical separation between indoor units",
+   "verdict": "DEVIATES",
+   "required_value": "130 ft",
+   "spec_quote": "The system shall be capable of operating when the height difference between the upper and the lower fan coil is 130 ft.",
+   "spec_page": 4,
+   "submitted_value": "100 ft.",
+   "submittal_quote": "100 ft. vertical separation between indoor units",
+   "submittal_page": 1,
+   "note": "Submittal provides a 100 ft vertical separation between indoor units, which is less than the required 130 ft."
+  },
+  {
+   "article_ref": "2.4.A",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Daikin",
+   "spec_quote": "2.4 APPOVED MANUFACTURERS\nA. Daikin\nB. Mitsubishi\nC. Carrier\nD. LG",
+   "spec_page": 9,
+   "submitted_value": "Daikin",
+   "submittal_quote": "Daikin North America LLC, 5151 San Felipe, Suite 500, Houston, TX, 77056",
+   "submittal_page": 1,
+   "note": "Daikin is an approved manufacturer listed in Article 2.4.A."
+  }
+ ]
+}

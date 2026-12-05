@@ -1,0 +1,716 @@
+{
+  "item_id": "26 24 13",
+  "spec_section": "26 24 13",
+  "equipment_type": "distribution switchboards",
+  "findings": [
+    {
+      "req": {
+        "id": "R01",
+        "article_ref": "2.1.A",
+        "attribute": "UL 891 compliance",
+        "operator": "=",
+        "value": "UL 891 listed",
+        "quote": "Switchboards shall be in accordance with IEEE, NEMA, NFPA and UL, and as shown on the drawings.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "UL891 Certified",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "UL891 Certified Switchboard",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Switchboards shall be in accordance with IEEE, NEMA, NFPA and UL, and as shown on the drawings.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "UL 891 stated in the evidence",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "2.2.A",
+        "attribute": "accessibility",
+        "operator": "=",
+        "value": "rear accessible",
+        "quote": "Type II: Switchboard shall be rear accessible with the following features:",
+        "page": 5
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Front access only",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Front access only.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Type II: Switchboard shall be rear accessible with the following features:",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal indicates front access only, failing the rear accessible requirement.",
+      "confidence": 0.74,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "2.2.A.1.b",
+        "attribute": "feeder breaker mounting",
+        "operator": "=",
+        "value": "Individually mounted and compartmented",
+        "quote": "Feeder breakers: Individually mounted and compartmented.",
+        "page": 5
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "group mounted",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Space saving group mounted distribution sections.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Feeder breakers: Individually mounted and compartmented.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal specifies group mounted distribution sections instead of individually mounted and compartmented feeder breakers.",
+      "confidence": 0.75,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "2.2.A.3.a",
+        "attribute": "main section terminal accessibility",
+        "operator": "=",
+        "value": "Rear",
+        "quote": "Main section line and load terminals: Rear.",
+        "page": 5
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Front access only",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Front access only.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Main section line and load terminals: Rear.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal specifies front access only rather than rear access for main section terminals.",
+      "confidence": 0.75,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.2.A.3.b",
+        "attribute": "distribution section terminal accessibility",
+        "operator": "=",
+        "value": "Rear",
+        "quote": "Distribution section line and load terminals: Rear.",
+        "page": 5
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Front access only",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Front access only.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Distribution section line and load terminals: Rear.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal specifies front access only rather than rear access for distribution terminals.",
+      "confidence": 0.75,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.2.A.3.c",
+        "attribute": "bus connection accessibility",
+        "operator": "=",
+        "value": "Rear",
+        "quote": "Bus connections: Rear.",
+        "page": 5
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Front access only",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Front access only.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Bus connections: Rear.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal specifies front access only rather than rear bus connections.",
+      "confidence": 0.75,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.4.A",
+        "attribute": "bus arrangement",
+        "operator": "=",
+        "value": "3-phase, 4-wire",
+        "quote": "Buses shall be arranged for 3-phase, 4-wire distribution.",
+        "page": 6
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "3 wire or 4 wire configurations",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Voltage Class rating of up to 480V and available in 3 wire or 4 wire configurations.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 6,
+        "quote": "Buses shall be arranged for 3-phase, 4-wire distribution.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal lists 3-wire or 4-wire configurations as options without confirming 4-wire is supplied.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal lists 3-wire or 4-wire configurations as options without confirming 4-wire is supplied."
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.4.A",
+        "attribute": "future bus extensions",
+        "operator": "=",
+        "value": "bolt holes or other approved method",
+        "quote": "Provide for future extensions by means of bolt holes or other approved method.",
+        "page": 6
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Captive splice plates",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Captive splice plates for hassle free installation and future expansion.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 6,
+        "quote": "Provide for future extensions by means of bolt holes or other approved method.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal provides captive splice plates for future expansion.",
+      "confidence": 0.72
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.4.B",
+        "attribute": "bus material",
+        "operator": "=",
+        "value": "copper",
+        "quote": "Buses and connections shall be copper.",
+        "page": 6
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "tin-plated aluminum or copper",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Fully rated tin-plated aluminum or copper busbar.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 6,
+        "quote": "Buses and connections shall be copper.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal presents aluminum or copper busbar as options and does not confirm which material is selected.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal presents aluminum or copper busbar as options and does not confirm which material is selected."
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.4.E",
+        "attribute": "equipment ground bus bar size",
+        "operator": "=",
+        "value": "6 mm by 50 mm (1/4 inch by 2 inch) copper",
+        "quote": "Provide an uninsulated 6 mm by 50 mm (1/4 inch by 2 inch) copper equipment ground bus bar sized per UL 891 the length of the switchboard and secure at each section.",
+        "page": 6
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 6,
+        "quote": "Provide an uninsulated 6 mm by 50 mm (1/4 inch by 2 inch) copper equipment ground bus bar sized per UL 891 the length of the switchboard and secure at each section.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal does not state the equipment ground bus bar dimensions or material.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.8.G.1.a",
+        "attribute": "service entrance SPD surge current capability per phase",
+        "operator": "=",
+        "value": "250 kA",
+        "quote": "Maximum surge current capability (single pulse rated) per phase shall be: a. Service Entrance Switchboard 250 kA.",
+        "page": 8
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Optional SPDs",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Optional SPDs and Customer Metering.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 8,
+        "quote": "Maximum surge current capability (single pulse rated) per phase shall be: a. Service Entrance Switchboard 250 kA.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal notes SPDs are optional and does not provide surge current ratings.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal notes SPDs are optional and does not provide surge current ratings."
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "Schedule",
+        "attribute": "system voltage",
+        "operator": "=",
+        "value": "480Y/277 volts",
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz.",
+        "page": 11
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "up to 480V",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Voltage Class rating of up to 480V and available in 3 wire or 4 wire configurations.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 11,
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal states a voltage class rating of up to 480V without confirming 480Y/277V rating.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal states a voltage class rating of up to 480V without confirming 480Y/277V rating."
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "Schedule",
+        "attribute": "main bus continuous current rating",
+        "operator": "=",
+        "value": "1600 amperes",
+        "quote": "Main bus: 1600 amperes, copper, full-length.",
+        "page": 11
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "up to 4000 amps",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Available amperages up to 4000 amps.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 11,
+        "quote": "Main bus: 1600 amperes, copper, full-length.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal states amperages available up to 4000 A without confirming the specific 1600 A rating.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal states amperages available up to 4000 A without confirming the specific 1600 A rating."
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "Schedule",
+        "attribute": "short-circuit current rating",
+        "operator": "=",
+        "value": "65,000 amperes RMS symmetrical",
+        "quote": "Short circuit rating: 65,000 amperes RMS symmetrical (available fault current at this location: 58,000 A).",
+        "page": 11
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "up to 100kAIC",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Interruption ratings up to 100kAIC.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 11,
+        "quote": "Short circuit rating: 65,000 amperes RMS symmetrical (available fault current at this location: 58,000 A).",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal gives a general capability up to 100 kAIC without confirming the required 65 kA rating.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal gives a general capability up to 100 kAIC without confirming the required 65 kA rating."
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "Schedule",
+        "attribute": "enclosure type",
+        "operator": "=",
+        "value": "NEMA 1",
+        "quote": "Enclosure: NEMA 1, indoor, free standing.",
+        "page": 11
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "type NEMA 1",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "• Available in type NEMA 1 for indoor applications.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 11,
+        "quote": "Enclosure: NEMA 1, indoor, free standing.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal states NEMA 1 is available as an option without confirming it is supplied.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal states NEMA 1 is available as an option without confirming it is supplied."
+    }
+  ],
+  "summary": {
+    "complies": 2,
+    "deviates": 5,
+    "missing": 1,
+    "not_sure": 7,
+    "coverage": 0.53
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.1.A",
+      "text": "This section specifies the furnishing, installation, and connection of\nthe distribution switchboards.",
+      "page": 1,
+      "reason": "General scope and execution description; not verifiable on product data",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.3.A",
+      "text": "Quality assurance shall be in accordance with Paragraph, QUALIFICATIONS\n(PRODUCTS AND SERVICES), in Section 26 05 11, REQUIREMENTS FOR\nELECTRICAL INSTALLATIONS.",
+      "page": 1,
+      "reason": "Administrative qualifications requirement referencing another section",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.A",
+      "text": "Factory Tests shall be required.",
+      "page": 1,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "1.4.B",
+      "text": "Factory Tests shall be in accordance with Paragraph, MANUFACTURED\nPRODUCTS in Section 26 05 11, REQUIREMENTS FOR ELECTRICAL\nINSTALLATIONS",
+      "page": 1,
+      "reason": "General administrative reference to standard in Section 26 05 11",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.C.1",
+      "text": "Verify that circuit breaker sizes and types correspond to drawings\nand coordination study.",
+      "page": 1,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "1.4.C.2",
+      "text": "Verify tightness of bolted electrical connections by calibrated\ntorque-wrench method in accordance with manufacturer’s published\ndata.",
+      "page": 1,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "1.4.C.3",
+      "text": "Exercise all active components.",
+      "page": 2,
+      "reason": "Factory test procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.C.4",
+      "text": "Perform a dielectric withstand voltage test on each bus section, each phase-to-ground with phases not under test grounded, in accordance with manufacturer’s published data.",
+      "page": 2,
+      "reason": "Factory test procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.C.5",
+      "text": "Perform insulation-resistance tests on control wiring with respect to ground. Applied potential shall be 500 volts dc for 300-volt rated cable and 1000 volts dc for 600-volt rated cable",
+      "page": 2,
+      "reason": "Factory test procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.C.5",
+      "text": "Applied potential shall be 500 volts dc for 300-volt rated cable and 1000 volts dc for 600-volt rated cable, or as required if solid-state components or control devices cannot tolerate the applied voltage.",
+      "page": 2,
+      "reason": "Factory test procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.C.6",
+      "text": "If applicable, verify correct function of control transfer relays located in the switchboard with multiple control power sources.",
+      "page": 2,
+      "reason": "Conditional factory test procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.C.7",
+      "text": "Perform phasing checks on double-ended or dual-source switchboards to insure correct bus phasing from each source.",
+      "page": 2,
+      "reason": "Factory test procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1.a",
+      "text": "Sufficient information, clearly presented, shall be included to determine compliance with drawings and specifications.",
+      "page": 2,
+      "reason": "Submittal procedural requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1.b",
+      "text": "Include electrical ratings, dimensions, mounting details, materials, required clearances, terminations, weight, temperature rise, wiring and connection diagrams, plan, front, side, and rear elevations, sectional views, bus work, circuit breaker frame sizes, trip and short-circuit rating",
+      "page": 2,
+      "reason": "Submittal procedural requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1.c",
+      "text": "Show the size, ampere-rating, number of bars per phase and neutral in each bus run (horizontal and vertical), bus spacing, equipment ground bus, and bus material.",
+      "page": 2,
+      "reason": "Submittal procedural requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2.a",
+      "text": "Submit, simultaneously with the shop drawings, companion copies of complete maintenance and operating manuals including technical data sheets, wiring diagrams, and information for ordering replacement parts.",
+      "page": 2,
+      "reason": "Submittal procedural requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2.a.1",
+      "text": "Wiring diagrams shall have their terminals identified to facilitate installation, maintenance, and operation.",
+      "page": 2,
+      "reason": "Manual submittal requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2.a.2",
+      "text": "Wiring diagrams shall indicate internal wiring for each item of equipment and the interconnection between the items of equipment.",
+      "page": 3,
+      "reason": "Submittal procedure/manual requirement; administrative documentation.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2.a.3",
+      "text": "Provide a clear and concise description of operation, which gives, in detail, the information required to properly operate the equipment.",
+      "page": 3,
+      "reason": "Submittal procedure/manual requirement; administrative documentation.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2.b",
+      "text": "Two weeks prior to final inspection, deliver four copies of the final updated maintenance and operating manuals to the Resident Engineer/COR.",
+      "page": 3,
+      "reason": "Administrative procedure / manual delivery requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2.b.6",
+      "text": "Furnish manuals in loose-leaf binder or manufacturer's standard binder.",
+      "page": 3,
+      "reason": "Administrative manual packaging requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3.a.1",
+      "text": "Certification by the Contractor that the assemblies have been properly installed, adjusted and tested, including circuit breakers settings.",
+      "page": 3,
+      "reason": "Field execution and testing certification requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3.a.2",
+      "text": "Certified copies of all of the factory design and production tests, field test data sheets and reports for the assemblies.",
+      "page": 3,
+      "reason": "Administrative submittal of test records.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.C",
+      "text": "PB 2.1-13...............Instructions for Proper Handling, Installation,\nOperation, and Maintenance of Switchboards",
+      "page": 4,
+      "reason": "needs warranty / administrative documents, not a product data sheet",
+      "needs": "warranty_or_admin"
+    },
+    {
+      "article_ref": "2.1.C",
+      "text": "Switchboards ratings shall not be less than shown on the drawings.",
+      "page": 4,
+      "reason": "Value defined only as shown on the drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.1.C",
+      "text": "Short circuit ratings shall not be less than the available fault\ncurrent.",
+      "page": 4,
+      "reason": "Available fault current not quantified in specification text on this page.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.1.E",
+      "text": "Switchboard dimensions shall not exceed the dimensions shown on the\ndrawings.",
+      "page": 4,
+      "reason": "Value defined only on the drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.A.2",
+      "text": "Section alignment: As shown on drawings.",
+      "page": 5,
+      "reason": "Value is only as shown on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.4.C",
+      "text": "Torque bolts to the manufacturer's recommended values.",
+      "page": 6,
+      "reason": "Installation/assembly procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.A.1.b",
+      "text": "Trip settings shall be as indicated on the drawings.",
+      "page": 6,
+      "reason": "Value is as indicated on drawings and coordination study",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.6.B.3",
+      "text": "Trip settings shall be as indicated on the drawings. Final settings shall be shown on the electrical system protective device coordination study.",
+      "page": 8,
+      "reason": "Value is as indicated on the drawings and coordination study.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.11.A",
+      "text": "Nameplates shall indicate equipment served, spaces, or spares in accordance with one line diagram shown on drawings.",
+      "page": 10,
+      "reason": "Designations and equipment served are as shown on one line diagram on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.12.A",
+      "text": "Provide buses for the ampere rating as shown on the drawings for the future device.",
+      "page": 10,
+      "reason": "Value is only as shown on the drawings for the future device.",
+      "needs": "none"
+    }
+  ],
+  "cost_usd": 0.044219,
+  "latency_ms": 67590
+}

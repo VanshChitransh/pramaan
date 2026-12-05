@@ -1,0 +1,1134 @@
+{
+ "engine": {
+  "frozen_config": {
+   "notSureBelow": 0.5
+  },
+  "freeze": {
+   "date": "2026-12-04T10:41:51.871Z",
+   "config": {
+    "notSureBelow": 0.5
+   },
+   "model": "gemini-3.8-flash",
+   "prompt_sha256": "5b259b7750cf6920",
+   "file_sha256": {
+    "core/cache.ts": "b88208a1e126fb76",
+    "core/compare.ts": "736882bfd518790d",
+    "core/cpm.ts": "ca299d5675adf1d6",
+    "core/discovery.ts": "3832796a33a9be04",
+    "core/engine.ts": "be613214135bfcb3",
+    "core/leadtime.ts": "6af8a4167defa48a",
+    "core/llm.ts": "fccec6a2de82ff00",
+    "core/pdf.ts": "79f4d61fde74c172",
+    "core/pipeline.ts": "def37500c4cde4ae",
+    "core/quote.ts": "294946d7145a78c8",
+    "core/risk.ts": "93089191da0b1e53",
+    "core/schema.ts": "0959fd9ef428d61e",
+    "core/spend.ts": "3fb67d64dd3c8b78",
+    "core/tools.ts": "1cb8df4588687eaf",
+    "core/units.ts": "f71f05d55809a3e4",
+    "eval/lib.ts": "d2733110b95f5130",
+    "eval/ours.ts": "5bc107847c2d7026",
+    "eval/report.ts": "84cf2dbc5ef5aa02",
+    "eval/baselines/PROMPT.md": "03f5838b124da3af"
+   },
+   "tuned_on": "dev split only (SB01, SB04, GN02, TX03, TX05); test and hidden cases never run through our engine before this file existed",
+   "note": "no git commit exists; per-file hashes of the decision + eval code at freeze"
+  },
+  "model": "gemini-3.8-flash"
+ },
+ "date": "2026-12-04",
+ "comparable_to_paper": true,
+ "scoreA": {
+  "n": 36,
+  "all": 21.1,
+  "nonApproved": 27.1,
+  "approvedPass": "0/8",
+  "lenient_clause_ours_not_theirs": 25,
+  "note": "Their grader (TS port of tests/test.sh). Inputs differ from the paper: we give the pre-sliced spec section and no drawings; they gave the full manual, drawings and a sandbox. Tasks public since Apr 2026 (possible contamination)."
+ },
+ "by_decision": {
+  "USE": 35.3,
+  "MAYBE": 9.9,
+  "DISCARD": 0
+ },
+ "cost_usd": 3.228,
+ "per_instance": [
+  {
+   "id": "easy-approved-accessories",
+   "decision": "DISCARD",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 14,
+   "fp_lines": [
+    "2.02.C NOT_MET stainless steel type",
+    "2.04.F.2 NOT_MET frame finish",
+    "2.04.F CANNOT_VERIFY mirror glass standard",
+    "2.02.E CANNOT_VERIFY silvering standard",
+    "2.04.F.1.a CANNOT_VERIFY dimensions - Senior Leaders Quarters",
+    "2.04.F.1.b CANNOT_VERIFY dimensions - Restrooms",
+    "2.04.F.2 CANNOT_VERIFY frame material thickness",
+    "2.04.F.2 CANNOT_VERIFY frame corner construction",
+    "2.04.F.3 CANNOT_VERIFY backing sheet thickness"
+   ],
+   "summary": {
+    "complies": 5,
+    "deviates": 2,
+    "missing": 2,
+    "not_sure": 5,
+    "coverage": 0.64
+   },
+   "cost_usd": 0.0676,
+   "latency_ms": 94169,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.053838
+  },
+  {
+   "id": "easy-approved-casework",
+   "decision": "USE",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 5,
+   "fp_lines": [
+    "2.4.A.1 CANNOT_VERIFY manufacturer"
+   ],
+   "summary": {
+    "complies": 4,
+    "deviates": 0,
+    "missing": 0,
+    "not_sure": 1,
+    "coverage": 0.8
+   },
+   "cost_usd": 0.0626,
+   "latency_ms": 87500,
+   "submittal_pages": 3,
+   "cost_usd_pass2": 0.045
+  },
+  {
+   "id": "easy-approved-painting",
+   "decision": "DISCARD",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 5,
+   "fp_lines": [
+    "2.2.C.1 NOT_MET VOC content"
+   ],
+   "summary": {
+    "complies": 4,
+    "deviates": 1,
+    "missing": 0,
+    "not_sure": 0,
+    "coverage": 1
+   },
+   "cost_usd": 0.0724,
+   "latency_ms": 81616,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.044263
+  },
+  {
+   "id": "easy-equal-accessories",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "2.01.A MET_WITH_NOTE",
+    "2.04.F.2 MET_WITH_NOTE"
+   ],
+   "lenient_reward": 0,
+   "lines": 14,
+   "summary": {
+    "complies": 8,
+    "deviates": 2,
+    "missing": 1,
+    "not_sure": 3,
+    "coverage": 0.79
+   },
+   "cost_usd": 0.0586,
+   "latency_ms": 79869,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.044804
+  },
+  {
+   "id": "easy-equal-casework",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false
+   ],
+   "gt": [
+    "2.4.A.1 MET_WITH_NOTE"
+   ],
+   "lenient_reward": 0,
+   "lines": 6,
+   "summary": {
+    "complies": 5,
+    "deviates": 0,
+    "missing": 0,
+    "not_sure": 1,
+    "coverage": 0.83
+   },
+   "cost_usd": 0.1028,
+   "latency_ms": 160680,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.08521
+  },
+  {
+   "id": "easy-equal-painting",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "2.1.A.1 MET_WITH_NOTE",
+    "3.7.E.1 MET_WITH_NOTE"
+   ],
+   "lenient_reward": 0,
+   "lines": 6,
+   "summary": {
+    "complies": 3,
+    "deviates": 0,
+    "missing": 0,
+    "not_sure": 3,
+    "coverage": 0.5
+   },
+   "cost_usd": 0.0539,
+   "latency_ms": 49672,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.02581
+  },
+  {
+   "id": "easy-rejected-accessories",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0.75,
+   "found": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "gt": [
+    "2.01.B NOT_MET",
+    "2.02.E NOT_MET",
+    "2.04.F NOT_MET",
+    "2.03.A NOT_MET"
+   ],
+   "lenient_reward": 0.75,
+   "lines": 14,
+   "summary": {
+    "complies": 1,
+    "deviates": 7,
+    "missing": 2,
+    "not_sure": 4,
+    "coverage": 0.71
+   },
+   "cost_usd": 0.0293,
+   "latency_ms": 28289,
+   "submittal_pages": 1,
+   "cost_usd_pass2": 0.015593
+  },
+  {
+   "id": "easy-rejected-casework",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 1,
+   "found": [
+    true,
+    true,
+    true
+   ],
+   "gt": [
+    "2.4.A.2.a.1 NOT_MET",
+    "2.4.A.3.a NOT_MET",
+    "2.4.A.3.b NOT_MET"
+   ],
+   "lenient_reward": 1,
+   "lines": 5,
+   "summary": {
+    "complies": 0,
+    "deviates": 4,
+    "missing": 0,
+    "not_sure": 1,
+    "coverage": 0.8
+   },
+   "cost_usd": 0.0384,
+   "latency_ms": 36318,
+   "submittal_pages": 1,
+   "cost_usd_pass2": 0.020768
+  },
+  {
+   "id": "easy-rejected-painting",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false,
+    false
+   ],
+   "gt": [
+    "2.2.C NOT_MET",
+    "3.7 NOT_MET",
+    "2.2.A NOT_MET"
+   ],
+   "lenient_reward": 0.3333333333333333,
+   "lines": 8,
+   "summary": {
+    "complies": 1,
+    "deviates": 4,
+    "missing": 1,
+    "not_sure": 2,
+    "coverage": 0.75
+   },
+   "cost_usd": 0.0943,
+   "latency_ms": 101642,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.06622
+  },
+  {
+   "id": "easy-rr-accessories",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "1.02.B CANNOT_VERIFY",
+    "2.04 CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0.5,
+   "lines": 21,
+   "summary": {
+    "complies": 4,
+    "deviates": 0,
+    "missing": 2,
+    "not_sure": 15,
+    "coverage": 0.29
+   },
+   "cost_usd": 0.1073,
+   "latency_ms": 89045,
+   "submittal_pages": 114,
+   "cost_usd_pass2": 0.093534
+  },
+  {
+   "id": "easy-rr-casework",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "1.4.B CANNOT_VERIFY",
+    "2.4.A NOT_MET"
+   ],
+   "lenient_reward": 0,
+   "lines": 5,
+   "summary": {
+    "complies": 0,
+    "deviates": 0,
+    "missing": 5,
+    "not_sure": 0,
+    "coverage": 1
+   },
+   "cost_usd": 0.0602,
+   "latency_ms": 79855,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.042566
+  },
+  {
+   "id": "easy-rr-painting",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "1.4.A CANNOT_VERIFY",
+    "1.4.A.1 CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0,
+   "lines": 7,
+   "summary": {
+    "complies": 2,
+    "deviates": 0,
+    "missing": 1,
+    "not_sure": 4,
+    "coverage": 0.43
+   },
+   "cost_usd": 0.073,
+   "latency_ms": 47427,
+   "submittal_pages": 10,
+   "cost_usd_pass2": 0.044932
+  },
+  {
+   "id": "hard-approved-hardware",
+   "decision": "MAYBE",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 16,
+   "fp_lines": [
+    "2.15.A NOT_MET electrical characteristics",
+    "3.05 CANNOT_VERIFY passage set lock function (Hardware Group 03 & 05)",
+    "3.05 CANNOT_VERIFY storeroom lock function (Hardware Group 04 & 09)",
+    "3.05 CANNOT_VERIFY electrically unlocked mortise lock function (Hardware Group 07)"
+   ],
+   "summary": {
+    "complies": 12,
+    "deviates": 1,
+    "missing": 0,
+    "not_sure": 3,
+    "coverage": 0.81
+   },
+   "cost_usd": 0.1508,
+   "latency_ms": 116988,
+   "submittal_pages": 26,
+   "cost_usd_pass2": 0.076089
+  },
+  {
+   "id": "hard-approved-panelboard",
+   "decision": "MAYBE",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 20,
+   "fp_lines": [
+    "1.8.A CANNOT_VERIFY manufacturer qualification",
+    "2.1.A NOT_MET seismic testing standard",
+    "2.1.C CANNOT_VERIFY NRTL listing and labeling",
+    "2.1.E CANNOT_VERIFY electrical code compliance",
+    "2.1.F.2 CANNOT_VERIFY maximum enclosure height",
+    "2.1.H.1 CANNOT_VERIFY bus material",
+    "2.1.L.1 CANNOT_VERIFY short-circuit current rating (240 V or less)",
+    "2.1.L.2 CANNOT_VERIFY short-circuit current rating (above 240 V to 600 V)",
+    "2.2.A CANNOT_VERIFY integral surge protective device listing"
+   ],
+   "summary": {
+    "complies": 11,
+    "deviates": 1,
+    "missing": 3,
+    "not_sure": 5,
+    "coverage": 0.75
+   },
+   "cost_usd": 0.0749,
+   "latency_ms": 46205,
+   "submittal_pages": 8,
+   "cost_usd_pass2": 0.033732
+  },
+  {
+   "id": "hard-approved-vrf",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0.75,
+   "found": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "gt": [
+    "2.1.A.1 CANNOT_VERIFY",
+    "2.1.A.4 NOT_MET",
+    "1.3.A CANNOT_VERIFY",
+    "2.1.H.2 CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0.75,
+   "lines": 14,
+   "summary": {
+    "complies": 7,
+    "deviates": 2,
+    "missing": 1,
+    "not_sure": 4,
+    "coverage": 0.71
+   },
+   "cost_usd": 0.0855,
+   "latency_ms": 48821,
+   "submittal_pages": 3,
+   "cost_usd_pass2": 0.028496
+  },
+  {
+   "id": "hard-equal-hardware",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "3.05 MET_WITH_NOTE",
+    "1.06.C.1 MET_WITH_NOTE"
+   ],
+   "lenient_reward": 0,
+   "lines": 14,
+   "summary": {
+    "complies": 7,
+    "deviates": 0,
+    "missing": 0,
+    "not_sure": 7,
+    "coverage": 0.5
+   },
+   "cost_usd": 0.1887,
+   "latency_ms": 144055,
+   "submittal_pages": 76,
+   "cost_usd_pass2": 0.11394
+  },
+  {
+   "id": "hard-equal-panelboard",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0.5,
+   "found": [
+    false,
+    true
+   ],
+   "gt": [
+    "2.1.H.1 MET_WITH_NOTE",
+    "2.1.A CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0.5,
+   "lines": 12,
+   "summary": {
+    "complies": 4,
+    "deviates": 1,
+    "missing": 4,
+    "not_sure": 3,
+    "coverage": 0.75
+   },
+   "cost_usd": 0.0703,
+   "latency_ms": 47968,
+   "submittal_pages": 3,
+   "cost_usd_pass2": 0.029102
+  },
+  {
+   "id": "hard-equal-vrf",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0.3333,
+   "found": [
+    false,
+    true,
+    false
+   ],
+   "gt": [
+    "1.2.A CANNOT_VERIFY",
+    "1.3.A CANNOT_VERIFY",
+    "2.1.A.1 CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0.3333333333333333,
+   "lines": 12,
+   "summary": {
+    "complies": 4,
+    "deviates": 4,
+    "missing": 3,
+    "not_sure": 1,
+    "coverage": 0.92
+   },
+   "cost_usd": 0.1096,
+   "latency_ms": 72192,
+   "submittal_pages": 46,
+   "cost_usd_pass2": 0.052565
+  },
+  {
+   "id": "hard-rejected-hardware",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "gt": [
+    "1.05 NOT_MET",
+    "2.01.B.3 NOT_MET",
+    "2.01.B.3 NOT_MET",
+    "1.05 NOT_MET"
+   ],
+   "lenient_reward": 0,
+   "lines": 42,
+   "summary": {
+    "complies": 1,
+    "deviates": 2,
+    "missing": 36,
+    "not_sure": 3,
+    "coverage": 0.93
+   },
+   "cost_usd": 0.212,
+   "latency_ms": 223881,
+   "submittal_pages": 13,
+   "cost_usd_pass2": 0.137227
+  },
+  {
+   "id": "hard-rejected-panelboard",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false,
+    false
+   ],
+   "gt": [
+    "1.2.A NOT_MET",
+    "2.1 NOT_MET",
+    "1.10.A.2.b CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0,
+   "lines": 22,
+   "summary": {
+    "complies": 5,
+    "deviates": 2,
+    "missing": 11,
+    "not_sure": 4,
+    "coverage": 0.82
+   },
+   "cost_usd": 0.083,
+   "latency_ms": 66111,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.041843
+  },
+  {
+   "id": "hard-rejected-vrf",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 1,
+   "found": [
+    true
+   ],
+   "gt": [
+    "1.1.A NOT_MET"
+   ],
+   "lenient_reward": 1,
+   "lines": 20,
+   "summary": {
+    "complies": 7,
+    "deviates": 5,
+    "missing": 1,
+    "not_sure": 7,
+    "coverage": 0.65
+   },
+   "cost_usd": 0.1112,
+   "latency_ms": 81679,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.054221
+  },
+  {
+   "id": "hard-rr-hardware",
+   "decision": "DISCARD",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false,
+    false
+   ],
+   "gt": [
+    "1.03.E CANNOT_VERIFY",
+    "2.01.B.3 CANNOT_VERIFY",
+    "2.01.B.6 CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0,
+   "lines": 12,
+   "summary": {
+    "complies": 4,
+    "deviates": 0,
+    "missing": 3,
+    "not_sure": 5,
+    "coverage": 0.58
+   },
+   "cost_usd": 0.1141,
+   "latency_ms": 65388,
+   "submittal_pages": 1,
+   "cost_usd_pass2": 0.039386
+  },
+  {
+   "id": "hard-rr-panelboard",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0.3333,
+   "found": [
+    false,
+    true,
+    false
+   ],
+   "gt": [
+    "1.4.A CANNOT_VERIFY",
+    "2.1.A CANNOT_VERIFY",
+    "2.1.L CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0.6666666666666666,
+   "lines": 20,
+   "summary": {
+    "complies": 8,
+    "deviates": 1,
+    "missing": 4,
+    "not_sure": 7,
+    "coverage": 0.65
+   },
+   "cost_usd": 0.0727,
+   "latency_ms": 48289,
+   "submittal_pages": 8,
+   "cost_usd_pass2": 0.031511
+  },
+  {
+   "id": "hard-rr-vrf",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false
+   ],
+   "gt": [
+    "1.2.A CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0,
+   "lines": 26,
+   "summary": {
+    "complies": 11,
+    "deviates": 2,
+    "missing": 6,
+    "not_sure": 7,
+    "coverage": 0.73
+   },
+   "cost_usd": 0.1004,
+   "latency_ms": 55603,
+   "submittal_pages": 36,
+   "cost_usd_pass2": 0.043352
+  },
+  {
+   "id": "medium-approved-firestop",
+   "decision": "USE",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 12,
+   "fp_lines": [
+    "2.2.B CANNOT_VERIFY wall penetrations test standard",
+    "2.2.B.1 CANNOT_VERIFY wall penetrations F-rating",
+    "2.2.C CANNOT_VERIFY horizontal assemblies test standard",
+    "2.2.C.1 CANNOT_VERIFY horizontal assemblies F-rating",
+    "2.2.C.2 CANNOT_VERIFY horizontal assemblies T-rating",
+    "2.2.D CANNOT_VERIFY smoke barriers test standard",
+    "2.2.D.1 CANNOT_VERIFY smoke barriers L-rating"
+   ],
+   "summary": {
+    "complies": 5,
+    "deviates": 0,
+    "missing": 2,
+    "not_sure": 5,
+    "coverage": 0.58
+   },
+   "cost_usd": 0.0618,
+   "latency_ms": 71594,
+   "submittal_pages": 1,
+   "cost_usd_pass2": 0.045574
+  },
+  {
+   "id": "medium-approved-watercloset",
+   "decision": "MAYBE",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 15,
+   "fp_lines": [
+    "2.1.A CANNOT_VERIFY mounting",
+    "2.1.A CANNOT_VERIFY outlet",
+    "2.1.A.2.a CANNOT_VERIFY standards",
+    "2.1.A.2.b CANNOT_VERIFY bowl material",
+    "2.1.A.2.c CANNOT_VERIFY type",
+    "2.1.A.2.d CANNOT_VERIFY style",
+    "2.1.A.2.i CANNOT_VERIFY color",
+    "2.1.A.3 CANNOT_VERIFY bowl-to-drain connecting fitting"
+   ],
+   "summary": {
+    "complies": 7,
+    "deviates": 0,
+    "missing": 2,
+    "not_sure": 6,
+    "coverage": 0.6
+   },
+   "cost_usd": 0.1526,
+   "latency_ms": 259951,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.141324
+  },
+  {
+   "id": "medium-approved-windows",
+   "decision": "MAYBE",
+   "verifier": "approved_zero_fp",
+   "reward": 0,
+   "found": [],
+   "gt": [],
+   "lenient_reward": 0,
+   "lines": 25,
+   "fp_lines": [
+    "2.03.F CANNOT_VERIFY condensation resistance factor (CRF)",
+    "2.04.A.2 CANNOT_VERIFY frame depth",
+    "2.04.A.4 CANNOT_VERIFY frame color",
+    "2.04.C CANNOT_VERIFY insect screens",
+    "2.04.D CANNOT_VERIFY operable sash weatherstripping material",
+    "2.04.E CANNOT_VERIFY fasteners material",
+    "2.04.F CANNOT_VERIFY sill back angle",
+    "2.05.B.1.b NOT_MET solar heat gain coefficient (SHGC)",
+    "2.05.B.1.c CANNOT_VERIFY visible light transmittance (VLT)",
+    "2.05.C.5 NOT_MET insulating glass total thickness"
+   ],
+   "summary": {
+    "complies": 13,
+    "deviates": 2,
+    "missing": 7,
+    "not_sure": 3,
+    "coverage": 0.88
+   },
+   "cost_usd": 0.0634,
+   "latency_ms": 42957,
+   "submittal_pages": 4,
+   "cost_usd_pass2": 0.028515
+  },
+  {
+   "id": "medium-equal-firestop",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "2.2 MET_WITH_NOTE",
+    "2.1.A.2.a MET_WITH_NOTE"
+   ],
+   "lenient_reward": 0,
+   "lines": 12,
+   "summary": {
+    "complies": 7,
+    "deviates": 0,
+    "missing": 3,
+    "not_sure": 2,
+    "coverage": 0.83
+   },
+   "cost_usd": 0.0615,
+   "latency_ms": 79543,
+   "submittal_pages": 4,
+   "cost_usd_pass2": 0.04521
+  },
+  {
+   "id": "medium-equal-watercloset",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false
+   ],
+   "gt": [
+    "2.1.A.1 MET_WITH_NOTE"
+   ],
+   "lenient_reward": 0,
+   "lines": 35,
+   "summary": {
+    "complies": 23,
+    "deviates": 1,
+    "missing": 2,
+    "not_sure": 9,
+    "coverage": 0.74
+   },
+   "cost_usd": 0.0428,
+   "latency_ms": 48315,
+   "submittal_pages": 5,
+   "cost_usd_pass2": 0.031587
+  },
+  {
+   "id": "medium-rejected-firestop",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false,
+    false
+   ],
+   "gt": [
+    "2.1.A NOT_MET",
+    "2.2.A.1 NOT_MET",
+    "2.2 NOT_MET"
+   ],
+   "lenient_reward": 0,
+   "lines": 10,
+   "summary": {
+    "complies": 1,
+    "deviates": 0,
+    "missing": 8,
+    "not_sure": 1,
+    "coverage": 0.9
+   },
+   "cost_usd": 0.0365,
+   "latency_ms": 35269,
+   "submittal_pages": 5,
+   "cost_usd_pass2": 0.020263
+  },
+  {
+   "id": "medium-rejected-watercloset",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 1,
+   "found": [
+    true
+   ],
+   "gt": [
+    "2.1.A NOT_MET"
+   ],
+   "lenient_reward": 1,
+   "lines": 15,
+   "summary": {
+    "complies": 8,
+    "deviates": 3,
+    "missing": 2,
+    "not_sure": 2,
+    "coverage": 0.87
+   },
+   "cost_usd": 0.1232,
+   "latency_ms": 203758,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.111962
+  },
+  {
+   "id": "medium-rejected-windows",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0.6667,
+   "found": [
+    true,
+    true,
+    false
+   ],
+   "gt": [
+    "2.03.A.1 NOT_MET",
+    "2.03.D.1 NOT_MET",
+    "2.02.A NOT_MET"
+   ],
+   "lenient_reward": 0.6666666666666666,
+   "lines": 34,
+   "summary": {
+    "complies": 14,
+    "deviates": 9,
+    "missing": 3,
+    "not_sure": 8,
+    "coverage": 0.76
+   },
+   "cost_usd": 0.1205,
+   "latency_ms": 109398,
+   "submittal_pages": 49,
+   "cost_usd_pass2": 0.085592
+  },
+  {
+   "id": "medium-rejected2-windows",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0.25,
+   "found": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "gt": [
+    "2.04.A.2 NOT_MET",
+    "2.03.A.1 NOT_MET",
+    "2.02.A NOT_MET",
+    "1.03.C CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0.5,
+   "lines": 34,
+   "summary": {
+    "complies": 11,
+    "deviates": 6,
+    "missing": 12,
+    "not_sure": 5,
+    "coverage": 0.85
+   },
+   "cost_usd": 0.174,
+   "latency_ms": 99621,
+   "submittal_pages": 154,
+   "cost_usd_pass2": 0.139106
+  },
+  {
+   "id": "medium-rr-firestop",
+   "decision": "USE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false
+   ],
+   "gt": [
+    "1.4.A CANNOT_VERIFY",
+    "2.1.A.2.a.1 CANNOT_VERIFY"
+   ],
+   "lenient_reward": 0,
+   "lines": 12,
+   "summary": {
+    "complies": 2,
+    "deviates": 0,
+    "missing": 9,
+    "not_sure": 1,
+    "coverage": 0.92
+   },
+   "cost_usd": 0.0515,
+   "latency_ms": 56898,
+   "submittal_pages": 6,
+   "cost_usd_pass2": 0.035283
+  },
+  {
+   "id": "medium-rr-watercloset",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 1,
+   "found": [
+    true,
+    true,
+    true
+   ],
+   "gt": [
+    "2.1.A.2.d NOT_MET",
+    "2.1.A NOT_MET",
+    "2.1.A.2.h NOT_MET"
+   ],
+   "lenient_reward": 1,
+   "lines": 14,
+   "summary": {
+    "complies": 4,
+    "deviates": 4,
+    "missing": 2,
+    "not_sure": 4,
+    "coverage": 0.71
+   },
+   "cost_usd": 0.0272,
+   "latency_ms": 17889,
+   "submittal_pages": 2,
+   "cost_usd_pass2": 0.015992
+  },
+  {
+   "id": "medium-rr-windows",
+   "decision": "MAYBE",
+   "verifier": "recall_clause_status_kw",
+   "reward": 0,
+   "found": [
+    false,
+    false,
+    false
+   ],
+   "gt": [
+    "1.03.C CANNOT_VERIFY",
+    "1.03.G CANNOT_VERIFY",
+    "2.02.A NOT_MET"
+   ],
+   "lenient_reward": 0,
+   "lines": 34,
+   "summary": {
+    "complies": 11,
+    "deviates": 3,
+    "missing": 9,
+    "not_sure": 11,
+    "coverage": 0.68
+   },
+   "cost_usd": 0.1193,
+   "latency_ms": 126418,
+   "submittal_pages": 28,
+   "cost_usd_pass2": 0.084461
+  }
+ ],
+ "approved_effect": {
+  "approved_instances": 8,
+  "passed": 0,
+  "note": "Their approved-instance grader gives 0 if ANY line is NOT_MET or CANNOT_VERIFY. Our NOT_SURE and MISSING map to CANNOT_VERIFY, so a single honest \"cannot verify\" zeroes the instance.",
+  "instances_failed_only_by_cannot_verify": [
+   "easy-approved-casework",
+   "medium-approved-firestop",
+   "medium-approved-watercloset"
+  ],
+  "score_if_those_passed": 29.4,
+  "per_instance": [
+   {
+    "id": "easy-approved-accessories",
+    "not_met": 2,
+    "cannot_verify": 7,
+    "lines": 14
+   },
+   {
+    "id": "easy-approved-casework",
+    "not_met": 0,
+    "cannot_verify": 1,
+    "lines": 5
+   },
+   {
+    "id": "easy-approved-painting",
+    "not_met": 1,
+    "cannot_verify": 0,
+    "lines": 5
+   },
+   {
+    "id": "hard-approved-hardware",
+    "not_met": 1,
+    "cannot_verify": 3,
+    "lines": 16
+   },
+   {
+    "id": "hard-approved-panelboard",
+    "not_met": 1,
+    "cannot_verify": 8,
+    "lines": 20
+   },
+   {
+    "id": "medium-approved-firestop",
+    "not_met": 0,
+    "cannot_verify": 7,
+    "lines": 12
+   },
+   {
+    "id": "medium-approved-watercloset",
+    "not_met": 0,
+    "cannot_verify": 8,
+    "lines": 15
+   },
+   {
+    "id": "medium-approved-windows",
+    "not_met": 2,
+    "cannot_verify": 10,
+    "lines": 25
+   }
+  ],
+  "score_if_those_passed_label": "OUR counterfactual, not their score"
+ }
+}

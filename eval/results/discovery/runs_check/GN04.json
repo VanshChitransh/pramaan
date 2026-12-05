@@ -1,0 +1,150 @@
+{
+  "case_id": "GN04",
+  "split": "test",
+  "equipment_type": "engine generator",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R05 rated power",
+    "R06 rated apparent power"
+  ],
+  "before_query": "engine generator 3 phase 60 Hz 500 kW 625 kVA continuous datasheet",
+  "before": [
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+    "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf"
+  ],
+  "queries": [
+    "engine generator 60 Hz 500 kW 625 kVA continuous datasheet",
+    "engine generator 60 Hz 500 kW 625 kVA continuous product data sheet pdf [OEM sites for generator]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.generac.com/globalassets/products/business/stationary-generators/gaseous-industrial-generators/spec-sheets/sg500-500kw-industrial-gaseous-generator-specsheet.pdf",
+      "title": "Codes and Standards",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: PDF is 22.3 MB; limit is 20 MB.",
+      "maker": "Generac"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1112-05-GS-EPG-13041453.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf",
+      "title": "500 kW Industrial Diesel Generator",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "pages": 8
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+      "title": "PRIME 500 ekW 625 kVA",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "kept",
+      "reason": "6 complies, 0 deviates, 7 not sure.",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://www.generac.com/globalassets/products/business/stationary-generators/gaseous-industrial-generators/spec-sheets/mg500-500kw-industrial-gaseous-generator-specsheet.pdf",
+      "title": "MG50025.8L500 kW",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.1.C.3 rated power (DEVIATES)",
+      "maker": "Generac",
+      "pages": 6
+    },
+    {
+      "url": "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf",
+      "title": "A042J403 GTA 28 Engine Specification Sheet.fm",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.1.C.3 rated power (DEVIATES)",
+      "maker": "Cummins",
+      "pages": 5
+    }
+  ],
+  "alternatives": [
+    {
+      "manufacturer": "Caterpillar",
+      "model": "500 ekW/ 625 kVA",
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "summary": {
+        "complies": 6,
+        "deviates": 0,
+        "missing": 21,
+        "not_sure": 7,
+        "coverage": 0.79
+      }
+    }
+  ],
+  "exa_usd": 0.19228099999999998,
+  "gemini_usd": 0.19228099999999998,
+  "seconds": 217.2,
+  "sub_pages": 5,
+  "spec_pages": 22,
+  "checks": {
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf": {
+      "summary": {
+        "complies": 6,
+        "deviates": 0,
+        "missing": 21,
+        "not_sure": 7,
+        "coverage": 0.79
+      },
+      "usd": 0.08011049999999997,
+      "failing": {
+        "R05 rated power": "COMPLIES",
+        "R06 rated apparent power": "COMPLIES"
+      }
+    },
+    "https://www.generac.com/globalassets/products/business/stationary-generators/gaseous-industrial-generators/spec-sheets/mg500-500kw-industrial-gaseous-generator-specsheet.pdf": {
+      "summary": {
+        "complies": 14,
+        "deviates": 4,
+        "missing": 0,
+        "not_sure": 4,
+        "coverage": 0.82
+      },
+      "usd": 0.03767925000000005,
+      "failing": {
+        "R05 rated power": "DEVIATES",
+        "R06 rated apparent power": "DEVIATES"
+      }
+    },
+    "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf": {
+      "summary": {
+        "complies": 9,
+        "deviates": 6,
+        "missing": 1,
+        "not_sure": 5,
+        "coverage": 0.76
+      },
+      "usd": 0.060490500000000225,
+      "failing": {
+        "R05 rated power": "DEVIATES",
+        "R06 rated apparent power": "DEVIATES"
+      }
+    }
+  },
+  "submittal": {},
+  "gemini_ledger_after": 22.85370024999997
+}

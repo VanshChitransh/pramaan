@@ -1,0 +1,96 @@
+{
+  "case_id": "TX05",
+  "split": "dev",
+  "equipment_type": "oil-filled pad-mounted transformer",
+  "makers": [
+    "Cooper Power",
+    "General Electric Company",
+    "Square D Company"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R01 manufacturer (closed list)"
+  ],
+  "before_query": "oil-filled pad-mounted transformer 1500 kVA 95 kV 10 kV 65 °C 12,500 V delta copper datasheet",
+  "before": [
+    "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/functional-specification-for-three-phase-pad-mounted-distribution-transformers-45-10000-kva-ps202002en.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/peak-three-phase-pad-mounted-transformer-catalog-ca202002en.pdf"
+  ],
+  "queries": [
+    "oil-filled pad-mounted transformer 1500 kVA 95 kV 10 kV 60 Hz 12,500 V delta copper datasheet",
+    "oil-filled pad-mounted transformer 1500 kVA 95 kV 10 kV product data sheet pdf [spec's named makers: Eaton, GE Vernova (GE, Prolec GE), Schneider Electric (Square D)]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/functional-specification-for-three-phase-pad-mounted-distribution-transformers-45-10000-kva-ps202002en.pdf",
+      "title": "Functional specification for three-phase pad-mounted distribution transformers 45–10,000 kVA (PDF)",
+      "status": "rejected",
+      "reason": "screened out before any LLM: reads like a specification (139× \"shall\"), not a product datasheet",
+      "maker": "Eaton",
+      "pages": 15
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/utility-and-grid-solutions/transformer/pad-mounted-transformer/%E4%BC%8A%E9%A1%BF-%E7%BE%8E%E5%BC%8F%E7%AE%B1%E5%8F%98-%E4%BA%A7%E5%93%81%E6%89%8B%E5%86%8C-ZH-CN.pdf",
+      "title": "ZH CN",
+      "status": "rejected",
+      "reason": "screened out before any LLM: does not mention transformer on its first pages (wrong equipment type?)",
+      "maker": "Eaton",
+      "pages": 16
+    },
+    {
+      "url": "https://www.prolec.energy/wp-content/uploads/2024/07/PGE_Data-Sheet_Secondary_Substation_Transformers_RGB_ENG_0224_V1.pdf",
+      "title": "Transformers",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "GE Vernova (GE, Prolec GE)",
+      "pages": 2
+    },
+    {
+      "url": "https://www.prolec.energy/wp-content/uploads/2025/01/PGE_Data-Sheet_Three-Phase-Pad-Mounted_RGB_ENG_0224_V1-1-1.pdf",
+      "title": "Transformers",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "GE Vernova (GE, Prolec GE)",
+      "pages": 2
+    },
+    {
+      "url": "https://www.prolec.energy/wp-content/uploads/2024/12/PGE_Data-Sheet_Three-Phase-Pad-Mounted_RGB_ENG_0224_V1.pdf",
+      "title": "Transformers",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "GE Vernova (GE, Prolec GE)",
+      "pages": 2
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf",
+      "title": "Three-phase pad-mounted compartmental type transformer",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 12
+    },
+    {
+      "url": "https://www.prolec.energy/wp-content/uploads/2025/01/PGE_Three_Phase_Pad_Mounted_Transformer_RGB_ENG_0124_V4.pdf",
+      "title": "Three-Phase Pad-Mounted Transformers",
+      "status": "unverified",
+      "reason": "passed the code screen (5 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "GE Vernova (GE, Prolec GE)",
+      "pages": 8
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/utility-and-grid-solutions/transformer/pad-mounted-transformer/Eaton-Pad-mounted-Transformer-Brochure-EN-US.pdf",
+      "title": "Three-phase pad-mounted compartmental type transformer",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 12
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.007,
+  "gemini_usd": 0,
+  "seconds": 4,
+  "sub_pages": 5,
+  "spec_pages": 5
+}

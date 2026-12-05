@@ -1,0 +1,100 @@
+{
+  "case_id": "GN05",
+  "split": "hidden",
+  "equipment_type": "engine-driven generator set",
+  "makers": [
+    "Caterpillar Tractor Company",
+    "Cummins Power Generation/Onan Corporation",
+    "Detroit Diesel Allison Division",
+    "Kohler Company",
+    "Stewart & Stevenson",
+    "Waukesha-Pearce Industries"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R01 manufacturer (closed list)",
+    "R05 number of cylinders"
+  ],
+  "before_query": "engine-driven generator set 500 kW 752 A 1100 kVA 35 gph PMG electronic datasheet",
+  "before": [
+    "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf",
+    "https://portalimages.blob.core.windows.net/products/pdfs/fuo352zh_GP1100C.pdf",
+    "https://www.genpowerusa.com/content/files/500-kw-mobile-generator-GPR-P500-60T4F.pdf"
+  ],
+  "queries": [
+    "engine-driven generator set 500 kW 1100 kVA 625 kVA 150 kVA PMG electronic datasheet",
+    "engine-driven generator set 500 kW 1100 kVA 625 kVA product data sheet pdf [spec's named makers: Caterpillar, Cummins, MTU (Rolls-Royce), Kohler / Rehlko]"
+  ],
+  "considered": [
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+      "title": "PRIME 500 ekW 625 kVA",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1112-05-GS-EPG-13041453.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf",
+      "title": "A042J403 GTA 28 Engine Specification Sheet.fm",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Cummins",
+      "pages": 5
+    },
+    {
+      "url": "https://www.cummins.com/sites/default/files/2020-02/C1100N6C%20-%20D-6204.pdf",
+      "title": "Generator set data sheet 1100 kW continuous",
+      "status": "unverified",
+      "reason": "passed the code screen (4 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Cummins",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "unverified",
+      "reason": "passed the code screen (3 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://www.powersystems.rehlko.com/sea/wp-content/uploads/d-series/d500u-0525.pdf",
+      "title": "Industrial Generator Set - D500U",
+      "status": "unverified",
+      "reason": "passed the code screen (3 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Kohler / Rehlko",
+      "pages": 5
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.014,
+  "gemini_usd": 0,
+  "seconds": 3.8,
+  "sub_pages": 5,
+  "spec_pages": 11
+}

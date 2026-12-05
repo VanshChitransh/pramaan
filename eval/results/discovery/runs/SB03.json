@@ -1,0 +1,99 @@
+{
+  "case_id": "SB03",
+  "split": "test",
+  "equipment_type": "distribution switchboards",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R01 accessibility",
+    "R02 feeder breaker mounting",
+    "R04 main bus rating",
+    "R05 main breaker frame",
+    "R06 bus material",
+    "R07 ground bus size",
+    "R10 SPD surge current per phase (service entrance)",
+    "R12 main breaker trip type",
+    "R16 enclosure mounting"
+  ],
+  "before_query": "distribution switchboards 1600 A 250 kA 65000 A 6 mm rear accessible copper datasheet",
+  "before": [
+    "https://productinfo.se.com/2746ct0101catalog/2746ct0101/2746CT0101%20Power%20Style%20QED%20Rear%20Connected%20Switchboard%20Catalog/en/2746CT0101%20(bookmap).pdf",
+    "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/distribution-switchboards-brochure-br01500001e.pdf"
+  ],
+  "queries": [
+    "distribution switchboards 1600 A 250 kA 65 kA 200 kAIC rear accessible copper datasheet",
+    "distribution switchboards 1600 A 250 kA 65 kA product data sheet pdf [OEM sites for switchboard]"
+  ],
+  "considered": [
+    {
+      "url": "https://productinfo.se.com/2746ct0101catalog/2746ct0101/2746CT0101%20Power%20Style%20QED%20Rear%20Connected%20Switchboard%20Catalog/en/2746CT0101%20(bookmap).pdf",
+      "title": "Power-Style™ QED-6 Rear-Connected Switchboard with MasterPacT™ and PowerPacT™ Circuit Breakers  Catalog",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: PDF is 25.8 MB; limit is 20 MB.",
+      "maker": "Schneider Electric (Square D)"
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/eaton-low-voltage-switchboards-switchgear-catalogues-ca015002en-ca.pdf",
+      "title": "Low Voltage Switchboards and Switchgear",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 82 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 82
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+      "title": "Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 52 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Siemens",
+      "pages": 52
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-switchboard-catalogue-ca015017en-en-gb-ca.pdf",
+      "title": "Low Voltage Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 76
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/distribution-switchboards-brochure-br01500001e.pdf",
+      "title": "The broadest offering in the industry",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Eaton",
+      "pages": 7
+    },
+    {
+      "url": "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=UgNlCmZUCH3igoOIfLJh5OrB3UqALud99o4%2B2HaV9VJa%2Fm0WVG7tuGCsqAmjXhQf",
+      "title": "— Switchboards",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "ABB",
+      "pages": 14
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/xenergy/eaton-xenergy-basic-xenergy-light-brochure-br014024en-en-us.pdf",
+      "title": "xEnergy Basic / xEnergy Light - Low-voltage switchboards up to 1600 A",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 16
+    },
+    {
+      "url": "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+      "title": "Switchboard MaxSB",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "ABB",
+      "pages": 12
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.007,
+  "gemini_usd": 0,
+  "seconds": 11.2,
+  "sub_pages": 3,
+  "spec_pages": 11
+}

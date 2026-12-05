@@ -1,0 +1,192 @@
+{
+ "system": "b0",
+ "case_id": "SB01",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1.5.a.b.e",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2026%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5.a.b.e",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2024%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2",
+   "attribute": "listing standard",
+   "required_value": "UL 891",
+   "spec_quote": "NEMA PB 2 and UL 891.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "UL 891",
+   "submittal_quote": "UL891. All bus bars are sized to limit",
+   "submittal_page": 3
+  },
+  {
+   "article_ref": "2.2.a",
+   "attribute": "voltage",
+   "required_value": "277 volts",
+   "spec_quote": "a. Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b",
+   "attribute": "continuous current main bus",
+   "required_value": "2000 amperes",
+   "spec_quote": "b. Continuous current rating of the main bus: 2000 amperes.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "2000 A",
+   "submittal_quote": "Main bus continuous rating 2000 A",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.a.b.e",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2026%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.e",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2024%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.a",
+   "attribute": "neutral bus",
+   "required_value": "100 percent",
+   "spec_quote": "(2) Neutral bus: rated 100 percent of the main bus continuous current",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.a",
+   "attribute": "listed labeled",
+   "required_value": "100 percent",
+   "spec_quote": "a. UL 489. UL listed and labeled, 100 percent rated main breaker,",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.a",
+   "attribute": "listing standard",
+   "required_value": "UL 489",
+   "spec_quote": "a. UL 489. UL listed and labeled, 100 percent rated main breaker,",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.a",
+   "attribute": "V",
+   "required_value": "480 volts",
+   "spec_quote": "480 volts.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.b",
+   "attribute": "breaker frame size",
+   "required_value": "2000 amperes",
+   "spec_quote": "b. Breaker frame size: 2000 amperes.",
+   "spec_page": 3,
+   "verdict": "COMPLIES",
+   "submitted_value": "2000 A",
+   "submittal_quote": "Main device Insulated case circuit breaker, 2000 A frame, individually",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.a.b.c",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2026%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.c",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2024%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.a",
+   "attribute": "listing standard",
+   "required_value": "UL 489",
+   "spec_quote": "a. UL 489. UL listed and labeled, standard rated branch breakers,",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.a",
+   "attribute": "V",
+   "required_value": "480 volts",
+   "spec_quote": "480 volts.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.a.b.d",
+   "attribute": "A",
+   "required_value": "1,200 amperes",
+   "spec_quote": "to 1,200 amperes or higher, provide arc energy reduction",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.5",
+   "attribute": "listing standard",
+   "required_value": "UL 891",
+   "spec_quote": "NEMA PB 2 and UL 891.",
+   "spec_page": 4,
+   "verdict": "COMPLIES",
+   "submitted_value": "UL 891",
+   "submittal_quote": "UL891. All bus bars are sized to limit",
+   "submittal_page": 3
+  },
+  {
+   "article_ref": "2.5.a.b",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2026%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.5.a.b",
+   "attribute": "ffc dod ufgs ufgs",
+   "required_value": "2024%",
+   "spec_quote": "Source: https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.5.a.b.c",
+   "attribute": "listing standard",
+   "required_value": "UL 891",
+   "spec_quote": "NEMA PB 2 and UL 891. Furnish reports which include results of production",
+   "spec_page": 5,
+   "verdict": "COMPLIES",
+   "submitted_value": "UL 891",
+   "submittal_quote": "UL891. All bus bars are sized to limit",
+   "submittal_page": 3
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 164
+}

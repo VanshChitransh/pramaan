@@ -1,0 +1,151 @@
+{
+  "case_id": "GN03",
+  "split": "test",
+  "equipment_type": "Diesel Engine Generators",
+  "makers": [
+    "Caterpillar",
+    "Cummins"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R04 finish paint",
+    "M manufacturer",
+    "R15 engine governor type"
+  ],
+  "before_query": "Diesel Engine Generators 5 % 500000 kW 625000 kVA 480 V Caterpillar, Cummins hydraulic governor datasheet",
+  "before": [
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+    "https://www.cummins.com/sites/default/files/2021-01/PSBU_026_KTAA19_600_625kVA_Rev-3.pdf"
+  ],
+  "queries": [
+    "Diesel Engine Generators 500000 kW 625000 kVA 480 V 60 Hz hydraulic governor NEMA MG 1 datasheet",
+    "Diesel Engine Generators 500000 kW 625000 kVA 480 V product data sheet pdf [spec's named makers: Caterpillar, Cummins]"
+  ],
+  "considered": [
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf",
+      "title": "C15 500 ekW/ 625 kVA 60 Hz/ 1800 rpm",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1112-05-GS-EPG-13041453.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0305-01.pdf",
+      "title": "500 ekW 625 kVA 60 Hz 1800 rpm 480 Volts",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9939-01-GS-EPG-9076241.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0374-01-GS-EPG-8606245.pdf",
+      "title": "C175-20 4000 ekW/ 5000 kVA 60 Hz/ 1800 rpm/ 12470 V",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "does not verifiably meet 1.02.H finish paint (MISSING)",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "does not verifiably meet 1.02.H finish paint (DEVIATES)",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "does not verifiably meet 1.02.H finish paint (MISSING)",
+      "maker": "Caterpillar",
+      "pages": 3
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.208447,
+  "gemini_usd": 0.208447,
+  "seconds": 305.4,
+  "sub_pages": 6,
+  "spec_pages": 10,
+  "checks": {
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf": {
+      "manufacturer": "Caterpillar",
+      "summary": {
+        "complies": 11,
+        "deviates": 2,
+        "missing": 12,
+        "not_sure": 1,
+        "coverage": 0.96
+      },
+      "usd": 0.0556379999999983,
+      "failing": {
+        "R04 finish paint": "MISSING",
+        "M manufacturer": "COMPLIES",
+        "R15 engine governor type": "COMPLIES"
+      }
+    },
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf": {
+      "manufacturer": "Caterpillar",
+      "summary": {
+        "complies": 13,
+        "deviates": 3,
+        "missing": 18,
+        "not_sure": 1,
+        "coverage": 0.97
+      },
+      "usd": 0.07433550000000011,
+      "failing": {
+        "R04 finish paint": "DEVIATES",
+        "M manufacturer": "COMPLIES",
+        "R15 engine governor type": "MISSING"
+      }
+    },
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf": {
+      "manufacturer": "Caterpillar",
+      "summary": {
+        "complies": 9,
+        "deviates": 1,
+        "missing": 12,
+        "not_sure": 3,
+        "coverage": 0.88
+      },
+      "usd": 0.06447299999999956,
+      "failing": {
+        "R04 finish paint": "MISSING",
+        "M manufacturer": "COMPLIES",
+        "R15 engine governor type": "MISSING"
+      }
+    }
+  },
+  "submittal": {
+    "manufacturer": "Generac"
+  },
+  "gemini_ledger_after": 22.67541999999997
+}

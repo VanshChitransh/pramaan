@@ -1,0 +1,571 @@
+{
+ "system": "ours",
+ "case_id": "GN01",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "1.4.A",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Caterpillar Tractor Company, Cummins Power Generation/Onan Corporation, Detroit Diesel Allison Division, Kohler Company, Stewart & Stevenson, or Waukesha-Pearce Industries",
+   "spec_quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following:\n 1. Caterpillar Tractor Company.\n 2. Cummins Power Generation/Onan Corporation..\n 3. Detroit Diesel Allison Division.\n 4. Kohler Company.\n 5. Stewart & Stevenson.\n 6. Waukesha-Pearce Industries.",
+   "spec_page": 1,
+   "submitted_value": "Cummins Inc.",
+   "submittal_quote": "Engine manufacturer Cummins Inc.",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "Cummins Inc. is a listed manufacturer (Cummins Power Generation/Onan Corporation)"
+  },
+  {
+   "article_ref": "1.4.D",
+   "attribute": "emissions compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "comply with all applicable Texas Commission on Environmental Quality (TCEQ) Regulations and Requirements for Houston-Galveston and EPA Tier Levels for Non-Road Engines currently in effect",
+   "spec_quote": "The generator set engine shall comply with all applicable Texas Commission on Environmental Quality (TCEQ) Regulations and Requirements for Houston-Galveston and shall comply with all applicable EPA Tier Levels for Non-Road Engines that is currently in effect for the Houston-Galveston area.",
+   "spec_page": 2,
+   "submitted_value": "EPA NSPS Stationary Emergency Tier 2",
+   "submittal_quote": "Emissions level: EPA NSPS Stationary Emergency Tier 2",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "The submittal indicates EPA NSPS Tier 2 stationary emergency compliance, but does not verify local TCEQ Houston-Galveston regulations. | The submittal indicates EPA NSPS Tier 2 stationary emergency compliance, but does not verify local TCEQ Houston-Galveston regulations."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "standby capacity (kW)",
+   "verdict": "COMPLIES",
+   "required_value": "500 kW",
+   "spec_quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF, with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "500 Standby",
+   "submittal_quote": "kW rating: 500 Standby",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submitted standby capacity is 500 kW as required."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "standby capacity (kVA)",
+   "verdict": "COMPLIES",
+   "required_value": "625000",
+   "spec_quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF, with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "625 kVA",
+   "submittal_quote": "Ratings 500 (625)",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "625 kVA ≥ 625 kVA required"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "power factor",
+   "verdict": "COMPLIES",
+   "required_value": "0.8-PF",
+   "spec_quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF, with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "0.8",
+   "submittal_quote": "Voltage x 1.73 x 0.8",
+   "submittal_page": 5,
+   "confidence": 0.74,
+   "note": "500 kW at 625 kVA corresponds to a rated 0.8 power factor, confirmed by the formula on page 5."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "output current",
+   "verdict": "COMPLIES",
+   "required_value": "752 amperes",
+   "spec_quote": "with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "753",
+   "submittal_quote": "277/480 347/600 821 753 602",
+   "submittal_page": 5,
+   "confidence": 0.66,
+   "note": "Standby full load current at 277/480V is 753 A, satisfying the 752 A requirement."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "voltage",
+   "verdict": "NOT_SURE",
+   "required_value": "480Y/277 volt",
+   "spec_quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "277/480",
+   "submittal_quote": "Voltage ranges 277/480",
+   "submittal_page": 5,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"277/480\"); evidence not found on the cited page | evidence not found on the cited page (p.5): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "phase configuration",
+   "verdict": "COMPLIES",
+   "required_value": "3",
+   "spec_quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "Three phase",
+   "submittal_quote": "Three phase table1",
+   "submittal_page": 5,
+   "confidence": 0.91,
+   "note": "3-phase = 3-phase required"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60",
+   "spec_quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "Frequency: 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "60 Hz = 60 Hz required"
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "motor starting kVA",
+   "verdict": "COMPLIES",
+   "required_value": "1,100 kVA for motor starting with a maximum voltage dip of 30%",
+   "spec_quote": "capable of developing 1,100 kVA for motor starting with a maximum voltage dip of 30% and while complying with the performance requirements specified herein.",
+   "spec_page": 4,
+   "submitted_value": "1896",
+   "submittal_quote": "PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "confidence": 0.74,
+   "note": "The selected B246 alternator provides 1896 kVA at 90% sustained voltage (10% dip), exceeding the required 1100 kVA at 30% dip."
+  },
+  {
+   "article_ref": "2.1.C.2",
+   "attribute": "excitation type",
+   "verdict": "COMPLIES",
+   "required_value": "permanent magnet generator (PMG) or equal",
+   "spec_quote": "A permanent magnet generator (PMG) or equal shall provide excitation power to the automatic voltage regulator",
+   "spec_page": 4,
+   "submitted_value": "PMG",
+   "submittal_quote": "PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "confidence": 0.74,
+   "note": "The generator includes PMG excitation."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "engine cylinder configuration",
+   "verdict": "DEVIATES",
+   "required_value": "16",
+   "spec_quote": "Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+   "spec_page": 4,
+   "submitted_value": "in-line 6 cylinder",
+   "submittal_quote": "Configuration Cast iron with replaceable wet cylinder liners, in-line 6 cylinder",
+   "submittal_page": 1,
+   "confidence": 0.91,
+   "note": "6 cylinder ≠ 16 cylinder required"
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "engine aspiration",
+   "verdict": "COMPLIES",
+   "required_value": "turbocharged/aftercooled or normally aspirated",
+   "spec_quote": "turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+   "spec_page": 4,
+   "submitted_value": "Turbocharged with air-to-air charge air-cooling",
+   "submittal_quote": "Aspiration Turbocharged with air-to-air charge air-cooling",
+   "submittal_page": 1,
+   "confidence": 0.72,
+   "note": "The engine features turbocharged aspiration with charge air-cooling."
+  },
+  {
+   "article_ref": "2.1.D.7",
+   "attribute": "fuel type",
+   "verdict": "COMPLIES",
+   "required_value": "No. 2 diesel fuel",
+   "spec_quote": "Diesel Fuel System: Recommended No. 2 diesel fuel.",
+   "spec_page": 4,
+   "submitted_value": "Diesel",
+   "submittal_quote": "Fuel type: Diesel",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The engine runs on diesel fuel."
+  },
+  {
+   "article_ref": "2.1.D.7",
+   "attribute": "full load fuel consumption",
+   "verdict": "COMPLIES",
+   "required_value": "shall not exceed 35.0 gph",
+   "spec_quote": "Average fuel consumption at full load shall not exceed 35.0 gph.",
+   "spec_page": 4,
+   "submitted_value": "34.4",
+   "submittal_quote": "US gph 11.6 18.8 25.7 34.4",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "Full load standby fuel consumption is 34.4 US gph, which does not exceed the 35.0 gph limit."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "cooling system type",
+   "verdict": "COMPLIES",
+   "required_value": "unit mounted radiator cooled",
+   "spec_quote": "Cooling System: The cooling system shall be unit mounted radiator cooled",
+   "spec_page": 4,
+   "submitted_value": "Optional set-mounted radiator cooling",
+   "submittal_quote": "Optional set-mounted radiator cooling",
+   "submittal_page": 2,
+   "confidence": 0.75,
+   "note": "The submittal selects a set-mounted radiator cooling configuration."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "cooling design ambient temperature",
+   "verdict": "COMPLIES",
+   "required_value": "122°F maximum ambient temperature",
+   "spec_quote": "Engine-driven pusher type cooling fan shall be sized to maintain safe operation at 122°F maximum ambient temperature.",
+   "spec_page": 4,
+   "submitted_value": "50 (122)",
+   "submittal_quote": "Ambient design, °C (°F) 50 (122)",
+   "submittal_page": 2,
+   "confidence": 0.74,
+   "note": "The selected optional set-mounted radiator cooling has an ambient design temperature of 50°C (122°F)."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "radiator airflow static restriction",
+   "verdict": "COMPLIES",
+   "required_value": "shall not be more than 0.5\" of water",
+   "spec_quote": "Airflow restriction from static pressure at the radiator discharge shall not be more than 0.5\" of water.",
+   "spec_page": 4,
+   "submitted_value": "0.12 (0.5)",
+   "submittal_quote": "Maximum cooling air flow static restriction, kPa (in H2O) 0.12 (0.5)",
+   "submittal_page": 2,
+   "confidence": 0.74,
+   "note": "The maximum static restriction is 0.5 in H2O, meeting the specification limit."
+  },
+  {
+   "article_ref": "2.1.E.2",
+   "attribute": "brake mean effective pressure (BMEP)",
+   "verdict": "DEVIATES",
+   "required_value": "shall not exceed 306 psi for four cycle engines",
+   "spec_quote": "The BMEP of a turbocharged engine producing rated generator capacity shall not exceed 306 psi for four cycle engines",
+   "spec_page": 5,
+   "submitted_value": "2433.9 (353.0)",
+   "submittal_quote": "BMEP at set rated load, kPa (psi) 2433.9 (353.0)",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The BMEP at set rated load is 353.0 psi, exceeding the allowable limit of 306 psi."
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "engine rated speed",
+   "verdict": "COMPLIES",
+   "required_value": "shall not exceed 1800 rpm",
+   "spec_quote": "The rpm of the engine shall not exceed 1800 rpm",
+   "spec_page": 5,
+   "submitted_value": "1800",
+   "submittal_quote": "Rated speed, rpm 1800",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Engine rated speed is 1800 rpm, which complies with the maximum allowable limit."
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "engine piston speed",
+   "verdict": "COMPLIES",
+   "required_value": "shall not exceed 2000'per minute",
+   "spec_quote": "and the engine piston speed shall not exceed 2000'per minute.",
+   "spec_page": 5,
+   "submitted_value": "10.1 (1995.0)",
+   "submittal_quote": "Piston speed, m/s (ft/min) 10.1 (1995.0)",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "Engine piston speed is 1995.0 ft/min, which does not exceed 2000 ft/min."
+  },
+  {
+   "article_ref": "2.1.G.2",
+   "attribute": "alternator temperature rise",
+   "verdict": "NOT_SURE",
+   "required_value": "within NEMA MG1-22.40 definition",
+   "spec_quote": "Temperature rise at rated load within NEMA MG1-22.40 definition.",
+   "spec_page": 5,
+   "submitted_value": "125 °C",
+   "submittal_quote": "Three phase table1 125 °C",
+   "submittal_page": 5,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"125 °C\"); evidence not found on the cited page | evidence not found on the cited page (p.5): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "1.2.A",
+   "attribute": "Provide standby engine-driven generator set work as shown, scheduled,\nindicated,",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide standby engine-driven generator set work as shown, scheduled,\nindicated, and as specified.",
+   "spec_page": 1,
+   "note": "Scope statement referencing drawings and schedules"
+  },
+  {
+   "article_ref": "1.4.E.1",
+   "attribute": "The entire generator system shall be assembled on the factory test bed and shall",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The entire generator system shall be assembled on the factory test bed and shall be submitted to the full factory standard test",
+   "spec_page": 2,
+   "note": "Factory testing requirement"
+  },
+  {
+   "article_ref": "1.4.E.1",
+   "attribute": "System shall be tested at 0.8 pf.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "System shall be tested at 0.8 pf.",
+   "spec_page": 2,
+   "note": "Factory testing requirement"
+  },
+  {
+   "article_ref": "1.4.E.1",
+   "attribute": "A strip chart recording shall be made of each unit to verify frequency, voltage ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A strip chart recording shall be made of each unit to verify frequency, voltage transient, and output power.",
+   "spec_page": 2,
+   "note": "Factory testing record submittal requirement"
+  },
+  {
+   "article_ref": "1.4.E.2",
+   "attribute": "The reporting form for the factory test shall be submitted to the Engineer for r",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The reporting form for the factory test shall be submitted to the Engineer for review with the Shop Drawings submittal",
+   "spec_page": 2,
+   "note": "Submittal procedure"
+  },
+  {
+   "article_ref": "1.4.E.2",
+   "attribute": "the Engineer shall be notified a minimum of one month prior to the factory test ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "the Engineer shall be notified a minimum of one month prior to the factory test so that an Owner's Representative can witness the test.",
+   "spec_page": 2,
+   "note": "Administrative notice requirement"
+  },
+  {
+   "article_ref": "1.4.E.2",
+   "attribute": "These tests shall be conducted in Houston, Texas, or Contractor shall pay for ai",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "These tests shall be conducted in Houston, Texas, or Contractor shall pay for air fare, accommodations, and similar expenses, so that the Owner's Representative can witness the test.",
+   "spec_page": 2,
+   "note": "Administrative / commercial requirement"
+  },
+  {
+   "article_ref": "1.4.F",
+   "attribute": "The performance tests of the generating set series shall be in accordance with p",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The performance tests of the generating set series shall be in accordance with procedures certified by an independent testing laboratory.",
+   "spec_page": 2,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "1.4.F.4",
+   "attribute": "Torsigraph analysis per MIL-STD-705B, Method 504.2.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Torsigraph analysis per MIL-STD-705B, Method 504.2.",
+   "spec_page": 2,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "1.4.G",
+   "attribute": "engaged in the production of engine- alternator sets and associated controls for",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "engaged in the production of engine- alternator sets and associated controls for a minimum of 10 years, so there is one source of supply and responsibility.",
+   "spec_page": 2,
+   "note": "Manufacturer qualifications requirement"
+  },
+  {
+   "article_ref": "1.4.H",
+   "attribute": "All equipment bearing a manufacturer's guarantee, such as electrical equipment, ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "All equipment bearing a manufacturer's guarantee, such as electrical equipment, devices, components, and similar items, shall be construed to have a 5 year parts, travel, and labor guarantee to the Owner by the manufacturer.",
+   "spec_page": 2,
+   "note": "Warranty requirement"
+  },
+  {
+   "article_ref": "1.5.A.1",
+   "attribute": "A written description of the system operation (written the this specification fo",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A written description of the system operation (written the this specification format) with all exceptions and/or deviations clearly hi-lited or identified.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative item."
+  },
+  {
+   "article_ref": "1.5.A.2",
+   "attribute": "Completely identified and marked catalog cuts of all associated equipment and de",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Completely identified and marked catalog cuts of all associated equipment and devices, with all non-applicable items crossed out, and applicable equipment or devices clearly hi-lited or identified.",
+   "spec_page": 3,
+   "note": "Submittal procedure requirement."
+  },
+  {
+   "article_ref": "1.5.A.3",
+   "attribute": "A written description of the maximum \"starting\" and \"running\" kVAs and kWs of th",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A written description of the maximum \"starting\" and \"running\" kVAs and kWs of the system equipment (charts and graphs will not be acceptable).",
+   "spec_page": 3,
+   "note": "Submittal documentation requirement."
+  },
+  {
+   "article_ref": "1.5.A.4",
+   "attribute": "A floor plan sketch complete with a dimensional description of the standby elect",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A floor plan sketch complete with a dimensional description of the standby electric power system and associated equipment, locating the system equipment and accessories within the allotted space.",
+   "spec_page": 3,
+   "note": "Submittal drawings requirement."
+  },
+  {
+   "article_ref": "1.5.A.5",
+   "attribute": "Interconnection wiring diagrams to indicate terminal connections between the rem",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Interconnection wiring diagrams to indicate terminal connections between the remote alarm annunciator panel and the electric set.",
+   "spec_page": 3,
+   "note": "Submittal drawing requirement."
+  },
+  {
+   "article_ref": "1.5.A.6",
+   "attribute": "Complete bill of material for all equipment.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Complete bill of material for all equipment.",
+   "spec_page": 3,
+   "note": "Submittal administrative item."
+  },
+  {
+   "article_ref": "1.5.A.7",
+   "attribute": "Complete warranty information as specified.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Complete warranty information as specified.",
+   "spec_page": 3,
+   "note": "Warranty/admin submittal."
+  },
+  {
+   "article_ref": "1.5.A.8",
+   "attribute": "A notarized letter from the system supplier certifying compliance with all requi",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A notarized letter from the system supplier certifying compliance with all requirements of this Specification.",
+   "spec_page": 3,
+   "note": "Administrative certification letter."
+  },
+  {
+   "article_ref": "1.5.A.9",
+   "attribute": "Performance test as specified in Paragraph 1.04/E of this Section.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Performance test as specified in Paragraph 1.04/E of this Section.",
+   "spec_page": 3,
+   "note": "Submittal test documentation."
+  },
+  {
+   "article_ref": "1.5.A.10",
+   "attribute": "Additional information as required in Section 16002.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Additional information as required in Section 16002.",
+   "spec_page": 3,
+   "note": "Administrative cross-reference to another section."
+  },
+  {
+   "article_ref": "1.6.A",
+   "attribute": "The standby generator set(s) shall be stored at the factory until they must be s",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The standby generator set(s) shall be stored at the factory until they must be shipped to the job site to prevent building construction delay.",
+   "spec_page": 3,
+   "note": "Storage and handling procedure."
+  },
+  {
+   "article_ref": "1.6.B",
+   "attribute": "The standby generator set(s) shall be crated and covered to protect it from dama",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The standby generator set(s) shall be crated and covered to protect it from damage during shipment and subsequent storage at the job site.",
+   "spec_page": 3,
+   "note": "Packaging, shipping, and storage handling procedure."
+  },
+  {
+   "article_ref": "2.1.H",
+   "attribute": "Breaker frame and trip ratings shall be as shown on the drawings.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Breaker frame and trip ratings shall be as shown on the drawings.",
+   "spec_page": 6,
+   "note": "Ratings are only indicated as shown on drawings."
+  },
+  {
+   "article_ref": "2.1.H",
+   "attribute": "Circuit breaker manufacturer and type for all breakers serving emergency and sta",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Circuit breaker manufacturer and type for all breakers serving emergency and standby loads shall match the project electrical gear package to provide compatibility for selective coordination required by the NEC.",
+   "spec_page": 6,
+   "note": "Dependent on project-specific electrical gear package selection."
+  },
+  {
+   "article_ref": "2.1.I.7",
+   "attribute": "A light beam oscilloscope test for the specific generator set, by model and seri",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A light beam oscilloscope test for the specific generator set, by model and serial number shall be provided for the two step loads listed hereinbelow. Certified test results shall be reported via a strip chart recorder and submitted with generator factory test results.",
+   "spec_page": 6,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.1.I.7.a",
+   "attribute": "0% to 25% kW load at 0.4 lagging PF.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "0% to 25% kW load at 0.4 lagging PF.",
+   "spec_page": 6,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.1.I.7.b",
+   "attribute": "0% to 50% kW load at 0.4 lagging PF.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "0% to 50% kW load at 0.4 lagging PF.",
+   "spec_page": 6,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.1.J",
+   "attribute": "The top of the instrument panel shall not be more than 6'-6\" above finished floo",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The top of the instrument panel shall not be more than 6'-6\" above finished floor.",
+   "spec_page": 7,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.1.K.1",
+   "attribute": "located as shown on the Drawings",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "located as shown on the Drawings",
+   "spec_page": 8,
+   "note": "Value is only as shown on drawings."
+  },
+  {
+   "article_ref": "2.1.K.6",
+   "attribute": "The tank shall not extend outside the dimensions of the standard generator set s",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The tank shall not extend outside the dimensions of the standard generator set skid base.",
+   "spec_page": 9,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.1.K.6",
+   "attribute": "The second set of fuel level switch contacts shall be wired to a terminal block ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The second set of fuel level switch contacts shall be wired to a terminal block for field wiring to the fuel oil control panel.",
+   "spec_page": 9,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.1.K.7",
+   "attribute": "Provisions for stub up of electrical and fuel connections shall be within the fo",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provisions for stub up of electrical and fuel connections shall be within the footprint of the generator set base rails.",
+   "spec_page": 9,
+   "note": "needs shop drawings, not a product data sheet"
+  }
+ ],
+ "cost_usd": 0.059231,
+ "latency_ms": 98360,
+ "meta": {
+  "spec_usd": 0.23864475,
+  "summary": {
+   "complies": 17,
+   "deviates": 2,
+   "missing": 0,
+   "not_sure": 3,
+   "coverage": 0.86
+  },
+  "manufacturer": "Cummins Inc.",
+  "replay_ms": 98638
+ }
+}

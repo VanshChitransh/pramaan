@@ -1,0 +1,75 @@
+{
+ "system": "b1",
+ "case_id": "easy-rejected-casework",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.09968175,
+ "latency_ms": 181801,
+ "meta": {
+  "tokens_in": 4494,
+  "tokens_out": 25683,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.4.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "Accuride International, Inc.",
+   "spec_quote": "Basis of Design: Accuride International, Inc.",
+   "spec_page": 4,
+   "submitted_value": "Grass America Inc.",
+   "submittal_quote": "Grass America Inc. reserves the right to change product specification at any time without notice and without incurring responsibility for existing units.",
+   "submittal_page": 1,
+   "note": "Grass America Inc. is submitted instead of basis of design manufacturer Accuride International, Inc., and substitutions require architect approval."
+  },
+  {
+   "article_ref": "2.4.A.2.a.1",
+   "attribute": "load capacity, medium duty",
+   "verdict": "DEVIATES",
+   "required_value": "100 lbs. minimum",
+   "spec_quote": "Drawer slides rated for 100 lbs. minimum; soft-close feature available.",
+   "spec_page": 4,
+   "submitted_value": "75 lb",
+   "submittal_quote": "Load: 75 lb,",
+   "submittal_page": 1,
+   "note": "The submitted drawer slides have a load capacity of 75 lb, which is less than the required 100 lbs minimum for medium duty grade."
+  },
+  {
+   "article_ref": "2.4.A.2.b.1",
+   "attribute": "load capacity, extra heavy duty",
+   "verdict": "DEVIATES",
+   "required_value": "250 lbs. minimum",
+   "spec_quote": "Drawer slides rated for 250 lbs. minimum; soft-close feature not available.",
+   "spec_page": 4,
+   "submitted_value": "75 lb",
+   "submittal_quote": "Load: 75 lb,",
+   "submittal_page": 1,
+   "note": "The submitted drawer slides are rated for 75 lb, failing the specified 250 lbs minimum for extra heavy duty grade."
+  },
+  {
+   "article_ref": "2.4.A.3.a",
+   "attribute": "slide extension",
+   "verdict": "DEVIATES",
+   "required_value": "Full extension",
+   "spec_quote": "Full extension.",
+   "spec_page": 4,
+   "submitted_value": "3/4\"",
+   "submittal_quote": "Slide Extension: 3/4\"",
+   "submittal_page": 1,
+   "note": "The submittal indicates a 3/4-inch slide extension rather than the required full extension."
+  },
+  {
+   "article_ref": "2.4.A.3.b",
+   "attribute": "soft-close, stay-closed feature",
+   "verdict": "DEVIATES",
+   "required_value": "Soft-close, stay-closed feature where indicated above.",
+   "spec_quote": "Soft-close, stay-closed feature where indicated above.",
+   "spec_page": 4,
+   "submitted_value": "parallel self-closing action",
+   "submittal_quote": "The slides feature a bottom lip for easy location, parallel self-closing action, premium quality, and side stability.",
+   "submittal_page": 1,
+   "note": "The submitted slides provide parallel self-closing action rather than the required soft-close, stay-closed feature."
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "system": "b1",
+ "case_id": "GN04",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.08587425,
+ "latency_ms": 126297,
+ "meta": {
+  "tokens_in": 14954,
+  "tokens_out": 19909,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.8.F",
+   "attribute": "applicable standard ISO 8528-1",
+   "verdict": "COMPLIES",
+   "required_value": "ISO 8528-1",
+   "spec_quote": "8528-1-18...............Reciprocating Internal Combustion Engine Driven\n Alternating Current Generating Sets - Part 1:\n Application, Ratings and Performance",
+   "spec_page": 6,
+   "submitted_value": "ISO 8528",
+   "submittal_quote": "Prime Power (PRP) is in accordance with ISO 8528.",
+   "submittal_page": 4,
+   "note": "The submittal confirms prime power rating compliance with ISO 8528."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "power rating duty",
+   "verdict": "COMPLIES",
+   "required_value": "Prime Power",
+   "spec_quote": "1. Power Rating: Prime Power",
+   "spec_page": 7,
+   "submitted_value": "455 Prime",
+   "submittal_quote": "kW rating: 500 Standby\n455 Prime",
+   "submittal_page": 1,
+   "note": "The unit is rated for Prime Power."
+  },
+  {
+   "article_ref": "2.1.C.2",
+   "attribute": "voltage",
+   "verdict": "COMPLIES",
+   "required_value": "277/480V",
+   "spec_quote": "2. Voltage: 277/480V",
+   "spec_page": 7,
+   "submitted_value": "277/480",
+   "submittal_quote": "277/480",
+   "submittal_page": 5,
+   "note": "The selected alternator feature code B246 provides 277/480 V output."
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "rated power (kW)",
+   "verdict": "DEVIATES",
+   "required_value": "500 kW",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "submitted_value": "455 Prime",
+   "submittal_quote": "kW rating: 500 Standby\n455 Prime",
+   "submittal_page": 1,
+   "note": "The generator Prime rating is only 455 kW, failing the required 500 kW prime power rating."
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "rated power (kVA)",
+   "verdict": "DEVIATES",
+   "required_value": "625 kVA continuous",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "submitted_value": "455 (569)",
+   "submittal_quote": "Ratings 500 (625) 455 (569)",
+   "submittal_page": 1,
+   "note": "The generator Prime rating is only 569 kVA, failing the required 625 kVA continuous rating."
+  },
+  {
+   "article_ref": "2.1.C.4",
+   "attribute": "power factor",
+   "verdict": "COMPLIES",
+   "required_value": "0.8 lagging",
+   "spec_quote": "4. Power Factor: 0.8 lagging",
+   "spec_page": 7,
+   "submitted_value": "0.8",
+   "submittal_quote": "Voltage x 1.73 x 0.8",
+   "submittal_page": 5,
+   "note": "The ratings and calculations are based on a 0.8 power factor (455 kW / 569 kVA = 0.8)."
+  },
+  {
+   "article_ref": "2.1.C.5",
+   "attribute": "generator application",
+   "verdict": "MISSING",
+   "required_value": "stand-alone",
+   "spec_quote": "5. Engine Generator Application: stand-alone",
+   "spec_page": 7,
+   "note": "The submittal does not explicitly state the application is stand-alone."
+  },
+  {
+   "article_ref": "2.1.C.6",
+   "attribute": "fuel type",
+   "verdict": "COMPLIES",
+   "required_value": "diesel",
+   "spec_quote": "6. Fuel: diesel",
+   "spec_page": 7,
+   "submitted_value": "Diesel",
+   "submittal_quote": "Fuel type: Diesel",
+   "submittal_page": 1,
+   "note": "The specified fuel type is diesel."
+  },
+  {
+   "article_ref": "2.1.C.7",
+   "attribute": "voltage regulation",
+   "verdict": "MISSING",
+   "required_value": "+ 2% (maximum) (No Load to Full Load)",
+   "spec_quote": "7. Voltage Regulation: + 2% (maximum) (No Load to Full Load)\n (standalone applications)",
+   "spec_page": 7,
+   "note": "The submittal does not state the voltage regulation percentage."
+  },
+  {
+   "article_ref": "2.1.C.8",
+   "attribute": "number of phases",
+   "verdict": "COMPLIES",
+   "required_value": "3 Phase",
+   "spec_quote": "8. Phases: 3 Phase, Wye",
+   "spec_page": 7,
+   "submitted_value": "Three phase",
+   "submittal_quote": "Three phase table",
+   "submittal_page": 5,
+   "note": "The submittal provides a three-phase output."
+  },
+  {
+   "article_ref": "2.1.C.8",
+   "attribute": "phase connection",
+   "verdict": "MISSING",
+   "required_value": "Wye",
+   "spec_quote": "8. Phases: 3 Phase, Wye",
+   "spec_page": 7,
+   "note": "The submittal does not state whether the winding configuration is Wye."
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "operating altitude capability",
+   "verdict": "COMPLIES",
+   "required_value": "305 meters (1,000 feet) above sea level",
+   "spec_quote": "Each component of the engine generator system shall be capable of\n operating at 305 meters (1,000 feet) above sea level in a ventilated room",
+   "spec_page": 7,
+   "submitted_value": "up to 2250 m (7382 ft)",
+   "submittal_quote": "Genset may be operated at up to 2250 m (7382 ft) and 40°C (104°F) without power \nderation.",
+   "submittal_page": 4,
+   "note": "The unit operates up to 2250 m without deration, satisfying the 305 m requirement."
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "maximum ambient operating temperature",
+   "verdict": "COMPLIES",
+   "required_value": "40 °C (104 °F)",
+   "spec_quote": "maximum of 40 °C (104 °F) in summer.",
+   "spec_page": 7,
+   "submitted_value": "40°C (104°F)",
+   "submittal_quote": "Genset may be operated at up to 2250 m (7382 ft) and 40°C (104°F) without power \nderation.",
+   "submittal_page": 4,
+   "note": "The unit operates up to 40 °C without deration, meeting the maximum summer ambient requirement."
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "minimum ambient operating temperature",
+   "verdict": "MISSING",
+   "required_value": "4 °C (40 °F)",
+   "spec_quote": "average ambient air temperature ranging from a minimum of 4 °C (40 °F) in winter",
+   "spec_page": 7,
+   "note": "The submittal does not specify the minimum operating ambient temperature."
+  },
+  {
+   "article_ref": "2.2.B",
+   "attribute": "minimum cylinders",
+   "verdict": "COMPLIES",
+   "required_value": "Minimum four cylinders",
+   "spec_quote": "B. Minimum four cylinders.",
+   "spec_page": 8,
+   "submitted_value": "in-line 6 cylinder",
+   "submittal_quote": "Cast iron with replaceable wet cylinder \nliners, in-line 6 cylinder",
+   "submittal_page": 1,
+   "note": "The engine has 6 cylinders, meeting the 4-cylinder minimum."
+  },
+  {
+   "article_ref": "2.2.C",
+   "attribute": "cold start capability",
+   "verdict": "MISSING",
+   "required_value": "start in a 4.5 °C (40 °F) ambient temperature while using No. 2 diesel fuel oil without starting aids",
+   "spec_quote": "C. The engine shall be able to start in a 4.5 ?C (40 ?F) ambient\n temperature while using No. 2 diesel fuel oil without the use of\n starting aids such as glow plugs and ether injections.",
+   "spec_page": 8,
+   "note": "The submittal does not state starting capabilities at 4.5 °C without starting aids."
+  },
+  {
+   "article_ref": "2.2.D",
+   "attribute": "electric coolant heater",
+   "verdict": "MISSING",
+   "required_value": "maintaining the coolant temperature between 32-38 °C (90-100 °F)",
+   "spec_quote": "D. The engine shall be equipped with electric heater for maintaining the\n coolant temperature between 32-38 °C (90-100 °F), or as recommended by\n the manufacturer.",
+   "spec_page": 8,
+   "note": "The submittal does not indicate an electric coolant heater is included."
+  },
+  {
+   "article_ref": "2.3.A",
+   "attribute": "governor type",
+   "verdict": "MISSING",
+   "required_value": "Isochronous, electronic type",
+   "spec_quote": "A. Isochronous, electronic type.",
+   "spec_page": 8,
+   "note": "The submittal does not state the governor type."
+  },
+  {
+   "article_ref": "2.3.B",
+   "attribute": "steady-state speed band",
+   "verdict": "MISSING",
+   "required_value": "shall not exceed plus or minus 0.33% at 60 Hz",
+   "spec_quote": "B. Steady-state speed band at 60 Hz shall not exceed plus or minus 0.33%.",
+   "spec_page": 8,
+   "note": "The submittal does not provide the steady-state speed band."
+  },
+  {
+   "article_ref": "2.5.B.1",
+   "attribute": "day tank construction",
+   "verdict": "MISSING",
+   "required_value": "welded steel integral day tank with double-wall fuel containment",
+   "spec_quote": "1. Each engine generator shall be provided with a welded steel\n integral day tank with double-wall\n fuel containment.",
+   "spec_page": 9,
+   "note": "The submittal does not include a fuel day tank."
+  },
+  {
+   "article_ref": "2.5.B.2",
+   "attribute": "day tank capacity",
+   "verdict": "MISSING",
+   "required_value": "capacity to supply fuel to the engine for a 4-hour period at 100% rated load without being refilled",
+   "spec_quote": "2. Each day tank shall have capacity to supply fuel to the engine for a 4-hour period at 100%\n rated load without being refilled,",
+   "spec_page": 9,
+   "note": "The submittal does not show a day tank or its capacity."
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "cooling system configuration",
+   "verdict": "COMPLIES",
+   "required_value": "Liquid-cooled, closed loop, with fin-tube radiator mounted on the engine generator, and integral engine driven circulating pump",
+   "spec_quote": "A. Liquid-cooled, closed loop, with fin-tube radiator mounted on the engine generator, and\n integral engine driven circulating pump, as shown on the drawings.",
+   "spec_page": 11,
+   "submitted_value": "Standard set-mounted radiator cooling outline: 0500-3326",
+   "submittal_quote": "Standard set-mounted radiator cooling outline: 0500-3326",
+   "submittal_page": 1,
+   "note": "A standard set-mounted radiator cooling system is provided."
+  },
+  {
+   "article_ref": "2.6.B",
+   "attribute": "radiator ambient cooling capability",
+   "verdict": "COMPLIES",
+   "required_value": "not be less than the cooling requirements of the engine generator and its lubricating oil while operating continuously at 100% of its specified rating",
+   "spec_quote": "B. Cooling capacity shall not be less than the cooling requirements of the\n engine generator and its lubricating oil while operating continuously\n at 100% of its specified rating.",
+   "spec_page": 11,
+   "submitted_value": "40 (104)",
+   "submittal_quote": "Ambient design, °C (°F) 40 (104)",
+   "submittal_page": 2,
+   "note": "The standard radiator is designed for full operation at 40 °C ambient."
+  },
+  {
+   "article_ref": "2.7.A.1",
+   "attribute": "air cleaner",
+   "verdict": "MISSING",
+   "required_value": "engine-mounted air cleaner with replaceable dry filter and dirty filter indicator",
+   "spec_quote": "1. Provide an engine-mounted air cleaner with replaceable dry filter\n and dirty filter indicator.",
+   "spec_page": 12,
+   "note": "The submittal gives air cleaner restriction limits but does not describe the air cleaner construction or filter indicator."
+  },
+  {
+   "article_ref": "2.7.B.1",
+   "attribute": "turbocharger",
+   "verdict": "COMPLIES",
+   "required_value": "engine-mounted, driven by the engine gases, securely braced against vibration and adequately lubricated by the engine's filtered lubrication system",
+   "spec_quote": "1. Where a turbocharger is required, they shall be engine-mounted,\n driven by the engine gases, securely braced against vibration and\n adequately lubricated by the engine's filtered lubrication system.",
+   "spec_page": 12,
+   "submitted_value": "Turbocharged with air-to-air charge air-cooling",
+   "submittal_quote": "Turbocharged with air-to-air charge \nair-cooling",
+   "submittal_page": 1,
+   "note": "The engine is turbocharged with air-to-air charge air-cooling."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "exhaust muffler",
+   "verdict": "MISSING",
+   "required_value": "critical grade type",
+   "spec_quote": "2. Exhaust Muffler: Shall be critical grade type and capable of the\n following noise attenuation:",
+   "spec_page": 12,
+   "note": "The submittal does not specify a critical grade exhaust muffler."
+  },
+  {
+   "article_ref": "2.8.D.1",
+   "attribute": "battery charger listing",
+   "verdict": "MISSING",
+   "required_value": "UL 1236",
+   "spec_quote": "1. A current-limiting battery charger, conforming to UL 1236, shall be\n provided and shall automatically recharge the batteries.",
+   "spec_page": 14,
+   "note": "No battery charger details or UL 1236 certification are included in the submittal."
+  },
+  {
+   "article_ref": "2.11.A",
+   "attribute": "generator construction",
+   "verdict": "MISSING",
+   "required_value": "Synchronous, amortisseur windings, bracket-bearing, self-venting, rotating-field type connected directly to the engine",
+   "spec_quote": "A. Synchronous, amortisseur windings, bracket-bearing, self-venting,\n rotating-field type connected directly to the engine.",
+   "spec_page": 14,
+   "note": "The submittal does not state whether the alternator has amortisseur windings, bracket bearings, or direct engine coupling."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker",
+   "verdict": "MISSING",
+   "required_value": "molded-case, electronic-trip type, and 100% rated, complying with UL 489",
+   "spec_quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type,\n and 100% rated, complying with UL 489.",
+   "spec_page": 15,
+   "note": "The submittal does not specify a circuit breaker."
+  },
+  {
+   "article_ref": "2.13.C.5.c",
+   "attribute": "automatic voltage regulator",
+   "verdict": "MISSING",
+   "required_value": "3-phase automatic voltage regulator immune to waveform distortion",
+   "spec_quote": "c. Provide a 3-phase automatic voltage regulator immune to waveform\n distortion.",
+   "spec_page": 20,
+   "note": "The submittal does not describe the automatic voltage regulator."
+  },
+  {
+   "article_ref": "2.16.C",
+   "attribute": "enclosure sound attenuation",
+   "verdict": "MISSING",
+   "required_value": "maximum 85 dBA at 1525 mm (5 feet) from any side, top and bottom to no more than 75 dBA when measured at 15 m (50 feet)",
+   "spec_quote": "C. Enclosure shall be weatherproof and sound-attenuated (maximum 85 dBA at\n 1525 mm (5 feet) from any side, top and bottom to no more than 75 dBA\n when measured at 15 m (50 feet) horizontally from any part of the\n enclosure).",
+   "spec_page": 21,
+   "note": "The submittal references a separate sound data sheet MSP-177 but does not provide enclosure sound attenuation data."
+  }
+ ]
+}

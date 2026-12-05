@@ -1,0 +1,87 @@
+{
+ "system": "b1",
+ "case_id": "easy-equal-painting",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.033948,
+ "latency_ms": 38863,
+ "meta": {
+  "tokens_in": 5534,
+  "tokens_out": 7946,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.1.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "Sherwin-Williams Company",
+   "spec_quote": "1. Sherwin-Williams Company; “Pro-Mar 200 Zero VOC “.",
+   "spec_page": 3,
+   "submitted_value": "Benjamin Moore & Co.",
+   "submittal_quote": "Benjamin Moore & Co., 101 Paragon Drive, Montvale, NJ 07645",
+   "submittal_page": 1,
+   "note": "Benjamin Moore is not the listed manufacturer, but non-exclusive manufacturers and equals are permitted subject to approval."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "MPI approval listing",
+   "verdict": "COMPLIES",
+   "required_value": "Listed in MPI Approved Products Lists",
+   "spec_quote": "MPI Standards: Products shall comply with MPI standards indicated and shall be listed in its \"MPI Approved Products Lists.\"",
+   "spec_page": 3,
+   "submitted_value": "MPI 54, 141, 147",
+   "submittal_quote": "MPI 54, 141, 147",
+   "submittal_page": 1,
+   "note": "The product is listed under MPI standards 54, 141, and 147."
+  },
+  {
+   "article_ref": "2.2.A.1",
+   "attribute": "product line",
+   "verdict": "COMPLIES",
+   "required_value": "Manufacturer's premium or professional product line",
+   "spec_quote": "Provide products from manufacturer's premium or professional product line.",
+   "spec_page": 3,
+   "submitted_value": "PREMIUM INTERIOR PAINT & PRIMER",
+   "submittal_quote": "PREMIUM INTERIOR PAINT & PRIMER",
+   "submittal_page": 1,
+   "note": "The product is designated as a premium interior paint."
+  },
+  {
+   "article_ref": "2.2.C.2",
+   "attribute": "VOC content",
+   "verdict": "COMPLIES",
+   "required_value": "5 g/L",
+   "spec_quote": "Nonflat Paints and Coatings: 5 g/L.",
+   "spec_page": 3,
+   "submitted_value": "0 g/L",
+   "submittal_quote": "VOC 0 g/L",
+   "submittal_page": 1,
+   "note": "The submitted VOC content of 0 g/L does not exceed the maximum limit of 5 g/L."
+  },
+  {
+   "article_ref": "1.3.C",
+   "attribute": "gloss level (MPI Gloss Level 5)",
+   "verdict": "COMPLIES",
+   "required_value": "35 to 70 units at 60 degrees",
+   "spec_quote": "MPI Gloss Level 5: 35 to 70 units at 60 degrees, according to ASTM D 523.",
+   "spec_page": 1,
+   "submitted_value": "50 – 60 @ 60°",
+   "submittal_quote": "Sheen / Gloss 50 – 60 @ 60°",
+   "submittal_page": 1,
+   "note": "The submitted gloss of 50 to 60 units at 60 degrees meets MPI Gloss Level 5 (35 to 70 units at 60 degrees)."
+  },
+  {
+   "article_ref": "3.7.D.1.c",
+   "attribute": "topcoat MPI category",
+   "verdict": "COMPLIES",
+   "required_value": "MPI #147",
+   "spec_quote": "Topcoat: Latex, interior, institutional low odor/VOC, semi-gloss (Gloss Level 5), MPI #147.",
+   "spec_page": 7,
+   "submitted_value": "MPI 54, 141, 147",
+   "submittal_quote": "MPI 54, 141, 147",
+   "submittal_page": 1,
+   "note": "The submittal confirms compliance with MPI category 147."
+  }
+ ]
+}

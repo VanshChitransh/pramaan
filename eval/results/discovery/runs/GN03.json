@@ -1,0 +1,97 @@
+{
+  "case_id": "GN03",
+  "split": "test",
+  "equipment_type": "Diesel Engine Generators",
+  "makers": [
+    "Caterpillar",
+    "Cummins"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R01 engine-generator manufacturer (closed list)",
+    "R02 alternator manufacturer (closed list)",
+    "R19 governor type"
+  ],
+  "before_query": "Diesel Engine Generators 5 % 50 1800 rpm 24 V DC hydraulic Class H datasheet",
+  "before": [
+    "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd350-350kw-diesel-generator-mps-specsheet.pdf",
+    "https://www.gillettegenerators.com/wp-content/uploads/2025/10/SPC4-SPVD-5000-ULS-20250624.pdf",
+    "https://www.foleyinc.com/wp-content/uploads/2025/02/200-kw-tier-4LEHE1835-00_1-small.pdf"
+  ],
+  "queries": [
+    "Diesel Engine Generators 500 kW 625 kVA 1800 rpm 60 Hz hydraulic Class H datasheet",
+    "Diesel Engine Generators 500 kW 625 kVA 1800 rpm product data sheet pdf [spec's named makers: Caterpillar, Cummins]"
+  ],
+  "considered": [
+    {
+      "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE0480-00.pdf",
+      "title": "",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-03-GS-EPG-13041449.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0305-01.pdf",
+      "title": "500 ekW 625 kVA 60 Hz 1800 rpm 480 Volts",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1112-05-GS-EPG-13041453.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=PDS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Performance Data Sheet",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Caterpillar",
+      "pages": 2
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.014,
+  "gemini_usd": 0,
+  "seconds": 4.9,
+  "sub_pages": 6,
+  "spec_pages": 10
+}

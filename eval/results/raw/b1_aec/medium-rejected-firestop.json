@@ -1,0 +1,111 @@
+{
+ "system": "b1",
+ "case_id": "medium-rejected-firestop",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.01610925,
+ "latency_ms": 20840,
+ "meta": {
+  "tokens_in": 6054,
+  "tokens_out": 3085,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.1.A.2.a",
+   "attribute": "testing agency classification marking",
+   "verdict": "MISSING",
+   "required_value": "UL in its \"Fire Resistance Directory\" or Intertek Group in its \"Directory of Listed Building Products\"",
+   "spec_quote": "Penetration firestopping systems shall bear classification marking of a qualified testing agency. 1) UL in its \"Fire Resistance Directory.\" 2) Intertek Group in its \"Directory of Listed Building Products.\"",
+   "spec_page": 2,
+   "note": "The submittal does not show any UL Fire Resistance Directory or Intertek listing for penetration firestopping."
+  },
+  {
+   "article_ref": "2.2.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "3M Fire Protection Products, Hilti, Inc., or Specified Technologies, Inc. (non-exclusive)",
+   "spec_quote": "Manufacturers: Subject to compliance with requirements, available manufacturers offering products that may be incorporated into the Work include, but are not limited to, the following: a. 3M Fire Protection Products. b. Hilti, Inc. c. Specified Technologies, Inc.",
+   "spec_page": 3,
+   "submitted_value": "GE / Henkel",
+   "submittal_quote": "GE is a registered trademark of General Electric Company and is used under trademark license by Henkel.",
+   "submittal_page": 5,
+   "note": "The product is manufactured by Henkel under the GE brand; the spec manufacturer list is non-limiting, which requires engineer approval."
+  },
+  {
+   "article_ref": "2.2.B",
+   "attribute": "wall fire-test standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM E814 or UL 1479, based on testing at a positive pressure differential of 0.01-inch wg",
+   "spec_quote": "Penetrations in Fire-Resistance-Rated Walls: Penetration firestopping systems with ratings determined per ASTM E814 or UL 1479, based on testing at a positive pressure differential of 0.01-inch wg.",
+   "spec_page": 3,
+   "note": "No ASTM E814 or UL 1479 fire test data is provided in the submittal."
+  },
+  {
+   "article_ref": "2.2.B.1",
+   "attribute": "wall F-rating",
+   "verdict": "MISSING",
+   "required_value": "Not less than the fire-resistance rating of constructions penetrated",
+   "spec_quote": "F-Rating: Not less than the fire-resistance rating of constructions penetrated.",
+   "spec_page": 3,
+   "note": "The submittal contains no F-ratings for wall assemblies."
+  },
+  {
+   "article_ref": "2.2.C.1",
+   "attribute": "horizontal assembly F-rating",
+   "verdict": "MISSING",
+   "required_value": "At least one hour, but not less than the fire-resistance rating of constructions penetrated",
+   "spec_quote": "F-Rating: At least one hour, but not less than the fire-resistance rating of constructions penetrated.",
+   "spec_page": 3,
+   "note": "The submittal contains no F-ratings for horizontal assemblies."
+  },
+  {
+   "article_ref": "2.2.C.2",
+   "attribute": "horizontal assembly T-rating",
+   "verdict": "MISSING",
+   "required_value": "At least one hour, but not less than the fire-resistance rating of constructions penetrated except for floor penetrations within the cavity of a wall",
+   "spec_quote": "T-Rating: At least one hour, but not less than the fire-resistance rating of constructions penetrated except for floor penetrations within the cavity of a wall.",
+   "spec_page": 3,
+   "note": "The submittal contains no T-ratings for horizontal assemblies."
+  },
+  {
+   "article_ref": "2.2.D.1",
+   "attribute": "smoke barrier L-rating",
+   "verdict": "MISSING",
+   "required_value": "Not exceeding 5.0 cfm/sq. ft. of penetration opening at and no more than 50-cfm cumulative total for any 100 sq. ft. at both ambient and elevated temperatures",
+   "spec_quote": "L-Rating: Not exceeding 5.0 cfm/sq. ft. of penetration opening at and no more than 50-cfm cumulative total for any 100 sq. ft. at both ambient and elevated temperatures.",
+   "spec_page": 3,
+   "note": "The submittal does not provide air leakage (L-rating) data per UL 1479."
+  },
+  {
+   "article_ref": "2.2.E",
+   "attribute": "flame-spread index",
+   "verdict": "MISSING",
+   "required_value": "less than 25 per ASTM E84",
+   "spec_quote": "Exposed Penetration Firestopping Systems: Flame-spread and smoke-developed indexes of less than 25 and 450, respectively, per ASTM E84.",
+   "spec_page": 3,
+   "note": "The submittal does not state an ASTM E84 flame-spread index."
+  },
+  {
+   "article_ref": "2.2.E",
+   "attribute": "smoke-developed index",
+   "verdict": "MISSING",
+   "required_value": "less than 450 per ASTM E84",
+   "spec_quote": "Exposed Penetration Firestopping Systems: Flame-spread and smoke-developed indexes of less than 25 and 450, respectively, per ASTM E84.",
+   "spec_page": 3,
+   "note": "The submittal does not state an ASTM E84 smoke-developed index."
+  },
+  {
+   "article_ref": "2.2.E.1",
+   "attribute": "VOC content",
+   "verdict": "COMPLIES",
+   "required_value": "250 g/L or less",
+   "spec_quote": "Sealant shall have a VOC content of 250 g/L or less.",
+   "spec_page": 3,
+   "submitted_value": "31 g/l",
+   "submittal_quote": "VOC Content: 3% by weight CARB 31 g/l SCAQMD rule 1168",
+   "submittal_page": 2,
+   "note": "The submitted VOC content of 31 g/L is less than the required maximum of 250 g/L."
+  }
+ ]
+}

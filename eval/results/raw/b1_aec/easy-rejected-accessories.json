@@ -1,0 +1,177 @@
+{
+ "system": "b1",
+ "case_id": "easy-rejected-accessories",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.0213405,
+ "latency_ms": 35500,
+ "meta": {
+  "tokens_in": 2414,
+  "tokens_out": 5208,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.01.B",
+   "attribute": "manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "Bobrick Washroom Equipment, Inc., AJW Architectural Products, ASI - American Specialties, Inc, or Bradley Corporation",
+   "spec_quote": "A. Basis of Design: Bobrick Washroom Equipment, Inc..\nB. Commercial Toilet, Shower, and Bath Accessories:\n1. AJW Architectural Products: www.ajw.com.\n2. ASI - American Specialties, Inc: www.americanspecialties.com.\n3. Bradley Corporation: www.bradleycorp.com.",
+   "spec_page": 1,
+   "submitted_value": "Frost Products Ltd.",
+   "submittal_quote": "Specification sheet, Frost Products Ltd. Code 941",
+   "submittal_page": 1,
+   "note": "The submitted manufacturer Frost Products Ltd. is not an approved manufacturer listed in the specification."
+  },
+  {
+   "article_ref": "2.04.F.4",
+   "attribute": "product model",
+   "verdict": "DEVIATES",
+   "required_value": "Bobrick B-165",
+   "spec_quote": "4. Product: Bobrick B-165",
+   "spec_page": 2,
+   "submitted_value": "Code 941",
+   "submittal_quote": "Specification sheet, Frost Products Ltd. Code 941",
+   "submittal_page": 1,
+   "note": "The submittal provides Frost Code 941 rather than the specified Bobrick B-165."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "glass type",
+   "verdict": "DEVIATES",
+   "required_value": "annealed float glass",
+   "spec_quote": "Framed Mirrors: Stainless steel framed, 1/4 inch thick annealed float glass; ASTM C1036.",
+   "spec_page": 2,
+   "submitted_value": "Tempered glass",
+   "submittal_quote": "Stock Series Mirrors, Tempered Glass",
+   "submittal_page": 1,
+   "note": "The submittal specifies tempered glass instead of the required annealed float glass."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "glass thickness",
+   "verdict": "DEVIATES",
+   "required_value": "1/4 inch",
+   "spec_quote": "Framed Mirrors: Stainless steel framed, 1/4 inch thick annealed float glass; ASTM C1036.",
+   "spec_page": 2,
+   "submitted_value": "4mm",
+   "submittal_quote": "4mm glass with shock resistant primary back.",
+   "submittal_page": 1,
+   "note": "The submitted 4mm (approx. 5/32 inch) glass is thinner than the required 1/4 inch (6.35 mm)."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "mirror glass standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM C1036",
+   "spec_quote": "Framed Mirrors: Stainless steel framed, 1/4 inch thick annealed float glass; ASTM C1036.",
+   "spec_page": 2,
+   "note": "The submittal does not indicate compliance with ASTM C1036."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "frame material",
+   "verdict": "COMPLIES",
+   "required_value": "Stainless steel",
+   "spec_quote": "Framed Mirrors: Stainless steel framed, 1/4 inch thick annealed float glass; ASTM C1036.",
+   "spec_page": 2,
+   "submitted_value": "stainless steel",
+   "submittal_quote": "One piece 24 ga. stainless steel channel frame provides rigid assembly.",
+   "submittal_page": 1,
+   "note": "The submittal specifies a stainless steel frame."
+  },
+  {
+   "article_ref": "2.04.F.1.a",
+   "attribute": "size - Senior Leaders Quarters",
+   "verdict": "DEVIATES",
+   "required_value": "36 by 48 inches",
+   "spec_quote": "a. Location: Senior Leaders Quarters: 36 by 48 inches.",
+   "spec_page": 2,
+   "submitted_value": "up to 24” x 36”",
+   "submittal_quote": "Vandal resistant mirror, Tempered glass, 24” x 36”",
+   "submittal_page": 1,
+   "note": "The submitted series only provides sizes up to 24\" x 36\" and does not provide the required 36\" x 48\" mirror."
+  },
+  {
+   "article_ref": "2.04.F.1.b",
+   "attribute": "size - Restrooms",
+   "verdict": "NOT_SURE",
+   "required_value": "18 by 30 inches",
+   "spec_quote": "b. Location: Restrooms 18 by 30 inches.",
+   "spec_page": 2,
+   "submitted_value": "18” x 30”",
+   "submittal_quote": "Code 941-1830TG: Vandal resistant mirror, Tempered glass, 18” x 30”",
+   "submittal_page": 1,
+   "note": "The catalog page lists 18\" x 30\" among multiple available sizes, but does not indicate which option is being provided."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame thickness",
+   "verdict": "DEVIATES",
+   "required_value": "0.05 inch",
+   "spec_quote": "2. Frame: 0.05 inchangle shapes, with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "submitted_value": "24 ga.",
+   "submittal_quote": "One piece 24 ga. stainless steel channel frame provides rigid assembly.",
+   "submittal_page": 1,
+   "note": "The submitted 24-gauge frame (approximately 0.024-0.025 inch) fails to meet the 0.05 inch thickness requirement."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame corner construction",
+   "verdict": "MISSING",
+   "required_value": "mitered and welded and ground corners",
+   "spec_quote": "2. Frame: 0.05 inchangle shapes, with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "note": "The submittal does not state that corners are mitered, welded, and ground."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame hanging system",
+   "verdict": "COMPLIES",
+   "required_value": "tamperproof hanging system",
+   "spec_quote": "2. Frame: 0.05 inchangle shapes, with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "submitted_value": "Vandal resistant concealed three way mounting",
+   "submittal_quote": "Vandal resistant concealed three way mounting.",
+   "submittal_page": 1,
+   "note": "The submittal indicates vandal-resistant concealed mounting."
+  },
+  {
+   "article_ref": "2.04.F.2",
+   "attribute": "frame finish",
+   "verdict": "DEVIATES",
+   "required_value": "satin finish",
+   "spec_quote": "2. Frame: 0.05 inchangle shapes, with mitered and welded and ground corners, and tamperproof hanging system; satin finish.",
+   "spec_page": 2,
+   "submitted_value": "bright annealed finish",
+   "submittal_quote": "Comes in bright annealed finish.",
+   "submittal_page": 1,
+   "note": "The submittal provides a bright annealed finish instead of the specified satin finish."
+  },
+  {
+   "article_ref": "2.04.F.3",
+   "attribute": "backing thickness and material",
+   "verdict": "NOT_SURE",
+   "required_value": "Full-mirror sized, minimum 0.03 inch galvanized steel sheet",
+   "spec_quote": "3. Backing: Full-mirror sized, minimum 0.03 inch galvanized steel sheet and nonabsorptive filler material.",
+   "spec_page": 2,
+   "submitted_value": "Full galvanized back panel",
+   "submittal_quote": "Full galvanized back panel.",
+   "submittal_page": 1,
+   "note": "The submittal states a full galvanized back panel is provided but does not specify the sheet thickness."
+  },
+  {
+   "article_ref": "2.04.F.3",
+   "attribute": "backing filler material",
+   "verdict": "NOT_SURE",
+   "required_value": "nonabsorptive filler material",
+   "spec_quote": "3. Backing: Full-mirror sized, minimum 0.03 inch galvanized steel sheet and nonabsorptive filler material.",
+   "spec_page": 2,
+   "submitted_value": "shock resistant primary back",
+   "submittal_quote": "4mm glass with shock resistant primary back.",
+   "submittal_page": 1,
+   "note": "The submittal notes a shock resistant primary back but does not confirm if it is nonabsorptive filler material."
+  }
+ ]
+}

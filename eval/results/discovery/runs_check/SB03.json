@@ -1,0 +1,166 @@
+{
+  "case_id": "SB03",
+  "split": "test",
+  "equipment_type": "distribution switchboards",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R01 accessibility",
+    "R02 feeder breaker mounting",
+    "R03 enclosure support type",
+    "R07 bus material",
+    "R08 equipment ground bus bar size",
+    "R09 main circuit breaker trip type",
+    "R12 SPD surge current capability per phase",
+    "R15 main bus ampere rating",
+    "R17 main circuit breaker frame rating"
+  ],
+  "before_query": "distribution switchboards 250000 A 1600 A 3 phase 100 % rear accessible free standing datasheet",
+  "before": [
+    "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+    "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/distribution-switchboards-brochure-br01500001e.pdf"
+  ],
+  "queries": [
+    "distribution switchboards 250 kA 1600 A 480 V 65 kA rear accessible free standing datasheet",
+    "distribution switchboards 250 kA 1600 A 480 V product data sheet pdf [OEM sites for switchboard]"
+  ],
+  "considered": [
+    {
+      "url": "https://library.e.abb.com/public/fb20e32702824746a7a0d3b0160ff474/1VAL088301-TG_RevB_ReliaGearSB_TechGuide_digital_temp.pdf?x-sign=QMSuF6ZkaesOvchqpxRRcOjMViVbP6PIN2CMAblOl0srOTwigLA4HPt4mZPMrS7x",
+      "title": "",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://library.e.abb.com/public/fb20e32702824746a7a0d3b0160ff474/1VAL088301-TG_RevB_Relia",
+      "maker": "ABB"
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/eaton-low-voltage-switchboards-switchgear-catalogues-ca015002en-ca.pdf",
+      "title": "Low Voltage Switchboards and Switchgear",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 82 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 82
+    },
+    {
+      "url": "https://library.e.abb.com/public/334b956a84db4f7fbd22e805bba20da8/1SQC088003B0201_en_G_ReliaGear%C2%AE%20SB%20Switchboards%20Descriptive%20Bulletin.pdf?x-sign=MnKNRFgFDJQghZn%2B8smA2CqFRk5fOtvzZSi1LlVMgLL%2BSQ2g1MCt8m4yBMdcOKyV",
+      "title": "— ReliaGear ® SB Switchboards",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "ABB",
+      "pages": 28
+    },
+    {
+      "url": "https://www.vertiv.com/49b2e9/globalassets/products/critical-power/switchgear/vertiv-powerboard-ul891-switchboard/vertiv-powerboard-ul891-switchboard-quick-ship-program-data-sheet-sl-71366.pdf",
+      "title": "Vertiv™ PowerBoard Flex quick ship program",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Vertiv",
+      "pages": 4
+    },
+    {
+      "url": "https://library.e.abb.com/public/5a10942def5b48a7b95eae7613d333f0/1SXU900201L0201_ABB%20ReliaGear%20Switchboard%20PS_0717.pdf?x-sign=IOHftZloMWZb6%2FKqwMkuK6CPErVuTjapsE+R3H3NWOaxVpvpKLhuwBSbpQD087ce",
+      "title": "ReliaGear® Switchboard",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "ABB",
+      "pages": 1
+    },
+    {
+      "url": "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+      "title": "Switchboard MaxSB",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.A accessibility (not checked)",
+      "maker": "ABB",
+      "pages": 12
+    },
+    {
+      "url": "https://www.vertiv.com/4a921f/globalassets/shared/vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+      "title": "Vertiv™ PowerBoard Go",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.A accessibility (DEVIATES)",
+      "maker": "Vertiv",
+      "pages": 1
+    },
+    {
+      "url": "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=UgNlCmZUCH3igoOIfLJh5OrB3UqALud99o4%2B2HaV9VJa%2Fm0WVG7tuGCsqAmjXhQf",
+      "title": "— Switchboards",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.A accessibility (DEVIATES)",
+      "maker": "ABB",
+      "pages": 14
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.21145999999999998,
+  "gemini_usd": 0.21145999999999998,
+  "seconds": 302.6,
+  "sub_pages": 3,
+  "spec_pages": 11,
+  "checks": {
+    "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf": {
+      "summary": {
+        "complies": 11,
+        "deviates": 2,
+        "missing": 7,
+        "not_sure": 0,
+        "coverage": 1
+      },
+      "usd": 0.0635204999999992,
+      "failing": {
+        "R01 accessibility": "not checked",
+        "R02 feeder breaker mounting": "DEVIATES",
+        "R03 enclosure support type": "COMPLIES",
+        "R07 bus material": "COMPLIES",
+        "R08 equipment ground bus bar size": "MISSING",
+        "R09 main circuit breaker trip type": "COMPLIES",
+        "R12 SPD surge current capability per phase": "MISSING",
+        "R15 main bus ampere rating": "COMPLIES",
+        "R17 main circuit breaker frame rating": "not checked"
+      }
+    },
+    "https://www.vertiv.com/4a921f/globalassets/shared/vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf": {
+      "summary": {
+        "complies": 2,
+        "deviates": 5,
+        "missing": 1,
+        "not_sure": 7,
+        "coverage": 0.53
+      },
+      "usd": 0.04421925000000115,
+      "failing": {
+        "R01 accessibility": "DEVIATES",
+        "R02 feeder breaker mounting": "DEVIATES",
+        "R03 enclosure support type": "not checked",
+        "R07 bus material": "NOT_SURE",
+        "R08 equipment ground bus bar size": "MISSING",
+        "R09 main circuit breaker trip type": "not checked",
+        "R12 SPD surge current capability per phase": "NOT_SURE",
+        "R15 main bus ampere rating": "NOT_SURE",
+        "R17 main circuit breaker frame rating": "not checked"
+      }
+    },
+    "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=UgNlCmZUCH3igoOIfLJh5OrB3UqALud99o4%2B2HaV9VJa%2Fm0WVG7tuGCsqAmjXhQf": {
+      "summary": {
+        "complies": 5,
+        "deviates": 7,
+        "missing": 7,
+        "not_sure": 7,
+        "coverage": 0.73
+      },
+      "usd": 0.10372050000000144,
+      "failing": {
+        "R01 accessibility": "DEVIATES",
+        "R02 feeder breaker mounting": "DEVIATES",
+        "R03 enclosure support type": "DEVIATES",
+        "R07 bus material": "NOT_SURE",
+        "R08 equipment ground bus bar size": "MISSING",
+        "R09 main circuit breaker trip type": "not checked",
+        "R12 SPD surge current capability per phase": "NOT_SURE",
+        "R15 main bus ampere rating": "NOT_SURE",
+        "R17 main circuit breaker frame rating": "NOT_SURE"
+      }
+    }
+  },
+  "submittal": {},
+  "gemini_ledger_after": 21.936336249999975
+}

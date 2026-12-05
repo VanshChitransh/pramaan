@@ -1,0 +1,897 @@
+{
+ "system": "b2",
+ "case_id": "GN01",
+ "model": "gemini-4-carbon",
+ "cost_usd": 0.97102,
+ "latency_ms": 458627,
+ "meta": {
+  "tokens_in": 74965,
+  "tokens_out": 33558,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.3.A.1",
+   "attribute": "NEC compliance",
+   "verdict": "MISSING",
+   "required_value": "NEC (NFPA 70) latest edition",
+   "spec_quote": "Equipment shall comply with applicable sections of the latest edition of the following standards: 1. NEC.",
+   "spec_page": 1,
+   "note": "The submittal does not mention NEC (NFPA 70) compliance."
+  },
+  {
+   "article_ref": "1.3.A.2",
+   "attribute": "NFPA 37 compliance",
+   "verdict": "MISSING",
+   "required_value": "NFPA 37 latest edition",
+   "spec_quote": "2. NFPA 37 and NFPA 110.",
+   "spec_page": 1,
+   "note": "The submittal does not state compliance with NFPA 37."
+  },
+  {
+   "article_ref": "1.3.A.2",
+   "attribute": "NFPA 110 compliance",
+   "verdict": "MISSING",
+   "required_value": "NFPA 110 latest edition",
+   "spec_quote": "2. NFPA 37 and NFPA 110.",
+   "spec_page": 1,
+   "note": "The submittal references ISO 8528 for Emergency Standby Power but does not state NFPA 110 compliance."
+  },
+  {
+   "article_ref": "1.3.A.3",
+   "attribute": "IEEE compliance",
+   "verdict": "MISSING",
+   "required_value": "IEEE standards latest edition",
+   "spec_quote": "Comply with applicable Institute of Electrical and Electronics Engineers, Inc. (IEEE) standards pertaining to generator construction.",
+   "spec_page": 1,
+   "note": "The submittal does not state compliance with IEEE generator standards."
+  },
+  {
+   "article_ref": "1.3.A.4",
+   "attribute": "NEMA compliance",
+   "verdict": "MISSING",
+   "required_value": "NEMA standards latest edition",
+   "spec_quote": "4. NEMA.",
+   "spec_page": 1,
+   "note": "The submittal does not state compliance with NEMA standards."
+  },
+  {
+   "article_ref": "1.3.A.5",
+   "attribute": "ANSI compliance",
+   "verdict": "MISSING",
+   "required_value": "ANSI standards latest edition",
+   "spec_quote": "5. ANSI.",
+   "spec_page": 1,
+   "note": "The submittal does not state compliance with ANSI standards."
+  },
+  {
+   "article_ref": "1.4.A",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Caterpillar Tractor Company, Cummins Power Generation/Onan Corporation, Detroit Diesel Allison Division, Kohler Company, Stewart & Stevenson, or Waukesha-Pearce Industries",
+   "spec_quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following: 1. Caterpillar Tractor Company. 2. Cummins Power Generation/Onan Corporation..",
+   "spec_page": 1,
+   "submitted_value": "Cummins Inc.",
+   "submittal_quote": "Engine manufacturer Cummins Inc.",
+   "submittal_page": 1,
+   "note": "Cummins Inc. is an approved manufacturer listed in the specification."
+  },
+  {
+   "article_ref": "1.4.F",
+   "attribute": "independent laboratory certified prototype testing",
+   "verdict": "NOT_SURE",
+   "required_value": "prototype tested per procedures certified by an independent testing laboratory",
+   "spec_quote": "The performance tests of the generating set series shall be in accordance with procedures certified by an independent testing laboratory. The manufacturer shall have successfully tested a prototype of the generating set series offered",
+   "spec_page": 2,
+   "submitted_value": "PTS-145",
+   "submittal_quote": "Prototype test summary data sheet: PTS-145",
+   "submittal_page": 1,
+   "note": "The submittal references prototype test summary sheet PTS-145, which is not included to verify independent laboratory certification and all specified tests."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "fuel type",
+   "verdict": "COMPLIES",
+   "required_value": "diesel",
+   "spec_quote": "Provide a new diesel outdoor rated engine-driven generator set, complete with safety devices, main output breaker, weatherproof enclosure and vibration isolators.",
+   "spec_page": 3,
+   "submitted_value": "Diesel",
+   "submittal_quote": "Fuel type: Diesel",
+   "submittal_page": 1,
+   "note": "The submitted generator set is diesel fueled."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "service duty rating",
+   "verdict": "COMPLIES",
+   "required_value": "continuous standby service",
+   "spec_quote": "Unit shall be capable of continuous standby service.",
+   "spec_page": 3,
+   "submitted_value": "500 Standby",
+   "submittal_quote": "kW rating: 500 Standby",
+   "submittal_page": 1,
+   "note": "The unit is rated for standby service (Emergency Standby Power per ISO 8528 for the duration of a utility outage)."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "standby real power capacity",
+   "verdict": "COMPLIES",
+   "required_value": "500 kW",
+   "spec_quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF, with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "500 Standby",
+   "submittal_quote": "kW rating: 500 Standby",
+   "submittal_page": 1,
+   "note": "The generator set is rated for 500 kW standby capacity."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "standby apparent power capacity",
+   "verdict": "COMPLIES",
+   "required_value": "625 kVA",
+   "spec_quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF",
+   "spec_page": 3,
+   "submitted_value": "500 (625) kW (kVAStrings",
+   "submittal_quote": "Standby Prime Continuous kW (kVA) kW (kVA) kW (kVA) Ratings 500 (625) 455 (569) ",
+   "submittal_page": 1,
+   "note": "Wait"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "rated power factor",
+   "verdict": "COMPLIES",
+   "required_value": "0.8-PF",
+   "spec_quote": "The engine-generator set, as a unit, shall be rated for a continuous standby capacity of 500 kW and 625 kVA at 0.8-PF",
+   "spec_page": 3,
+   "submitted_value": "0.8",
+   "submittal_quote": "Voltage x 1.73 x 0.8",
+   "submittal_page": 5,
+   "note": "The three-phase standby rating of 500 kW / 625 kVA and current formula use a 0.8 power factor."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "rated output current",
+   "verdict": "COMPLIES",
+   "required_value": "752 amperes",
+   "spec_quote": "with an output of 752 amperes while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "753 amps",
+   "submittal_quote": "277/480 753",
+   "submittal_page": 5,
+   "note": "The standby full-load current rating at 277/480 V is 753 A, which meets the 752 A requirement."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "output voltage",
+   "verdict": "COMPLIES",
+   "required_value": "480Y/277 volt",
+   "spec_quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "277/480",
+   "submittal_quote": "277/480",
+   "submittal_page": 5,
+   "note": "Highlighted alternator option B246 is rated for 277/480 V."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "phases",
+   "verdict": "COMPLIES",
+   "required_value": "3-phase",
+   "spec_quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "Three phase",
+   "submittal_quote": "Three phase output",
+   "submittal_page": 5,
+   "note": "Three-phase output is selected in the alternator data section."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "wire configuration",
+   "verdict": "NOT_SURE",
+   "required_value": "4-wire",
+   "spec_quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "277/480",
+   "submittal_quote": "277/480",
+   "submittal_page": 5,
+   "note": "A 277/480 V three-phase rating implies a wye neutral voltage, but 4-wire output connections are not explicitly stated."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60 Hz",
+   "spec_quote": "while generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power",
+   "spec_page": 3,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "Frequency: 60 Hz",
+   "submittal_page": 1,
+   "note": "The submitted generator set is rated for 60 Hz."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "short circuit current response",
+   "verdict": "MISSING",
+   "required_value": "adequate for first cycle tripping of circuit breakers and clearing of fuses",
+   "spec_quote": "The engine generator set short circuit current response shall be adequate for first cycle tripping of circuit breakers and clearing of fuses",
+   "spec_page": 4,
+   "note": "Short-circuit current response data is not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "motor starting kVA and maximum voltage dip",
+   "verdict": "COMPLIES",
+   "required_value": "1,100 kVA with maximum voltage dip of 30%",
+   "spec_quote": "and the motor generator set shall be capable of developing 1,100 kVA for motor starting with a maximum voltage dip of 30%",
+   "spec_page": 4,
+   "submitted_value": "1896 kVA (at 90% sustained voltage, PMG) and 515 Surge kW",
+   "submittal_quote": "Motor starting kVA (at 90% sustained voltage) Shunt PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "note": "Selected alternator B246 with PMG develops 1,896 motor starting kVA at 90% sustained voltage (10% voltage dip), exceeding 1,100 kVA at 30% dip."
+  },
+  {
+   "article_ref": "2.1.C.2",
+   "attribute": "excitation system",
+   "verdict": "COMPLIES",
+   "required_value": "permanent magnet generator (PMG) or equal",
+   "spec_quote": "A permanent magnet generator (PMG) or equal shall provide excitation power to the automatic voltage regulator for immunity from voltage distortion caused by nonlinear SCR controlled loads on the generator.",
+   "spec_page": 4,
+   "submitted_value": "PMG",
+   "submittal_quote": "Motor starting kVA (at 90% sustained voltage) Shunt PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "note": "Highlighted alternator feature code B246 provides a PMG motor starting rating (with Shunt greyed out), confirming PMG excitation."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "engine cylinder count",
+   "verdict": "DEVIATES",
+   "required_value": "8, 12, or 16 cylinder",
+   "spec_quote": "Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine, water-cooled with mounted water pump.",
+   "spec_page": 4,
+   "submitted_value": "in-line 6 cylinder",
+   "submittal_quote": "Cast iron with replaceable wet cylinder liners, in-line 6 cylinder",
+   "submittal_page": 1,
+   "note": "The submitted Cummins QSX15-G9 engine is an in-line 6-cylinder engine rather than an 8-, 12-, or 16-cylinder engine."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "engine cycle",
+   "verdict": "MISSING",
+   "required_value": "4 cycle",
+   "spec_quote": "Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+   "spec_page": 4,
+   "note": "The submittal does not state whether the engine is 4-cycle."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "engine aspiration",
+   "verdict": "COMPLIES",
+   "required_value": "turbocharged/aftercooled or normally aspirated",
+   "spec_quote": "Engine shall be an 8, 12, or 16 cylinder, 4 cycle, turbocharged/aftercooled or normally aspirated fuel injected full diesel engine",
+   "spec_page": 4,
+   "submitted_value": "Turbocharged with air-to-air charge air-cooling",
+   "submittal_quote": "Aspiration Turbocharged with air-to-air charge air-cooling",
+   "submittal_page": 1,
+   "note": "Turbocharging with air-to-air charge air-cooling satisfies turbocharged/aftercooled aspiration."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "engine fuel injection",
+   "verdict": "MISSING",
+   "required_value": "fuel injected",
+   "spec_quote": "turbocharged/aftercooled or normally aspirated fuel injected full diesel engine, water-cooled with mounted water pump.",
+   "spec_page": 4,
+   "note": "Fuel injection is not explicitly stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "engine cooling medium",
+   "verdict": "COMPLIES",
+   "required_value": "water-cooled",
+   "spec_quote": "fuel injected full diesel engine, water-cooled with mounted water pump.",
+   "spec_page": 4,
+   "submitted_value": "Coolant capacity (with radiator), L (US gal) 57.9 (15.3Values",
+   "submittal_quote": "Coolant capacity (with radiator), L (US gal) 57.9 (15.3) ",
+   "submittal_page": 2,
+   "note": "The engine uses a liquid radiator cooling system."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "mounted water pump",
+   "verdict": "MISSING",
+   "required_value": "mounted water pump",
+   "spec_quote": "fuel injected full diesel engine, water-cooled with mounted water pump.",
+   "spec_page": 4,
+   "note": "A mounted water pump is not mentioned in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.1",
+   "attribute": "intake and exhaust valves",
+   "verdict": "MISSING",
+   "required_value": "heat-resisting alloy steel, free rotating, with replaceable exhaust valve seat inserts",
+   "spec_quote": "Valves: Intake and exhaust valves shall be heat-resisting alloy steel, free rotating. Exhaust valve seat inserts shall be replaceable.",
+   "spec_page": 4,
+   "note": "Valve materials, rotation, and replaceable exhaust seat inserts are not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.2",
+   "attribute": "battery charging alternator",
+   "verdict": "MISSING",
+   "required_value": "belt-driven, 24 volt negative ground, 35 amp dc, with transistorized voltage regulator",
+   "spec_quote": "Battery Charging: Belt-driven engine alternator; 24 volt negative ground 35 amp dc, with transistorized voltage regulator.",
+   "spec_page": 4,
+   "note": "Battery charging alternator details are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.3",
+   "attribute": "engine governor",
+   "verdict": "MISSING",
+   "required_value": "electronic speed-sensing governor, isochronous no load to full load, speed droop externally adjustable from isochronous to 5%",
+   "spec_quote": "Governor: Electronic speed-sensing governor capable of isochronous frequency regulation from no load to full rated load. Speed droop shall be externally adjustable from isochronous to 5%.",
+   "spec_page": 4,
+   "note": "Governor type, frequency regulation, and droop adjustment are not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.4",
+   "attribute": "air, fuel, and lube oil filters",
+   "verdict": "MISSING",
+   "required_value": "replaceable elements + clear glass",
+   "spec_quote": "Filters: Air cleaner, fuel and lube oil filters shall have replaceable elements + clear glass.",
+   "spec_page": 4,
+   "note": "Filter construction details are not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.5",
+   "attribute": "starting system",
+   "verdict": "MISSING",
+   "required_value": "remote 24 volt, 2-wire, negative ground, positive shift gear engaging electric starter, cranking limiter",
+   "spec_quote": "Starting System: Remote 24 volt, 2-wire, negative ground, starting system, positive shift, gear engaging electric starter, cranking limiter.",
+   "spec_page": 4,
+   "note": "Starting system specifications are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.6",
+   "attribute": "lubrication system",
+   "verdict": "MISSING",
+   "required_value": "forced feed gear design lube oil pump, full pressure lubrication, dual full flow oil filters, oil level indicator, low oil pressure shutdown, lube oil cooler, oil pressure gauge",
+   "spec_quote": "Lubrication System: Forced feed gear design lube oil pump; full pressure lubrication to all bearings; dual, full flow oil filters; oil level indicator; low oil pressure shutdown; lube oil cooler; and oil pressure gauge.",
+   "spec_page": 4,
+   "note": "Only lube oil capacity is listed; pump, filters, cooler, indicators, and shutdowns are omitted."
+  },
+  {
+   "article_ref": "2.1.D.7",
+   "attribute": "recommended fuel grade",
+   "verdict": "NOT_SURE",
+   "required_value": "No. 2 diesel fuel",
+   "spec_quote": "Diesel Fuel System: Recommended No. 2 diesel fuel.",
+   "spec_page": 4,
+   "submitted_value": "Diesel",
+   "submittal_quote": "Fuel type: Diesel",
+   "submittal_page": 1,
+   "note": "The submittal specifies Diesel fuel generally without stating No. 2 diesel grade."
+  },
+  {
+   "article_ref": "2.1.D.7",
+   "attribute": "fuel system components",
+   "verdict": "MISSING",
+   "required_value": "fuel transfer pump, automatic fuel shutoff, fuel oil/water separator, and fuel filters",
+   "spec_quote": "System shall be fuel injected and shall include a fuel transfer pump, automatic fuel shutoff, fuel oil/water separator, and fuel filters.",
+   "spec_page": 4,
+   "note": "Fuel system components are not described in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.7",
+   "attribute": "full-load fuel consumption",
+   "verdict": "COMPLIES",
+   "required_value": "not exceed 35.0 gph",
+   "spec_quote": "Average fuel consumption at full load shall not exceed 35.0 gph.",
+   "spec_page": 4,
+   "submitted_value": "34.4 US gph",
+   "submittal_quote": "US gph 11.6 18.8 25.7 34.4",
+   "submittal_page": 1,
+   "note": "Full-load standby fuel consumption is 34.4 US gph, which does not exceed 35.0 gph."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "radiator cooling configuration",
+   "verdict": "COMPLIES",
+   "required_value": "unit mounted radiator cooled",
+   "spec_quote": "Cooling System: The cooling system shall be unit mounted radiator cooled, self-sealing prelubricated coolant pump",
+   "spec_page": 4,
+   "submitted_value": "Optional set-mounted radiator cooling",
+   "submittal_quote": "Optional set-mounted radiator cooling",
+   "submittal_page": 2,
+   "note": "Set-mounted radiator cooling is selected in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "coolant pump, fan, guard, and cooling controls",
+   "verdict": "MISSING",
+   "required_value": "self-sealing prelubricated coolant pump, belt driven pusher fan with wire guard, thermostat control, high coolant temperature shutdown, low coolant level shutdown",
+   "spec_quote": "self-sealing prelubricated coolant pump; belt driven pusher fan with wire guard; thermostat temperature control; high coolant temperature shutdown; low coolant level shutdown; intercooler.",
+   "spec_page": 4,
+   "note": "Coolant pump design, belt-driven pusher fan with wire guard, thermostat, and coolant shutdown devices are not detailed in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "intercooler",
+   "verdict": "COMPLIES",
+   "required_value": "intercooler",
+   "spec_quote": "thermostat temperature control; high coolant temperature shutdown; low coolant level shutdown; intercooler.",
+   "spec_page": 4,
+   "submitted_value": "air-to-air charge air-cooling",
+   "submittal_quote": "Aspiration Turbocharged with air-to-air charge air-cooling",
+   "submittal_page": 1,
+   "note": "The engine includes an air-to-air charge air cooler (intercooler/aftercooler)."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "coolant antifreeze protection",
+   "verdict": "MISSING",
+   "required_value": "ethylene glycol rust inhibiting and antifreeze solution protecting to -10°F",
+   "spec_quote": "it shall be filled with ethylene glycol rust inhibiting and antifreeze solution sufficient to protect the system to -10°F.",
+   "spec_page": 4,
+   "note": "Coolant antifreeze type and freeze protection temperature are not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "cooling system maximum ambient temperature",
+   "verdict": "COMPLIES",
+   "required_value": "122°F maximum ambient temperature",
+   "spec_quote": "Engine-driven pusher type cooling fan shall be sized to maintain safe operation at 122°F maximum ambient temperature.",
+   "spec_page": 4,
+   "submitted_value": "50 (122) °C (°F) ",
+   "submittal_quote": "Optional set-mounted radiator cooling Ambient design, °C (°F) 50 (122) ",
+   "submittal_page": 2,
+   "note": "The highlighted optional set-mounted radiator cooling package is rated for 50 °C (122 °F) ambient operation."
+  },
+  {
+   "article_ref": "2.1.D.8",
+   "attribute": "radiator discharge airflow static restriction",
+   "verdict": "COMPLIES",
+   "required_value": "not more than 0.5\" of water",
+   "spec_quote": "Airflow restriction from static pressure at the radiator discharge shall not be more than 0.5\" of water.",
+   "spec_page": 4,
+   "submitted_value": "0.12 (0.5) kPa (in H2O) ",
+   "submittal_quote": "Maximum cooling air flow static restriction, kPa (in H2O) 0.12 (0.5) ",
+   "submittal_page": 2,
+   "note": "Maximum cooling airflow static restriction is 0.5 in H2O, meeting the 0.5\" of water limit."
+  },
+  {
+   "article_ref": "2.1.D.9",
+   "attribute": "TCEQ Houston-Galveston emissions compliance",
+   "verdict": "MISSING",
+   "required_value": "comply with Texas Commission on Environmental Quality (TCEQ) Regulations and Requirements for Houston-Galveston",
+   "spec_quote": "Emissions Compliance: The generator set engine shall comply with all applicable Texas Commission on Environmental Quality (TCEQ) Regulations and",
+   "spec_page": 4,
+   "note": "The submittal does not state compliance with TCEQ Houston-Galveston regulations."
+  },
+  {
+   "article_ref": "2.1.D.9",
+   "attribute": "EPA emissions tier compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "all applicable EPA Tier Levels for Non-Road Engines currently in effect for Houston-Galveston",
+   "spec_quote": "and shall comply with all applicable EPA Tier Levels for Non-Road Engines that is currently in effect for the Houston-Galveston area at the time of installation.",
+   "spec_page": 5,
+   "submitted_value": "EPA NSPS Stationary Emergency Tier 2",
+   "submittal_quote": "Emissions level: EPA NSPS Stationary Emergency Tier 2",
+   "submittal_page": 1,
+   "note": "The submittal states EPA NSPS Stationary Emergency Tier 2 rather than confirming compliance with current Non-Road Engine Tier requirements for Houston-Galveston."
+  },
+  {
+   "article_ref": "2.1.E",
+   "attribute": "single-step 100% load pickup",
+   "verdict": "MISSING",
+   "required_value": "100% of nameplate kW and power factor in one step per NFPA 110 Paragraph 5.13.2.6",
+   "spec_quote": "The diesel engine-generator set shall be capable of picking up 100% of nameplate kW and power factor, less applicable derating factors, in one step with the engine-generator set at operating temperature, in accordance with NFPA 110, Paragraph 5.13.2.6",
+   "spec_page": 5,
+   "note": "Single-step 100% nameplate kW pickup per NFPA 110 5.13.2.6 is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.E.1",
+   "attribute": "operating altitude",
+   "verdict": "COMPLIES",
+   "required_value": "50' altitude",
+   "spec_quote": "1. Ambient conditions of 50' altitude and an ambient temperature of 10 to 122°F.",
+   "spec_page": 5,
+   "submitted_value": "up to 500 m (1640 ft) ",
+   "submittal_quote": "Genset may be operated at up to 500 m (1640 ft) and 50°C (122°F) without power deration.",
+   "submittal_page": 4,
+   "note": "The generator set operates up to 1,640 ft at 122 °F without derating, exceeding the 50 ft altitude requirement."
+  },
+  {
+   "article_ref": "2.1.E.1",
+   "attribute": "operating ambient temperature range",
+   "verdict": "NOT_SURE",
+   "required_value": "10 to 122°F",
+   "spec_quote": "1. Ambient conditions of 50' altitude and an ambient temperature of 10 to 122°F.",
+   "spec_page": 5,
+   "submitted_value": "50°C (122°F) ",
+   "submittal_quote": "Genset may be operated at up to 500 m (1640 ft) and 50°C (122°F) without power deration.",
+   "submittal_page": 4,
+   "note": "Operation up to 122 °F is confirmed, but the minimum ambient operating limit of 10 °F is not stated."
+  },
+  {
+   "article_ref": "2.1.E.2",
+   "attribute": "engine BMEP at rated capacity",
+   "verdict": "DEVIATES",
+   "required_value": "not exceed 306 psi for four cycle engines and 225 psi for two cycle engines",
+   "spec_quote": "2. The BMEP of a turbocharged engine producing rated generator capacity shall not exceed 306 psi for four cycle engines and 225 psi for two cycle engines.",
+   "spec_page": 5,
+   "submitted_value": "2433.9 (353.0) kPa (psi) ",
+   "submittal_quote": "BMEP at set rated load, kPa (psi) 2433.9 (353.0) 2213.2 (321.0) ",
+   "submittal_page": 1,
+   "note": "The standby BMEP at rated load is 353.0 psi (and prime is 321.0 psi), exceeding the 306 psi limit."
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "engine speed",
+   "verdict": "COMPLIES",
+   "required_value": "not exceed 1800 rpm",
+   "spec_quote": "3. The rpm of the engine shall not exceed 1800 rpm and the engine piston speed shall not exceed 2000'per minute.",
+   "spec_page": 5,
+   "submitted_value": "1800 rpm",
+   "submittal_quote": "Rated speed, rpm 1800",
+   "submittal_page": 1,
+   "note": "Rated engine speed is 1800 rpm, which does not exceed 1800 rpm."
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "engine piston speed",
+   "verdict": "COMPLIES",
+   "required_value": "not exceed 2000' per minute",
+   "spec_quote": "3. The rpm of the engine shall not exceed 1800 rpm and the engine piston speed shall not exceed 2000'per minute.",
+   "spec_page": 5,
+   "submitted_value": "10.1 (1995.0) m/s (ft/min) ",
+   "submittal_quote": "Piston speed, m/s (ft/min) 10.1 (1995.0) ",
+   "submittal_page": 1,
+   "note": "Piston speed is 1995.0 ft/min, which does not exceed 2000 ft/min."
+  },
+  {
+   "article_ref": "2.1.F.1",
+   "attribute": "overspeed shutdown",
+   "verdict": "NOT_SURE",
+   "required_value": "automatic shutdown for overspeed",
+   "spec_quote": "1. The engine protective devices shall provide automatic shutdown for overcrank, overspeed, high coolant temperature and low oil pressure.",
+   "spec_page": 5,
+   "submitted_value": "2150 ± 50 rpm",
+   "submittal_quote": "Overspeed limit, rpm 2150 ± 50",
+   "submittal_page": 1,
+   "note": "An overspeed limit of 2150 ± 50 rpm is given, but automatic shutdown device functionality is not explicitly confirmed."
+  },
+  {
+   "article_ref": "2.1.F.1",
+   "attribute": "overcrank, high coolant temp, low oil pressure shutdowns and low coolant level alarm",
+   "verdict": "MISSING",
+   "required_value": "automatic shutdown for overcrank, high coolant temperature, and low oil pressure; alarm-only for low coolant level",
+   "spec_quote": "The engine protective devices shall provide automatic shutdown for overcrank, overspeed, high coolant temperature and low oil pressure. A low coolant level protective device shall be provided but shall alarm only and not initiate engine shutdown",
+   "spec_page": 5,
+   "note": "Engine protective shutdowns and low coolant level alarm-only logic are not described in the submittal."
+  },
+  {
+   "article_ref": "2.1.F.2",
+   "attribute": "pre-shutdown signals",
+   "verdict": "MISSING",
+   "required_value": "pre-shutdown signals for high coolant temperature and low oil pressure",
+   "spec_quote": "2. The high coolant temperature and low oil pressure shall have pre-shutdown signals.",
+   "spec_page": 5,
+   "note": "Pre-shutdown warning signals are not mentioned in the submittal."
+  },
+  {
+   "article_ref": "2.1.F.3",
+   "attribute": "solid-state cycle cranking timer",
+   "verdict": "MISSING",
+   "required_value": "3 cycles of 10 second cranking and 15 second rest before overcrank alarm and stop",
+   "spec_quote": "3. The overcrank alarm shall be the output of a solid-state cranking device preset at a 10 second cranking cycle and a 15 second rest cycle. If the engine fails to start on the third cranking cycle, the overcrank alarm shall sound and cranking shall stop.",
+   "spec_page": 5,
+   "note": "Cranking cycle timing and overcrank lockout details are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.G",
+   "attribute": "alternator construction",
+   "verdict": "MISSING",
+   "required_value": "4-pole, revolving field, brushless, dynamically balanced, skewed laminated, 2/3 pitch wound, rotating rectifier exciter, open dripproof, single bearing, flexible disc coupling",
+   "spec_quote": "Generator: Generator shall be 4-pole, revolving field type, brushless, dynamically balanced, skewed laminated, two thirds pitch wound, rotating rectifier exciter, temperature compensated solid-state voltage regulator, open dripproof, single bearing",
+   "spec_page": 5,
+   "note": "Detailed alternator construction features (referenced on omitted Alternator Data Sheet 306) are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.G.1",
+   "attribute": "alternator insulation class",
+   "verdict": "MISSING",
+   "required_value": "NEMA Class F or better per NEMA MG1.65",
+   "spec_quote": "1. NEMA Class F or better insulation as defined by NEMA MG1.65.",
+   "spec_page": 5,
+   "note": "Alternator winding insulation class is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.G.2",
+   "attribute": "alternator temperature rise",
+   "verdict": "NOT_SURE",
+   "required_value": "within NEMA MG1-22.40 definition",
+   "spec_quote": "2. Temperature rise at rated load within NEMA MG1-22.40 definition.",
+   "spec_page": 5,
+   "submitted_value": "125 °C",
+   "submittal_quote": "Three phase table1 105 °C 105 °C 105 °C 125 °C 125 °C 125 °C 125 °C",
+   "submittal_page": 5,
+   "note": "Selected alternator B246 is listed under the 125 °C column, but insulation class and NEMA MG1-22.40 compliance are not stated."
+  },
+  {
+   "article_ref": "2.1.G.3",
+   "attribute": "alternator bearings",
+   "verdict": "MISSING",
+   "required_value": "double-sealed ball bearings, lubricated for life",
+   "spec_quote": "3. Double-sealed ball bearings, lubricated for life.",
+   "spec_page": 5,
+   "note": "Alternator bearing details are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.G.4",
+   "attribute": "alternator cooling blower",
+   "verdict": "MISSING",
+   "required_value": "direct-drive centrifugal blower cooling",
+   "spec_quote": "4. Direct-drive centrifugal blower cooling.",
+   "spec_page": 5,
+   "note": "Alternator cooling airflow volume is given, but a direct-drive centrifugal blower is not specified."
+  },
+  {
+   "article_ref": "2.1.G.5",
+   "attribute": "generator space heater",
+   "verdict": "MISSING",
+   "required_value": "120 volt, single phase space heater",
+   "spec_quote": "5. A 120 volt, single phase space heater shall be provided to prevent condensation in the generator.",
+   "spec_page": 5,
+   "note": "An anti-condensation space heater is not mentioned in the submittal."
+  },
+  {
+   "article_ref": "2.1.G.6",
+   "attribute": "generator output junction box busbars",
+   "verdict": "MISSING",
+   "required_value": "field connection busbars accessible through removable plates in output junction box",
+   "spec_quote": "6. AC output leads shall be brought out to field connection busbars accessible through removable plates in the generator output junction box.",
+   "spec_page": 5,
+   "note": "Generator output junction box and busbar details are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.G.7",
+   "attribute": "automatic voltage regulator and protection",
+   "verdict": "MISSING",
+   "required_value": "solid-state AVR, 3-phase RMS sensing, linear buildup, 1-second overvoltage shutdown, undervoltage protection, 10-second over-excitation shutdown, latched",
+   "spec_quote": "7. The automatic voltage regulator shall be a solid state design and include overvoltage and undervoltage protection functions. The voltage regulator shall be equipped with 3-phase RMS sensing.",
+   "spec_page": 5,
+   "note": "Automatic voltage regulator specifications and protective functions are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.G.8",
+   "attribute": "AVR under-frequency torque-matching",
+   "verdict": "MISSING",
+   "required_value": "under-frequency roll-off below 58-59 Hz with differential rate of frequency change compensation (no fixed V/Hz) ",
+   "spec_quote": "8. The regulator shall include an under-frequency roll-off torque-matching characteristic, which shall reduce output voltage in proportion to frequency below a threshold of 58-59 Hz.",
+   "spec_page": 6,
+   "note": "Under-frequency roll-off and torque-matching characteristics of the regulator are not stated."
+  },
+  {
+   "article_ref": "2.1.H",
+   "attribute": "generator output circuit breaker",
+   "verdict": "MISSING",
+   "required_value": "3-pole output circuit breaker with solid-state trip unit and breaker position alarm contacts",
+   "spec_quote": "Generator Output Circuit Breaker(s): Generator set shall have 3 pole output circuit breaker(s) with solid state trip units as shown on the drawings.",
+   "spec_page": 6,
+   "note": "Output circuit breaker details are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.I.1",
+   "attribute": "frequency regulation",
+   "verdict": "MISSING",
+   "required_value": "isochronous from no load to full rated load",
+   "spec_quote": "1. Frequency Regulation: Isochronous from no load to full rated load.",
+   "spec_page": 6,
+   "note": "Frequency regulation performance is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.I.2",
+   "attribute": "voltage regulation and adjustment",
+   "verdict": "MISSING",
+   "required_value": "plus 2% no load to rated load; rheostat for 5% voltage adjustment",
+   "spec_quote": "2. Voltage Regulation: Plus 2% no load to rated load; rheostat for _5% voltage adjustment.",
+   "spec_page": 6,
+   "note": "Steady-state voltage regulation and voltage adjustment range are not provided."
+  },
+  {
+   "article_ref": "2.1.I.3",
+   "attribute": "full-load transient voltage dip and recovery",
+   "verdict": "MISSING",
+   "required_value": "instantaneous voltage dip < 15% on full 3-phase load, recovery within 5 seconds to within 1% steady state",
+   "spec_quote": "3. Voltage Dip: Instantaneous voltage dip shall be less than 15% of rated voltage when full, 3-phase load and rated power factor is applied to the generator. Recovery to stable operation shall occur within 5 seconds.",
+   "spec_page": 6,
+   "note": "Full-load transient voltage dip and recovery time are not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.I.4",
+   "attribute": "total and single voltage harmonic distortion",
+   "verdict": "MISSING",
+   "required_value": "THD <= 5% and single harmonic <= 3% of rated voltage (no load to full linear load) ",
+   "spec_quote": "4. Total Harmonic Distortion (THD): The sum of ac voltage waveform harmonies, from no load to full linear load shall not exceed 5% of the rated voltage (L-N, LL, L-L-L) and no single harmonic shall exceed 3% of rated voltage.",
+   "spec_page": 6,
+   "note": "Voltage THD and single harmonic distortion limits are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.I.4",
+   "attribute": "telephone influence factor (TIF) ",
+   "verdict": "MISSING",
+   "required_value": "less than 50 per NEMA MG1-22.43",
+   "spec_quote": "Telephone Influence Factor (TIF) shall be less than 50 per NEMA MG1-22.43.",
+   "spec_page": 6,
+   "note": "Telephone Influence Factor (TIF) is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.I.5",
+   "attribute": "fire pump motor starting capability",
+   "verdict": "COMPLIES",
+   "required_value": "start 100 hp fire pump (star-delta reduced voltage starting) ",
+   "spec_quote": "5. Motor Starting: The largest motor to be started is a 100 hp fire pump (star-delta reduced voltage starting).",
+   "spec_page": 6,
+   "submitted_value": "1896 kVA (at 90% sustained voltage) and 515 Surge kW",
+   "submittal_quote": "Motor starting kVA (at 90% sustained voltage) Shunt PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "note": "With 1,896 motor starting kVA at 10% dip and 515 Surge kW, the genset easily starts a 100 hp star-delta motor."
+  },
+  {
+   "article_ref": "2.1.I.6",
+   "attribute": "non-linear UPS load capability",
+   "verdict": "NOT_SURE",
+   "required_value": "serve 150 kVA UPS system with input filters (limited to 180 A at 480 V, 3-phase) ",
+   "spec_quote": "6. Non-Linear Loads: Generator shall also serve a 150 kVA UPS System with input filters. The UPS system will be interlocked to limit the UPS rectifier 480 volt, 3 phase input current to 180 amps when operating on generator power.",
+   "spec_page": 6,
+   "submitted_value": "PMG",
+   "submittal_quote": "Motor starting kVA (at 90% sustained voltage) Shunt PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "note": "The 625 kVA / 753 A genset includes PMG excitation suitable for non-linear loads, but UPS load harmonic/interlock compatibility is not explicitly addressed."
+  },
+  {
+   "article_ref": "2.1.J",
+   "attribute": "instrument panel mounting, lighting, and height",
+   "verdict": "MISSING",
+   "required_value": "vibration-isolated panel with DC/AC controls, panel lighting, top <= 6'-6\" AFF",
+   "spec_quote": "J. Engine-Generator Instrument Panel: The instrument panel shall be mounted on vibration isolators and shall have dc controls, ac controls, and panel lighting. The top of the instrument panel shall not be more than 6'-6\" above finished floor.",
+   "spec_page": 7,
+   "note": "Instrument panel details and dimensions are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.J.1",
+   "attribute": "DC engine controls and gauges",
+   "verdict": "MISSING",
+   "required_value": "2-wire 24 V controls, run-stop-auto-manual switch, remote start-stop terminals, oil pressure gauge, coolant temp gauge, charge ammeter, hour meter",
+   "spec_quote": "1. DC engine controls (2-wire, 24 volt system) including but are not limited to run-stop-automatic test-manual switch, remote start-stop terminals, oil pressure gauge, coolant temperature gauge, charge rate ammeter and running time hour meter.",
+   "spec_page": 7,
+   "note": "DC engine control switches and gauges are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.J.2",
+   "attribute": "solid-state engine monitoring and 20-point alarm system",
+   "verdict": "MISSING",
+   "required_value": "NEC 700 / NFPA 110 monitoring with lamps, audible alarm, lamp test switch, individual and common alarm contacts for 20 specified points",
+   "spec_quote": "2. Solid state engine monitoring system with monitors in accordance with NEC Section 700, NFPA 110 and local code requirements with lamps, audible alarm, lamp test switch, individual alarm contacts and a common alarm contact for:",
+   "spec_page": 7,
+   "note": "Engine monitoring panel and alarm points are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.J.3",
+   "attribute": "BAS dry auxiliary contacts",
+   "verdict": "MISSING",
+   "required_value": "two dry auxiliary contacts (common alarm and engine running) ",
+   "spec_quote": "3. Provide two dry auxiliary contacts one for common alarm and one for engine running to be monitored by the BAS.",
+   "spec_page": 7,
+   "note": "BAS dry auxiliary contacts are not mentioned in the submittal."
+  },
+  {
+   "article_ref": "2.1.J.4",
+   "attribute": "AC output controls and meters",
+   "verdict": "MISSING",
+   "required_value": "AC voltmeter, AC ammeter, phase selector with off position, voltage rheostat, frequency meter, manual reset exciter breaker, fine speed potentiometer",
+   "spec_quote": "4. AC output controls include, but are not limited to, an ac voltmeter; ac ammeter; voltmeter-ammeter phase selector with an \"off\" position; voltage adjusting rheostat; frequency meter; manual reset exciter circuit breaker and fine speed control potentiometer.",
+   "spec_page": 7,
+   "note": "AC output metering and control panel components are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.1.J.5",
+   "attribute": "engine start auxiliary contacts",
+   "verdict": "MISSING",
+   "required_value": "two sets of double-pole auxiliary contacts changing state on engine start",
+   "spec_quote": "5. Two sets of double pole auxiliary contacts shall change state when engine starts; one set shall be monitored by the BAS and on set is spare.",
+   "spec_page": 7,
+   "note": "Engine start double-pole auxiliary contacts are not mentioned in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.1",
+   "attribute": "remote annunciator",
+   "verdict": "MISSING",
+   "required_value": "flush mounted microprocessor-based 20-lamp NFPA 110 Level 1 / NEC 700 remote annunciator in white steel enclosure with LEDs, audible alarm, silence/test buttons",
+   "spec_quote": "1. Remote Annunciator(s): Flush mounted remote annunciators shall be microprocessor based annunciator with network communication type, located as shown on the Drawings, and shall have audible and LED visual signal devices",
+   "spec_page": 8,
+   "note": "Remote annunciator product data is not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.2",
+   "attribute": "jacket-water heater",
+   "verdict": "MISSING",
+   "required_value": "KIM #Hotstart or approved equal, 480 V, 1-phase, 5000 W, thermostat maintaining 25°C at 0°C ambient, low water temp alarm contact below 20°C",
+   "spec_quote": "2. Jacket-Water Heater: The engine shall have one KIM #Hotstart (480 volt, 1-phase) or approved equal, 5000W jacket-water heater supplied from a \"normal\" branch circuit.",
+   "spec_page": 8,
+   "note": "Jacket-water heater specifications are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.3",
+   "attribute": "exhaust silencer and accessories",
+   "verdict": "MISSING",
+   "required_value": "critical-grade chambered exhaust silencer pre-installed on enclosure with drains, flexible exhaust tubing, wall thimbles, and rain caps",
+   "spec_quote": "3. Exhaust System: Exhaust silencer(s) of the \"critical\" type, with side or end inlet as required shall be shipped pre-installed and piped on top of the generator enclosure.",
+   "spec_page": 9,
+   "note": "Exhaust silencer and exhaust accessories are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.4",
+   "attribute": "starting batteries",
+   "verdict": "MISSING",
+   "required_value": "24 volt lead-acid impact-resistant batteries sized for 60 seconds continuous cranking per NFPA 99, with cables, electrolyte, and hydrometer",
+   "spec_quote": "4. Starting Batteries: Furnish and install fully charged 24 volt lead acid, impact resistant, storage batteries mounted on the unit or on a separate rack. Batteries shall have sufficient capacity for 60 seconds of continuous cranking per NFPA 99.",
+   "spec_page": 9,
+   "note": "Starting battery data is not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.5",
+   "attribute": "solid-state battery float charger",
+   "verdict": "MISSING",
+   "required_value": "120 V automatic SCR regulated charger, >= 10 A charge rate, <= 12 hour recharge time, failure alarm contact, ammeter, cranking interlock",
+   "spec_quote": "5. Solid-State Battery Float Charger: A suitable 120 volt automatic SCR voltage regulated battery charger with a maximum charge rate, as recommended by the manufacturer, but not less than 10 amperes shall be provided",
+   "spec_page": 9,
+   "note": "Battery float charger product data is not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.6",
+   "attribute": "in-skid diesel fuel tank",
+   "verdict": "MISSING",
+   "required_value": "UL 2085 listed, 1,000-gallon non-galvanized in-skid tank within skid footprint, EPA secondary containment, leak detection alarm, 2-hour SPDT low fuel switch, UL vent caps, gallon gauge",
+   "spec_quote": "6. In Skid Diesel Fuel Tank: Each generator set shall be provided with a UL 2085 listed manufacturer's standard in skid fuel transfer day tank. The tank shall be 1,000 gallons capacity, factory-installed in the generator set skid base",
+   "spec_page": 9,
+   "note": "In-skid fuel tank details are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K",
+   "attribute": "vibration isolators",
+   "verdict": "MISSING",
+   "required_value": "aluminum housed, spring type vibration isolators with 99% vibration isolation efficiency",
+   "spec_quote": "Vibration Isolation: Suitable aluminum housed, spring type vibration isolators be provided. Isolators shall be sized to properly support the generator set and to isolate 99% of the generators vibration from the supporting structure.",
+   "spec_page": 9,
+   "note": "Vibration isolator product data is not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.7",
+   "attribute": "skid base",
+   "verdict": "MISSING",
+   "required_value": "welded structural steel box-type skid base with sloped drip pan and stub-up provisions within footprint",
+   "spec_quote": "7. Skid Base: The entire packaged unit shall be mounted on a skid base of welded structural steel, of box type construction suitable for mounting on spring vibration isolators. A sloped drip pan shall be provided for containing engine fluid spills.",
+   "spec_page": 9,
+   "note": "Skid base construction and drip pan details are not included in the submittal."
+  },
+  {
+   "article_ref": "2.1.K.8",
+   "attribute": "genset painting",
+   "verdict": "MISSING",
+   "required_value": "rust-inhibiting primer and multiple finish coats of machinery enamel",
+   "spec_quote": "8. Painting: The entire engine generator set shall have all exposed metal surfaces primed with a rust inhibiting primer and multiple finish coats of the manufacturer's standard machinery enamel finish.",
+   "spec_page": 9,
+   "note": "Finish primer and paint specifications are not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.K",
+   "attribute": "generator outdoor housing",
+   "verdict": "MISSING",
+   "required_value": "weatherproof, rodent-proof outdoor enclosure with internal silencers, fixed intake louver with bird screen, grill-protected radiator discharge, hinged gasketed lockable doors, primed and painted sheet metal",
+   "spec_quote": "Generator Outdoor Housing: Provide a weatherproof and rodent-proof outdoor shelter to entirely enclose each generator set, including batteries. Silencers shall be installed inside enclosure.",
+   "spec_page": 9,
+   "note": "Outdoor weatherproof enclosure details are not included in the submittal."
+  }
+ ]
+}

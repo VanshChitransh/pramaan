@@ -1,0 +1,794 @@
+{
+  "item_id": "26 24 13",
+  "spec_section": "26 24 13",
+  "equipment_type": "Switchboards",
+  "findings": [
+    {
+      "req": {
+        "id": "R01",
+        "article_ref": "2.2",
+        "attribute": "design standard - NEMA",
+        "operator": "=",
+        "value": "NEMA PB 2",
+        "quote": "NEMA PB 2 and UL 891.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "NEMA PB 2 and UL 891.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal references UL 891 but does not state compliance with NEMA PB 2.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "2.2",
+        "attribute": "design standard - UL",
+        "operator": "=",
+        "value": "UL 891",
+        "quote": "NEMA PB 2 and UL 891.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "UL 891",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Approval UL 891, File No.E221573",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "NEMA PB 2 and UL 891.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "UL 891 stated in the evidence",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "2.2.1.a",
+        "attribute": "voltage rating",
+        "operator": "=",
+        "value": 480,
+        "unit": "V",
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "240, 480, 600 V",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Voltage: 240, 480, 600 V",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The switchboard is rated for 480 V systems. [code's own reading, not used to overrule (the spec does not say whether more or less is acceptable): model says COMPLIES (\"240, 480, 600 V\"); code says DEVIATES: 600 V ≠ 480Y/277 V required (direction assumed =)]",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "2.2.1.a",
+        "attribute": "phase and wiring system",
+        "operator": "=",
+        "value": "three-phase, 4-wire",
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "three phases and neutral",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 3,
+          "quote": "Plated copper bus used in all three phases and neutral.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal provides busing for three phases and neutral.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.2.1.b",
+        "attribute": "main bus continuous current rating",
+        "operator": "=",
+        "value": "2000 amperes",
+        "quote": "Continuous current rating of the main bus: 2000 amperes.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "2000, 2500, 3000, 4000, 5000",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Horizontal Bus 2000, 2500, 3000, 4000, 5000",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Continuous current rating of the main bus: 2000 amperes.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Multiple main bus current ratings are listed in the catalog without indicating which rating is supplied.",
+      "confidence": 0,
+      "reason_if_not_sure": "Multiple main bus current ratings are listed in the catalog without indicating which rating is supplied."
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.2.1.c",
+        "attribute": "short-circuit current rating",
+        "operator": "=",
+        "value": 65000,
+        "unit": "A",
+        "quote": "Short-circuit current rating: 65,000 rms symmetrical amperes.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "65KAIC Standard",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Interrupt Rating 65KAIC Standard, 100 KAIC available C 480V",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Short-circuit current rating: 65,000 rms symmetrical amperes.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "model says COMPLIES (\"65KAIC Standard\"); code says NOT_SURE: required short-circuit (withstand) rating 65,000 A; offered interrupting rating 65,000 A",
+      "confidence": 0,
+      "reason_if_not_sure": "The datasheet gives a interrupting rating, but the spec asks for a short-circuit (withstand) rating. These are different ratings and are not interchangeable."
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.2.1.d",
+        "attribute": "service entrance listing",
+        "operator": "=",
+        "value": "UL listed and labeled as service entrance equipment",
+        "quote": "UL listed and labeled as service entrance equipment.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "UL listed and labeled as service entrance equipment.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not state that the switchboard is UL listed and labeled for service entrance use.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.2.2.a",
+        "attribute": "alignment",
+        "operator": "=",
+        "value": "front and rear aligned",
+        "quote": "Switchboard: consisting of one or more vertical sections bolted together to form a rigid assembly and front and rear aligned.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Aligned front and rear",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Aligned front and rear",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Switchboard: consisting of one or more vertical sections bolted together to form a rigid assembly and front and rear aligned.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The enclosure is stated to be aligned front and rear.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.2.2.1.a",
+        "attribute": "enclosure type",
+        "operator": "=",
+        "value": "NEMA ICS 6 Type 1",
+        "quote": "Enclosure: NEMA ICS 6 Type 1.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Indoor",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Indoor",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Enclosure: NEMA ICS 6 Type 1.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal indicates indoor rating but does not explicitly verify compliance with NEMA ICS 6 Type 1.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal indicates indoor rating but does not explicitly verify compliance with NEMA ICS 6 Type 1."
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.2.2.1.b",
+        "attribute": "enclosure construction",
+        "operator": "=",
+        "value": "bolted together with removable bolt-on side and rear covers",
+        "quote": "Enclosure: bolted together with removable bolt-on side and rear covers.",
+        "page": 3
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "removable side and rear panels",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 4,
+          "quote": "Front panels, sidewalls, and rear panels are also supported by the frame structure... Simply remove a side wall and butt the new section against the old.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Enclosure: bolted together with removable bolt-on side and rear covers.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The enclosure features frame-supported removable side and rear panels.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.2.2.1.g",
+        "attribute": "enclosure paint color",
+        "operator": "=",
+        "value": "ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor",
+        "quote": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Light gray finish RAL 7035 Powder coat finish",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Light gray finish RAL 7035 Powder coat finish",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Paint color: ASTM D1535 light gray No. 61 or No. 49 over rust inhibitor.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal specifies RAL 7035 powder coat rather than ASTM D1535 light gray No. 61 or No. 49.",
+      "confidence": 0.72,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.2.2.2.a",
+        "attribute": "bus bar material and plating",
+        "operator": "=",
+        "value": "copper with silver-plated contact surfaces",
+        "quote": "Bus bars: copper with silver-plated contact surfaces.",
+        "page": 3
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Silver Plated Copper",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Bus Material Silver Plated Copper",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Bus bars: copper with silver-plated contact surfaces.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Submittal provides silver-plated copper bus bars.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "2.2.2.2.a.2",
+        "attribute": "neutral bus rating",
+        "operator": "=",
+        "value": "rated 100 percent of the main bus continuous current rating",
+        "quote": "Neutral bus: rated 100 percent of the main bus continuous current rating.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Neutral bus: rated 100 percent of the main bus continuous current rating.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal confirms a plated copper neutral bus is provided but does not state its ampacity rating.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "2.2.2.2.b",
+        "attribute": "bus hardware",
+        "operator": "=",
+        "value": "hardened steel bolts",
+        "quote": "Make bus connections and joints with hardened steel bolts.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Bolted with spring type washer",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Bus Connections Bolted with spring type washer",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Make bus connections and joints with hardened steel bolts.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal specifies bolted connections with spring type washers but does not state whether bolts are hardened steel.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal specifies bolted connections with spring type washers but does not state whether bolts are hardened steel."
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "2.2.2.2.d",
+        "attribute": "ground bus size",
+        "operator": "=",
+        "value": "minimum 6.35 mm by 50.8 mm (1/4 by 2 inch) copper",
+        "quote": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchboard.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Minimum 6.35 mm by 50.8 mm one-quarter by 2 inch copper ground bus secured to each vertical section along the entire length of the switchboard.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal indicates a copper ground bus extends full width but does not provide bus bar dimensions.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R16",
+        "article_ref": "2.2.2.3",
+        "attribute": "main breaker mounting type",
+        "operator": "=",
+        "value": "individually mounted fixed insulated-case circuit breaker",
+        "quote": "Provide the main section consisting of an individually mounted fixed insulated-case circuit breaker.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Emax Air Circuit Breakers 800 — 5000 Amps; Isomax S8 1600, 2000, 2500 Amps",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Main Breakers Emax Air Circuit Breakers 800 — 5000 Amps Isomax S8 1600, 2000, 2500 Amps",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Provide the main section consisting of an individually mounted fixed insulated-case circuit breaker.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Submittal lists both Emax air circuit breakers and Isomax molded-case breakers with fixed or drawout options without identifying the selected breaker.",
+      "confidence": 0,
+      "reason_if_not_sure": "Submittal lists both Emax air circuit breakers and Isomax molded-case breakers with fixed or drawout options without identifying the selected breaker."
+    },
+    {
+      "req": {
+        "id": "R17",
+        "article_ref": "2.2.3.2.a",
+        "attribute": "main circuit breaker continuous rating percentage",
+        "operator": "=",
+        "value": "100 percent rated",
+        "quote": "UL 489. UL listed and labeled, 100 percent rated main breaker, manually operated, low voltage, insulated-case circuit breaker, with a short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "UL 489. UL listed and labeled, 100 percent rated main breaker, manually operated, low voltage, insulated-case circuit breaker, with a short-circuit current rating of 65,000 rms symmetrical amperes at 480 volts.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not specify whether the main breaker is 100 percent continuous rated.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R18",
+        "article_ref": "2.2.3.2.b",
+        "attribute": "main circuit breaker frame size",
+        "operator": "=",
+        "value": "2000 amperes",
+        "quote": "Breaker frame size: 2000 amperes.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "800 — 5000 Amps",
+        "source": {
+          "doc": "1SXU000138B0201.pdf",
+          "page": 12,
+          "quote": "Main Breakers Emax Air Circuit Breakers 800 — 5000 Amps Isomax S8 1600, 2000, 2500 Amps",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Breaker frame size: 2000 amperes.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Multiple frame sizes covering 2000 A are listed in the product catalog without designating the specific supplied unit.",
+      "confidence": 0,
+      "reason_if_not_sure": "Multiple frame sizes covering 2000 A are listed in the product catalog without designating the specific supplied unit."
+    },
+    {
+      "req": {
+        "id": "R19",
+        "article_ref": "2.2.8",
+        "attribute": "anti-condensation space heaters",
+        "operator": "=",
+        "value": "120-volt heaters, 250 watts minimum per switchboard section, with thermostat",
+        "quote": "Provide 120-volt heaters in each switchboard section. Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat located in the section.",
+        "page": 4
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Provide 120-volt heaters in each switchboard section. Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat located in the section.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not mention space heaters or thermostats.",
+      "confidence": 0.83
+    }
+  ],
+  "summary": {
+    "complies": 6,
+    "deviates": 1,
+    "missing": 6,
+    "not_sure": 6,
+    "coverage": 0.68
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.4",
+      "text": "SD-02 Shop Drawings\nSwitchboard Drawings; G",
+      "page": 1,
+      "reason": "Submittal administrative requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4",
+      "text": "SD-03 Product Data\nSwitchboard; G",
+      "page": 1,
+      "reason": "Submittal administrative requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4",
+      "text": "Switchboard Design Tests; G",
+      "page": 1,
+      "reason": "Submittal administrative requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4",
+      "text": "Switchboard Production Tests; G",
+      "page": 1,
+      "reason": "Submittal administrative requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4",
+      "text": "Acceptance Checks and Tests; G",
+      "page": 1,
+      "reason": "Submittal administrative requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4",
+      "text": "SD-10 Operation and Maintenance Data\nSwitchboard Operation and Maintenance, Data Package 5; G",
+      "page": 1,
+      "reason": "Submittal administrative requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.1.a",
+      "text": "Circuit breaker type, interrupting rating, and trip devices, including\navailable settings.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.1.b",
+      "text": "Manufacturer's instruction manuals and published time-current curves\n(in electronic format) of the main secondary breaker and largest\nsecondary feeder device.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.2",
+      "text": "Include wiring diagrams and installation details of equipment indicating\nproposed location, layout and arrangement, control panels, accessories,\npiping, ductwork, and other items that must be shown to ensure a\ncoordinated installation.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.2.a",
+      "text": "One-line diagram including breakers, current transformers, and meters.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.2.b",
+      "text": "Outline drawings including front elevation, section views, footprint,\nand overall dimensions.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.2.c",
+      "text": "Bus configuration including dimensions and ampere ratings of bus bars.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.2.d",
+      "text": "Markings and NEMA nameplate data.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.2.e",
+      "text": "Circuit breaker type, interrupting rating, and trip devices, including\navailable settings.",
+      "page": 1,
+      "reason": "Submittal procedure / quality assurance content instruction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.3",
+      "text": "Provide equipment, materials, installation, and workmanship in accordance with the mandatory and advisory provisions of NFPA 70 unless more stringent requirements are specified or indicated.",
+      "page": 2,
+      "reason": "Installation and workmanship standard requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.4.a",
+      "text": "Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.",
+      "page": 2,
+      "reason": "Manufacturer prior experience qualification requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.4.b",
+      "text": "Have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period.",
+      "page": 2,
+      "reason": "Manufacturer commercial qualification requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.4.2",
+      "text": "Products manufactured more than one year prior to date of delivery to site are not acceptable.",
+      "page": 2,
+      "reason": "Delivery and administrative constraint; cannot verify on product cut sheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.7",
+      "text": "Provide equipment items that are supported by service organizations reasonably convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract.",
+      "page": 2,
+      "reason": "Warranty service administrative requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.2.e",
+      "text": "Where indicated, \"space for future\" or \"space\" means to include a vertical bus provided behind a blank front cover. Where indicated, \"provision for future\" means full hardware provided to mount a breaker suitable for the location.",
+      "page": 2,
+      "reason": "Provision is only where indicated on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.2.e",
+      "text": "Where indicated, \"space for future\" or \"space\" means to include a vertical bus provided behind a blank front cover. Where indicated, \"provision for future\" means full hardware provided to mount a breaker suitable for the location.",
+      "page": 2,
+      "reason": "Provision is only where indicated on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.3",
+      "text": "Provide main and branch protective devices as indicated.",
+      "page": 3,
+      "reason": "Value is as indicated on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.3.3.b",
+      "text": "Breaker frame size: as indicated.",
+      "page": 4,
+      "reason": "Value is as indicated on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.5.b",
+      "text": "Trip unit ampere rating: as indicated.",
+      "page": 4,
+      "reason": "Value is as indicated on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.2",
+      "text": "NEMA PB 2 and UL 891.",
+      "page": 4,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.2.1.a",
+      "text": "a. Short-circuit current test.",
+      "page": 4,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.2.1.b",
+      "text": "b. Enclosure tests.",
+      "page": 4,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.2.1.c",
+      "text": "c. Dielectric test.",
+      "page": 5,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.3",
+      "text": "NEMA PB 2 and UL 891. Furnish reports which include results of production tests performed on the actual equipment for this project.",
+      "page": 5,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.3",
+      "text": "NEMA PB 2 and UL 891. Furnish reports which include results of production tests performed on the actual equipment for this project.",
+      "page": 5,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.3.a",
+      "text": "a. 60-hertz dielectric tests.",
+      "page": 5,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.3.b",
+      "text": "b. Mechanical operation tests.",
+      "page": 5,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.3.c",
+      "text": "c. Electrical operation and control wiring tests.",
+      "page": 5,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.3.d",
+      "text": "d. Ground fault sensing equipment test.",
+      "page": 5,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    }
+  ],
+  "cost_usd": 0.030937,
+  "latency_ms": 29039
+}

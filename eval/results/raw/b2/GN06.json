@@ -1,0 +1,108 @@
+{
+ "system": "b2",
+ "case_id": "GN06",
+ "model": "gemini-4-carbon",
+ "cost_usd": 0.685084,
+ "latency_ms": 343047,
+ "meta": {
+  "tokens_in": 28051,
+  "tokens_out": 28644,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.8.E",
+   "attribute": "IBC compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "IBC-21",
+   "spec_quote": "IBC-21..................International Building Code",
+   "spec_page": 5,
+   "submitted_value": "IBC",
+   "submittal_quote": "APPLICABLE CODES AND STANDARDS: AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200, NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528, NEMA MG1-22, NEMA MG1-33",
+   "submittal_page": 3,
+   "note": "IBC is listed in the general standards block, but a note states codes may not be available in all model configurations."
+  },
+  {
+   "article_ref": "1.8.F",
+   "attribute": "ISO 8528-1 compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "ISO 8528-1-18",
+   "spec_quote": "8528-1-18...............Reciprocating Internal Combustion Engine Driven Alternating Current Generating Sets - Part 1: Application, Ratings and Performance",
+   "spec_page": 6,
+   "submitted_value": "ISO8528",
+   "submittal_quote": "APPLICABLE CODES AND STANDARDS: AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200, NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528, NEMA MG1-22, NEMA MG1-33",
+   "submittal_page": 3,
+   "note": "ISO 8528 is listed in the general standards block, but a note states codes may not be available in all model configurations."
+  },
+  {
+   "article_ref": "1.8.H",
+   "attribute": "NFPA 70 compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "NFPA 70-23",
+   "spec_quote": "70-23...................National Electrical Code (NEC) 110-22..................Standard for Emergency and Standby Power Systems",
+   "spec_page": 6,
+   "submitted_value": "NFPA70",
+   "submittal_quote": "APPLICABLE CODES AND STANDARDS: AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200, NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528, NEMA MG1-22, NEMA MG1-33",
+   "submittal_page": 3,
+   "note": "NFPA 70 is listed in the general standards block, but a note states codes may not be available in all model configurations."
+  },
+  {
+   "article_ref": "1.8.H",
+   "attribute": "NFPA 110 compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "NFPA 110-22",
+   "spec_quote": "110-22..................Standard for Emergency and Standby Power Systems",
+   "spec_page": 6,
+   "submitted_value": "NFPA110",
+   "submittal_quote": "APPLICABLE CODES AND STANDARDS: AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200, NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528, NEMA MG1-22, NEMA MG1-33",
+   "submittal_page": 3,
+   "note": "NFPA 110 is listed in the general standards block, but a note states codes may not be available in all model configurations."
+  },
+  {
+   "article_ref": "1.8.I",
+   "attribute": "UL 142 tank listing",
+   "verdict": "NOT_SURE",
+   "required_value": "UL 142-19",
+   "spec_quote": "142-19..................Steel Aboveground Tanks for Flammable and Combustible Liquids",
+   "spec_page": 6,
+   "submitted_value": "UL142",
+   "submittal_quote": "APPLICABLE CODES AND STANDARDS: AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200, NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528, NEMA MG1-22, NEMA MG1-33",
+   "submittal_page": 3,
+   "note": "UL 142 is listed in the general standards block, but a note states codes may not be available in all model configurations."
+  },
+  {
+   "article_ref": "1.8.I",
+   "attribute": "UL 2200 listing",
+   "verdict": "NOT_SURE",
+   "required_value": "UL 2200-20",
+   "spec_quote": "2200-20.................Stationary Engine Generator Assemblies",
+   "spec_page": 6,
+   "submitted_value": "UL2200",
+   "submittal_quote": "APPLICABLE CODES AND STANDARDS: AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200, NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528, NEMA MG1-22, NEMA MG1-33",
+   "submittal_page": 3,
+   "note": "UL 2200 is listed in the general standards block, but a note states codes may not be available in all model configurations."
+  },
+  {
+   "article_ref": "2.1.B",
+   "attribute": "factory-assembled automatic system",
+   "verdict": "MISSING",
+   "required_value": "factory-assembled, wired (except for field connections), complete, fully automatic engine generator system",
+   "spec_quote": "Provide a factory-assembled, wired (except for field connections), complete, fully automatic engine generator system, as well as all associate equipment and devices intended for the operating, control, monitoring, and remote manual stop functions.",
+   "spec_page": 7,
+   "note": "The submittal does not state that a complete factory-wired fully automatic system with monitoring and remote stop equipment is provided."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "power rating basis",
+   "verdict": "COMPLIES",
+   "required_value": "Emergency Standby",
+   "spec_quote": "1. Power Rating: Emergency Standby",
+   "spec_page": 7,
+   "submitted_value": "Emergency standby (ESP)','",
+   "submittal_quote": "Rating basis Emergency standby (ESP)",
+   "submittal_page": 1,
+   "note": "Wait"
+  }
+ ]
+}

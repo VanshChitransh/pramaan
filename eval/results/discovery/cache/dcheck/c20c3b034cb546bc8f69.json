@@ -1,0 +1,1155 @@
+{
+  "item_id": "26 24 13 · Siemens",
+  "spec_section": "26 24 13",
+  "equipment_type": "low voltage switchboard",
+  "manufacturer": "Siemens",
+  "findings": [
+    {
+      "req": {
+        "id": "M",
+        "article_ref": "1.4.A",
+        "attribute": "manufacturer",
+        "operator": "in",
+        "value": "Cutler-Hammer, Inc., General Electric Company, Square D Company, or Siemens",
+        "quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following: 1. Cutler-Hammer, Inc. 2. General Electric Company. 3. Square D Company. 4. Siemens.",
+        "page": 1
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Siemens",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 7,
+          "quote": "Manufacturer Siemens",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following: 1. Cutler-Hammer, Inc. 2. General Electric Company. 3. Square D Company. 4. Siemens.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "Siemens is a listed manufacturer (Siemens)",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "1.4.B",
+        "attribute": "UL 891 compliance",
+        "operator": "=",
+        "value": "meet applicable requirements of UL 891",
+        "quote": "meet applicable requirements of UL 891.",
+        "page": 1
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Available UL 891 switchboard configurations",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 3,
+          "quote": "Available UL 891 switchboard configurations",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "meet applicable requirements of UL 891.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal notes UL 891 switchboard configurations are available, but does not confirm this submitted unit is configured and labeled to UL 891.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal notes UL 891 switchboard configurations are available, but does not confirm this submitted unit is configured and labeled to UL 891."
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "1.4.B",
+        "attribute": "service entrance UL label",
+        "operator": "=",
+        "value": "UL-labeled for service entrance",
+        "quote": "Provide switchboards which have been UL-labeled for service entrance and meet applicable requirements of UL 891.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Provide switchboards which have been UL-labeled for service entrance and meet applicable requirements of UL 891.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not state that the switchboard is UL-labeled for service entrance.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "1.4.C",
+        "attribute": "NEMA PB2 compliance",
+        "operator": "=",
+        "value": "Comply with National Electrical Manufacturers' Association (NEMA) Standard PB2",
+        "quote": "NEMA Compliance: Comply with National Electrical Manufacturers' Association (NEMA) Standard PB2, SG-5 and ANSI C37.20.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "NEMA Compliance: Comply with National Electrical Manufacturers' Association (NEMA) Standard PB2, SG-5 and ANSI C37.20.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not state compliance with NEMA PB-2.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.2.A",
+        "attribute": "dead front construction",
+        "operator": "=",
+        "value": "dead front",
+        "quote": "Provide a factory-assembled, dead front, NEMA 1 enclaves shall comply with conditions of NEC.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Dead-front",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Construction Dead-front, free-standing, metal-enclosed assembly",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Provide a factory-assembled, dead front, NEMA 1 enclaves shall comply with conditions of NEC.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal confirms dead-front construction.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.2.A",
+        "attribute": "enclosure type",
+        "operator": "=",
+        "value": "NEMA 1",
+        "quote": "Provide a factory-assembled, dead front, NEMA 1 enclaves shall comply with conditions of NEC.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "NEMA 1 Indoor / NEMA 3R Outdoor",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Enclosure type NEMA 1 Indoor / NEMA 3R Outdoor",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Provide a factory-assembled, dead front, NEMA 1 enclaves shall comply with conditions of NEC.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists NEMA 1 Indoor and NEMA 3R Outdoor as options without selecting NEMA 1.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists NEMA 1 Indoor and NEMA 3R Outdoor as options without selecting NEMA 1."
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.2.A",
+        "attribute": "enclosure construction",
+        "operator": "=",
+        "value": "metal-enclosed",
+        "quote": "indoor construction, metal-enclosed, self-supporting, switchboard of the voltage, phase, ampacity and short circuit bracing shown.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "metal-enclosed",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Construction Dead-front, free-standing, metal-enclosed assembly",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "indoor construction, metal-enclosed, self-supporting, switchboard of the voltage, phase, ampacity and short circuit bracing shown.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal confirms metal-enclosed construction.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.2.A",
+        "attribute": "support type",
+        "operator": "=",
+        "value": "self-supporting",
+        "quote": "indoor construction, metal-enclosed, self-supporting, switchboard of the voltage, phase, ampacity and short circuit bracing shown.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "free-standing",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Construction Dead-front, free-standing, metal-enclosed assembly",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "indoor construction, metal-enclosed, self-supporting, switchboard of the voltage, phase, ampacity and short circuit bracing shown.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal confirms free-standing, self-supporting construction.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.2.A.1",
+        "attribute": "switchboard access",
+        "operator": "=",
+        "value": "front and rear access. Multi-section must have 3 access points. Front, rear, & sides.",
+        "quote": "The switchboard shall be designed as a free-standing board with front and rear access. Multi-section must have 3 access points. Front, rear, & sides.",
+        "page": 2
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Front access for all normal operations",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Access Front access for all normal operations",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "The switchboard shall be designed as a free-standing board with front and rear access. Multi-section must have 3 access points. Front, rear, & sides.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal specifies front access for all normal operations, failing the requirement for front, rear, and side access.",
+      "confidence": 0.74,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.2.A.3",
+        "attribute": "future expansion provisions",
+        "operator": "=",
+        "value": "minimum 30% anywhere",
+        "quote": "Switchboards shall have provisions for future expansion minimum 30% anywhere.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Switchboards shall have provisions for future expansion minimum 30% anywhere.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not state provisions for a minimum 30% future expansion.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.2.B.3",
+        "attribute": "finish paint",
+        "operator": "=",
+        "value": "manufacturers standard gray enamel over a rust inhibiting phosphate primer",
+        "quote": "The paint finish shall be manufacturers standard gray enamel over a rust inhibiting phosphate primer.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "ANSI 61 Gray / ANSI 49 Gray",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Enclosure paint ANSI 61 Gray / ANSI 49 Gray",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "The paint finish shall be manufacturers standard gray enamel over a rust inhibiting phosphate primer.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists ANSI 61 Gray and ANSI 49 Gray options without selecting one or confirming a rust-inhibiting phosphate primer.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists ANSI 61 Gray and ANSI 49 Gray options without selecting one or confirming a rust-inhibiting phosphate primer."
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.2.C",
+        "attribute": "bus material",
+        "operator": "=",
+        "value": "silver-plated copper",
+        "quote": "The switchboard busing shall be silver-plated copper, and of sufficient cross-sectional area to continuously conduct rated full load current",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Tin plated aluminum / Silver plated copper",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Bus type Tin plated aluminum / Silver plated copper",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "The switchboard busing shall be silver-plated copper, and of sufficient cross-sectional area to continuously conduct rated full load current",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists tin-plated aluminum and silver-plated copper as available options without indicating which is supplied.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists tin-plated aluminum and silver-plated copper as available options without indicating which is supplied."
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "2.2.C",
+        "attribute": "bus temperature rise",
+        "operator": "=",
+        "value": "maximum temperature rise of 65°C above an ambient temperature of 40°C",
+        "quote": "with a maximum temperature rise of 65°C above an ambient temperature of 40°C.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Fully rated – 65°C rise / Fully rated – Amps per sq. inch",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Bus sizing Fully rated – 65°C rise / Fully rated – Amps per sq. inch",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "with a maximum temperature rise of 65°C above an ambient temperature of 40°C.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists 65°C rise as an unselected option alongside amps per square inch.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists 65°C rise as an unselected option alongside amps per square inch."
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "2.2.C.2",
+        "attribute": "neutral bus rating",
+        "operator": "=",
+        "value": "full capacity rated",
+        "quote": "Neutral busing, where installed, shall be full capacity rated, unless noted otherwise.",
+        "page": 3
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Fully rated (3P 4W)",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Neutral bus Fully rated (3P 4W)",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Neutral busing, where installed, shall be full capacity rated, unless noted otherwise.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal confirms a fully rated neutral bus for 3-phase 4-wire applications.",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "2.2.C.2",
+        "attribute": "ground bus",
+        "operator": "=",
+        "value": "extend the entire length of the switchboard",
+        "quote": "A ground bus shall be secured to each vertical section structure and extend the entire length of the switchboard.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Trip units provide overcurrent and ground fault protection.",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Trip units provide overcurrent and ground fault protection.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "A ground bus shall be secured to each vertical section structure and extend the entire length of the switchboard.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model says not stated, but p.4 has \"Trip units provide overcurrent and ground fault protection.\"",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal text mentions this property; a person should read that line before calling it missing."
+    },
+    {
+      "req": {
+        "id": "R16",
+        "article_ref": "2.2.F.2.b",
+        "attribute": "breaker operation mechanism",
+        "operator": "=",
+        "value": "manually operated and provided with a handle for charging a spring-loaded, quick-make quick-break mechanism",
+        "quote": "Breakers shall be manually operated and provided with a handle for charging a spring-loaded, quick-make quick-break mechanism.",
+        "page": 5
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "electrically operated",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "All circuit breakers are electrically operated and support remote open/close via the MGC Ethernet network.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Breakers shall be manually operated and provided with a handle for charging a spring-loaded, quick-make quick-break mechanism.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal indicates all circuit breakers are electrically operated, deviating from the manually operated specification.",
+      "confidence": 0.74,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R17",
+        "article_ref": "2.2.F.2.d",
+        "attribute": "breaker trip unit",
+        "operator": "=",
+        "value": "solid-state programmable flux shift trip device, and current sensors to control the breaker operation under overload and fault conditions",
+        "quote": "Breakers shall be equipped with a solid-state programmable flux shift trip device, and current sensors to control the breaker operation under overload and fault conditions.",
+        "page": 5
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Trip units provide overcurrent and ground fault protection.",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Trip units provide overcurrent and ground fault protection.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Breakers shall be equipped with a solid-state programmable flux shift trip device, and current sensors to control the breaker operation under overload and fault conditions.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal mentions trip units providing overcurrent and ground fault protection, but does not confirm solid-state programmable flux shift construction.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal mentions trip units providing overcurrent and ground fault protection, but does not confirm solid-state programmable flux shift construction."
+    },
+    {
+      "req": {
+        "id": "R18",
+        "article_ref": "2.2.F.2.e",
+        "attribute": "breaker interrupting rating",
+        "operator": "=",
+        "value": "minimum symmetrical interrupting rating of 65,000 amperes minimum",
+        "quote": "Breakers shall have a minimum symmetrical interrupting rating of 65,000 amperes minimum, or as scheduled or shown on the Drawings.",
+        "page": 5
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "35,000 · 50,000 · 65,000 · 85,000 · 100,000 A",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "System Interrupt Rating (AIC) 35,000 · 50,000 · 65,000 · 85,000 · 100,000 A",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Breakers shall have a minimum symmetrical interrupting rating of 65,000 amperes minimum, or as scheduled or shown on the Drawings.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists multiple AIC ratings from 35,000 A to 100,000 A without marking the specific rating supplied.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists multiple AIC ratings from 35,000 A to 100,000 A without marking the specific rating supplied."
+    },
+    {
+      "req": {
+        "id": "R19",
+        "article_ref": "2.2.F.2.f",
+        "attribute": "breaker padlock provision",
+        "operator": "=",
+        "value": "factory-installed padlock option over the \"OFF\" button",
+        "quote": "Breakers shall be equipped with a factory-installed padlock option over the \"OFF\" button to prevent charging the mechanism or closing the breaker.",
+        "page": 5
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Breakers shall be equipped with a factory-installed padlock option over the \"OFF\" button to prevent charging the mechanism or closing the breaker.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not state a padlock option over the breaker OFF button.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R20",
+        "article_ref": "2.2.G",
+        "attribute": "ground fault pickup range",
+        "operator": "=",
+        "value": "field-adjustable from 100 amperes to 1200 amperes and instantaneous to 60 cycle time delay",
+        "quote": "adjustable pickup for ground fault currents, field-adjustable from 100 amperes to 1200 amperes and instantaneous to 60 cycle time delay.",
+        "page": 6
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 6,
+        "quote": "adjustable pickup for ground fault currents, field-adjustable from 100 amperes to 1200 amperes and instantaneous to 60 cycle time delay.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal mentions ground fault protection but does not provide pickup current range or time delay range.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R21",
+        "article_ref": "PROJECT SWITCHBOARD SCHEDULE",
+        "attribute": "system voltage",
+        "operator": "=",
+        "value": "480Y/277 volts",
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz, solidly grounded wye.",
+        "page": 9
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "480Y/277 3P4W",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "System voltage 208Y/120 3P4W · 480Y/277 3P4W · 600Y/347 3P4W · 240V 3P3W Delta · 480V 3P3W Delta · 600V 3P3W Delta",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz, solidly grounded wye.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal lists 480Y/277V 3P4W as one of multiple unselected voltage options.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists 480Y/277V 3P4W as one of multiple unselected voltage options."
+    },
+    {
+      "req": {
+        "id": "R22",
+        "article_ref": "PROJECT SWITCHBOARD SCHEDULE",
+        "attribute": "system phase and wires",
+        "operator": "=",
+        "value": "3-phase, 4-wire",
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz, solidly grounded wye.",
+        "page": 9
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "3P4W",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "System voltage 208Y/120 3P4W · 480Y/277 3P4W · 600Y/347 3P4W · 240V 3P3W Delta · 480V 3P3W Delta · 600V 3P3W Delta",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz, solidly grounded wye.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal lists 3P4W as an option among several unselected system types.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists 3P4W as an option among several unselected system types."
+    },
+    {
+      "req": {
+        "id": "R23",
+        "article_ref": "PROJECT SWITCHBOARD SCHEDULE",
+        "attribute": "main bus continuous current",
+        "operator": "=",
+        "value": "3000 amperes",
+        "quote": "Main bus: 3000 amperes, copper, full-length.",
+        "page": 9
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "3000 A",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Main bus amperage 800 · 1200 · 1600 · 2000 · 2500 · 3000 · 4000 · 5000 · 6000 A",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "Main bus: 3000 amperes, copper, full-length.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal shows 3000 A in a list of available amperages without indicating the supplied rating.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal shows 3000 A in a list of available amperages without indicating the supplied rating."
+    },
+    {
+      "req": {
+        "id": "R24",
+        "article_ref": "PROJECT SWITCHBOARD SCHEDULE",
+        "attribute": "integrated equipment short circuit rating",
+        "operator": "=",
+        "value": "65,000 amperes RMS symmetrical",
+        "quote": "Integrated equipment short circuit rating: 65,000 amperes RMS symmetrical.",
+        "page": 9
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "65,000 A",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Bus bracing 42,000 · 50,000 · 65,000 · 100,000 · 150,000 · 200,000 A",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "Integrated equipment short circuit rating: 65,000 amperes RMS symmetrical.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal lists 65,000 A as one of six unselected bus bracing ratings.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists 65,000 A as one of six unselected bus bracing ratings."
+    },
+    {
+      "req": {
+        "id": "R25",
+        "article_ref": "PROJECT SWITCHBOARD SCHEDULE",
+        "attribute": "main circuit breaker frame size",
+        "operator": "=",
+        "value": "3000 A frame",
+        "quote": "Main device: 3000 A frame circuit breaker, 3-pole, 100% rated, electronic trip with ground fault (LSIG).",
+        "page": 9
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "800 – 5000 A",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Utility (POI) 800 – 5000 A",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "Main device: 3000 A frame circuit breaker, 3-pole, 100% rated, electronic trip with ground fault (LSIG).",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal lists an available range of 800-5000 A for POI breakers without specifying a 3000 A frame.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists an available range of 800-5000 A for POI breakers without specifying a 3000 A frame."
+    },
+    {
+      "req": {
+        "id": "R26",
+        "article_ref": "PROJECT SWITCHBOARD SCHEDULE",
+        "attribute": "enclosure access",
+        "operator": "=",
+        "value": "front and rear access",
+        "quote": "Enclosure: NEMA 1, indoor, front and rear access.",
+        "page": 9
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Front access for all normal operations",
+        "source": {
+          "doc": "Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+          "page": 4,
+          "quote": "Access Front access for all normal operations",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "Enclosure: NEMA 1, indoor, front and rear access.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The schedule requires front and rear access, but the submittal provides front access only for normal operations.",
+      "confidence": 0.75,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R27",
+        "article_ref": "PROJECT SWITCHBOARD SCHEDULE",
+        "attribute": "feeder circuit breakers",
+        "operator": "=",
+        "value": "(4) 800 A frame and (6) 400 A frame molded case circuit breakers",
+        "quote": "Feeders: (4) 800 A frame and (6) 400 A frame molded case circuit breakers.",
+        "page": 9
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "Feeders: (4) 800 A frame and (6) 400 A frame molded case circuit breakers.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not schedule or describe the required feeder molded case circuit breakers.",
+      "confidence": 0.85
+    }
+  ],
+  "summary": {
+    "complies": 5,
+    "deviates": 3,
+    "missing": 6,
+    "not_sure": 13,
+    "coverage": 0.52
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.2.A",
+      "text": "Work Included: Provide low voltage switchboard work as shown, scheduled, indicated, and as specified.",
+      "page": 1,
+      "reason": "Value is only as shown, scheduled, indicated, and as specified on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.3.A.11",
+      "text": "NEMA PB-2.1 Instructions for Safe Handling, Installation, Operation and Maintenance of Dead Front Switchboards Rated 600 Volts or Less.",
+      "page": 1,
+      "reason": "Instruction manual standard for handling, installation, operation, and maintenance.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.D",
+      "text": "Interrupting Ratings: Short circuit analysis and coordination study specified in Section 26 05 73 “Short Circuit Analysis/Coordination Study” shall be completed and submitted with switchboard submittal to confirm interrupting rating of submitted equipment is adequate",
+      "page": 1,
+      "reason": "Coordination study procedure requirement; interrupting rating value is determined by study.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1",
+      "text": "Switchboard cut sheets with all bus and overcurrent device ratings, capacities, characteristics, features and associated accessories clearly indicated. Cut sheets shall include information on switchboard indicating instruments and instrument transformers.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2",
+      "text": "Submit dimensioned drawings of switchboard showing accurately scaled basic units including, but not limited to, auxiliary compartments and components. Document provisions for future bus extension.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3",
+      "text": "Submit schematics and wiring diagrams for metering and controls.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.4",
+      "text": "The Short Circuit Analysis, Protective Device Coordination Study, Emergency Power System Selective Coordination Study and Arc Flash and Electrical Hazard Studies specified in Section 26 05 73, “Short Circuit Analysis/Coordination Study” shall be completed and submitted",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5",
+      "text": "Additional information as required in Section 26 00 01, “Electrical General Provisions”.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.A",
+      "text": "Deliver switchboards in factory-fabricated water-resistant wrapping, and mounted on shipping skids.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.A",
+      "text": "Deliver switchboards in factory-fabricated water-resistant wrapping, and mounted on shipping skids.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.B",
+      "text": "Handle in accordance with NEMA PB2.1 to avoid damage to material components, enclosure, and finish.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.C",
+      "text": "Store in a clean, dry space and protect from the weather. Maintain factory-wrapping or provide an additional heavy canvas or plastic cover.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.B.1",
+      "text": "Top and bottom conduit areas shall be clearly shown and dimensioned on the shop drawings.",
+      "page": 3,
+      "reason": "Shop drawing submittal requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.B.1",
+      "text": "Furnish bus stubs, factory-fabricated with unit, on top of switchboard for proper entrances and exits of busway when shown on the Drawings.",
+      "page": 3,
+      "reason": "Conditional provision where shown on the Drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.B.2",
+      "text": "Furnish bus stubs, factory-fabricated with the enclosure for proper entrance and exit of busway when shown on the Drawings.",
+      "page": 3,
+      "reason": "Conditional provision where shown on the Drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.1",
+      "text": "All bolted connections shall have Belleville washers and witness torque by authority having jurisdiction.",
+      "page": 3,
+      "reason": "Field execution and inspection requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.3",
+      "text": "Where \"space\" is shown on one line drawings, space shall be bused for installation of future switches sized as shown.",
+      "page": 3,
+      "reason": "Value and sizing defined on one line drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.3",
+      "text": "Add spare buss fingore, coordinate with maximum size of space.",
+      "page": 3,
+      "reason": "Coordinated with space size shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.4",
+      "text": "Service switchboard busing shall have lug provisions, where shown, for connection of fire pump feeders ahead of all other circuits.",
+      "page": 3,
+      "reason": "Conditional provision where shown",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.D",
+      "text": "The integrated equipment short circuit rating shall certify that all equipment is capable of withstanding the stresses of a fault equal to that shown in RMS symmetrical amperes.",
+      "page": 3,
+      "reason": "Fault current rating value is as shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.D",
+      "text": "Such ratings shall have been established by actual tests by the manufacturer on similar equipment construction as the subject switchboard.",
+      "page": 3,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.2.D",
+      "text": "This test data shall be available and furnished, if requested, with or before the submittal of shop drawings.",
+      "page": 4,
+      "reason": "Conditional submittal provision (if requested).",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.E.1",
+      "text": "primary/secondary ratio as required",
+      "page": 4,
+      "reason": "Value is as required/scheduled.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.E.2",
+      "text": "primary/secondary ratio as required",
+      "page": 4,
+      "reason": "Value is as required/scheduled.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.F.2",
+      "text": "ampere rating as shown on the Drawings",
+      "page": 5,
+      "reason": "Value is as shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.F.3",
+      "text": "ampere rating as shown on the Drawings and additional features as listed below.",
+      "page": 5,
+      "reason": "Value is as shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.G.2",
+      "text": "Ground fault protection shall be set at minimum settings for both current and time during construction.",
+      "page": 7,
+      "reason": "Field setting and execution procedure during construction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.G.2",
+      "text": "The switchboard manufacturer shall include in the submittal data for the switchboard, the minimum setting of the devices and the recommended setting for normal building operation.",
+      "page": 7,
+      "reason": "Submittal content requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.G.3",
+      "text": "The ground fault system shall be factory-tested prior to shipment as specified herein",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.2.G.3.a",
+      "text": "The switchboard manufacturer shall provide a factory ground fault protection system test for circuit testing and verification of tripping characteristics.",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.2.G.3.b",
+      "text": "Additional auxiliary, pilot and control relays, electrically operated switches, shunt trip switches, and similar items shall have proper voltages applied to their circuits and satisfactory operation demonstrated.",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.2.G.3.c",
+      "text": "Upon completion of the factory ground fault protection system test, the current and time on each relay shall be set to their minimum values.",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "3.1.A",
+      "text": "Install switchboards where shown, in accordance with the manufacturer's written instructions and recognized industry practices",
+      "page": 7,
+      "reason": "Field execution requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.B",
+      "text": "Comply with the requirements of NEMA and NEC standards and applicable portions of NECA's \"Standard of Installation\", for installation of switchboards.",
+      "page": 7,
+      "reason": "Field execution requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.C",
+      "text": "Torque bus connections must be witnessed by Authority having Jurisdiction and tighten mechanical fasteners.",
+      "page": 7,
+      "reason": "Field execution / inspection witnessing requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.D",
+      "text": "All fused over 200 a must be provide 3 spare.",
+      "page": 7,
+      "reason": "Extra attic stock / maintenance materials.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.E",
+      "text": "The housekeeping pad shall extend 3\" beyond the housing of the switchboard unless shown otherwise.",
+      "page": 7,
+      "reason": "Field installation requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.E",
+      "text": "Switchboard shall be bolted to the housekeeping pad using 3/8\" minimum galvanized bolts and anchors",
+      "page": 7,
+      "reason": "Field anchoring requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.E",
+      "text": "anchors on 30\" maximum centers.",
+      "page": 7,
+      "reason": "Field anchoring requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.F",
+      "text": "Adjust operating mechanisms for free mechanical movement.",
+      "page": 7,
+      "reason": "Field adjustment requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.G",
+      "text": "Touch-up scratched or marred surfaces to match original finish.",
+      "page": 7,
+      "reason": "Field execution requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.A",
+      "text": "Prior to energization, check switchboards for continuity of circuits and for short circuits.",
+      "page": 7,
+      "reason": "Field testing requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.A",
+      "text": "Must have Authority present for any over 200a.",
+      "page": 7,
+      "reason": "Field execution / witnessing procedure.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.B",
+      "text": "Tests shall be made using a Biddle Megger or equivalent test instrument at a voltage of not less than 1000 volt dc with resistance recorded after 30 and 60 seconds of operation at slip speed.",
+      "page": 8,
+      "reason": "Field testing requirement in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.B",
+      "text": "resistance recorded after 30 and 60 seconds of operation at slip speed.",
+      "page": 8,
+      "reason": "Field testing procedure in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.B",
+      "text": "Resistance shall be measured from phase-to-phase and from phase-to-ground.",
+      "page": 8,
+      "reason": "Field testing procedure in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.C",
+      "text": "the ground fault protection system shall be field-tested and reset to the manufacturer's settings for both current and time by a representative of the manufacturer's engineering service department.",
+      "page": 8,
+      "reason": "Field testing requirement in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.D",
+      "text": "Submit four copies of certified test results to Engineer for review.",
+      "page": 8,
+      "reason": "Submittal procedure / administrative requirement in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.F",
+      "text": "Contractor shall notify the Owner’s Representative of these test dates 14 days in advance so the tests can be properly witnessed.",
+      "page": 8,
+      "reason": "Administrative / notice procedure in PART 3 Execution.",
+      "needs": "none"
+    }
+  ],
+  "cost_usd": 0.079908,
+  "latency_ms": 123631
+}

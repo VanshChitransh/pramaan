@@ -1,0 +1,99 @@
+{
+  "case_id": "SB05",
+  "split": "hidden",
+  "equipment_type": "Switchboards",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R04 short-circuit current rating (assembly)",
+    "R05 service entrance label",
+    "R06 enclosure type",
+    "R07 enclosure material",
+    "R09 bus bar material",
+    "R11 main breaker rating basis",
+    "R13 series rated breakers",
+    "R16 space heater wattage per section"
+  ],
+  "before_query": "Switchboards 100000 A 250 W 4000 A 480 volts AC UL service entrance NEMA Type 4X datasheet",
+  "before": [
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+    "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+    "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=9UtBoNin%2FRAAZ6sLMBpP7SMq2%2FtYzF61POCritCw6j15r5uUqUi8iD7pI63zYuvx"
+  ],
+  "queries": [
+    "Switchboards 100 kA 4000 A UL service entrance NEMA Type 4X datasheet",
+    "Switchboards 100 kA 4000 A UL service entrance product data sheet pdf [OEM sites for switchboard]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+      "title": "Volume 2—Commercial Distribution V2-T4-1",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 41 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 41
+    },
+    {
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:ac958a69-a1ee-45e7-95f6-152fe9153d31/s11-switchboards.pdf",
+      "title": "POWER PRODUCT Switchboards Contents - Digital Asset Management",
+      "status": "rejected",
+      "reason": "screened out before any LLM: reads like a specification (121× \"shall\"), not a product datasheet",
+      "maker": "Siemens",
+      "pages": 30
+    },
+    {
+      "url": "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=9UtBoNin%2FRAAZ6sLMBpP7SMq2%2FtYzF61POCritCw6j15r5uUqUi8iD7pI63zYuvx",
+      "title": "RELIAGEAR® SB SWITCHBOARD",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "ABB",
+      "pages": 76
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+      "title": "Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 52 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Siemens",
+      "pages": 52
+    },
+    {
+      "url": "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=1uuHRndWnuQGdxIU%2Bu85fZjOsvdrkEBk091pWT7H5g2CzQe68uQ%2BjkasYvCn4Coa",
+      "title": "SB SWITCHBOARD",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "ABB",
+      "pages": 76
+    },
+    {
+      "url": "https://www.vertiv.com/4a9221/globalassets/shared/vertiv-powerboard-go_installer-guide_na-en_r1125.pdf",
+      "title": "PowerBoard Go\n Installer/User Guide",
+      "status": "rejected",
+      "reason": "screened out before any LLM: an installation / O&M manual, not a product datasheet",
+      "maker": "Vertiv",
+      "pages": 38
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/435/109776435/att_1011923/v1/SIE_SA_SuperBluePennantSwitchboard.pdf",
+      "title": "Super Blue Pennant TM Switchboard",
+      "status": "unverified",
+      "reason": "passed the code screen (4 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Siemens",
+      "pages": 12
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf",
+      "title": "Siemens · Data sheet · A4 portrait",
+      "status": "unverified",
+      "reason": "passed the code screen (3 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Siemens",
+      "pages": 2
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.014,
+  "gemini_usd": 0,
+  "seconds": 8.9,
+  "sub_pages": 3,
+  "spec_pages": 5
+}

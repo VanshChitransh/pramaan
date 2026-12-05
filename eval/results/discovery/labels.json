@@ -1,0 +1,404 @@
+{
+ "https://cache.industry.siemens.com/dl/files/435/109776435/att_1011923/v1/SIE_SA_SuperBluePennantSwitchboard.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Siemens Super Blue Pennant switchboard selection/application guide, one line, 12 pp"
+ },
+ "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Siemens switchboards selection & application guide covering several lines, 52 pp"
+ },
+ "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Siemens SB front-connected switchboards data sheet, 2 pp"
+ },
+ "https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Standard-Product-Catalog-Medium-Voltage-Transformers-(Section-11-of-HTP-16).pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "HPS Millennium dry-type MV catalogue section, one line, 10 pp. fit: 2.5-5 kV class vs 12.47 kV spec"
+ },
+ "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Catalog-Dry-Type-Medium-Voltage.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "HPS dry-type MV catalogue: download timed out, nothing to check"
+ },
+ "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Millennium-E-Medium-Voltage-VPI-up-to-34.5kV-Brochure.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "HPS Millennium-E VPI MV transformer brochure, one line, 20 pp; no text on p1. fit: VPI, spec asks cast coil"
+ },
+ "https://download.se.com/files?amp%3Bp_enDocType=Catalog&p_Doc_Ref=0100CT2401-SEC-11": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Schneider Digest section 11: switchboards AND switchgear, many lines, 40 pp"
+ },
+ "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat 500 ekW PRIME 60 Hz spec sheet LEHE0480"
+ },
+ "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0719-00.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat 500 ekW standby 600 V spec sheet LEHE0719 (garbled font on p1, p2 readable)"
+ },
+ "https://emc.cat.com/n/api/pubdirect?media_string_id=PDS-EM1017-02-GS-EPG-9628178.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat C18 500 ekW performance data sheet, 2 pp"
+ },
+ "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat C15 500 ekW technical spec sheet"
+ },
+ "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat C18 500 ekW technical spec sheet"
+ },
+ "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat C15 ACERT 500 ekW technical spec sheet"
+ },
+ "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat C18 500 ekW technical spec sheet"
+ },
+ "https://federalpacific.com/wp-content/uploads/2026/04/Federal-Pacific-Medium-Voltage-Transformer-Catalog.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Federal Pacific MV transformer catalogue, several lines, 36 pp"
+ },
+ "https://iportal.se.com/Contents/docs/DIGEST%20SECITON%2014_TRANSFORMERS_CATALOGUE.PDF": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Schneider Digest section 14 transformers, LV+MV many lines, 24 pp"
+ },
+ "https://library.e.abb.com/public/1f83d945612946f4b95a95f9e6b91a41/line%20card_pptr_new.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "ABB transformer distributor LINE CARD (components/services), not a product datasheet"
+ },
+ "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "ABB MaxSB switchboard brochure with ratings, 12 pp"
+ },
+ "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "ABB MaxSB application guide, one line, 40 pp"
+ },
+ "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=UgNlCmZUCH3igoOIfLJh5OrB3UqALud99o4%2B2HaV9VJa%2Fm0WVG7tuGCsqAmjXhQf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "ABB BuyLog section 12 switchboards (ReliaGear/MaxSB ratings tables), 14 pp; borderline ordering catalogue"
+ },
+ "https://library.e.abb.com/public/7b46d2071f3244ec8298a5c8a2069b1a/1SQC900003B0201%20Rev%20C_ReliaGear%20OEM%20Brochure_DGT.pdf?x-sign=5ih%2F6sgu3OYZkJNu6ST95yC5PhsrQ21YKbI76GnJUV9e5yqdxci0PMewEdbJhPEC": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "ABB ReliaGear OEM selection guide for panel ASSEMBLERS (kits), 60 pp"
+ },
+ "https://library.e.abb.com/public/a504e4ca2f6f0d6f852576620069f0bf/1SXU900121M0201.pdf": {
+  "datasheet": true,
+  "type_ok": false,
+  "oem": true,
+  "note": "ABB MaxSG = switchGEAR application guide, 140 pp; wrong type for a switchboard spec"
+ },
+ "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=9UtBoNin%2FRAAZ6sLMBpP7SMq2%2FtYzF61POCritCw6j15r5uUqUi8iD7pI63zYuvx": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "ABB ReliaGear SB switchboard technical application guide, one line, 76 pp (screen rejects >40 pp: a recall cost)"
+ },
+ "https://portalimages.blob.core.windows.net/products/pdfs/fuo352zh_GP1100C.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Globe Power GP1100C 1-page genset brochure with ratings. fit: 824 kW, not 500 kW"
+ },
+ "https://productinfo.se.com/2746ct0101catalog/2746ct0101/2746CT0101%20Power%20Style%20QED%20Rear%20Connected%20Switchboard%20Catalog/en/2746CT0101%20(bookmap).pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Schneider QED rear-connected switchboard catalogue: 25.8 MB, over the 20 MB limit, not retrieved"
+ },
+ "https://resources.kohler.com/power/kohler/industrial/pdf/g5355.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Kohler 500REOZJ diesel 400-500 kW 60 Hz spec sheet"
+ },
+ "https://resources.kohler.com/power/kohler/industrial/pdf/g5578.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Kohler KD800 spec sheet. fit: 800 kW, not 500 kW"
+ },
+ "https://support.industry.siemens.com/cs/attachments/110007361/SIE_SA_Switchboards_FrontConnected_Unassembled_SB0_Modflex1.pdf?download=true": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Siemens Mod Flex SB0 switchboard selection guide, one line, 10 pp"
+ },
+ "https://www.aggpower.com/uploads/DG-SPEC-CU1100D5-.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": false,
+  "note": "aggpower URL returns 404"
+ },
+ "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cummins C500N6B GTA28 450-500 kW spec sheet. fit: GASEOUS fuel, spec is diesel"
+ },
+ "https://www.cummins.com/sites/default/files/2020-02/C1100N6C%20-%20D-6204.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cummins C1100N6C data sheet. fit: natural gas, 1100 kW continuous"
+ },
+ "https://www.cummins.com/sites/default/files/2023-05/600-625kVA_KTAA19_Specsheet_Rev-5.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cummins KTAA19 600-625 kVA spec sheet; NO text layer (scan) so quotes can't be verified"
+ },
+ "https://www.cummins.com/sites/default/files/2025-04/product-line-rating-cards-north-america-2025.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cummins North America product-line rating cards (all models), 8 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton Pow-R-Line XD switchboard product aid, 4 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-low-voltage-switchboards-switchgear-product-guide-catalogues-ca015002en-ca.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton LV switchboards+switchgear product guide (Canada), many lines, 87 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton Pow-R-Line Xpert panelboards/switchboards product guide, one family, 6 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/distribution-switchboards-brochure-br01500001e.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton distribution switchboards marketing brochure, many lines, 7 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/eaton-low-voltage-switchboards-switchgear-catalogues-ca015002en-ca.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton LV switchboards+switchgear catalogue (Canada), many lines, 82 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton Pow-R-Line Volume 2 catalogue chapter, several switchboard types, 41 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/dsii-low-voltage-switchgear-technical-data-td44b01ate.pdf": {
+  "datasheet": true,
+  "type_ok": false,
+  "oem": true,
+  "note": "Eaton DSII = LV switchGEAR technical data, 48 pp; wrong type for a switchboard spec"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/xenergy/eaton-xenergy-basic-xenergy-light-brochure-br014024en-en-us.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton xEnergy Basic/Light switchboard brochure, 16 pp. fit: IEC 61439 product, not UL 891"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/functional-specification-for-three-phase-pad-mounted-distribution-transformers-45-10000-kva-ps202002en.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton functional SPECIFICATION guide for pad-mounted transformers (a spec, not a datasheet)"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/peak-three-phase-pad-mounted-transformer-catalog-ca202002en.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton PEAK three-phase pad-mounted transformer catalogue, one line, 12 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/substation-transformers-unit-and-open-types-ca202001en.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton Cooper Power substation transformers (liquid), 12 pp. fit: liquid-filled, TX03/TX04 specs are dry-type"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton Cooper Power three-phase pad-mounted compartmental transformer catalogue, 12 pp"
+ },
+ "https://www.eaton.com/content/dam/eaton/products/utility-and-grid-solutions/transformer/pad-mounted-transformer/Eaton-Pad-mounted-Transformer-Brochure-EN-US.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Eaton three-phase pad-mounted transformer brochure, 12 pp"
+ },
+ "https://www.egyptems.com/downloads/P1100-1.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "FG Wilson P1100-1 spec sheet hosted by a dealer. fit: 50 Hz, 1100 kVA"
+ },
+ "https://www.foleyinc.com/wp-content/uploads/2025/02/200-kw-tier-4LEHE1835-00_1-small.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Cat C7.1 200 kW spec sheet LEHE1835 hosted by a Cat dealer. fit: 200 kW, not 500 kW"
+ },
+ "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd350-350kw-diesel-generator-mps-specsheet.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Generac SD350 spec sheet. fit: 350 kW"
+ },
+ "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd500-500kw-diesel-generator-mps-specsheet.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Generac SD500 15.2L spec sheet (same product as the GN03/GN05 submittals)"
+ },
+ "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd500kw-diesel-generator-tier-4-18.1l.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Generac SD500 18.1L Tier 4 spec sheet"
+ },
+ "https://www.generac.com/globalassets/products/business/stationary-generators/gaseous-industrial-generators/spec-sheets/mg500-500kw-industrial-gaseous-generator-specsheet.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Generac MG500 spec sheet. fit: gaseous fuel, spec is diesel"
+ },
+ "https://www.genpowerusa.com/content/files/500-kw-mobile-generator-GPR-P500-60T4F.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "General Power 500 kW MOBILE (trailer) genset sheet. fit: mobile, not stationary"
+ },
+ "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "General Power GPJ500 500 kW datasheet"
+ },
+ "https://www.gevernova.com/electrification/sites/default/files/resources/products/brochures/substation.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Prolec GE substation transformer data sheet (GE Vernova site), 2 pp. fit: liquid-filled for a dry-type spec"
+ },
+ "https://www.gillettegenerators.com/wp-content/uploads/2025/10/SPC4-SPVD-5000-ULS-20250624.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Gillette SPVD-5000 genset sheet. fit: ~5 kW, nowhere near 500 kW"
+ },
+ "https://www.gucbirjenerator.com/datasheet/eng/perkins/maranello/GJP1100.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Gucbir GJP1100 genset datasheet. fit: 50 Hz, 880 kW"
+ },
+ "https://www.larsonelectronics.com/images/product/Specsheet/266424.PDF": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": false,
+  "note": "Larson Electronics URL returns 403"
+ },
+ "https://www.larsonelectronics.com/images/product/Specsheet/294140.PDF": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": false,
+  "note": "Larson Electronics URL returns 403"
+ },
+ "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf/_jcr_content/renditions/original./231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "MTU 6R0269 DS500 500 kWe 60 Hz spec sheet"
+ },
+ "https://www.powersystems.rehlko.com/sea/wp-content/uploads/d-series/d500u-0525.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Rehlko D500U 500 kW 60 Hz spec sheet (Doosan engine)"
+ },
+ "https://www.powersystems.rehlko.com/sea/wp-content/uploads/gsf-748-10-23-8-825-kva-small-rating-genset.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": true,
+  "note": "Rehlko range brochure, 8-825 kVA, many models, 24 pp"
+ },
+ "https://www.prolec.energy/wp-content/uploads/2024/07/PGE_Data-Sheet_Secondary_Substation_Transformers_RGB_ENG_0224_V1.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Prolec GE secondary substation transformer data sheet, 2 pp"
+ },
+ "https://www.prolec.energy/wp-content/uploads/2025/01/PGE_Three_Phase_Pad_Mounted_Transformer_RGB_ENG_0124_V4.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Prolec GE three-phase pad-mounted transformer brochure with ratings, 8 pp"
+ },
+ "https://www.technicalguidelines.ubc.ca/guidelines/261200-Medium_Voltage_Transformers_UBCV.pdf": {
+  "datasheet": false,
+  "type_ok": true,
+  "oem": false,
+  "note": "UBC Technical Guideline 26 12 00 = the SPEC itself, not a datasheet"
+ },
+ "https://www.xenerpower.com/wp-content/uploads/2026/10/xenerpower-pad-mounted-transformer-3-phase-1500kva-datasheet-2026.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "Xenerpower 1500 kVA pad-mounted transformer data sheet, 3 pp"
+ },
+ "https://documents.hammondpowersolutions.com/documents/Documents/Literature/Catalog_and_HPS_Info/HPS-Millennium-G-VPI-Catalog.pdf": {
+  "datasheet": true,
+  "type_ok": true,
+  "oem": true,
+  "note": "HPS Millennium G VPI MV dry-type catalogue, one line, 28 pp (labelled from title + page count: text dump timed out on the slow HPS server). fit: VPI, spec asks cast coil"
+ }
+}

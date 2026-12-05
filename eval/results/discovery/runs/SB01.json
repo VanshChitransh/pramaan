@@ -1,0 +1,93 @@
+{
+  "case_id": "SB01",
+  "split": "dev",
+  "equipment_type": "Switchboards",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R01 listing standard",
+    "R04 short-circuit current rating",
+    "R05 bus bar material",
+    "R14 main breaker short-circuit rating at 480 V",
+    "R15 branch breaker short-circuit rating at 480 V",
+    "R18 arc energy reduction (trip units >= 1200 A)"
+  ],
+  "before_query": "Switchboards 65000 A 2000 A 100 % 250 W UL 891 480Y/277 datasheet",
+  "before": [
+    "https://library.e.abb.com/public/7b46d2071f3244ec8298a5c8a2069b1a/1SQC900003B0201%20Rev%20C_ReliaGear%20OEM%20Brochure_DGT.pdf?x-sign=5ih%2F6sgu3OYZkJNu6ST95yC5PhsrQ21YKbI76GnJUV9e5yqdxci0PMewEdbJhPEC",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-low-voltage-switchboards-switchgear-product-guide-catalogues-ca015002en-ca.pdf",
+    "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf"
+  ],
+  "queries": [
+    "Switchboards 65 kA 2000 A UL 891 480Y/277 datasheet",
+    "Switchboards 65 kA 2000 A UL 891 product data sheet pdf [OEM sites for switchboard]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.larsonelectronics.com/images/product/Specsheet/332806.PDF",
+      "title": "Specification sheet",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://www.larsonelectronics.com/images/product/Specsheet/332806.PDF"
+    },
+    {
+      "url": "https://www.larsonelectronics.com/images/product/Specsheet/322029.PDF",
+      "title": "2000A Switchboard w/ 2000A Main Circuit Breaker - 480Y/277 3PH, 4W, 60Hz - NEMA 3R",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://www.larsonelectronics.com/images/product/Specsheet/322029.PDF"
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+      "title": "Volume 2—Commercial Distribution V2-T4-1",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 41 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 41
+    },
+    {
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:ac958a69-a1ee-45e7-95f6-152fe9153d31/s11-switchboards.pdf",
+      "title": "POWER PRODUCT Switchboards Contents - Digital Asset Management",
+      "status": "rejected",
+      "reason": "screened out before any LLM: reads like a specification (121× \"shall\"), not a product datasheet",
+      "maker": "Siemens",
+      "pages": 30
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+      "title": "Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 52 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Siemens",
+      "pages": 52
+    },
+    {
+      "url": "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+      "title": "ABB MaxSB Low Voltage Switchboard",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "ABB",
+      "pages": 40
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf",
+      "title": "Pow-R-Line XD switchboard product aid",
+      "status": "unverified",
+      "reason": "passed the code screen (5 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 4
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf",
+      "title": "Siemens · Data sheet · A4 portrait",
+      "status": "unverified",
+      "reason": "passed the code screen (3 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Siemens",
+      "pages": 2
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.014,
+  "gemini_usd": 0,
+  "seconds": 1.6,
+  "sub_pages": 4,
+  "spec_pages": 5
+}

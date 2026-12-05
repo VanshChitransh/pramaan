@@ -1,0 +1,236 @@
+{
+ "system": "b0",
+ "case_id": "GN01",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1.4.F.9",
+   "attribute": "load pickup per nfpa",
+   "required_value": "76A",
+   "spec_quote": "9. Single step load pickup per NFPA 76A-822.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.B",
+   "attribute": "onan",
+   "required_value": "500 kW",
+   "spec_quote": "ONAN 500 kW standby diesel generator and selected from data derived from",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "standby capacity",
+   "required_value": "500 kW",
+   "spec_quote": "standby capacity of 500 kW and 625 kVA at 0.8-PF, with an output of 752 amperes while",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "standby capacity",
+   "required_value": "625 kVA",
+   "spec_quote": "standby capacity of 500 kW and 625 kVA at 0.8-PF, with an output of 752 amperes while",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "capacity kva output",
+   "required_value": "752 amperes",
+   "spec_quote": "standby capacity of 500 kW and 625 kVA at 0.8-PF, with an output of 752 amperes while",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "generating",
+   "required_value": "277 volt",
+   "spec_quote": "generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power, and",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "generating volt phase wire",
+   "required_value": "60 Hz",
+   "spec_quote": "generating 480Y/277 volt, 3-phase, 4-wire, 60 Hz power, and",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "capable developing",
+   "required_value": "1,100 kVA",
+   "spec_quote": "capable of developing 1,100 kVA for motor starting with a maximum voltage dip of 30%",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.D.2",
+   "attribute": "belt driven engine alternator",
+   "required_value": "24 volt",
+   "spec_quote": "2. Battery Charging: Belt-driven engine alternator; 24 volt negative ground 35 amp dc, with",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.D.2",
+   "attribute": "alternator volt negative ground",
+   "required_value": "35 amp",
+   "spec_quote": "2. Battery Charging: Belt-driven engine alternator; 24 volt negative ground 35 amp dc, with",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.D.5",
+   "attribute": "starting system remote",
+   "required_value": "24 volt",
+   "spec_quote": "5. Starting System: Remote 24 volt, 2-wire, negative ground, starting system, positive",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.E.2",
+   "attribute": "exceed",
+   "required_value": "306 psi",
+   "spec_quote": "exceed 306 psi for four cycle engines and 225 psi for two cycle engines.",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.E.2",
+   "attribute": "psi four cycle engines",
+   "required_value": "225 psi",
+   "spec_quote": "exceed 306 psi for four cycle engines and 225 psi for two cycle engines.",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "rpm engine exceed",
+   "required_value": "1800 rpm",
+   "spec_quote": "3. The rpm of the engine shall not exceed 1800 rpm and the engine piston speed shall not",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.G.5",
+   "attribute": "V",
+   "required_value": "120 volt",
+   "spec_quote": "5. A 120 volt, single phase space heater shall be provided to prevent condensation in the",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.G.8",
+   "attribute": "Hz",
+   "required_value": "59 Hz",
+   "spec_quote": "58-59 Hz. The torque-matching characteristic shall include differential rate of",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.I.6",
+   "attribute": "loads generator also serve",
+   "required_value": "150 kVA",
+   "spec_quote": "6. Non-Linear Loads: Generator shall also serve a 150 kVA UPS System with input filters. The",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.I.6",
+   "attribute": "interlocked limit ups rectifier",
+   "required_value": "480 volt",
+   "spec_quote": "UPS system will be interlocked to limit the UPS rectifier 480 volt, 3 phase",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.I.6",
+   "attribute": "input current",
+   "required_value": "180 amps",
+   "spec_quote": "input current to 180 amps when operating on generator power.",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.J.1",
+   "attribute": "engine controls wire",
+   "required_value": "24 volt",
+   "spec_quote": "1. DC engine controls (2-wire, 24 volt system) including but are not limited to run-stop-",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.K.2",
+   "attribute": "have one kim hotstart",
+   "required_value": "480 volt",
+   "spec_quote": "2. Jacket-Water Heater: The engine shall have one KIM #Hotstart (480 volt, 1-phase) or",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.K.2",
+   "attribute": "capable maintaining water temperature",
+   "required_value": "25°C",
+   "spec_quote": "complete with a thermostat capable of maintaining a water temperature of 25°C, with an",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.K.2",
+   "attribute": "ambient temperature",
+   "required_value": "0°C",
+   "spec_quote": "ambient temperature of 0°C. A water temperature alarm, consisting of a contact closed",
+   "spec_page": 8,
+   "verdict": "DEVIATES",
+   "submitted_value": "25 °C",
+   "submittal_quote": "Maximum after-cooler inlet temp at 25 °C (77 °F) ambient,",
+   "submittal_page": 3
+  },
+  {
+   "article_ref": "2.1.K.2",
+   "attribute": "jacket water temperature below",
+   "required_value": "20°C",
+   "spec_quote": "when the jacket water temperature is below 20°C, shall be supplied.",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.K.4",
+   "attribute": "furnish install fully charged",
+   "required_value": "24 volt",
+   "spec_quote": "4. Starting Batteries: Furnish and install fully charged 24 volt lead acid, impact",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.K.5",
+   "attribute": "battery float charger suitable",
+   "required_value": "120 volt",
+   "spec_quote": "5. Solid-State Battery Float Charger: A suitable 120 volt automatic SCR voltage regulated",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.K.5",
+   "attribute": "A",
+   "required_value": "10 amperes",
+   "spec_quote": "not less than 10 amperes shall be provided to maintain each set of batteries at full",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.K.6",
+   "attribute": "listing standard",
+   "required_value": "UL 2085",
+   "spec_quote": "6. In Skid Diesel Fuel Tank: Each generator set shall be provided with a UL 2085",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 306
+}

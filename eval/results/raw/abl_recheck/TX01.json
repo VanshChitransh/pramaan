@@ -1,0 +1,292 @@
+{
+ "system": "abl_recheck",
+ "case_id": "TX01",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "11",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "Cooper Power Systems or approved equal",
+   "spec_quote": "Cooper Power Systems—Waukesha WI, or approved equal",
+   "spec_page": 10,
+   "submitted_value": "Prolec GE",
+   "submittal_quote": "Prolec GE offers a complete line of liquid-filled Three Phase Pad-Mounted distribution transformers",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "Prolec GE is not listed in the specification, but approved equals are permitted subject to engineer review. | Prolec GE is not listed in the specification, but approved equals are permitted subject to engineer review."
+  },
+  {
+   "article_ref": "2.1",
+   "attribute": "transformer rating",
+   "verdict": "NOT_SURE",
+   "required_value": "1500 kVA",
+   "spec_quote": "Rating for this project: 1500 kVA.",
+   "spec_page": 1,
+   "submitted_value": "1500",
+   "submittal_quote": "Standard kVA Ratings\n45 225 1000\n75 300 1500\n112.5 500 2000\n150 750 2500",
+   "submittal_page": 2,
+   "confidence": 0,
+   "note": "The submittal lists standard ratings from 45 to 2500 kVA in a general catalog table without indicating the selected project rating. | The submittal lists standard ratings from 45 to 2500 kVA in a general catalog table without indicating the selected project rating."
+  },
+  {
+   "article_ref": "2.2",
+   "attribute": "primary voltage and BIL",
+   "verdict": "NOT_SURE",
+   "required_value": "12470 Delta, 95 kV BIL",
+   "spec_quote": "The primary voltage, configuration, and the basic lightning impulse insulation level (BIL) shall be 12470 Delta, 95 kV BIL.",
+   "spec_page": 1,
+   "submitted_value": "12470, Minimum BIL 95 kV",
+   "submittal_quote": "12470 95",
+   "submittal_page": 2,
+   "confidence": 0,
+   "note": "The voltage table lists 12470 V at 95 kV BIL among multiple standard voltages, but no specific option is identified for this project. | The voltage table lists 12470 V at 95 kV BIL among multiple standard voltages, but no specific option is identified for this project."
+  },
+  {
+   "article_ref": "2.3",
+   "attribute": "secondary voltage",
+   "verdict": "MISSING",
+   "required_value": "480Y/277 V",
+   "spec_quote": "The secondary voltage, configuration, and the basic insulation level (BIL) of the secondary voltage shall be 480Y/277, 30 kV BIL.",
+   "spec_page": 2,
+   "confidence": 0.83,
+   "note": "The submittal does not state the secondary voltage rating."
+  },
+  {
+   "article_ref": "2.3",
+   "attribute": "secondary BIL",
+   "verdict": "NOT_SURE",
+   "required_value": "30000",
+   "spec_quote": "The secondary voltage, configuration, and the basic insulation level (BIL) of the secondary voltage shall be 480Y/277, 30 kV BIL.",
+   "spec_page": 2,
+   "submitted_value": "LV BIL 30 – 60 kV",
+   "submittal_quote": "LV BIL 30 – 60 kV.",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "model says COMPLIES (\"LV BIL 30 – 60 kV\"); code says NOT_SURE: offered range 30,000–60,000 V includes ratings that meet and fail = 30,000 V | The datasheet shows a range of ratings and does not mark the supplied one."
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "high-voltage taps",
+   "verdict": "NOT_SURE",
+   "required_value": "2",
+   "spec_quote": "The taps shall be +/- 2 - 2½% above and below nominal voltage .",
+   "spec_page": 2,
+   "submitted_value": "(2) 2.5% full capacity taps above and below nominal",
+   "submittal_quote": "Tap changer with (2) 2.5% full capacity taps above and below nominal.",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "model says COMPLIES (\"(2) 2.5% full capacity taps above and below nominal\"); code says DEVIATES: 2.5 % ≠ 2 % required (direction assumed =) | The model's verdict and code's computed verdict disagree; both readings are shown, a person should decide."
+  },
+  {
+   "article_ref": "2.5",
+   "attribute": "average winding temperature rise",
+   "verdict": "NOT_SURE",
+   "required_value": "55°C (65°C at 112% base rating)",
+   "spec_quote": "The average winding temperature rise above ambient temperature, when tested at the transformer rating, shall not exceed 55°C and when tested at 112% of the base rating, shall not exceed 65°C.",
+   "spec_page": 2,
+   "submitted_value": "65°C average winding rise (standard) / 55° and 55°/65°C average winding rise (optional)",
+   "submittal_quote": "55° and 55°/65°C average winding rise.",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "Standard rise is 65°C; 55°C/65°C is listed only as an unselected optional feature. | Standard rise is 65°C; 55°C/65°C is listed only as an unselected optional feature."
+  },
+  {
+   "article_ref": "2.6",
+   "attribute": "percent impedance voltage",
+   "verdict": "MISSING",
+   "required_value": "5.75% nominal",
+   "spec_quote": "750-3750 5.75 nominal",
+   "spec_page": 3,
+   "confidence": 0.85,
+   "note": "The submittal does not specify the transformer percent impedance."
+  },
+  {
+   "article_ref": "5.1",
+   "attribute": "high-voltage overcurrent protection",
+   "verdict": "NOT_SURE",
+   "required_value": "Bay-O-Net fuse assembly in series with ELSP current-limiting back-up fuses (50,000 A interrupting rating)",
+   "spec_quote": "The high-voltage overcurrent protection scheme provided with the transformer shall be an externally removable loadbreak expulsion Bay-O-Net fuse assembly with a flapper valve to minimize oil spillage. The bayonet fuses shall be in series with ELSP under-oil partial-range current-limiting back-up fuses with an interrupting rating of 50,000 A.",
+   "spec_page": 5,
+   "submitted_value": "Bayonet fuse holders with and without flapper; Internal oil-immersed partial range current-limiting fuses",
+   "submittal_quote": "Internal oil-immersed partial range current-limiting fuses.\n• Bayonet fuse holders with and without flapper.",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "Bayonet fuses and partial-range current-limiting fuses are listed as optional accessories without confirming they are selected or meeting 50,000 A interrupting rating. | Bayonet fuses and partial-range current-limiting fuses are listed as optional accessories without confirming they are selected or meeting 50,000 A interrupting rating."
+  },
+  {
+   "article_ref": "5.3",
+   "attribute": "primary loadbreak switch",
+   "verdict": "NOT_SURE",
+   "required_value": "one four-position V-blade loadbreak switch",
+   "spec_quote": "Switching: one four-position V-blade loadbreak switch.",
+   "spec_page": 12,
+   "submitted_value": "Internal oil switch (radial or loop)",
+   "submittal_quote": "Internal oil switch (radial or loop).",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "An internal oil switch is listed under optional features without specifying whether the four-position V-blade configuration is supplied. | An internal oil switch is listed under optional features without specifying whether the four-position V-blade configuration is supplied."
+  },
+  {
+   "article_ref": "6.2",
+   "attribute": "dielectric fluid",
+   "verdict": "NOT_SURE",
+   "required_value": "Envirotemp FR3 listed less-flammable fluid derived from edible seed oils",
+   "spec_quote": "The fluid shall be Factory Mutual Approved, UL® Classified Dielectric Medium (UL-EOUV) and UL Classified Transformer Fluid (UL-EOVK), Envirotemp® FR3® fluid.",
+   "spec_page": 7,
+   "submitted_value": "High-fire point fluid, such as silicone, hydrocarbon or vegetable fluids",
+   "submittal_quote": "High-fire point fluid, such as silicone, hydrocarbon or vegetable fluids.",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "Vegetable fluid is listed as an option, but Envirotemp FR3 brand/listing is not explicitly confirmed or selected. | Vegetable fluid is listed as an option, but Envirotemp FR3 brand/listing is not explicitly confirmed or selected."
+  },
+  {
+   "article_ref": "6.3.1",
+   "attribute": "door interlocking sequence",
+   "verdict": "COMPLIES",
+   "required_value": "access to high-voltage compartment only after low-voltage door opened",
+   "spec_quote": "Each compartment shall have a door that is constructed so as to provide access to the high-voltage compartment only after the door to the low-voltage compartment has been opened.",
+   "spec_page": 7,
+   "submitted_value": "High-voltage door, which can be opened only after the low-voltage door is opened",
+   "submittal_quote": "High-voltage door, which can be opened only after the low-voltage door is opened.",
+   "submittal_page": 1,
+   "confidence": 0.72,
+   "note": "The submittal includes this exact door interlocking sequence as a standard feature."
+  },
+  {
+   "article_ref": "6.3.1",
+   "attribute": "low-voltage door latching",
+   "verdict": "COMPLIES",
+   "required_value": "three-point latching with handle for locking device",
+   "spec_quote": "Where the low-voltage compartment door is of a flat panel design, the compartment door shall have three-point latching with a handle provided for a locking device.",
+   "spec_page": 7,
+   "submitted_value": "Three-point latching of low-voltage door",
+   "submittal_quote": "Three-point latching of low-voltage door.",
+   "submittal_page": 1,
+   "confidence": 0.71,
+   "note": "The submittal confirms three-point latching on the low-voltage door as a standard feature."
+  },
+  {
+   "article_ref": "6.3.6",
+   "attribute": "pressure relief valve flow rate",
+   "verdict": "COMPLIES",
+   "required_value": "35",
+   "spec_quote": "The tank shall include a 15 psig pressure relief valve with a minimum flow rate of 35 SCFM.",
+   "spec_page": 7,
+   "submitted_value": "35 SCFM",
+   "submittal_quote": "Automatic pressure-relief valve (35 SCFM).",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "35 scfm ≥ 35 scfm required"
+  },
+  {
+   "article_ref": "6.3.8",
+   "attribute": "exterior paint color",
+   "verdict": "COMPLIES",
+   "required_value": "Munsell 7GY3.29/1.5 green",
+   "spec_quote": "The exterior of the unit shall be painted Munsell 7GY3.29/1.5 green in color.",
+   "spec_page": 8,
+   "submitted_value": "Munsell 7GY 3.29/1.5",
+   "submittal_quote": "Painted olive-green color (Munsell 7GY 3.29/1.5).",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submittal specifies standard exterior finish painted in Munsell 7GY 3.29/1.5 olive-green."
+  },
+  {
+   "article_ref": "7",
+   "attribute": "drain valve and sampling device",
+   "verdict": "COMPLIES",
+   "required_value": "1.0” drain valve w/ sampling device in LV compartment",
+   "spec_quote": "• 1.0” drain valve w/ sampling device in LV compartment (750 kVA & above)",
+   "spec_page": 8,
+   "submitted_value": "One-inch drain valve and sampler",
+   "submittal_quote": "One-inch drain valve and sampler.",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "A one-inch drain valve with sampler is included as a standard feature."
+  },
+  {
+   "article_ref": "7",
+   "attribute": "main tank cover construction",
+   "verdict": "COMPLIES",
+   "required_value": "welded cover with bolted handhole",
+   "spec_quote": "• Welded main tank cover with bolted handhole (1500 kVA & above)",
+   "spec_page": 8,
+   "submitted_value": "Transformer tank welded from cover to base; hand hole in transformer tank cover",
+   "submittal_quote": "Transformer tank welded from cover to base.\n• Permanent nameplate.\n• One-inch NPT pipe cap filling provision.\n• ANSI tank ground pads.\n• One-inch drain valve and sampler.\n• Automatic pressure-relief valve (35 SCFM).\n• Tap changer with (2) 2.5% full capacity taps above\nand below nominal.\n• One 10”x18” (or 14”x25”) hand hole in transformer\ntank cover.",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The tank features welded cover-to-base construction and a handhole in the cover."
+  },
+  {
+   "article_ref": "8",
+   "attribute": "Units 1500 kVA and larger shall be loaded and unloaded with overhead cranes, so ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Units 1500 kVA and larger shall be loaded and unloaded with overhead cranes, so a pallet is not to be provided for these transformers.",
+   "spec_page": 9,
+   "note": "Shipping, packaging, and handling requirement"
+  },
+  {
+   "article_ref": "9.1",
+   "attribute": "All units shall be tested for the following:\n• No-Load (85°C) losses at rated cu",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "All units shall be tested for the following:\n• No-Load (85°C) losses at rated current\n• Total (85°C) losses at rated current\n• Percent Impedance (85°C) at rated current",
+   "spec_page": 9,
+   "note": "Factory testing requirement verified via production test reports"
+  },
+  {
+   "article_ref": "9.1",
+   "attribute": "• Excitation current (100% voltage) test\n• Winding resistance measurement tests\n",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "• Excitation current (100% voltage) test\n• Winding resistance measurement tests\n• Ratio tests using all tap settings\n• Polarity and phase relation tests\n• Induced potential tests\n• Full wave and reduced wave impulse test",
+   "spec_page": 9,
+   "note": "Factory testing requirement verified via production test reports"
+  },
+  {
+   "article_ref": "9.2",
+   "attribute": "In addition, the manufacturer shall provide certification upon request for all d",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "In addition, the manufacturer shall provide certification upon request for all design and other tests listed in C57.12.00, including verification that the design has passed short circuit criteria per ANSI C57.12.00 and C57.12.90.",
+   "spec_page": 9,
+   "note": "Certification provided upon request"
+  },
+  {
+   "article_ref": "9.3",
+   "attribute": "The no-load losses of a transformer shall not exceed the specified no-load losse",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The no-load losses of a transformer shall not exceed the specified no-load losses by more than 10%",
+   "spec_page": 9,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "9.3",
+   "attribute": "and the total losses of the transformer shall not exceed the specified total los",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "and the total losses of the transformer shall not exceed the specified total losses by more than 6%.",
+   "spec_page": 9,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "10",
+   "attribute": "The following data shall be submitted with the proposal:\n• Core losses\n• Winding",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The following data shall be submitted with the proposal:\n• Core losses\n• Winding losses\n• Percent Impedance\n• Typical record drawings\n• Approval drawings (furnished at time of order)",
+   "spec_page": 9,
+   "note": "Proposal administrative and submittal procedure requirement"
+  }
+ ],
+ "cost_usd": 0.030914,
+ "latency_ms": 49582,
+ "meta": {
+  "spec_usd": 0.21459374999999997,
+  "summary": {
+   "complies": 6,
+   "deviates": 0,
+   "missing": 2,
+   "not_sure": 9,
+   "coverage": 0.47
+  },
+  "manufacturer": "Prolec GE",
+  "replay_ms": 44
+ }
+}

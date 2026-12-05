@@ -1,0 +1,736 @@
+{
+ "system": "abl_recheck",
+ "case_id": "GN06",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "power rating",
+   "verdict": "COMPLIES",
+   "required_value": "Emergency Standby",
+   "spec_quote": "1. Power Rating: Emergency Standby",
+   "spec_page": 7,
+   "submitted_value": "Emergency standby (ESP)",
+   "submittal_quote": "Rating basis Emergency standby (ESP)",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submitted rating basis is Emergency standby (ESP)."
+  },
+  {
+   "article_ref": "2.1.C.2",
+   "attribute": "voltage",
+   "verdict": "DEVIATES",
+   "required_value": "480",
+   "spec_quote": "2. Voltage: 277/480V",
+   "spec_page": 7,
+   "submitted_value": "347/600 V",
+   "submittal_quote": "Selected voltage 347/600 V, 3 phase, 4 wire, wye, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "600 V ≠ 480 V required"
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "rated power (kW)",
+   "verdict": "COMPLIES",
+   "required_value": "500000",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "submitted_value": "500 ekW",
+   "submittal_quote": "Output 500 ekW / 625 kVA at 0.8 pf",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "500 kW ≥ 500 kW required (offered figure does not state the continuous basis)"
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "rated power (kVA)",
+   "verdict": "COMPLIES",
+   "required_value": "625000",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "submitted_value": "625 kVA",
+   "submittal_quote": "Output 500 ekW / 625 kVA at 0.8 pf",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "625 kVA ≥ 625 kVA required (offered figure does not state the continuous basis)"
+  },
+  {
+   "article_ref": "2.1.C.4",
+   "attribute": "power factor",
+   "verdict": "COMPLIES",
+   "required_value": "0.8 lagging",
+   "spec_quote": "4. Power Factor: 0.8 lagging",
+   "spec_page": 7,
+   "submitted_value": "0.8 pf",
+   "submittal_quote": "Output 500 ekW / 625 kVA at 0.8 pf",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submitted power factor is 0.8."
+  },
+  {
+   "article_ref": "2.1.C.6",
+   "attribute": "fuel type",
+   "verdict": "COMPLIES",
+   "required_value": "diesel",
+   "spec_quote": "6. Fuel: diesel",
+   "spec_page": 7,
+   "submitted_value": "diesel",
+   "submittal_quote": "Product: Cat D500 GC diesel generator set (spec sheet LEHE2011-07 attached)",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The proposed generator set is a diesel generator set."
+  },
+  {
+   "article_ref": "2.1.C.7",
+   "attribute": "voltage regulation",
+   "verdict": "DEVIATES",
+   "required_value": "2",
+   "spec_quote": "7. Voltage Regulation: + 2% (maximum) (No Load to Full Load)\n (standalone applications)",
+   "spec_page": 7,
+   "submitted_value": "±2.5%",
+   "submittal_quote": "Voltage regulation ±2.5% no load to full load",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "2.5 % > 2 % required"
+  },
+  {
+   "article_ref": "2.1.C.8",
+   "attribute": "phases and connection",
+   "verdict": "COMPLIES",
+   "required_value": "3",
+   "spec_quote": "8. Phases: 3 Phase, Wye",
+   "spec_page": 7,
+   "submitted_value": "3 phase, 4 wire, wye",
+   "submittal_quote": "Selected voltage 347/600 V, 3 phase, 4 wire, wye, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "3-phase = 3-phase required"
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "operating altitude",
+   "verdict": "COMPLIES",
+   "required_value": "305 meters (1,000 feet) above sea level",
+   "spec_quote": "9. Each component of the engine generator system shall be capable of\n operating at 305 meters (1,000 feet) above sea level in a ventilated room which will have\n average ambient air temperature ranging from a minimum of 4 °C (40 °F) in winter to\n maximum of 40 °C (104 °F) in summer.",
+   "spec_page": 7,
+   "submitted_value": "305 m (1,000 ft)",
+   "submittal_quote": "Site rating 305 m (1,000 ft), 40 °C ambient, no derate",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal confirms rating at 305 m (1,000 ft) without derate."
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "maximum ambient operating temperature",
+   "verdict": "COMPLIES",
+   "required_value": "40 °C (104 °F)",
+   "spec_quote": "maximum of 40 °C (104 °F) in summer.",
+   "spec_page": 7,
+   "submitted_value": "40 °C",
+   "submittal_quote": "Site rating 305 m (1,000 ft), 40 °C ambient, no derate",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The unit is rated for 40 °C ambient without derate."
+  },
+  {
+   "article_ref": "2.2.B",
+   "attribute": "number of cylinders",
+   "verdict": "COMPLIES",
+   "required_value": "Minimum four cylinders",
+   "spec_quote": "B. Minimum four cylinders.",
+   "spec_page": 8,
+   "submitted_value": "6 cylinder",
+   "submittal_quote": "Engine model Cat C15, in-line 6 cylinder, 4-cycle",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submitted engine has 6 cylinders, meeting the 4-cylinder minimum."
+  },
+  {
+   "article_ref": "2.2.D",
+   "attribute": "jacket coolant heater temperature range",
+   "verdict": "COMPLIES",
+   "required_value": "32-38 °C (90-100 °F)",
+   "spec_quote": "D. The engine shall be equipped with electric heater for maintaining the\n coolant temperature between 32-38 °C (90-100 °F), or as recommended by\n the manufacturer.",
+   "spec_page": 8,
+   "submitted_value": "32-38 °C (90-100 °F)",
+   "submittal_quote": "Jacket water heater Thermostatic, maintains coolant at 32-38 °C (90-100 °F)",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The jacket water heater maintains coolant temperature within the specified 32-38 °C range."
+  },
+  {
+   "article_ref": "2.3.A",
+   "attribute": "governor type",
+   "verdict": "COMPLIES",
+   "required_value": "Isochronous, electronic type",
+   "spec_quote": "A. Isochronous, electronic type.",
+   "spec_page": 8,
+   "submitted_value": "Electronic ADEM A4, isochronous",
+   "submittal_quote": "Governor Electronic ADEM A4, isochronous",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submitted governor is an isochronous electronic type."
+  },
+  {
+   "article_ref": "2.3.B",
+   "attribute": "steady-state speed band",
+   "verdict": "DEVIATES",
+   "required_value": "0.33",
+   "spec_quote": "B. Steady-state speed band at 60 Hz shall not exceed plus or minus 0.33%.",
+   "spec_page": 8,
+   "submitted_value": "±0.5%",
+   "submittal_quote": "Steady-state frequency band ±0.5%",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "0.5 % > 0.33 % required"
+  },
+  {
+   "article_ref": "2.5.B.1",
+   "attribute": "day tank containment construction",
+   "verdict": "DEVIATES",
+   "required_value": "welded steel integral day tank with double-wall fuel containment",
+   "spec_quote": "1. Each engine generator shall be provided with a welded steel\n integral day tank with double-wall\n fuel containment.",
+   "spec_page": 9,
+   "submitted_value": "single wall",
+   "submittal_quote": "Fuel tank Integral sub-base tank, single wall, 877.8 gal usable",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal provides a single wall tank instead of the specified double-wall fuel containment."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "exhaust muffler grade",
+   "verdict": "DEVIATES",
+   "required_value": "critical grade type",
+   "spec_quote": "2. Exhaust Muffler: Shall be critical grade type and capable of the\n following noise attenuation:",
+   "spec_page": 12,
+   "submitted_value": "Industrial grade",
+   "submittal_quote": "Exhaust silencer Industrial grade",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submitted exhaust silencer is industrial grade rather than critical grade."
+  },
+  {
+   "article_ref": "2.8.B.3",
+   "attribute": "cranking cycle attempts",
+   "verdict": "DEVIATES",
+   "required_value": "five consecutive starting attempts of 10 seconds cranking each at 10-second intervals",
+   "spec_quote": "3. Rating shall be adequate for cranking the cold engine at the voltage\n provided by the battery system, and at the required RPM during five\n consecutive starting attempts of 10 seconds cranking each at\n 10-second intervals, for a total of 50 seconds of actual cranking",
+   "spec_page": 13,
+   "submitted_value": "3 attempts of 15 s with 15 s rest",
+   "submittal_quote": "Cranking cycle 3 attempts of 15 s with 15 s rest",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal provides 3 attempts of 15 seconds instead of the specified cranking cycle requirements."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker trip unit type",
+   "verdict": "DEVIATES",
+   "required_value": "electronic-trip type",
+   "spec_quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type,\n and 100% rated, complying with UL 489.",
+   "spec_page": 15,
+   "submitted_value": "thermal-magnetic",
+   "submittal_quote": "Generator breaker 800 A molded case, thermal-magnetic, 80% rated",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The breaker is thermal-magnetic instead of the required electronic-trip type."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker continuous rating percentage",
+   "verdict": "DEVIATES",
+   "required_value": "100",
+   "spec_quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type,\n and 100% rated, complying with UL 489.",
+   "spec_page": 15,
+   "submitted_value": "80% rated",
+   "submittal_quote": "Generator breaker 800 A molded case, thermal-magnetic, 80% rated",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "80 % ≠ 100 % required"
+  },
+  {
+   "article_ref": "2.16.C",
+   "attribute": "enclosure sound attenuation",
+   "verdict": "COMPLIES",
+   "required_value": "85",
+   "spec_quote": "C. Enclosure shall be weatherproof and sound-attenuated (maximum 85 dBA at\n 1525 mm (5 feet) from any side, top and bottom to no more than 75 dBA\n when measured at 15 m (50 feet) horizontally from any part of the\n enclosure).",
+   "spec_page": 21,
+   "submitted_value": "84 dBA at 1.5 m (5 ft)",
+   "submittal_quote": "Enclosure Sound attenuated, weatherproof, 84 dBA at 1.5 m (5 ft)",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "84 dBA ≤ 85 dBA required"
+  },
+  {
+   "article_ref": "1.1.A",
+   "attribute": "This section specifies the furnishing, installation, connection, and\ntesting of ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "This section specifies the furnishing, installation, connection, and\ntesting of the engine generator(s) and all related components.",
+   "spec_page": 1,
+   "note": "General description and administrative scope of work statement."
+  },
+  {
+   "article_ref": "1.3.A",
+   "attribute": "Quality assurance shall be in accordance with Paragraph, QUALIFICATIONS\n(PRODUCT",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Quality assurance shall be in accordance with Paragraph, QUALIFICATIONS\n(PRODUCTS AND SERVICES), in Section 26 05 11, REQUIREMENTS FOR\nELECTRICAL INSTALLATIONS.",
+   "spec_page": 1,
+   "note": "Administrative cross-reference to general qualifications."
+  },
+  {
+   "article_ref": "1.4.A",
+   "attribute": "Factory Tests shall be performed in the factory by the equipment manufacturer.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Factory Tests shall be performed in the factory by the equipment manufacturer.",
+   "spec_page": 2,
+   "note": "Factory testing procedure/administrative execution requirement"
+  },
+  {
+   "article_ref": "1.4.A",
+   "attribute": "Factory Tests shall comply with all Factory Tests requirements stated in Section",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Factory Tests shall comply with all Factory Tests requirements stated in Section 26 05 11, REQUIREMENTS FOR ELECTRICAL INSTALLATIONS, and the requirements stated in this section.",
+   "spec_page": 2,
+   "note": "Testing procedure reference to Section 26 05 11"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "Load Test: Shall include two hours while the engine generator is delivering 100%",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Load Test: Shall include two hours while the engine generator is delivering 100% of the specified kW",
+   "spec_page": 2,
+   "note": "Factory test procedure / execution requirement"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "and four hours while the engine generator is delivering 80% of the specified kW.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "and four hours while the engine generator is delivering 80% of the specified kW.",
+   "spec_page": 2,
+   "note": "Factory test procedure / execution requirement"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "During this test, record the following data at 20-minute intervals:",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "During this test, record the following data at 20-minute intervals:",
+   "spec_page": 2,
+   "note": "Factory test data recording procedure"
+  },
+  {
+   "article_ref": "1.4.C",
+   "attribute": "Cold Start Test: Record time required for the engine generator to develop specif",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Cold Start Test: Record time required for the engine generator to develop specified voltage, frequency, and kW load from a standstill condition with engine at ambient temperature.",
+   "spec_page": 2,
+   "note": "Factory test procedure / execution requirement"
+  },
+  {
+   "article_ref": "1.4.D",
+   "attribute": "The manufacturer shall furnish fuel, load banks, testing instruments, and all ot",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The manufacturer shall furnish fuel, load banks, testing instruments, and all other equipment necessary to perform these tests.",
+   "spec_page": 2,
+   "note": "Manufacturer scope / testing procedure requirement"
+  },
+  {
+   "article_ref": "1.5.A",
+   "attribute": "Submit in accordance with Paragraph, SUBMITTALS, in Section 26 05 11, REQUIREMEN",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Submit in accordance with Paragraph, SUBMITTALS, in Section 26 05 11, REQUIREMENTS FOR ELECTRICAL INSTALLATIONS, and the following requirements:",
+   "spec_page": 2,
+   "note": "Submittal administrative procedure"
+  },
+  {
+   "article_ref": "1.5.A.1.a",
+   "attribute": "Submit sufficient information to demonstrate compliance with drawings and specif",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Submit sufficient information to demonstrate compliance with drawings and specifications.",
+   "spec_page": 2,
+   "note": "Submittal administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.1.b",
+   "attribute": "Scaled drawings, showing plan views, side views, elevations, and cross-sections.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Scaled drawings, showing plan views, side views, elevations, and cross-sections.",
+   "spec_page": 2,
+   "note": "Submittal administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.2.a",
+   "attribute": "Control system diagrams, control sequence diagrams or tables, wiring diagrams, i",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Control system diagrams, control sequence diagrams or tables, wiring diagrams, interconnections diagrams (between local control cubicles, remote annunciator panels, remote monitoring panels, and fuel storage tanks, as applicable), and other like items.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.3.a",
+   "attribute": "Published ratings, catalog cuts, pictures, and manufacturer’s specifications for",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Published ratings, catalog cuts, pictures, and manufacturer’s specifications for engine generator, governor, voltage regulator, radiator, muffler, dampers, day tank, pumps, fuel tank, batteries and charger, jacket heaters, torsional vibration, and control and supervisory equipment.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.3.b",
+   "attribute": "Description of operation.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Description of operation.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.3.c",
+   "attribute": "Short-circuit current capacity and subtransient reactance.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Short-circuit current capacity and subtransient reactance.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.3.d",
+   "attribute": "Sound power level data.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Sound power level data.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.4.a",
+   "attribute": "Calculated performance derations appropriate to installed environment.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Calculated performance derations appropriate to installed environment.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.5.a",
+   "attribute": "When submitting the shop drawings, submit complete maintenance and operating man",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "When submitting the shop drawings, submit complete maintenance and operating manuals, to include the following:",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.5.a.1",
+   "attribute": "Technical data sheets.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Technical data sheets.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.5.a.2",
+   "attribute": "Wiring diagrams.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Wiring diagrams.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.5.a.3",
+   "attribute": "Include information for testing, repair, troubleshooting, and factory recommende",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Include information for testing, repair, troubleshooting, and factory recommended periodic maintenance procedures and frequency.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.5.a.4",
+   "attribute": "Provide a replacement and spare parts list. Include a list of tools and instrume",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide a replacement and spare parts list. Include a list of tools and instruments for testing and maintenance purposes.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.5.b",
+   "attribute": "If changes have been made to the maintenance and operating manuals originally su",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "If changes have been made to the maintenance and operating manuals originally submitted, submit updated maintenance and operating manuals two weeks prior to the final inspection.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.6.a",
+   "attribute": "Submit certified factory test reports for approval.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Submit certified factory test reports for approval.",
+   "spec_page": 3,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.5.A.7.b",
+   "attribute": "Prior to installation of the engine generator at the job site, submit certified ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Prior to installation of the engine generator at the job site, submit certified factory test data.",
+   "spec_page": 4,
+   "note": "Submittal procedure / administrative timing requirement"
+  },
+  {
+   "article_ref": "1.5.A.7.c.1",
+   "attribute": "Certification by the manufacturer that the engine generators conform to the requ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certification by the manufacturer that the engine generators conform to the requirements of the drawings and specifications.",
+   "spec_page": 4,
+   "note": "Administrative certification submittal procedure"
+  },
+  {
+   "article_ref": "1.5.A.7.c.2",
+   "attribute": "Certification by the Contractor that the engine generators have been properly in",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certification by the Contractor that the engine generators have been properly installed, adjusted, and tested.",
+   "spec_page": 4,
+   "note": "Field execution and contractor closeout certification"
+  },
+  {
+   "article_ref": "1.6.A",
+   "attribute": "Engine generators shall withstand shipping and handling stresses in addition to ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Engine generators shall withstand shipping and handling stresses in addition to the electrical and mechanical stresses which occur during operation of the system.",
+   "spec_page": 5,
+   "note": "Shipping and handling requirement cannot be checked on a product submittal data sheet."
+  },
+  {
+   "article_ref": "1.6.A",
+   "attribute": "Protect radiator core with wood sheet.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Protect radiator core with wood sheet.",
+   "spec_page": 5,
+   "note": "Packaging/protection requirement for delivery cannot be checked on a product data sheet."
+  },
+  {
+   "article_ref": "1.6.B",
+   "attribute": "Store the engine generators in a location approved by the Resident Engineer/COR.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Store the engine generators in a location approved by the Resident Engineer/COR.",
+   "spec_page": 5,
+   "note": "Field storage procedure cannot be verified via product submittal data sheet."
+  },
+  {
+   "article_ref": "1.7.A",
+   "attribute": "Job conditions shall conform to the arrangements and details shown on the drawin",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Job conditions shall conform to the arrangements and details shown on the drawings.",
+   "spec_page": 5,
+   "note": "Value is only as shown on the drawings with no specific value in the spec."
+  },
+  {
+   "article_ref": "1.7.A",
+   "attribute": "The dimensions, enclosures, and arrangements of the engine generator system shal",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The dimensions, enclosures, and arrangements of the engine generator system shall permit the operating personnel to safely and conveniently operate and maintain the system in the space designated for installation.",
+   "spec_page": 5,
+   "note": "Space layout and operational clearance cannot be verified on a standard product data sheet alone."
+  },
+  {
+   "article_ref": "2.1.F",
+   "attribute": "Connections between components of the system shall conform to the\nrecommendation",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Connections between components of the system shall conform to the\nrecommendations of the manufacturer.",
+   "spec_page": 7,
+   "note": "General conformity statement without specific testable criteria"
+  },
+  {
+   "article_ref": "2.5.B.3",
+   "attribute": "Secure, pipe, and connect the tank adequately for maximum protection from fire h",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Secure, pipe, and connect the tank adequately for maximum protection from fire hazards, including oil leaks.",
+   "spec_page": 9,
+   "note": "Installation/execution requirement"
+  },
+  {
+   "article_ref": "2.5.B.4",
+   "attribute": "Terminate the vent piping outdoors with mushroom vent cap.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Terminate the vent piping outdoors with mushroom vent cap.",
+   "spec_page": 9,
+   "note": "Field piping installation requirement"
+  },
+  {
+   "article_ref": "2.5.B.6",
+   "attribute": "Day tank and engine supply line elevations shall be below the elevation of the i",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Day tank and engine supply line elevations shall be below the elevation of the injector return outlet on the engine.",
+   "spec_page": 10,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.5.C.1",
+   "attribute": "When the fuel is used for cooling components of the fuel injection system, the e",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "When the fuel is used for cooling components of the fuel injection system, the engine's fuel return line shall be returned to the main storage tank, rather than the day tank.",
+   "spec_page": 10,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.5.D.1",
+   "attribute": "The engine and the day tank as shown on the drawings.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The engine and the day tank as shown on the drawings.",
+   "spec_page": 10,
+   "note": "Routing and configuration is as shown on drawings"
+  },
+  {
+   "article_ref": "2.5.D.2",
+   "attribute": "The day tank and the supply and return connections at the underground storage ta",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The day tank and the supply and return connections at the underground storage tank as shown on the drawings.",
+   "spec_page": 10,
+   "note": "Routing and configuration is as shown on drawings"
+  },
+  {
+   "article_ref": "2.7.B.3",
+   "attribute": "Pressure drop in the complete exhaust system shall be small enough for satisfact",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Pressure drop in the complete exhaust system shall be small enough for satisfactory operation of the engine generator while it is delivering 100% of its specified rating.",
+   "spec_page": 12,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.7.B.4",
+   "attribute": "Pipe size from muffler to air discharge shall be two pipe sizes larger than engi",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Pipe size from muffler to air discharge shall be two pipe sizes larger than engine exhaust pipe.",
+   "spec_page": 12,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.7.E.2",
+   "attribute": "Insulation shall be as specified in Section 23 07 11, HVAC, PLUMBING, AND BOILER",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Insulation shall be as specified in Section 23 07 11, HVAC, PLUMBING, AND BOILER PLANT INSULATION.",
+   "spec_page": 13,
+   "note": "Cross-reference to another specification section; specific criteria not detailed here."
+  },
+  {
+   "article_ref": "2.8.C.4",
+   "attribute": "Battery racks shall be metal with an alkali-resistant finish and\nthermal insulat",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Battery racks shall be metal with an alkali-resistant finish and\nthermal insulation, and secured to the floor.",
+   "spec_page": 14,
+   "note": "Installation/mounting requirement"
+  },
+  {
+   "article_ref": "2.13.B.4",
+   "attribute": "Coordinate controls with the automatic transfer switches shown on the drawings s",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Coordinate controls with the automatic transfer switches shown on the drawings so that the systems will operate as specified.",
+   "spec_page": 16,
+   "note": "Coordination procedure between systems as shown on drawings."
+  },
+  {
+   "article_ref": "2.13.B.5.c",
+   "attribute": "Panels shall be wall-mounted or incorporated in other equipment as indicated on ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Panels shall be wall-mounted or incorporated in other equipment as indicated on the drawings or as specified.",
+   "spec_page": 16,
+   "note": "Mounting arrangement as indicated on drawings."
+  },
+  {
+   "article_ref": "2.13.B.10",
+   "attribute": "The manufacturer shall coordinate the interconnection and programming of the gen",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The manufacturer shall coordinate the interconnection and programming of the generator controls with all related equipment, including automatic transfer switches.",
+   "spec_page": 16,
+   "note": "Coordination and programming requirement between equipment."
+  },
+  {
+   "article_ref": "2.13.C.3.h",
+   "attribute": "Install the audible alarm just outside the engine generator room in a location a",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Install the audible alarm just outside the engine generator room in a location as directed by the Resident Engineer/COR.",
+   "spec_page": 19,
+   "note": "Field installation requirement directed by Resident Engineer/COR."
+  },
+  {
+   "article_ref": "2.14.B",
+   "attribute": "Shall be connected to the main generator control panel to provide emergency shut",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Shall be connected to the main generator control panel to provide emergency shutdown of the generator.",
+   "spec_page": 21,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.14.C",
+   "attribute": "Shall be located outside the room housing the generator.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Shall be located outside the room housing the generator.",
+   "spec_page": 21,
+   "note": "Field location requirement"
+  },
+  {
+   "article_ref": "2.15.A",
+   "attribute": "A remote annunciator panel shall be installed at location as shown on the drawin",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A remote annunciator panel shall be installed at location as shown on the drawings.",
+   "spec_page": 21,
+   "note": "Value is only as shown on the drawings"
+  },
+  {
+   "article_ref": "2.17.A.1",
+   "attribute": "Six lubricating oil filters.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Six lubricating oil filters.",
+   "spec_page": 22,
+   "note": "Maintenance spare parts provision; not verifiable on product datasheet."
+  },
+  {
+   "article_ref": "2.17.A.2",
+   "attribute": "Six primary fuel oil filters.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Six primary fuel oil filters.",
+   "spec_page": 22,
+   "note": "Maintenance spare parts provision; not verifiable on product datasheet."
+  },
+  {
+   "article_ref": "2.17.A.3",
+   "attribute": "Six secondary fuel oil filters.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Six secondary fuel oil filters.",
+   "spec_page": 22,
+   "note": "Maintenance spare parts provision; not verifiable on product datasheet."
+  },
+  {
+   "article_ref": "2.17.A.4",
+   "attribute": "Six intake air filters.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Six intake air filters.",
+   "spec_page": 22,
+   "note": "Maintenance spare parts provision; not verifiable on product datasheet."
+  },
+  {
+   "article_ref": "2.17.B.1",
+   "attribute": "Three complete sets of fuses.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Three complete sets of fuses.",
+   "spec_page": 22,
+   "note": "Maintenance spare parts provision; not verifiable on product datasheet."
+  },
+  {
+   "article_ref": "2.17.C.1",
+   "attribute": "Three complete sets of fuses, if applicable.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Three complete sets of fuses, if applicable.",
+   "spec_page": 22,
+   "note": "Maintenance spare parts provision; not verifiable on product datasheet."
+  }
+ ],
+ "cost_usd": 0.025972,
+ "latency_ms": 101223,
+ "meta": {
+  "spec_usd": 0.4409324999999999,
+  "summary": {
+   "complies": 12,
+   "deviates": 8,
+   "missing": 0,
+   "not_sure": 0,
+   "coverage": 1
+  },
+  "replay_ms": 48
+ }
+}

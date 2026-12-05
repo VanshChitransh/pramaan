@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-04T10:41:51.871Z",
+ "config": {
+  "notSureBelow": 0.5
+ },
+ "model": "gemini-3.8-flash",
+ "prompt_sha256": "5b259b7750cf6920",
+ "file_sha256": {
+  "core/cache.ts": "b88208a1e126fb76",
+  "core/compare.ts": "736882bfd518790d",
+  "core/cpm.ts": "ca299d5675adf1d6",
+  "core/discovery.ts": "3832796a33a9be04",
+  "core/engine.ts": "be613214135bfcb3",
+  "core/leadtime.ts": "6af8a4167defa48a",
+  "core/llm.ts": "fccec6a2de82ff00",
+  "core/pdf.ts": "79f4d61fde74c172",
+  "core/pipeline.ts": "def37500c4cde4ae",
+  "core/quote.ts": "294946d7145a78c8",
+  "core/risk.ts": "93089191da0b1e53",
+  "core/schema.ts": "0959fd9ef428d61e",
+  "core/spend.ts": "3fb67d64dd3c8b78",
+  "core/tools.ts": "1cb8df4588687eaf",
+  "core/units.ts": "f71f05d55809a3e4",
+  "eval/lib.ts": "d2733110b95f5130",
+  "eval/ours.ts": "5bc107847c2d7026",
+  "eval/report.ts": "84cf2dbc5ef5aa02",
+  "eval/baselines/PROMPT.md": "03f5838b124da3af"
+ },
+ "tuned_on": "dev split only (SB01, SB04, GN02, TX03, TX05); test and hidden cases never run through our engine before this file existed",
+ "note": "no git commit exists; per-file hashes of the decision + eval code at freeze"
+}

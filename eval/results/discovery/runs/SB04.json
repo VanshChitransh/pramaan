@@ -1,0 +1,103 @@
+{
+  "case_id": "SB04",
+  "split": "dev",
+  "equipment_type": "Switchboards",
+  "makers": [
+    "Square D",
+    "Siemens Energy",
+    "Cutler Hammer or Eaton",
+    "General Electric"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R03 meter",
+    "R04 bus material",
+    "R05 bus insulation",
+    "R07 bus connection access",
+    "R10 mimic bus",
+    "R11 main device mounting",
+    "R12 distribution device mounting",
+    "R13 future spaces"
+  ],
+  "before_query": "Switchboards 15 % 2000 A 600 V 1000 A/in2 Electro Industries Shark copper datasheet",
+  "before": [
+    "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+    "https://library.e.abb.com/public/a504e4ca2f6f0d6f852576620069f0bf/1SXU900121M0201.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf"
+  ],
+  "queries": [
+    "Switchboards 2000 A 600 V 65 kA 60 Hz Electro Industries Shark copper datasheet",
+    "Switchboards 2000 A 600 V 65 kA product data sheet pdf [spec's named makers: Schneider Electric (Square D), Siemens, Eaton, GE Vernova (GE, Prolec GE)]"
+  ],
+  "considered": [
+    {
+      "url": "https://productinfo.se.com/2746ct0101catalog/2746ct0101/2746CT0101%20Power%20Style%20QED%20Rear%20Connected%20Switchboard%20Catalog/en/2746CT0101%20(bookmap).pdf",
+      "title": "Power-Style™ QED-6 Rear-Connected Switchboard with MasterPacT™ and PowerPacT™ Circuit Breakers  Catalog",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: PDF is 25.8 MB; limit is 20 MB.",
+      "maker": "Schneider Electric (Square D)"
+    },
+    {
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:ac958a69-a1ee-45e7-95f6-152fe9153d31/s11-switchboards.pdf",
+      "title": "POWER PRODUCT Switchboards Contents - Digital Asset Management",
+      "status": "rejected",
+      "reason": "screened out before any LLM: reads like a specification (121× \"shall\"), not a product datasheet",
+      "maker": "Siemens",
+      "pages": 30
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/magnum-ds-switchgear-technical-data-td01901001e.pdf",
+      "title": "Magnum DS metal-enclosed-low-voltage switchgear technical data",
+      "status": "rejected",
+      "reason": "screened out before any LLM: does not mention switchboard on its first pages (wrong equipment type?)",
+      "maker": "Eaton",
+      "pages": 40
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+      "title": "Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 52 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Siemens",
+      "pages": 52
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-low-voltage-switchboards-switchgear-product-guide-catalogues-ca015002en-ca.pdf",
+      "title": "Low Voltage Switchboards and Switchgear",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 87 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 87
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-switchboard-catalogue-ca015017en-en-gb-ca.pdf",
+      "title": "Low Voltage Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 76
+    },
+    {
+      "url": "https://support.industry.siemens.com/cs/attachments/110007361/SIE_SA_Switchboards_FrontConnected_Unassembled_SB0_Modflex1.pdf?download=true",
+      "title": "Mod Flex™ SB0 Switchboards - Support - Siemens",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Siemens",
+      "pages": 10
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/distribution-switchboards-brochure-br01500001e.pdf",
+      "title": "The broadest offering in the industry",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 7
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.007,
+  "gemini_usd": 0,
+  "seconds": 7.8,
+  "sub_pages": 2,
+  "spec_pages": 4
+}

@@ -1,0 +1,320 @@
+{
+  "generated": "2026-12-05T16:53:09.225Z",
+  "cpm": {
+    "cases": 11,
+    "cases_ok": 11,
+    "numbers": 226,
+    "matched_as_published": 213,
+    "source_errors": 13,
+    "ms_project_file": {
+      "numbers": 20,
+      "matched": 20
+    }
+  },
+  "cpm_cases": [
+    {
+      "id": "hegazy_pdm",
+      "url": "https://www.civil.uwaterloo.ca/tarek/596/part3.pdf",
+      "page": "p. 50 (PDF page 4)",
+      "checked": 21,
+      "matched_as_published": 21,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "hendrickson_10_2",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+      "page": "Section 10.3, Example 10-2, Table 10-2 (inputs), Table 10-3 (ES, LF, LS); Section 10.4 text (activity D: total float 11, free float 10)",
+      "checked": 31,
+      "matched_as_published": 31,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "hendrickson_10_3",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+      "page": "Section 10.4, Example 10-3, Table 10-4 (inputs), Table 10-5 (event times; project 32 days), Table 10-6 (ES, LS, free float, total float)",
+      "checked": 34,
+      "matched_as_published": 34,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "hendrickson_10_4a_FS",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+      "page": "Section 10.7, Example 10-4",
+      "checked": 7,
+      "matched_as_published": 7,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "hendrickson_10_4b_SS2",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+      "page": "Section 10.7, Example 10-4",
+      "checked": 7,
+      "matched_as_published": 7,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "hendrickson_10_4c_FF2",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+      "page": "Section 10.7, Example 10-4",
+      "checked": 7,
+      "matched_as_published": 7,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "hendrickson_10_5",
+      "url": "https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html",
+      "page": "Chapter 10, Example 10-5, Table 10-12",
+      "checked": 54,
+      "matched_as_published": 42,
+      "source_errors": [
+        {
+          "field": "acts.0.LS",
+          "published": 0,
+          "correct": 1
+        },
+        {
+          "field": "acts.0.TF",
+          "published": 0,
+          "correct": 1
+        },
+        {
+          "field": "acts.1.LS",
+          "published": 0,
+          "correct": 1
+        },
+        {
+          "field": "acts.1.TF",
+          "published": 0,
+          "correct": 1
+        },
+        {
+          "field": "acts.3.ES",
+          "published": 0,
+          "correct": 2
+        },
+        {
+          "field": "acts.3.TF",
+          "published": 2,
+          "correct": 0
+        },
+        {
+          "field": "acts.4.LS",
+          "published": 6,
+          "correct": 7
+        },
+        {
+          "field": "acts.4.TF",
+          "published": 6,
+          "correct": 7
+        },
+        {
+          "field": "text_values.LF.0",
+          "published": 0,
+          "correct": 1
+        },
+        {
+          "field": "text_values.LF.1",
+          "published": 2,
+          "correct": 3
+        },
+        {
+          "field": "text_values.LF.4",
+          "published": 9,
+          "correct": 10
+        },
+        {
+          "field": "critical",
+          "published": [
+            "0",
+            "1",
+            "6",
+            "9",
+            "10"
+          ],
+          "correct": [
+            "3",
+            "6",
+            "9",
+            "10"
+          ]
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "id": "hillier_reliable",
+      "url": "http://courses.washington.edu/inde310/Ch22_supplement.pdf",
+      "page": "p. 22-3 Table 22.1 (inputs); p. 22-14 Table 22.3 (slack = LF - EF); critical path START-A-B-C-E-F-J-L-N-FINISH, 44 weeks",
+      "checked": 16,
+      "matched_as_published": 16,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "hillier_reliable_pessimistic",
+      "url": "http://courses.washington.edu/inde310/Ch22_supplement.pdf",
+      "page": "p. 22-16 Table 22.4 (pessimistic estimates p); p. 22-17 Table 22.5 (path lengths with pessimistic durations: longest A-B-C-D-G-H-M = 70 weeks)",
+      "checked": 2,
+      "matched_as_published": 2,
+      "source_errors": [],
+      "mismatches": []
+    },
+    {
+      "id": "mosaic_free_float",
+      "url": "https://www.praxisframework.org/files/weaver-schedule-calculations.pdf",
+      "page": "p. 18 'Free Float' figure and calculations (FF V = 2, U = 0, W = 0)",
+      "checked": 11,
+      "matched_as_published": 10,
+      "source_errors": [
+        {
+          "field": "acts.V.FF",
+          "published": 2,
+          "correct": 0
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "id": "mosaic_model1",
+      "url": "https://www.praxisframework.org/files/weaver-schedule-calculations.pdf",
+      "page": "p. 20 'Model 1 - Standard PDM Analysis' (network figure with EST/EFT/LST/LFT/total float per activity); link formulas pp. 7-10",
+      "checked": 36,
+      "matched_as_published": 36,
+      "source_errors": [],
+      "mismatches": []
+    }
+  ],
+  "kestrel": {
+    "leadtimes_csv_sha256_12": "cbd64fee2cb6",
+    "per_item": [
+      {
+        "item_id": "MVS",
+        "status": "OK",
+        "risk_level": "CRITICAL",
+        "p_miss_analytic": 0.5,
+        "mc_p_past_breaking_point": 0.501,
+        "share_of_slips_driven": 0.543
+      },
+      {
+        "item_id": "PMT",
+        "status": "OK",
+        "risk_level": "MEDIUM",
+        "p_miss_analytic": 0.116,
+        "mc_p_past_breaking_point": 0.113,
+        "share_of_slips_driven": 0.055
+      },
+      {
+        "item_id": "LVS",
+        "status": "OK",
+        "risk_level": "MEDIUM",
+        "p_miss_analytic": 0.005,
+        "mc_p_past_breaking_point": 0.005,
+        "share_of_slips_driven": 0.002
+      },
+      {
+        "item_id": "GEN",
+        "status": "OK",
+        "risk_level": "HIGH",
+        "p_miss_analytic": 0.371,
+        "mc_p_past_breaking_point": 0.373,
+        "share_of_slips_driven": 0.393
+      },
+      {
+        "item_id": "UPS",
+        "status": "OK",
+        "risk_level": "MEDIUM",
+        "p_miss_analytic": 0,
+        "mc_p_past_breaking_point": 0,
+        "share_of_slips_driven": 0
+      },
+      {
+        "item_id": "ATS",
+        "status": "OK",
+        "risk_level": "MEDIUM",
+        "p_miss_analytic": 0.018,
+        "mc_p_past_breaking_point": 0.018,
+        "share_of_slips_driven": 0.006
+      },
+      {
+        "item_id": "STS",
+        "status": "NOT_SURE",
+        "risk_level": null,
+        "p_miss_analytic": null,
+        "mc_p_past_breaking_point": null,
+        "share_of_slips_driven": null
+      }
+    ],
+    "old": {
+      "max_single_p_miss": 0.5,
+      "all_items_at_p50_slip": 0,
+      "all_items_at_p90_slip": 336,
+      "not_sampled": [
+        "STS"
+      ]
+    },
+    "independence_formula_p_any": 0.728,
+    "mc_independent_2000": {
+      "p": 0.727,
+      "se": 0.01,
+      "slip": {
+        "mean": 167,
+        "p50": 156,
+        "p80": 328,
+        "p90": 387,
+        "p95": 411
+      },
+      "ms": 84
+    },
+    "mc_independent_20000": {
+      "p": 0.728,
+      "se": 0.003,
+      "slip": {
+        "mean": 163.9,
+        "p50": 143,
+        "p80": 328,
+        "p90": 383,
+        "p95": 409
+      }
+    },
+    "mc_comonotonic_20000": {
+      "p": 0.497,
+      "se": 0.004,
+      "slip": {
+        "mean": 106.2,
+        "p50": 0,
+        "p80": 252,
+        "p90": 336,
+        "p95": 392
+      }
+    },
+    "mc_lognormal_20000": {
+      "p": 0.698,
+      "se": 0.003,
+      "slip": {
+        "mean": 204,
+        "p50": 102,
+        "p80": 351,
+        "p90": 542,
+        "p95": 758
+      }
+    }
+  },
+  "hillier_pert": {
+    "textbook_normal_approx": 0.8413,
+    "mc_mean_path_only": 0.84,
+    "mc_full_network": 0.821,
+    "n": 20000,
+    "se": 0.003
+  },
+  "import_formats": [
+    "Pramaan schedule.json",
+    "CSV (id, name, duration, predecessors like 'A20 SS+5', item columns)",
+    "MS Project XML (MSPDI)"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "system": "b1",
+ "case_id": "easy-rr-casework",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.1199205,
+ "latency_ms": 218158,
+ "meta": {
+  "tokens_in": 5014,
+  "tokens_out": 30976,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.4.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "Accuride International, Inc.",
+   "spec_quote": "Basis of Design: Accuride International, Inc.",
+   "spec_page": 4,
+   "submitted_value": "OI-4100T Series",
+   "submittal_quote": "OI-4100T Series Installation Guide",
+   "submittal_page": 1,
+   "note": "The submitted product is from the OI-4100T Series rather than the basis of design Accuride International, Inc., which requires substitution approval."
+  },
+  {
+   "article_ref": "2.4.A.2.a.1",
+   "attribute": "medium duty load capacity",
+   "verdict": "MISSING",
+   "required_value": "100 lbs. minimum",
+   "spec_quote": "Drawer slides rated for 100 lbs. minimum; soft-close feature available.",
+   "spec_page": 4,
+   "note": "The submittal does not state the load capacity or rating for medium duty slides."
+  },
+  {
+   "article_ref": "2.4.A.2.a.1",
+   "attribute": "soft-close feature availability",
+   "verdict": "MISSING",
+   "required_value": "available",
+   "spec_quote": "Drawer slides rated for 100 lbs. minimum; soft-close feature available.",
+   "spec_page": 4,
+   "note": "The submittal does not state whether a soft-close feature is available."
+  },
+  {
+   "article_ref": "2.4.A.2.b.1",
+   "attribute": "extra heavy duty load capacity",
+   "verdict": "MISSING",
+   "required_value": "250 lbs. minimum",
+   "spec_quote": "Drawer slides rated for 250 lbs. minimum; soft-close feature not available.",
+   "spec_page": 4,
+   "note": "The submittal does not state the load rating for extra heavy duty slides."
+  },
+  {
+   "article_ref": "2.4.A.3.a",
+   "attribute": "extension type",
+   "verdict": "MISSING",
+   "required_value": "Full extension",
+   "spec_quote": "Full extension.",
+   "spec_page": 4,
+   "note": "The submittal does not state that the drawer slides are full extension."
+  },
+  {
+   "article_ref": "2.4.A.3.b",
+   "attribute": "closing feature",
+   "verdict": "MISSING",
+   "required_value": "Soft-close, stay-closed feature where indicated above.",
+   "spec_quote": "Soft-close, stay-closed feature where indicated above.",
+   "spec_page": 4,
+   "note": "The submittal does not indicate a soft-close or stay-closed feature."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "hits": [
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1112-05-GS-EPG-13041453.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-03-GS-EPG-13041449.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0305-01.pdf",
+      "title": "500 ekW 625 kVA 60 Hz 1800 rpm 480 Volts"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8155-04-GS-EPG-13797317.pdf",
+      "title": "C15 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 600 V"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf",
+      "title": "C15 500 ekW/ 625 kVA 60 Hz/ 1800 rpm"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+      "title": "PRIME 500 ekW 625 kVA"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=PDS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Performance Data Sheet"
+    }
+  ]
+}

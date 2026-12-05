@@ -1,0 +1,408 @@
+{
+ "system": "b1",
+ "case_id": "medium-rejected2-windows",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.136998,
+ "latency_ms": 141006,
+ "meta": {
+  "tokens_in": 84574,
+  "tokens_out": 19618,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.04.B",
+   "attribute": "manufacturer experience",
+   "verdict": "COMPLIES",
+   "required_value": "5 years minimum",
+   "spec_quote": "Manufacturer Qualifications: Company specializing in manufacturing products specified in this section, with not less than 5 years of documented experience.",
+   "spec_page": 2,
+   "submitted_value": "Since 1962 (over 50 years)",
+   "submittal_quote": "Since 1962, Milgard Windows & Doors has designed and assembled superior, top quality windows and patio doors",
+   "submittal_page": 8,
+   "note": "The manufacturer has been producing windows since 1962, which exceeds the required 5 years of documented experience."
+  },
+  {
+   "article_ref": "2.02.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "VPI Quality Windows; Endurance Series",
+   "spec_quote": "Vinyl Windows: 1. Basis of Design: VPI Quality Windows; Endurance Series; www.vpiwindows.com",
+   "spec_page": 3,
+   "submitted_value": "Milgard Manufacturing, Inc.; Trinsic Series",
+   "submittal_quote": "Trinsic™ Series Vinyl Windows and Patio Doors Architectural Manual",
+   "submittal_page": 1,
+   "note": "Milgard Trinsic Series is submitted as an alternative to the specified Basis of Design manufacturer and requires architect approval."
+  },
+  {
+   "article_ref": "2.03.A.1",
+   "attribute": "performance class",
+   "verdict": "MISSING",
+   "required_value": "CW",
+   "spec_quote": "1. Performance Class (PC): CW.",
+   "spec_page": 3,
+   "note": "The submittal does not state the AAMA/WDMA/CSA 101/I.S.2/A440 Performance Class."
+  },
+  {
+   "article_ref": "2.03.A.3",
+   "attribute": "performance grade - single hung",
+   "verdict": "MISSING",
+   "required_value": "30",
+   "spec_quote": "3. Single-hung: 30, with minimum design pressure (DP) of 30.08 psf.",
+   "spec_page": 3,
+   "note": "The submittal does not provide the Performance Grade rating for single-hung windows."
+  },
+  {
+   "article_ref": "2.03.A.3",
+   "attribute": "design pressure - single hung",
+   "verdict": "MISSING",
+   "required_value": "30.08 psf minimum",
+   "spec_quote": "3. Single-hung: 30, with minimum design pressure (DP) of 30.08 psf.",
+   "spec_page": 3,
+   "note": "The submittal does not indicate the design pressure rating for single-hung windows."
+  },
+  {
+   "article_ref": "2.03.A.3.a",
+   "attribute": "performance grade - fixed",
+   "verdict": "MISSING",
+   "required_value": "40",
+   "spec_quote": "a. Fixed: 40, with minimum design pressure (DP) of 40.10 psf.",
+   "spec_page": 3,
+   "note": "The submittal does not state the Performance Grade rating for fixed windows."
+  },
+  {
+   "article_ref": "2.03.A.3.a",
+   "attribute": "design pressure - fixed",
+   "verdict": "MISSING",
+   "required_value": "40.10 psf minimum",
+   "spec_quote": "a. Fixed: 40, with minimum design pressure (DP) of 40.10 psf.",
+   "spec_page": 3,
+   "note": "The submittal does not state the design pressure rating for fixed windows."
+  },
+  {
+   "article_ref": "2.03.C.1",
+   "attribute": "water leakage resistance - single hung",
+   "verdict": "MISSING",
+   "required_value": "No uncontrolled leakage on interior face when tested in accordance with ASTM E331 at differential pressure of 5.43 pounds per square foot",
+   "spec_quote": "1. Single-hung: No uncontrolled leakage on interior face when tested in accordance with ASTM E331 at differential pressure of 5.43 pounds per square foot.",
+   "spec_page": 3,
+   "note": "ASTM E331 water penetration test results are not provided in the submittal."
+  },
+  {
+   "article_ref": "2.03.C.2",
+   "attribute": "water leakage resistance - fixed",
+   "verdict": "MISSING",
+   "required_value": "No uncontrolled leakage on interior face when tested in accordance with ASTM E331 at differential pressure of 6.04 pounds per square foot",
+   "spec_quote": "2. Fixed: No uncontrolled leakage on interior face when tested in accordance with ASTM E331 at differential pressure of 6.04 pounds per square foot.",
+   "spec_page": 3,
+   "note": "ASTM E331 water penetration test data for fixed windows is missing from the submittal."
+  },
+  {
+   "article_ref": "2.03.D.1",
+   "attribute": "air leakage - single hung",
+   "verdict": "MISSING",
+   "required_value": "Maximum of 0.09 cu ft/min/sq ft at 6.24 pounds per square foot differential pressure",
+   "spec_quote": "1. Single Hung: Maximum of 0.09 cu ft/min/sq ft at 6.24 pounds per square foot differential pressure, when tested in accordance with ASTM E283.",
+   "spec_page": 3,
+   "note": "The submittal does not provide air leakage test results per ASTM E283."
+  },
+  {
+   "article_ref": "2.03.D.2",
+   "attribute": "air leakage - fixed",
+   "verdict": "MISSING",
+   "required_value": "Maximum of Less than 0.01 cu ft/min/sq ft at 6.24 pounds per square foot differential pressure",
+   "spec_quote": "2. Fixed: Maximum of Less than 0.01 cu ft/min/sq ft at 6.24 pounds per square foot differential pressure, when tested in accordance with ASTM E283.",
+   "spec_page": 3,
+   "note": "The submittal does not provide air leakage test results for fixed windows."
+  },
+  {
+   "article_ref": "2.03.E",
+   "attribute": "assembly thermal transmittance",
+   "verdict": "MISSING",
+   "required_value": "U-factor of 0.27, maximum",
+   "spec_quote": "Thermal Transmittance: U-factor of 0.27, maximum, that includes window glazing and frame system based on average window size required for project and determined in accordance with AAMA 1503, ASTM E1423, or NFRC 100.",
+   "spec_page": 3,
+   "note": "The submittal references Energy Star compliance generally but does not provide specific assembly U-factor values."
+  },
+  {
+   "article_ref": "2.03.F",
+   "attribute": "condensation resistance factor",
+   "verdict": "MISSING",
+   "required_value": "CRF of 50, minimum",
+   "spec_quote": "Condensation Resistance Factor: CRF of 50, minimum, the lower value of the glass and frame window components and determined in accordance with AAMA 1503.",
+   "spec_page": 3,
+   "note": "The submittal does not state the Condensation Resistance Factor (CRF)."
+  },
+  {
+   "article_ref": "2.04.A",
+   "attribute": "frame material",
+   "verdict": "COMPLIES",
+   "required_value": "Extruded, hollow, tubular, ultra-violet resistant PVC",
+   "spec_quote": "Windows: Extruded, hollow, tubular, ultra-violet resistant PVC with integral color; factory fabricated; with vision glass, related flashings, anchorage and attachment devices.",
+   "spec_page": 3,
+   "submitted_value": "polyvinyl chloride",
+   "submittal_quote": "Frame components are made from high performance polyvinyl chloride, available in White or Tan, with Clay available in select regions or premium painted upgrade window frames.",
+   "submittal_page": 4,
+   "note": "The submittal specifies window frame components constructed of polyvinyl chloride."
+  },
+  {
+   "article_ref": "2.04.A.2",
+   "attribute": "frame depth",
+   "verdict": "DEVIATES",
+   "required_value": "3-1/2 inch",
+   "spec_quote": "2. Frame Depth: 3-1/2 inch.",
+   "spec_page": 3,
+   "submitted_value": "2-7/8”",
+   "submittal_quote": "Standard window frame depth is 2-7/8”, ideal for both new construction and use as a replacement window.",
+   "submittal_page": 4,
+   "note": "The standard frame depth is 2-7/8 inches, deviating from the required 3-1/2 inches."
+  },
+  {
+   "article_ref": "2.04.A.4",
+   "attribute": "color",
+   "verdict": "COMPLIES",
+   "required_value": "White",
+   "spec_quote": "4. Color: White.",
+   "spec_page": 3,
+   "submitted_value": "White",
+   "submittal_quote": "Frame components are made from high performance polyvinyl chloride, available in White or Tan, with Clay available in select regions or premium painted upgrade window frames.",
+   "submittal_page": 4,
+   "note": "White is available as a standard frame finish."
+  },
+  {
+   "article_ref": "2.04.B.1",
+   "attribute": "glass stops",
+   "verdict": "COMPLIES",
+   "required_value": "Snap-on PVC glazing bead with color to match sash and frame",
+   "spec_quote": "1. Glass Stops: Snap-on PVC glazing bead with color to match sash and frame.",
+   "spec_page": 3,
+   "submitted_value": "Extruded vinyl glazing (snap-in) bead",
+   "submittal_quote": "Extruded vinyl glazing (snap-in) bead is applied around the exterior edge.",
+   "submittal_page": 4,
+   "note": "The submittal provides snap-in extruded vinyl glazing beads."
+  },
+  {
+   "article_ref": "2.04.B.2",
+   "attribute": "glazing tape",
+   "verdict": "NOT_SURE",
+   "required_value": "Closed cell foam type with double sided adhesive",
+   "spec_quote": "2. Glazing Tape: Closed cell foam type with double sided adhesive.",
+   "spec_page": 3,
+   "submitted_value": "AAMA approved glazing tape",
+   "submittal_quote": "AAMA approved glazing tape adheres glass to the fixed panel frame which seals and cushions the glass.",
+   "submittal_page": 4,
+   "note": "The submittal indicates AAMA approved glazing tape but does not verify whether it is closed-cell foam with double-sided adhesive."
+  },
+  {
+   "article_ref": "2.04.B.3",
+   "attribute": "setting blocks",
+   "verdict": "COMPLIES",
+   "required_value": "Manufacturer's standard",
+   "spec_quote": "3. Setting Blocks: Manufacturer's standard.",
+   "spec_page": 3,
+   "submitted_value": "Rigid vinyl setting blocks",
+   "submittal_quote": "Rigid vinyl setting blocks are used to support the unit above the sill, preventing glass slippage.",
+   "submittal_page": 4,
+   "note": "The manufacturer standard rigid vinyl setting blocks comply with the specification."
+  },
+  {
+   "article_ref": "2.04.C",
+   "attribute": "insect screen frame material",
+   "verdict": "COMPLIES",
+   "required_value": "Aluminum, extruded or roll-formed frame with mitered and reinforced corners",
+   "spec_quote": "Insect Screens: Aluminum, extruded or roll-formed frame with mitered and reinforced corners; apply screen mesh taut to frame; secure to window with hardware to allow easy removal.",
+   "spec_page": 4,
+   "submitted_value": "cambered aluminum, reinforced with rigid plastic corner clips",
+   "submittal_quote": "Screen frames are cambered aluminum, reinforced with rigid plastic corner clips.",
+   "submittal_page": 5,
+   "note": "The submittal specifies cambered aluminum screen frames with reinforced corners."
+  },
+  {
+   "article_ref": "2.04.C.2",
+   "attribute": "insect screen mesh",
+   "verdict": "NOT_SURE",
+   "required_value": "Vinyl-coated fiberglass, window manufacturer's 18 x 16 mesh",
+   "spec_quote": "2. Screen Mesh: Vinyl-coated fiberglass, window manufacturer's 18 x 16 mesh.",
+   "spec_page": 4,
+   "submitted_value": "fiberglass charcoal screen mesh",
+   "submittal_quote": "The fiberglass charcoal screen mesh is strong, durable and easy to replace.",
+   "submittal_page": 5,
+   "note": "Submittal specifies fiberglass charcoal mesh but does not confirm the 18 x 16 mesh count or vinyl coating."
+  },
+  {
+   "article_ref": "2.04.C.3",
+   "attribute": "insect screen frame finish",
+   "verdict": "COMPLIES",
+   "required_value": "Manufacturer's standard, color to match window frame and sash color",
+   "spec_quote": "3. Frame Finish: Manufacturer's standard, color to match window frame and sash color.",
+   "spec_page": 4,
+   "submitted_value": "matching exterior frame color",
+   "submittal_quote": "Screens come standard with matching exterior frame color.",
+   "submittal_page": 5,
+   "note": "The submittal confirms insect screens match the exterior window frame color."
+  },
+  {
+   "article_ref": "2.04.D",
+   "attribute": "operable sash weatherstripping material",
+   "verdict": "DEVIATES",
+   "required_value": "Thermoplastic elastomers (TPE)",
+   "spec_quote": "Operable Sash Weatherstripping: Thermoplastic elastomers (TPE); permanently resilient, profiled to maintain weather seal in accordance with AAMA 701/702.",
+   "spec_page": 4,
+   "submitted_value": "Silicone-treated water-repellent polypropylene fin seal",
+   "submittal_quote": "Silicone-treated water-repellent polypropylene fin seal weatherstripping provides a durable, weather tight seal.",
+   "submittal_page": 5,
+   "note": "Submittal specifies polypropylene fin seal weatherstripping instead of the required thermoplastic elastomers (TPE)."
+  },
+  {
+   "article_ref": "2.04.E",
+   "attribute": "fasteners",
+   "verdict": "MISSING",
+   "required_value": "Stainless steel",
+   "spec_quote": "E. Fasteners: Stainless steel.",
+   "spec_page": 4,
+   "note": "Fastener material is not specified in the submittal."
+  },
+  {
+   "article_ref": "2.04.F",
+   "attribute": "sill back angle",
+   "verdict": "MISSING",
+   "required_value": "0.125 inches aluminum, with end dam caps",
+   "spec_quote": "Provide sill back angle (0.125 inches aluminum), with end dam caps, all related flashings, anchorages and attachment devices.",
+   "spec_page": 4,
+   "note": "The submittal does not include the aluminum sill back angle or end dam caps."
+  },
+  {
+   "article_ref": "2.05.B",
+   "attribute": "glazing basis of design",
+   "verdict": "NOT_SURE",
+   "required_value": "Cardinal Glass; LowE3-366",
+   "spec_quote": "Basis of Design: Cardinal Glass; LowE3-366; www.cardinalcorp.com",
+   "spec_page": 4,
+   "submitted_value": "SunCoat® or SunCoatMAX®",
+   "submittal_quote": "Energy efficient windows could include one or more of the following features based on your climate. • SunCoat® or SunCoatMAX®",
+   "submittal_page": 5,
+   "note": "The submittal lists proprietary coating options and does not confirm Cardinal LowE3-366 or equivalent performance data."
+  },
+  {
+   "article_ref": "2.05.C.1",
+   "attribute": "gas fill",
+   "verdict": "NOT_SURE",
+   "required_value": "argon",
+   "spec_quote": "1. Space between lites filled with argon.",
+   "spec_page": 4,
+   "submitted_value": "Argon or Krypton",
+   "submittal_quote": "Energy efficient windows could include one or more of the following features based on your climate. • SunCoat® or SunCoatMAX® • EdgeGardMAX® • Argon or Krypton • 4th Surface",
+   "submittal_page": 5,
+   "note": "The submittal lists Argon or Krypton as optional packages without specifying which is provided."
+  },
+  {
+   "article_ref": "2.05.C.4",
+   "attribute": "inboard lite glass",
+   "verdict": "MISSING",
+   "required_value": "Laminated float glass, 1/8 inch thick, minimum, each pane with PVB interlayer indicated",
+   "spec_quote": "4. Inboard Lite: Laminated float glass, 1/8 inch thick, minimum, each pane with PVB interlayer indicated.",
+   "spec_page": 4,
+   "note": "The submittal does not indicate laminated inboard lites with PVB interlayer."
+  },
+  {
+   "article_ref": "2.05.C.5",
+   "attribute": "insulating glass unit total thickness",
+   "verdict": "MISSING",
+   "required_value": "3/4 inch",
+   "spec_quote": "5. Total Thickness: 3/4 inch.",
+   "spec_page": 4,
+   "note": "The submittal does not state the overall IGU glass thickness."
+  },
+  {
+   "article_ref": "2.07.A.2",
+   "attribute": "window opening control devices (wocd)",
+   "verdict": "MISSING",
+   "required_value": "limiter on the operable sash that limits openings to maximum allowable by local codes in accordance with ASTM F2006",
+   "spec_quote": "2. Window Opening Control Devices (WOCD): Provide manufacturer's standard hardware for windows with a limiter on the operable sash that limits openings to maximum allowable by local codes in accordance with ASTM F2006.",
+   "spec_page": 4,
+   "note": "The submittal does not specify Window Opening Control Devices complying with ASTM F2006."
+  },
+  {
+   "article_ref": "2.07.B",
+   "attribute": "vertical sliding sash balance hardware",
+   "verdict": "MISSING",
+   "required_value": "Metal and nylon spiral friction slide cylinder, provide two for each sash and jamb",
+   "spec_quote": "Vertical Sliding Sash: Metal and nylon spiral friction slide cylinder, provide two for each sash and jamb.",
+   "spec_page": 4,
+   "note": "The submittal does not state the vertical sliding sash spiral balance hardware details."
+  },
+  {
+   "article_ref": "2.07.C",
+   "attribute": "sash lock",
+   "verdict": "DEVIATES",
+   "required_value": "Lever handle and keeper with cam lock, provide at least one for each operating sash",
+   "spec_quote": "C. Sash lock: Lever handle and keeper with cam lock, provide at least one for each operating sash.",
+   "spec_page": 5,
+   "submitted_value": "SmartTouch® window lock mechanism",
+   "submittal_quote": "A SmartTouch® window lock mechanism provides security and a tighter seal. The lock engages when the window is closed.",
+   "submittal_page": 5,
+   "note": "Submittal provides a SmartTouch lock instead of the required lever handle and keeper with cam lock."
+  },
+  {
+   "article_ref": "2.08.A",
+   "attribute": "corner construction",
+   "verdict": "COMPLIES",
+   "required_value": "fusion welded corners and joints",
+   "spec_quote": "Fabricate framing, mullions and sash members with fusion welded corners and joints, in a rigid jig.",
+   "spec_page": 5,
+   "submitted_value": "precision welded",
+   "submittal_quote": "Mitered corners are precision welded resulting in an air and water tight seal.",
+   "submittal_page": 4,
+   "note": "The submittal confirms mitered frame corners are precision welded."
+  },
+  {
+   "article_ref": "2.08.D",
+   "attribute": "mounting flange",
+   "verdict": "COMPLIES",
+   "required_value": "Integral to frame assembly; form weather stop flange continuous around perimeter of unit",
+   "spec_quote": "D. Mounting Flange: Integral to frame assembly; form weather stop flange continuous around perimeter of unit.",
+   "spec_page": 5,
+   "submitted_value": "1-1/16” pre-punched nail flange extends around the perimeter frame",
+   "submittal_quote": "A 1-1/16” pre-punched nail flange extends around the perimeter frame, securing the window in rough openings and acting as a part of the flashing system.",
+   "submittal_page": 4,
+   "note": "The submittal confirms an integral nail flange continuous around the perimeter frame."
+  },
+  {
+   "article_ref": "2.08.G",
+   "attribute": "internal drainage",
+   "verdict": "COMPLIES",
+   "required_value": "internal drainage weep holes and channels to migrate moisture to exterior",
+   "spec_quote": "Permit internal drainage weep holes and channels to migrate moisture to exterior. Provide internal drainage of glazing spaces to exterior through weep holes.",
+   "spec_page": 5,
+   "submitted_value": "Hollow sill construction and offset weep holes",
+   "submittal_quote": "Hollow sill construction and offset weep holes that release any accumulated moisture from track and help prevent blow back, or water seeping to the interior caused by a combination of wind and rain.",
+   "submittal_page": 4,
+   "note": "The submittal provides hollow sill construction and offset weep holes to drain moisture."
+  },
+  {
+   "article_ref": "2.08.H",
+   "attribute": "insect screen retainers",
+   "verdict": "DEVIATES",
+   "required_value": "four spring loaded steel pin retainers",
+   "spec_quote": "Fit frame with four spring loaded steel pin retainers.",
+   "spec_page": 5,
+   "submitted_value": "Two plastic pulls",
+   "submittal_quote": "Two plastic pulls located on the screen allow you to install from inside or outside of house.",
+   "submittal_page": 5,
+   "note": "Submittal specifies two plastic pull tabs rather than four spring-loaded steel pin retainers."
+  },
+  {
+   "article_ref": "2.08.I",
+   "attribute": "operable units weatherstripping",
+   "verdict": "DEVIATES",
+   "required_value": "Triple weatherstrip operable units",
+   "spec_quote": "I. Triple weatherstrip operable units.",
+   "spec_page": 5,
+   "submitted_value": "around three sides of the vent panel and interlock",
+   "submittal_quote": "This weatherstripping is installed in an integral, continuous keyway around three sides of the vent panel and interlock.",
+   "submittal_page": 5,
+   "note": "The submittal shows weatherstripping installed on three sides and the interlock, rather than triple weatherstripping."
+  }
+ ]
+}

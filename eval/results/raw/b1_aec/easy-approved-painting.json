@@ -1,0 +1,129 @@
+{
+ "system": "b1",
+ "case_id": "easy-approved-painting",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.1369755,
+ "latency_ms": 253982,
+ "meta": {
+  "tokens_in": 5534,
+  "tokens_out": 35420,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.1.A.1",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Sherwin-Williams Company",
+   "spec_quote": "Sherwin-Williams Company; “Pro-Mar 200 Zero VOC “.",
+   "spec_page": 3,
+   "submitted_value": "The Sherwin-Williams Company",
+   "submittal_quote": "The information and recommendations set forth in this Product Data Sheet are based upon tests conducted by or on behalf of The Sherwin-Williams Company.",
+   "submittal_page": 2,
+   "note": "Sherwin-Williams Company is an approved manufacturer listed in the specification."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "MPI listing",
+   "verdict": "COMPLIES",
+   "required_value": "comply with MPI standards indicated and shall be listed in its \"MPI Approved Products Lists.\"",
+   "spec_quote": "MPI Standards: Products shall comply with MPI standards indicated and shall be listed in its \"MPI Approved Products Lists.\"",
+   "spec_page": 3,
+   "submitted_value": "MPI Yes",
+   "submittal_quote": "MPI Yes",
+   "submittal_page": 1,
+   "note": "The submittal confirms the product complies with MPI standards."
+  },
+  {
+   "article_ref": "2.2.A.1",
+   "attribute": "product line",
+   "verdict": "COMPLIES",
+   "required_value": "manufacturer's premium or professional product line",
+   "spec_quote": "Provide products from manufacturer's premium or professional product line.",
+   "spec_page": 3,
+   "submitted_value": "professional quality",
+   "submittal_quote": "ProMar 200 Zero VOC Interior Latex Flat is a durable, professional quality, washable, interior vinyl acrylic finish",
+   "submittal_page": 1,
+   "note": "The product is identified as part of the manufacturer's professional quality product line."
+  },
+  {
+   "article_ref": "2.2.A.2",
+   "attribute": "basis of design",
+   "verdict": "COMPLIES",
+   "required_value": "Sherwin Williams pro-mar 200 Zero VOC, or equal",
+   "spec_quote": "Basis of Design: Sherwin Williams pro-mar 200 Zero VOC, or equal.",
+   "spec_page": 3,
+   "submitted_value": "PROMAR® 200 Zero VOC",
+   "submittal_quote": "PROMAR® 200 Zero VOC Interior Latex Flat B30-2600 Series",
+   "submittal_page": 1,
+   "note": "The submitted product is Sherwin-Williams ProMar 200 Zero VOC as specified for basis of design."
+  },
+  {
+   "article_ref": "2.2.B.1",
+   "attribute": "material compatibility",
+   "verdict": "COMPLIES",
+   "required_value": "compatible with one another and substrates indicated, under conditions of service and application",
+   "spec_quote": "Materials for use within each paint system shall be compatible with one another and substrates indicated, under conditions of service and application as demonstrated by manufacturer, based on testing and field experience.",
+   "spec_page": 3,
+   "submitted_value": "for use on walls and ceilings of primed plaster, wallboard, wood, masonry, and primed metal",
+   "submittal_quote": "for use on walls and ceilings of primed plaster, wallboard, wood, masonry, and primed metal.",
+   "submittal_page": 1,
+   "note": "The submittal identifies compatibility with indicated plaster, wallboard, wood, masonry, and primed metal substrates."
+  },
+  {
+   "article_ref": "2.2.B.2",
+   "attribute": "topcoat manufacturer written recommendation",
+   "verdict": "COMPLIES",
+   "required_value": "recommended in writing by topcoat manufacturers for use in paint system and on substrate indicated",
+   "spec_quote": "For each coat in a paint system, products shall be recommended in writing by topcoat manufacturers for use in paint system and on substrate indicated.",
+   "spec_page": 3,
+   "submitted_value": "1ct. ProMar 200 Zero VOC Latex Primer 2cts. ProMar 200 Zero VOC Interior Latex",
+   "submittal_quote": "Drywall 1ct. ProMar 200 Zero VOC Latex Primer 2cts. ProMar 200 Zero VOC Interior Latex",
+   "submittal_page": 1,
+   "note": "The submittal provides written recommendations for complete paint systems by substrate."
+  },
+  {
+   "article_ref": "2.2.C.1",
+   "attribute": "VOC content limit, flat paints and coatings",
+   "verdict": "DEVIATES",
+   "required_value": "5 g/L",
+   "spec_quote": "1. Flat Paints and Coatings: 5 g/L.",
+   "spec_page": 3,
+   "submitted_value": "<50 g/L; 0.42 lb/gal",
+   "submittal_quote": "VOC (less exempt solvents): <50 g/L; 0.42 lb/gal",
+   "submittal_page": 1,
+   "note": "The submittal states a VOC content of <50 g/L, which exceeds the specified limit of 5 g/L."
+  },
+  {
+   "article_ref": "2.2.C.2",
+   "attribute": "VOC content limit, nonflat paints and coatings",
+   "verdict": "MISSING",
+   "required_value": "5 g/L",
+   "spec_quote": "2. Nonflat Paints and Coatings: 5 g/L.",
+   "spec_page": 3,
+   "note": "The submitted product data sheet is for flat paint and does not provide VOC data for nonflat paints."
+  },
+  {
+   "article_ref": "2.2.C.3",
+   "attribute": "VOC content limit, primers, sealers, and undercoaters",
+   "verdict": "COMPLIES",
+   "required_value": "50 g/L",
+   "spec_quote": "3. Primers, Sealers, and Undercoaters: 50 g/L.",
+   "spec_page": 3,
+   "submitted_value": "<50 g/L",
+   "submittal_quote": "* These primers contain <50 g/L VOC.",
+   "submittal_page": 1,
+   "note": "The submittal confirms the listed primers contain less than 50 g/L VOC, satisfying the 50 g/L limit."
+  },
+  {
+   "article_ref": "2.2.C.4",
+   "attribute": "VOC content limit, rust-preventive coatings",
+   "verdict": "MISSING",
+   "required_value": "100 g/L",
+   "spec_quote": "4. Rust-Preventive Coatings: 100 g/L.",
+   "spec_page": 3,
+   "note": "The submittal does not state VOC content for rust-preventive coatings."
+  }
+ ]
+}

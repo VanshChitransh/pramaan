@@ -1,0 +1,192 @@
+{
+ "system": "b1",
+ "case_id": "hard-approved-hardware",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.05554425,
+ "latency_ms": 73688,
+ "meta": {
+  "tokens_in": 20614,
+  "tokens_out": 10689,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.01.B.3",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Schlage (SCH)",
+   "spec_quote": "3. Latches & Locksets: Schlage (SCH) None- Owner Standard",
+   "spec_page": 3,
+   "submitted_value": "Schlage",
+   "submittal_quote": "The Schlage® L Series has long been the benchmark for Grade 1 mortise locks.",
+   "submittal_page": 1,
+   "note": "The submittal is for the Schlage L Series Grade 1 mortise locks from the specified manufacturer."
+  },
+  {
+   "article_ref": "1.05.A.1",
+   "attribute": "accessibility standard",
+   "verdict": "COMPLIES",
+   "required_value": "ANSI A117.1",
+   "spec_quote": "1. ANSI A117.1 - Specifications for Making Buildings and Facilities Accessible to and Usable by Physically Handicapped People.",
+   "spec_page": 2,
+   "submitted_value": "ICC A117.1",
+   "submittal_quote": "Complies with ICC A117.1 Accessible and Usable Buildings and Facilities",
+   "submittal_page": 26,
+   "note": "The locksets comply with ICC/ANSI A117.1 accessibility standards."
+  },
+  {
+   "article_ref": "1.05.A.6",
+   "attribute": "positive pressure fire test standard",
+   "verdict": "COMPLIES",
+   "required_value": "UBC7-2 and UL10C",
+   "spec_quote": "6. UBC7-2 and UL10C.",
+   "spec_page": 2,
+   "submitted_value": "UL 10C",
+   "submittal_quote": "UL 10C and CAN/ULC-S104 3-hour fire door (except L9076 and L9077)",
+   "submittal_page": 26,
+   "note": "The locks are UL 10C listed for up to 3-hour fire doors."
+  },
+  {
+   "article_ref": "1.07.B",
+   "attribute": "electrical listing",
+   "verdict": "COMPLIES",
+   "required_value": "Listed and classified by Underwriters' Laboratories, Inc.",
+   "spec_quote": "Products Requiring Electrical Connection: Listed and classified by Underwriters' Laboratories, Inc., as suitable for the purpose specified and indicated.",
+   "spec_page": 3,
+   "submitted_value": "UL/ULC Listed",
+   "submittal_quote": "Electrified functions are UL/ULC Listed for single-point locking applications",
+   "submittal_page": 26,
+   "note": "The electrified lock functions are UL/ULC listed for single-point locking applications."
+  },
+  {
+   "article_ref": "2.02.C",
+   "attribute": "finish",
+   "verdict": "COMPLIES",
+   "required_value": "626",
+   "spec_quote": "Unless indicated otherwise, door hardware items shall be furnished in the finishes shown in the hardware groups.",
+   "spec_page": 4,
+   "submitted_value": "626 Satin Chrome",
+   "submittal_quote": "626 Satin Chrome",
+   "submittal_page": 1,
+   "note": "Finish 626 (Satin Chrome) is available and offered across the product line."
+  },
+  {
+   "article_ref": "2.08.A.1",
+   "attribute": "strike type",
+   "verdict": "COMPLIES",
+   "required_value": "standard wrought box strike with curved lip extended to protect frame",
+   "spec_quote": "Provide manufacturer's standard wrought box strike for each latch or lock bolt, with curved lip extended to protect frame, finished to match hardware set.",
+   "spec_page": 5,
+   "submitted_value": "ANSI curved lip strike 1-1⁄4\" x 4-7⁄8\" (32 mm x 124 mm) x 1-3⁄16\" (30 mm) lip with dust box",
+   "submittal_quote": "L9000 Series: Standard: ANSI curved lip strike 1-1⁄4\" x 4-7⁄8\" (32 mm x 124 mm) x 1-3⁄16\" (30 mm) lip with dust box",
+   "submittal_page": 25,
+   "note": "The standard strike is an ANSI curved lip strike with dust box."
+  },
+  {
+   "article_ref": "2.08.B.1",
+   "attribute": "deadbolt throw",
+   "verdict": "COMPLIES",
+   "required_value": "5/8-inch minimum",
+   "spec_quote": "Provide 5/8-inch minimum throw of latch and deadbolt used on pairs of doors. Comply with UL requirements for throw of bolts and latch bolts on rated fire openings.",
+   "spec_page": 5,
+   "submitted_value": "1\" (25 mm) throw",
+   "submittal_quote": "1\" (25 mm) throw stainless steel deadbolt",
+   "submittal_page": 25,
+   "note": "The deadbolt provides a 1-inch throw, exceeding the required 5/8-inch minimum."
+  },
+  {
+   "article_ref": "2.08.B.2",
+   "attribute": "latchbolt throw",
+   "verdict": "COMPLIES",
+   "required_value": "1/2-inch minimum",
+   "spec_quote": "Provide 1/2-inch minimum throw on other latch and deadlock bolts.",
+   "spec_page": 5,
+   "submitted_value": "3⁄4\" (19 mm) throw",
+   "submittal_quote": "3⁄4\" (19 mm) throw stainless steel latch with anti-friction tongue",
+   "submittal_page": 25,
+   "note": "The latchbolt provides a 3/4-inch throw, exceeding the 1/2-inch minimum requirement."
+  },
+  {
+   "article_ref": "2.08.D",
+   "attribute": "occupancy indicator",
+   "verdict": "COMPLIES",
+   "required_value": "integral occupancy indicator at unisex toilet and bathing rooms",
+   "spec_quote": "Use mortise locks with integral occupancy indicator at unisex toilet and bathing rooms. Unit must be equipped with ADA thumbturn and have simultaneous retraction of latch and deadbolt when inside lever is turned.",
+   "spec_page": 5,
+   "submitted_value": "patented, 180-degree high visibility lock status indication trim",
+   "submittal_quote": "The series features an array of security options including patented, 180-degree high visibility lock status indication trim",
+   "submittal_page": 1,
+   "note": "The L Series provides integral lock status indicator trim options."
+  },
+  {
+   "article_ref": "2.08.D",
+   "attribute": "thumbturn type",
+   "verdict": "COMPLIES",
+   "required_value": "ADA thumbturn",
+   "spec_quote": "Unit must be equipped with ADA thumbturn and have simultaneous retraction of latch and deadbolt when inside lever is turned.",
+   "spec_page": 5,
+   "submitted_value": "ADA thumbturn (standard) 09-544",
+   "submittal_quote": "ADA thumbturn (standard) 09-544",
+   "submittal_page": 6,
+   "note": "The submittal offers an ADA thumbturn as standard."
+  },
+  {
+   "article_ref": "2.08.D",
+   "attribute": "simultaneous retraction",
+   "verdict": "COMPLIES",
+   "required_value": "simultaneous retraction of latch and deadbolt when inside lever is turned",
+   "spec_quote": "Unit must be equipped with ADA thumbturn and have simultaneous retraction of latch and deadbolt when inside lever is turned.",
+   "spec_page": 5,
+   "submitted_value": "Rotating inside lever retracts both deadbolt and latchbolt",
+   "submittal_quote": "Rotating inside lever retracts both deadbolt and latchbolt",
+   "submittal_page": 15,
+   "note": "The mortise lock functions provide simultaneous retraction of latchbolt and deadbolt when turning the inside lever."
+  },
+  {
+   "article_ref": "3.05",
+   "attribute": "electrified lock operating voltage",
+   "verdict": "COMPLIES",
+   "required_value": "12/24 VDC",
+   "spec_quote": "1 EA EL MORTISE LOCK L9092LEL 17A CON 12/24 VDC   626 SCH",
+   "spec_page": 8,
+   "submitted_value": "12V or 24V DC",
+   "submittal_quote": "Input voltage 12V or 24V DC (24V DC only on motorized latch retraction functions)",
+   "submittal_page": 26,
+   "note": "The wired electrified lock operates on 12V or 24V DC with auto-detection."
+  },
+  {
+   "article_ref": "3.05",
+   "attribute": "lever design",
+   "verdict": "COMPLIES",
+   "required_value": "17 (Sparta)",
+   "spec_quote": "1 EA PASSAGE SET L9010 17A  626 SCH",
+   "spec_page": 9,
+   "submitted_value": "17 (Sparta)",
+   "submittal_quote": "17 (Sparta)",
+   "submittal_page": 4,
+   "note": "The 17 (Sparta) lever style is offered and specified."
+  },
+  {
+   "article_ref": "3.05",
+   "attribute": "request to exit option",
+   "verdict": "COMPLIES",
+   "required_value": "RX",
+   "spec_quote": "1 EA EU MORTISE LOCK L9092LEU 17A RX CON 12/24 VDC   626 SCH",
+   "spec_page": 11,
+   "submitted_value": "RX Request to Exit",
+   "submittal_quote": "Modular option on L909X and L949X electrified functions and on L95XX and L969X latch retraction functions except L9582 and L9696 (when ordering or added in field)",
+   "submittal_page": 26,
+   "note": "The RX option is available as a modular option on L909X electrified mortise locksets."
+  },
+  {
+   "article_ref": "3.05",
+   "attribute": "quick connect wire harness",
+   "verdict": "MISSING",
+   "required_value": "CON",
+   "spec_quote": "1 EA EL MORTISE LOCK L9092LEL 17A CON 12/24 VDC   626 SCH",
+   "spec_page": 8,
+   "note": "The product catalog cut sheet does not explicitly document the CON (Allegion Connect) wiring connector option."
+  }
+ ]
+}

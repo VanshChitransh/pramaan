@@ -1,0 +1,946 @@
+{
+ "system": "ours_v1",
+ "case_id": "GT02",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "2.1.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "Caterpillar Inc.; Engine – Generator Division (no substitutions)",
+   "spec_quote": "1. Caterpillar Inc.; Engine – Generator Division (no substitutions).",
+   "spec_page": 5,
+   "submitted_value": "Kohler Co.",
+   "submittal_quote": "Manufacturer: Kohler Co. (distributor submittal)",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "model says DEVIATES (\"Kohler Co.\"); code says NOT_SURE: Kohler Co. is not among the listed manufacturers (Caterpillar Inc.; Engine – Generator Division); spec allows an approved equal | A substitution under \"or approved equal\" needs the engineer's approval; it is never approved automatically."
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "standby power rating",
+   "verdict": "COMPLIES",
+   "required_value": "500000",
+   "spec_quote": "Rating: 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 15,
+   "submitted_value": "500 kW / 625 kVA standby",
+   "submittal_quote": "Rating 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire,\n60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "500 kW ≥ 500 kW required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "power factor",
+   "verdict": "COMPLIES",
+   "required_value": "0.8",
+   "spec_quote": "Rating: 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 15,
+   "submitted_value": "0.8 PF",
+   "submittal_quote": "Rating 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire,\n60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "0.8 pf = 0.8 pf required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "output voltage",
+   "verdict": "COMPLIES",
+   "required_value": "480",
+   "spec_quote": "Rating: 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 15,
+   "submitted_value": "277/480 V",
+   "submittal_quote": "Rating 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire,\n60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "480 V = 480 V required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "phase and wiring configuration",
+   "verdict": "COMPLIES",
+   "required_value": "3",
+   "spec_quote": "Rating: 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 15,
+   "submitted_value": "3 phase, 4 wire",
+   "submittal_quote": "Rating 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire,\n60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "3-phase = 3-phase required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60",
+   "spec_quote": "Rating: 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 15,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "Rating 500 kW / 625 kVA standby, 0.8 PF, 277/480 V, 3 phase, 4 wire,\n60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "60 Hz = 60 Hz required"
+  },
+  {
+   "article_ref": "1.5.O",
+   "attribute": "listing standard",
+   "verdict": "COMPLIES",
+   "required_value": "UL 2200",
+   "spec_quote": "O. Comply with UL 2200.",
+   "spec_page": 3,
+   "submitted_value": "UL 2200 listing",
+   "submittal_quote": "Approvals UL 2200 listing; EPA Tier 2 certified for stationary emergency",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "UL 2200 stated in the evidence"
+  },
+  {
+   "article_ref": "1.5.J",
+   "attribute": "emissions compliance",
+   "verdict": "COMPLIES",
+   "required_value": "latest EPA Tier requirements",
+   "spec_quote": "J. Comply with latest EPA Tier requirements.",
+   "spec_page": 3,
+   "submitted_value": "EPA Tier 2 certified for stationary emergency",
+   "submittal_quote": "Approvals UL 2200 listing; EPA Tier 2 certified for stationary emergency",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submitted generator is EPA Tier 2 certified for stationary emergency applications."
+  },
+  {
+   "article_ref": "2.2.D.9.a",
+   "attribute": "excitation type",
+   "verdict": "COMPLIES",
+   "required_value": "permanent magnet excitation",
+   "spec_quote": "a. Provide permanent magnet excitation for power source to voltage regulator.",
+   "spec_page": 6,
+   "submitted_value": "Permanent-Magnet",
+   "submittal_quote": "The pilot-excited, permanent magnet (PM) alternator provides superior short-circuit capability.",
+   "submittal_page": 2,
+   "confidence": 0.74,
+   "note": "The submittal provides permanent magnet excitation."
+  },
+  {
+   "article_ref": "2.2.D.11",
+   "attribute": "load pickup",
+   "verdict": "COMPLIES",
+   "required_value": "Accept rated load in one step",
+   "spec_quote": "11. Accept rated load in one step.",
+   "spec_page": 6,
+   "submitted_value": "accepts rated load in one step",
+   "submittal_quote": "The generator set accepts rated load in one step.",
+   "submittal_page": 2,
+   "confidence": 0.75,
+   "note": "The submittal confirms one-step 100% rated load acceptance."
+  },
+  {
+   "article_ref": "2.3.B",
+   "attribute": "engine speed",
+   "verdict": "NOT_SURE",
+   "required_value": "1800 rpm",
+   "spec_quote": "B. Rated Engine Speed: 1800 rpm.",
+   "spec_page": 6,
+   "submitted_value": "1800",
+   "submittal_quote": "Rated rpm 1800",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"1800\"); evidence not found on the cited page | evidence not found on the cited page (p.3): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.3.C",
+   "attribute": "maximum piston speed",
+   "verdict": "NOT_SURE",
+   "required_value": "2250 fpm (11.4 m/s)",
+   "spec_quote": "C. Maximum Piston Speed for Four-Cycle Engines: 2250 fpm (11.4 m/s).",
+   "spec_page": 6,
+   "submitted_value": "1949 ft./min.",
+   "submittal_quote": "Piston speed, m/min. (ft./min.) 594 (1949)",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"1949 ft./min.\"); evidence not found on the cited page | evidence not found on the cited page (p.3): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.3.F",
+   "attribute": "coolant jacket heater",
+   "verdict": "COMPLIES",
+   "required_value": "factory installed in coolant jacket system",
+   "spec_quote": "F. Coolant Jacket Heater: Electric-immersion type, factory installed in coolant jacket system. Comply with NFPA 110 requirements for Level 1 equipment for heater capacity.",
+   "spec_page": 6,
+   "submitted_value": "Block heater, 4000 W, 210/240 V, 1 phase, factory installed",
+   "submittal_quote": "Coolant heater Block heater, 4000 W, 210/240 V, 1 phase, factory installed",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "A factory-installed block heater is provided."
+  },
+  {
+   "article_ref": "2.3.G",
+   "attribute": "governor type",
+   "verdict": "COMPLIES",
+   "required_value": "Adjustable isochronous, with speed sensing",
+   "spec_quote": "G. Governor: Adjustable isochronous, with speed sensing.",
+   "spec_page": 6,
+   "submitted_value": "Isochronous",
+   "submittal_quote": "An electronic, isochronous governor delivers precise frequency regulation.",
+   "submittal_page": 2,
+   "confidence": 0.74,
+   "note": "The unit includes an electronic isochronous governor."
+  },
+  {
+   "article_ref": "2.3.I",
+   "attribute": "muffler type",
+   "verdict": "COMPLIES",
+   "required_value": "Critical type",
+   "spec_quote": "I. Muffler/Silencer: Critical type, sized as recommended by engine manufacturer and selected with exhaust piping system to not exceed engine manufacturer's engine backpressure requirements.",
+   "spec_page": 7,
+   "submitted_value": "Critical silencer",
+   "submittal_quote": "Exhaust Critical silencer kit PA-354894; 87 dBA at 10 ft from discharge",
+   "submittal_page": 1,
+   "confidence": 0.72,
+   "note": "A critical silencer kit is specified and provided."
+  },
+  {
+   "article_ref": "2.3.I.2",
+   "attribute": "exhaust sound level",
+   "verdict": "DEVIATES",
+   "required_value": "85",
+   "spec_quote": "2. Sound level measured at a distance of 10 feet (3 m) from exhaust discharge after installation is complete shall be 85 dBA or less.",
+   "spec_page": 7,
+   "submitted_value": "87 dBA at 10 ft from discharge",
+   "submittal_quote": "Exhaust Critical silencer kit PA-354894; 87 dBA at 10 ft from discharge",
+   "submittal_page": 1,
+   "confidence": 0.91,
+   "note": "87 dBA > 85 dBA required"
+  },
+  {
+   "article_ref": "2.3.K",
+   "attribute": "starting system voltage and ground",
+   "verdict": "NOT_SURE",
+   "required_value": "24-V electric, with negative ground",
+   "spec_quote": "K. Starting System: 24-V electric, with negative ground.",
+   "spec_page": 7,
+   "submitted_value": "24 V DC, negative ground",
+   "submittal_quote": "Ground (negative/positive) Negative Volts (DC) 24",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"24 V DC, negative ground\"); evidence not found on the cited page | evidence not found on the cited page (p.3): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.3.K.5",
+   "attribute": "battery type",
+   "verdict": "DEVIATES",
+   "required_value": "maintenance free, sealed lead acid type. No Wet Cell Or NiCad",
+   "spec_quote": "5. Battery: Adequate capacity within ambient temperature range specified in Part 1 \"Project Conditions\" Article to provide specified cranking cycle at least three times without recharging. Battery shall be maintenance free, sealed lead acid type. No Wet Cell Or NiCad.",
+   "spec_page": 7,
+   "submitted_value": "flooded lead-acid (wet cell)",
+   "submittal_quote": "Batteries Two 12 V, 950 CCA each, flooded lead-acid (wet cell), with rack and cables",
+   "submittal_page": 1,
+   "confidence": 0.72,
+   "note": "The submittal provides flooded lead-acid (wet cell) batteries, but the spec explicitly prohibits wet cell and mandates sealed lead acid."
+  },
+  {
+   "article_ref": "2.3.K.9",
+   "attribute": "battery-charging alternator rating",
+   "verdict": "NOT_SURE",
+   "required_value": "35-A minimum continuous rating",
+   "spec_quote": "9. Battery-Charging Alternator: Factory mounted on engine with solid-state voltage regulation and 35-A minimum continuous rating.",
+   "spec_page": 7,
+   "submitted_value": "80 A",
+   "submittal_quote": "Ampere rating 80",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"80 A\"); evidence not found on the cited page | evidence not found on the cited page (p.3): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.3.K.10.a",
+   "attribute": "battery charger equalizing-charging rate",
+   "verdict": "DEVIATES",
+   "required_value": "10",
+   "spec_quote": "a. Operation: Equalizing-charging rate of 10 A shall be initiated automatically after battery has lost charge until an adjustable equalizing voltage is achieved at battery terminals.",
+   "spec_page": 7,
+   "submitted_value": "6 A",
+   "submittal_quote": "Battery charger Kohler 6 A equalize/float charger, NEMA 1 wall mounted",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "6 A ≠ 10 A required"
+  },
+  {
+   "article_ref": "2.3.K.10.f",
+   "attribute": "battery charger enclosure",
+   "verdict": "COMPLIES",
+   "required_value": "NEMA 1",
+   "spec_quote": "f. Enclosure and Mounting: NEMA 250, Type 1, wall-mounted cabinet.",
+   "spec_page": 8,
+   "submitted_value": "NEMA 1 wall mounted",
+   "submittal_quote": "Battery charger Kohler 6 A equalize/float charger, NEMA 1 wall mounted",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "NEMA 1 = NEMA 1 required"
+  },
+  {
+   "article_ref": "2.3.K.10.g",
+   "attribute": "battery charger manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "La Marche",
+   "spec_quote": "g. Provide one charger for each battery bank, provide products by La Marche.",
+   "spec_page": 8,
+   "submitted_value": "Kohler",
+   "submittal_quote": "Battery charger Kohler 6 A equalize/float charger, NEMA 1 wall mounted",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "Kohler is not among the listed manufacturers (Caterpillar Inc.; Engine – Generator Division) and the spec allows no equal"
+  },
+  {
+   "article_ref": "2.4.B",
+   "attribute": "fuel tank listing standard",
+   "verdict": "COMPLIES",
+   "required_value": "UL 142",
+   "spec_quote": "B. Skid Base Day Tank: Comply with UL 142, skid base, factory-fabricated fuel tank assembly, with integral, float-controlled transfer pump and the following features:",
+   "spec_page": 8,
+   "submitted_value": "UL 142",
+   "submittal_quote": "Fuel tank UL 142 sub-base tank, 400 gal; 10.9 hours at 100% standby load",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "UL 142 stated in the evidence"
+  },
+  {
+   "article_ref": "2.4.B.1",
+   "attribute": "fuel tank capacity run time",
+   "verdict": "DEVIATES",
+   "required_value": "86400",
+   "spec_quote": "1. Tank Capacity: As recommended by engine manufacturer for an uninterrupted period of minimum 24 hours' operation at 100 percent of rated power output of engine-generator system without being refilled.",
+   "spec_page": 8,
+   "submitted_value": "10.9 hours at 100% standby load",
+   "submittal_quote": "Fuel tank UL 142 sub-base tank, 400 gal; 10.9 hours at 100% standby load",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "39,240 s < 86,400 s required"
+  },
+  {
+   "article_ref": "2.5.D",
+   "attribute": "control panel manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "designed and built by the engine manufacturer",
+   "spec_quote": "D. The control panel shall be designed and built by the engine manufacturer.",
+   "spec_page": 10,
+   "submitted_value": "Kohler designed controllers (engine manufacturer is Volvo)",
+   "submittal_quote": "Kohler designed controllers for one-source system integration and remote communication.",
+   "submittal_page": 2,
+   "confidence": 0.93,
+   "note": "Kohler designed controllers (engine manufacturer is Volvo) is not among the listed manufacturers (Caterpillar Inc.; Engine – Generator Division) and the spec allows no equal"
+  },
+  {
+   "article_ref": "2.5.I.2",
+   "attribute": "network data link protocol and interface",
+   "verdict": "DEVIATES",
+   "required_value": "MOD-bus isolated data link through a standard RS-485 connection",
+   "spec_quote": "2. The network shall be MOD-bus isolated data link through a standard RS-485 connection.",
+   "spec_page": 11,
+   "submitted_value": "Modbus RTU through RS-232 serial port",
+   "submittal_quote": "Communications Modbus RTU through RS-232 serial port (PC software)",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submitted network port is RS-232 serial rather than the required RS-485 connection."
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "circuit breaker quantity",
+   "verdict": "COMPLIES",
+   "required_value": "One",
+   "spec_quote": "A. Quantity of unit mounted output circuit breakers: One",
+   "spec_page": 12,
+   "submitted_value": "One",
+   "submittal_quote": "Line circuit breaker One, 800 A, 3 pole, molded case, thermal-magnetic, 80% rated",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "One line circuit breaker is provided."
+  },
+  {
+   "article_ref": "2.6.B",
+   "attribute": "circuit breaker continuous current rating",
+   "verdict": "COMPLIES",
+   "required_value": "800",
+   "spec_quote": "B. Generator Circuit Breaker: Insulated-case, 800 A, electronic-trip type; complying with UL 489.",
+   "spec_page": 12,
+   "submitted_value": "800 A",
+   "submittal_quote": "Line circuit breaker One, 800 A, 3 pole, molded case, thermal-magnetic, 80% rated",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "800 A ≥ 800 A required"
+  },
+  {
+   "article_ref": "2.6.B",
+   "attribute": "circuit breaker construction type",
+   "verdict": "DEVIATES",
+   "required_value": "Insulated-case",
+   "spec_quote": "B. Generator Circuit Breaker: Insulated-case, 800 A, electronic-trip type; complying with UL 489.",
+   "spec_page": 12,
+   "submitted_value": "molded case",
+   "submittal_quote": "Line circuit breaker One, 800 A, 3 pole, molded case, thermal-magnetic, 80% rated",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submitted circuit breaker is molded case rather than insulated-case."
+  },
+  {
+   "article_ref": "2.6.B",
+   "attribute": "circuit breaker trip unit type",
+   "verdict": "DEVIATES",
+   "required_value": "electronic-trip type",
+   "spec_quote": "B. Generator Circuit Breaker: Insulated-case, 800 A, electronic-trip type; complying with UL 489.",
+   "spec_page": 12,
+   "submitted_value": "thermal-magnetic",
+   "submittal_quote": "Line circuit breaker One, 800 A, 3 pole, molded case, thermal-magnetic, 80% rated",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal provides a thermal-magnetic trip unit instead of electronic-trip."
+  },
+  {
+   "article_ref": "2.6.B",
+   "attribute": "circuit breaker continuous duty rating percentage",
+   "verdict": "DEVIATES",
+   "required_value": "100",
+   "spec_quote": "Circuit breakers 250 Amps and larger shall be rated to carry 100% of their current rating continuously.",
+   "spec_page": 12,
+   "submitted_value": "80% rated",
+   "submittal_quote": "Line circuit breaker One, 800 A, 3 pole, molded case, thermal-magnetic, 80% rated",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "80 % ≠ 100 % required"
+  },
+  {
+   "article_ref": "2.8.C",
+   "attribute": "electrical insulation class",
+   "verdict": "NOT_SURE",
+   "required_value": "Class H or Class F",
+   "spec_quote": "C. Electrical Insulation: Class H or Class F.",
+   "spec_page": 13,
+   "submitted_value": "Class H",
+   "submittal_quote": "Material Class H",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"Class H\"); evidence not found on the cited page | evidence not found on the cited page (p.3): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.8.F",
+   "attribute": "generator enclosure type",
+   "verdict": "NOT_SURE",
+   "required_value": "Drip-proof",
+   "spec_quote": "F. Enclosure: Drip-proof.",
+   "spec_page": 13,
+   "submitted_value": "dripproof",
+   "submittal_quote": "Self-ventilated and dripproof construction.",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"dripproof\"); evidence not found on the cited page | evidence not found on the cited page (p.3): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.8.I",
+   "attribute": "strip heater",
+   "verdict": "COMPLIES",
+   "required_value": "Thermostatically controlled unit arranged to maintain stator windings above dew point",
+   "spec_quote": "I. Strip Heater: Thermostatically controlled unit arranged to maintain stator windings above dew point.",
+   "spec_page": 13,
+   "submitted_value": "Alternator strip heater, thermostat controlled",
+   "submittal_quote": "Strip heater Alternator strip heater, thermostat controlled",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The alternator is equipped with a thermostat-controlled strip heater."
+  },
+  {
+   "article_ref": "2.8.J",
+   "attribute": "stator winding pitch",
+   "verdict": "NOT_SURE",
+   "required_value": "0.6667 pitch stator winding",
+   "spec_quote": "J. Windings: 0.6667 pitch stator winding and fully linked amortisseur winding.",
+   "spec_page": 13,
+   "submitted_value": "two-thirds pitch",
+   "submittal_quote": "Superior voltage waveform from a two-thirds pitch stator and skewed rotor.",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "model proposed COMPLIES (\"two-thirds pitch\"); evidence not found on the cited page | evidence not found on the cited page (p.3): the quoted text is not in the submittal."
+  },
+  {
+   "article_ref": "2.8.K",
+   "attribute": "sub-transient reactance",
+   "verdict": "DEVIATES",
+   "required_value": "12",
+   "spec_quote": "K. Sub-transient Reactance: 12 percent, maximum.",
+   "spec_page": 13,
+   "submitted_value": "14.1 %",
+   "submittal_quote": "Subtransient reactance X''d 14.1 % (per unit base, 5M4027 at 480 V)",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "14.1 % > 12 % required"
+  },
+  {
+   "article_ref": "1.4.A",
+   "attribute": "Product Data: For each type of packaged engine generator indicated.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Product Data: For each type of packaged engine generator indicated.",
+   "spec_page": 1,
+   "note": "Submittal administrative requirement"
+  },
+  {
+   "article_ref": "1.4.A.1",
+   "attribute": "1. Thermal damage curve for generator.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "1. Thermal damage curve for generator.",
+   "spec_page": 1,
+   "note": "Submittal administrative requirement"
+  },
+  {
+   "article_ref": "1.4.A.2",
+   "attribute": "2. Catalog data for generator protective device.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "2. Catalog data for generator protective device.",
+   "spec_page": 1,
+   "note": "Submittal administrative requirement"
+  },
+  {
+   "article_ref": "1.4.A.3",
+   "attribute": "3. Time-current characteristic curves for generator protective device.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "3. Time-current characteristic curves for generator protective device.",
+   "spec_page": 1,
+   "note": "Submittal administrative requirement"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "Shop Drawings: “Typical” drawings are not acceptable. Provide project specific d",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Shop Drawings: “Typical” drawings are not acceptable. Provide project specific drawings for engine-generator and all specified components.",
+   "spec_page": 1,
+   "note": "Submittal administrative requirement"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "Provide project specific drawings for engine-generator and all specified compone",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide project specific drawings for engine-generator and all specified components. Drawings shall detail equipment assemblies and indicate dimensions, weights, loads, and required clearances, method of field assembly, components, and location and size of each field connection.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.B.1",
+   "attribute": "Dimensioned outline plan and elevation drawings of engine-generator set and othe",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Dimensioned outline plan and elevation drawings of engine-generator set and other components specified including enclosure.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.B.2",
+   "attribute": "Detail fabrication, including anchorages and attachments to structure and to sup",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Detail fabrication, including anchorages and attachments to structure and to supported equipment. Include base weights.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.B.3",
+   "attribute": "Wiring Diagrams: Power, signal, and control wiring.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Wiring Diagrams: Power, signal, and control wiring.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.C",
+   "attribute": "Qualification Data: For manufacturer.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Qualification Data: For manufacturer.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.D.1",
+   "attribute": "Certified summary of prototype-unit test report.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certified summary of prototype-unit test report.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.D.2",
+   "attribute": "Certified Test Reports: For components and accessories that are equivalent, but ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certified Test Reports: For components and accessories that are equivalent, but not identical, to those tested on prototype unit.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.D.3",
+   "attribute": "Certified Summary of Performance Tests: Certify compliance with specified requir",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certified Summary of Performance Tests: Certify compliance with specified requirement to meet performance criteria for sensitive loads.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.D.4",
+   "attribute": "Report of factory test on units to be shipped for this Project, showing evidence",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Report of factory test on units to be shipped for this Project, showing evidence of compliance with specified requirements.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.D.5",
+   "attribute": "Report of sound generation.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Report of sound generation.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.D.6",
+   "attribute": "Report of exhaust emissions showing compliance with applicable regulations.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Report of exhaust emissions showing compliance with applicable regulations.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.D.7",
+   "attribute": "Certified Torsional Vibration Compatibility: Comply with NFPA 110.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certified Torsional Vibration Compatibility: Comply with NFPA 110.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.E",
+   "attribute": "Field quality-control test reports.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Field quality-control test reports.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.F",
+   "attribute": "Operation and Maintenance Data: For packaged engine generators to include in eme",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Operation and Maintenance Data: For packaged engine generators to include in emergency, operation, and maintenance manuals.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.F.1",
+   "attribute": "List of tools and replacement items recommended for storage at Project for ready",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "List of tools and replacement items recommended for storage at Project for ready access. Include part and drawing numbers, current unit prices, and source of supply.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.4.G",
+   "attribute": "Warranty: Special warranty specified in this Section.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Warranty: Special warranty specified in this Section.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement."
+  },
+  {
+   "article_ref": "1.5.A",
+   "attribute": "Installer Qualifications: Manufacturer's authorized representative who is traine",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Installer Qualifications: Manufacturer's authorized representative who is trained and approved for installation of units required for this Project.",
+   "spec_page": 2,
+   "note": "Installer qualification requirement."
+  },
+  {
+   "article_ref": "1.5.A.1",
+   "attribute": "Maintenance Proximity: Not more than two hours' normal travel time from Installe",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Maintenance Proximity: Not more than two hours' normal travel time from Installer's place of business to Project site.",
+   "spec_page": 2,
+   "note": "Installer location/travel requirement."
+  },
+  {
+   "article_ref": "1.5.A.2",
+   "attribute": "Engineering Responsibility: Preparation of data for vibration isolators and seis",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Engineering Responsibility: Preparation of data for vibration isolators and seismic restraints of engine skid mounts, including Shop Drawings, based on testing and engineering analysis of manufacturer's standard units in assemblies similar to those indicated for this Project.",
+   "spec_page": 2,
+   "note": "Installer/engineering qualification requirement."
+  },
+  {
+   "article_ref": "1.5.B",
+   "attribute": "Manufacturer Qualifications: A Firm experienced in the manufacturing of equipmen",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Manufacturer Qualifications: A Firm experienced in the manufacturing of equipment of the type and capacity described herein and have a verifiable successful in-service performance record.",
+   "spec_page": 2,
+   "note": "Manufacturer qualification requirement."
+  },
+  {
+   "article_ref": "1.5.B",
+   "attribute": "Manufacturer shall maintain within 50 miles of Project site, a service center ca",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Manufacturer shall maintain within 50 miles of Project site, a service center capable of providing training, parts, and emergency maintenance repairs.",
+   "spec_page": 2,
+   "note": "Manufacturer qualification/service center proximity requirement."
+  },
+  {
+   "article_ref": "1.6.A",
+   "attribute": "Interruption of Existing Electrical Service: Do not interrupt electrical service",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Interruption of Existing Electrical Service: Do not interrupt electrical service to facilities occupied by the University or others unless permitted under the following conditions and then only after arranging to provide temporary electrical service according to requirements indicated:",
+   "spec_page": 3,
+   "note": "Execution/administrative procedure regarding electrical service interruption"
+  },
+  {
+   "article_ref": "1.6.A.1",
+   "attribute": "Notify the University’s Chief Electrician no fewer than seven days in advance of",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Notify the University’s Chief Electrician no fewer than seven days in advance of proposed electrical service interruptions.",
+   "spec_page": 3,
+   "note": "Administrative procedure notification timeline"
+  },
+  {
+   "article_ref": "1.6.A.2",
+   "attribute": "Indicate method of providing temporary utilities.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Indicate method of providing temporary utilities.",
+   "spec_page": 3,
+   "note": "Submittal/administrative procedure"
+  },
+  {
+   "article_ref": "1.6.A.3",
+   "attribute": "Do not proceed with interruption of electrical service without the University’s ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Do not proceed with interruption of electrical service without the University’s Chief Electrician’s written permission.",
+   "spec_page": 3,
+   "note": "Administrative procedure/requirement"
+  },
+  {
+   "article_ref": "1.6.A.4",
+   "attribute": "The University Lock-out/Tag-out procedures shall be used with Contractor control",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The University Lock-out/Tag-out procedures shall be used with Contractor controlled locks and tags.",
+   "spec_page": 3,
+   "note": "Safety execution procedure"
+  },
+  {
+   "article_ref": "1.6.A.5",
+   "attribute": "Comply with NFPA 70E.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Comply with NFPA 70E.",
+   "spec_page": 3,
+   "note": "Workplace electrical safety standard during execution"
+  },
+  {
+   "article_ref": "1.6.B",
+   "attribute": "Installation Pathway: Remove and replace building components and structures to p",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Installation Pathway: Remove and replace building components and structures to provide pathway for moving transformers into place.",
+   "spec_page": 3,
+   "note": "Field site work / execution activity"
+  },
+  {
+   "article_ref": "1.6.C",
+   "attribute": "Drawings indicate maximum dimensions for generators including clearances between",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Drawings indicate maximum dimensions for generators including clearances between generators and adjacent surfaces and other items. Comply with indicated maximum dimensions.",
+   "spec_page": 4,
+   "note": "Value is only indicated on drawings."
+  },
+  {
+   "article_ref": "1.7.A",
+   "attribute": "Coordinate size and location of concrete bases for package engine generators. Ca",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Coordinate size and location of concrete bases for package engine generators. Cast anchor-bolt inserts into bases.",
+   "spec_page": 4,
+   "note": "Coordination and field installation requirement."
+  },
+  {
+   "article_ref": "1.8.B.1",
+   "attribute": "Warranty Period: Five years from date of Beneficial Occupancy.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Warranty Period: Five years from date of Beneficial Occupancy.",
+   "spec_page": 4,
+   "note": "Warranty administrative requirement."
+  },
+  {
+   "article_ref": "1.9.A",
+   "attribute": "Initial Maintenance Service: Beginning at Substantial Completion, provide 12 mon",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Initial Maintenance Service: Beginning at Substantial Completion, provide 12 months' full maintenance by skilled employees of manufacturer's designated service organization.",
+   "spec_page": 4,
+   "note": "Maintenance service procedure."
+  },
+  {
+   "article_ref": "1.10.A.1",
+   "attribute": "Fuses: Three for each battery charger and control panel.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Fuses: Three for each battery charger and control panel.",
+   "spec_page": 4,
+   "note": "Extra materials / spare parts item."
+  },
+  {
+   "article_ref": "1.10.A.2",
+   "attribute": "Indicator Lamps: Two for every six of each type used, but no fewer than two of e",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Indicator Lamps: Two for every six of each type used, but no fewer than two of each.",
+   "spec_page": 4,
+   "note": "Extra materials / spare parts item."
+  },
+  {
+   "article_ref": "1.10.A.3",
+   "attribute": "Filters: One set each of lubricating oil, fuel, and combustion-air filters.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Filters: One set each of lubricating oil, fuel, and combustion-air filters.",
+   "spec_page": 4,
+   "note": "Extra materials / spare parts item."
+  },
+  {
+   "article_ref": "2.5.I.3",
+   "attribute": "The distributed control, monitoring, and operation shall be connected to the Uni",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The distributed control, monitoring, and operation shall be connected to the University’s SCADA system.",
+   "spec_page": 11,
+   "note": "Execution/field connection to University SCADA system"
+  },
+  {
+   "article_ref": "2.6.B.3",
+   "attribute": "Trip Settings: Selected to coordinate with generator thermal damage curve.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Trip Settings: Selected to coordinate with generator thermal damage curve.",
+   "spec_page": 12,
+   "note": "Project-specific coordination study determination, not verifiable on standard component cut sheet."
+  },
+  {
+   "article_ref": "2.9.A.1",
+   "attribute": "Motor Sizes: Minimum size as indicated. If not indicated, large enough so driven",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Motor Sizes: Minimum size as indicated. If not indicated, large enough so driven loads will not require motor to operate in service factor range above 1.0.",
+   "spec_page": 12,
+   "note": "Motor size is as indicated on drawings."
+  },
+  {
+   "article_ref": "2.9.A",
+   "attribute": "General requirements for motors are specified in Division 23 Section \"Common Mot",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "General requirements for motors are specified in Division 23 Section \"Common Motor Requirements for HVAC Equipment.\"",
+   "spec_page": 13,
+   "note": "Cross-reference to Division 23 Section"
+  },
+  {
+   "article_ref": "2.9.A.2",
+   "attribute": "Controllers, Electrical Devices, and Wiring: Electrical devices and connections ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Controllers, Electrical Devices, and Wiring: Electrical devices and connections are specified in Division 26 Sections.",
+   "spec_page": 14,
+   "note": "Cross-reference specification instruction with no standalone product criteria"
+  },
+  {
+   "article_ref": "2.12.A.1",
+   "attribute": "Tests: Comply with NFPA 110, Level 1 Energy Converters and with IEEE 115.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Tests: Comply with NFPA 110, Level 1 Energy Converters and with IEEE 115.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.A.1",
+   "attribute": "Tests: Comply with NFPA 110, Level 1 Energy Converters and with IEEE 115.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Tests: Comply with NFPA 110, Level 1 Energy Converters and with IEEE 115.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B",
+   "attribute": "Before shipment, factory test engine-generator set and other system components a",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Before shipment, factory test engine-generator set and other system components and accessories manufactured specifically for this Project. Perform tests at rated load and power factor.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.1",
+   "attribute": "Test components and accessories furnished with installed unit that are not ident",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Test components and accessories furnished with installed unit that are not identical to those on tested prototype to demonstrate compatibility and reliability.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.2",
+   "attribute": "Full load run.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Full load run.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.3",
+   "attribute": "Maximum power.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Maximum power.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.4",
+   "attribute": "Voltage regulation.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Voltage regulation.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.5",
+   "attribute": "Transient and steady-state governing.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Transient and steady-state governing.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.6",
+   "attribute": "Single-step load pickup.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Single-step load pickup.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.7",
+   "attribute": "Safety shutdown.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Safety shutdown.",
+   "spec_page": 14,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.B.8",
+   "attribute": "Provide 14 days' advance notice of tests and opportunity for observation of test",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide 14 days' advance notice of tests and opportunity for observation of tests by the Northwestern University's designated representative.",
+   "spec_page": 14,
+   "note": "Administrative procedure for test scheduling"
+  },
+  {
+   "article_ref": "2.12.B.9",
+   "attribute": "Report factory test results within 10 days of completion of test.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Report factory test results within 10 days of completion of test.",
+   "spec_page": 14,
+   "note": "Administrative submittal timing procedure"
+  }
+ ],
+ "cost_usd": 0.048738,
+ "latency_ms": 141455,
+ "meta": {
+  "spec_usd": 0.32123325,
+  "summary": {
+   "complies": 17,
+   "deviates": 11,
+   "missing": 0,
+   "not_sure": 8,
+   "coverage": 0.78
+  },
+  "manufacturer": "Kohler Co.",
+  "replay_ms": 218,
+  "note": "same saved model reading as ours_v2, decided by the v1 code path (noOcr + legacyRecheck); cost = that reading, no OCR"
+ }
+}

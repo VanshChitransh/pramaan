@@ -1,0 +1,1223 @@
+{
+  "generated": "2026-12-05T16:46:50.896Z",
+  "cases": 15,
+  "method": "stage 1: Exa search + code screen, $0 Gemini; labels = human read of fetched text",
+  "before": {
+    "hit_at_3": 0.8666666666666667,
+    "precision": 0.5555555555555556,
+    "datasheet_any_maker_precision": 0.5555555555555556,
+    "candidates": 45,
+    "exa_queries_per_case": 1
+  },
+  "after": {
+    "hit_at_3": 1,
+    "precision": 0.9285714285714286,
+    "datasheet_any_maker_precision": 0.9285714285714286,
+    "candidates": 42,
+    "exa_queries_per_case": 2
+  },
+  "exa_usd_total": 0.21,
+  "exa_usd_per_case": 0.014,
+  "seconds_per_case_median": 4.9,
+  "gemini_usd_estimate_stage2": 2.49,
+  "unlabelled": 0,
+  "per_case": [
+    {
+      "case_id": "SB01",
+      "split": "dev",
+      "type": "Switchboards",
+      "makers": 0,
+      "before_n": 3,
+      "before_good": 0,
+      "before_ds": 0,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 1.6,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.2696,
+      "after_urls": [
+        "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf",
+        "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf"
+      ],
+      "before_urls": [
+        "https://library.e.abb.com/public/7b46d2071f3244ec8298a5c8a2069b1a/1SQC900003B0201%20Rev%20C_ReliaGear%20OEM%20Brochure_DGT.pdf?x-sign=5ih%2F6sgu3OYZkJNu6ST95yC5PhsrQ21YKbI76GnJUV9e5yqdxci0PMewEdbJhPEC",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-low-voltage-switchboards-switchgear-product-guide-catalogues-ca015002en-ca.pdf",
+        "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf"
+      ]
+    },
+    {
+      "case_id": "SB02",
+      "split": "test",
+      "type": "low voltage switchboard",
+      "makers": 4,
+      "before_n": 3,
+      "before_good": 1,
+      "before_ds": 1,
+      "after_n": 2,
+      "after_good": 1,
+      "after_ds": 1,
+      "rejected": 6,
+      "exa_usd": 0.014,
+      "seconds": 32.1,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.2536,
+      "after_urls": [
+        "https://download.se.com/files?amp%3Bp_enDocType=Catalog&p_Doc_Ref=0100CT2401-SEC-11",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf"
+      ],
+      "before_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/dsii-low-voltage-switchgear-technical-data-td44b01ate.pdf",
+        "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/eaton-low-voltage-switchboards-switchgear-catalogues-ca015002en-ca.pdf"
+      ]
+    },
+    {
+      "case_id": "SB03",
+      "split": "test",
+      "type": "distribution switchboards",
+      "makers": 0,
+      "before_n": 3,
+      "before_good": 1,
+      "before_ds": 1,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 11.2,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.2916,
+      "after_urls": [
+        "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=UgNlCmZUCH3igoOIfLJh5OrB3UqALud99o4%2B2HaV9VJa%2Fm0WVG7tuGCsqAmjXhQf",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/xenergy/eaton-xenergy-basic-xenergy-light-brochure-br014024en-en-us.pdf",
+        "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf"
+      ],
+      "before_urls": [
+        "https://productinfo.se.com/2746ct0101catalog/2746ct0101/2746CT0101%20Power%20Style%20QED%20Rear%20Connected%20Switchboard%20Catalog/en/2746CT0101%20(bookmap).pdf",
+        "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/distribution-switchboards-brochure-br01500001e.pdf"
+      ]
+    },
+    {
+      "case_id": "SB04",
+      "split": "dev",
+      "type": "Switchboards",
+      "makers": 4,
+      "before_n": 3,
+      "before_good": 1,
+      "before_ds": 1,
+      "after_n": 2,
+      "after_good": 1,
+      "after_ds": 1,
+      "rejected": 6,
+      "exa_usd": 0.014,
+      "seconds": 7.8,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.078,
+      "after_urls": [
+        "https://support.industry.siemens.com/cs/attachments/110007361/SIE_SA_Switchboards_FrontConnected_Unassembled_SB0_Modflex1.pdf?download=true",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/distribution-switchboards-brochure-br01500001e.pdf"
+      ],
+      "before_urls": [
+        "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+        "https://library.e.abb.com/public/a504e4ca2f6f0d6f852576620069f0bf/1SXU900121M0201.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf"
+      ]
+    },
+    {
+      "case_id": "SB05",
+      "split": "hidden",
+      "type": "Switchboards",
+      "makers": 0,
+      "before_n": 3,
+      "before_good": 1,
+      "before_ds": 1,
+      "after_n": 2,
+      "after_good": 2,
+      "after_ds": 2,
+      "rejected": 6,
+      "exa_usd": 0.014,
+      "seconds": 8.9,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.1033,
+      "after_urls": [
+        "https://cache.industry.siemens.com/dl/files/435/109776435/att_1011923/v1/SIE_SA_SuperBluePennantSwitchboard.pdf",
+        "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf"
+      ],
+      "before_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+        "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+        "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=9UtBoNin%2FRAAZ6sLMBpP7SMq2%2FtYzF61POCritCw6j15r5uUqUi8iD7pI63zYuvx"
+      ]
+    },
+    {
+      "case_id": "GN01",
+      "split": "test",
+      "type": "engine-driven generator set",
+      "makers": 6,
+      "before_n": 3,
+      "before_good": 3,
+      "before_ds": 3,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 7.7,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.1666,
+      "after_urls": [
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+        "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf/_jcr_content/renditions/original./231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf",
+        "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf"
+      ],
+      "before_urls": [
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0719-00.pdf",
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+        "https://www.cummins.com/sites/default/files/2023-05/600-625kVA_KTAA19_Specsheet_Rev-5.pdf"
+      ]
+    },
+    {
+      "case_id": "GN02",
+      "split": "dev",
+      "type": "engine-driven generator set",
+      "makers": 6,
+      "before_n": 3,
+      "before_good": 2,
+      "before_ds": 2,
+      "after_n": 3,
+      "after_good": 2,
+      "after_ds": 2,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 2.4,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.1017,
+      "after_urls": [
+        "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf/_jcr_content/renditions/original./231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf",
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+        "https://www.cummins.com/sites/default/files/2025-04/product-line-rating-cards-north-america-2025.pdf"
+      ],
+      "before_urls": [
+        "https://www.egyptems.com/downloads/P1100-1.pdf",
+        "https://www.aggpower.com/uploads/DG-SPEC-CU1100D5-.pdf",
+        "https://www.gucbirjenerator.com/datasheet/eng/perkins/maranello/GJP1100.pdf"
+      ]
+    },
+    {
+      "case_id": "GN03",
+      "split": "test",
+      "type": "Diesel Engine Generators",
+      "makers": 2,
+      "before_n": 3,
+      "before_good": 3,
+      "before_ds": 3,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 4.9,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.1059,
+      "after_urls": [
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=PDS-EM1017-02-GS-EPG-9628178.pdf"
+      ],
+      "before_urls": [
+        "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd350-350kw-diesel-generator-mps-specsheet.pdf",
+        "https://www.gillettegenerators.com/wp-content/uploads/2025/10/SPC4-SPVD-5000-ULS-20250624.pdf",
+        "https://www.foleyinc.com/wp-content/uploads/2025/02/200-kw-tier-4LEHE1835-00_1-small.pdf"
+      ]
+    },
+    {
+      "case_id": "GN04",
+      "split": "test",
+      "type": "engine generator",
+      "makers": 0,
+      "before_n": 3,
+      "before_good": 3,
+      "before_ds": 3,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 4.5,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.2544,
+      "after_urls": [
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+        "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf",
+        "https://resources.kohler.com/power/kohler/industrial/pdf/g5355.pdf"
+      ],
+      "before_urls": [
+        "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd500kw-diesel-generator-tier-4-18.1l.pdf",
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf",
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf"
+      ]
+    },
+    {
+      "case_id": "GN05",
+      "split": "hidden",
+      "type": "engine-driven generator set",
+      "makers": 6,
+      "before_n": 3,
+      "before_good": 3,
+      "before_ds": 3,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 3.8,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.0905,
+      "after_urls": [
+        "https://www.cummins.com/sites/default/files/2020-02/C1100N6C%20-%20D-6204.pdf",
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+        "https://www.powersystems.rehlko.com/sea/wp-content/uploads/d-series/d500u-0525.pdf"
+      ],
+      "before_urls": [
+        "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf",
+        "https://portalimages.blob.core.windows.net/products/pdfs/fuo352zh_GP1100C.pdf",
+        "https://www.genpowerusa.com/content/files/500-kw-mobile-generator-GPR-P500-60T4F.pdf"
+      ]
+    },
+    {
+      "case_id": "GN06",
+      "split": "test",
+      "type": "Engine Generator",
+      "makers": 0,
+      "before_n": 3,
+      "before_good": 2,
+      "before_ds": 2,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 4.8,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.0893,
+      "after_urls": [
+        "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+        "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf",
+        "https://www.generac.com/globalassets/products/business/stationary-generators/gaseous-industrial-generators/spec-sheets/mg500-500kw-industrial-gaseous-generator-specsheet.pdf"
+      ],
+      "before_urls": [
+        "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd500-500kw-diesel-generator-mps-specsheet.pdf",
+        "https://www.powersystems.rehlko.com/sea/wp-content/uploads/gsf-748-10-23-8-825-kva-small-rating-genset.pdf",
+        "https://resources.kohler.com/power/kohler/industrial/pdf/g5578.pdf"
+      ]
+    },
+    {
+      "case_id": "TX02",
+      "split": "test",
+      "type": "oil-filled pad-mounted transformer",
+      "makers": 3,
+      "before_n": 3,
+      "before_good": 2,
+      "before_ds": 2,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 10,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.1045,
+      "after_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf",
+        "https://www.prolec.energy/wp-content/uploads/2025/01/PGE_Three_Phase_Pad_Mounted_Transformer_RGB_ENG_0124_V4.pdf",
+        "https://www.prolec.energy/wp-content/uploads/2024/07/PGE_Data-Sheet_Secondary_Substation_Transformers_RGB_ENG_0224_V1.pdf"
+      ],
+      "before_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf",
+        "https://www.xenerpower.com/wp-content/uploads/2026/10/xenerpower-pad-mounted-transformer-3-phase-1500kva-datasheet-2026.pdf",
+        "https://www.larsonelectronics.com/images/product/Specsheet/294140.PDF"
+      ]
+    },
+    {
+      "case_id": "TX03",
+      "split": "dev",
+      "type": "substation transformers",
+      "makers": 6,
+      "before_n": 3,
+      "before_good": 1,
+      "before_ds": 1,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 31.6,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.2727,
+      "after_urls": [
+        "https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Standard-Product-Catalog-Medium-Voltage-Transformers-(Section-11-of-HTP-16).pdf",
+        "https://documents.hammondpowersolutions.com/documents/Documents/Literature/Catalog_and_HPS_Info/HPS-Millennium-G-VPI-Catalog.pdf",
+        "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Millennium-E-Medium-Voltage-VPI-up-to-34.5kV-Brochure.pdf"
+      ],
+      "before_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/substation-transformers-unit-and-open-types-ca202001en.pdf",
+        "https://www.technicalguidelines.ubc.ca/guidelines/261200-Medium_Voltage_Transformers_UBCV.pdf",
+        "https://www.larsonelectronics.com/images/product/Specsheet/266424.PDF"
+      ]
+    },
+    {
+      "case_id": "TX04",
+      "split": "hidden",
+      "type": "Medium-Voltage Transformer",
+      "makers": 5,
+      "before_n": 3,
+      "before_good": 0,
+      "before_ds": 0,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 2.8,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.1476,
+      "after_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/substation-transformers-unit-and-open-types-ca202001en.pdf",
+        "https://www.gevernova.com/electrification/sites/default/files/resources/products/brochures/substation.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf"
+      ],
+      "before_urls": [
+        "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Catalog-Dry-Type-Medium-Voltage.pdf",
+        "https://iportal.se.com/Contents/docs/DIGEST%20SECITON%2014_TRANSFORMERS_CATALOGUE.PDF",
+        "https://federalpacific.com/wp-content/uploads/2026/04/Federal-Pacific-Medium-Voltage-Transformer-Catalog.pdf"
+      ]
+    },
+    {
+      "case_id": "TX05",
+      "split": "dev",
+      "type": "oil-filled pad-mounted transformer",
+      "makers": 3,
+      "before_n": 3,
+      "before_good": 2,
+      "before_ds": 2,
+      "after_n": 3,
+      "after_good": 3,
+      "after_ds": 3,
+      "rejected": 5,
+      "exa_usd": 0.014,
+      "seconds": 4,
+      "unlabelled": 0,
+      "gemini_est_usd": 0.162,
+      "after_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf",
+        "https://www.prolec.energy/wp-content/uploads/2025/01/PGE_Three_Phase_Pad_Mounted_Transformer_RGB_ENG_0124_V4.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/utility-and-grid-solutions/transformer/pad-mounted-transformer/Eaton-Pad-mounted-Transformer-Brochure-EN-US.pdf"
+      ],
+      "before_urls": [
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/functional-specification-for-three-phase-pad-mounted-distribution-transformers-45-10000-kva-ps202002en.pdf",
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/peak-three-phase-pad-mounted-transformer-catalog-ca202002en.pdf"
+      ]
+    }
+  ],
+  "stage2": {
+    "cases_run": 11,
+    "cases_with_verified_alternative": 1,
+    "candidates_checked": 33,
+    "candidate_outcomes": {
+      "not sure / missing on a failing row": 14,
+      "deviates on a failing row": 18,
+      "fixes every failing row": 1
+    },
+    "gemini_usd": 1.8001,
+    "per_case": [
+      {
+        "case_id": "SB01",
+        "failing_rows": 6,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=ZvxjPcQ0nSioe%2FUHPlgWH5mYfgDUkYFSdPVIsBY3psWHc9KjyBRTk%2FMuXQPOH23I",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 19,
+              "deviates": 1,
+              "missing": 7,
+              "not_sure": 7,
+              "coverage": 0.79
+            },
+            "failing": {
+              "R06 switchboard short-circuit current rating": "COMPLIES",
+              "R12 bus bar material": "COMPLIES",
+              "R13 bus bar contact surfaces plating": "COMPLIES",
+              "R19 main breaker interrupting rating": "NOT_SURE",
+              "R22 branch breaker interrupting rating": "COMPLIES",
+              "R25 arc energy reduction capability": "COMPLIES"
+            },
+            "usd": 0.0762
+          },
+          {
+            "url": "https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/molded-case-circuit-breakers/power-defense-molded-case-circuit-breakers/eaton-power-defense-mccb-pd-nf-pd-sb-decision-tree-700-2500a-breakers-mz012028en-us.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 1,
+              "deviates": 0,
+              "missing": 30,
+              "not_sure": 9,
+              "coverage": 0.78
+            },
+            "failing": {
+              "R06 switchboard short-circuit current rating": "MISSING",
+              "R12 bus bar material": "MISSING",
+              "R13 bus bar contact surfaces plating": "MISSING",
+              "R19 main breaker interrupting rating": "NOT_SURE",
+              "R22 branch breaker interrupting rating": "NOT_SURE",
+              "R25 arc energy reduction capability": "COMPLIES"
+            },
+            "usd": 0.0974
+          },
+          {
+            "url": "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 6,
+              "deviates": 1,
+              "missing": 6,
+              "not_sure": 6,
+              "coverage": 0.68
+            },
+            "failing": {
+              "R06 switchboard short-circuit current rating": "NOT_SURE",
+              "R12 bus bar material": "COMPLIES",
+              "R13 bus bar contact surfaces plating": "COMPLIES",
+              "R19 main breaker interrupting rating": "MISSING",
+              "R22 branch breaker interrupting rating": "not checked",
+              "R25 arc energy reduction capability": "not checked"
+            },
+            "usd": 0.0309
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "SB02",
+        "failing_rows": 6,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:2e262334-c909-437e-88a2-3dd7bea118b0/Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Siemens",
+            "summary": {
+              "complies": 5,
+              "deviates": 3,
+              "missing": 6,
+              "not_sure": 13,
+              "coverage": 0.52
+            },
+            "failing": {
+              "M manufacturer": "COMPLIES",
+              "R06 future expansion space": "MISSING",
+              "R11 electronic metering device": "not checked",
+              "R12 protective device mounting": "not checked",
+              "R13 breaker continuous duty rating (1200 A frame and larger)": "not checked",
+              "R16 fusible switch interrupting rating": "not checked"
+            },
+            "usd": 0.0799
+          },
+          {
+            "url": "https://download.se.com/files?amp%3Bp_enDocType=Catalog&p_Doc_Ref=0100CT2401-SEC-11",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Square D / Schneider Electric",
+            "summary": {
+              "complies": 7,
+              "deviates": 1,
+              "missing": 2,
+              "not_sure": 15,
+              "coverage": 0.4
+            },
+            "failing": {
+              "M manufacturer": "COMPLIES",
+              "R06 future expansion space": "MISSING",
+              "R11 electronic metering device": "NOT_SURE",
+              "R12 protective device mounting": "NOT_SURE",
+              "R13 breaker continuous duty rating (1200 A frame and larger)": "not checked",
+              "R16 fusible switch interrupting rating": "not checked"
+            },
+            "usd": 0.0877
+          },
+          {
+            "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Eaton",
+            "summary": {
+              "complies": 3,
+              "deviates": 0,
+              "missing": 7,
+              "not_sure": 5,
+              "coverage": 0.67
+            },
+            "failing": {
+              "M manufacturer": "NOT_SURE",
+              "R06 future expansion space": "MISSING",
+              "R11 electronic metering device": "not checked",
+              "R12 protective device mounting": "not checked",
+              "R13 breaker continuous duty rating (1200 A frame and larger)": "NOT_SURE",
+              "R16 fusible switch interrupting rating": "not checked"
+            },
+            "usd": 0.0218
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "SB03",
+        "failing_rows": 9,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 11,
+              "deviates": 2,
+              "missing": 7,
+              "not_sure": 0,
+              "coverage": 1
+            },
+            "failing": {
+              "R01 accessibility": "not checked",
+              "R02 feeder breaker mounting": "DEVIATES",
+              "R03 enclosure support type": "COMPLIES",
+              "R07 bus material": "COMPLIES",
+              "R08 equipment ground bus bar size": "MISSING",
+              "R09 main circuit breaker trip type": "COMPLIES",
+              "R12 SPD surge current capability per phase": "MISSING",
+              "R15 main bus ampere rating": "COMPLIES",
+              "R17 main circuit breaker frame rating": "not checked"
+            },
+            "usd": 0.0635
+          },
+          {
+            "url": "https://www.vertiv.com/4a921f/globalassets/shared/vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 2,
+              "deviates": 5,
+              "missing": 1,
+              "not_sure": 7,
+              "coverage": 0.53
+            },
+            "failing": {
+              "R01 accessibility": "DEVIATES",
+              "R02 feeder breaker mounting": "DEVIATES",
+              "R03 enclosure support type": "not checked",
+              "R07 bus material": "NOT_SURE",
+              "R08 equipment ground bus bar size": "MISSING",
+              "R09 main circuit breaker trip type": "not checked",
+              "R12 SPD surge current capability per phase": "NOT_SURE",
+              "R15 main bus ampere rating": "NOT_SURE",
+              "R17 main circuit breaker frame rating": "not checked"
+            },
+            "usd": 0.0442
+          },
+          {
+            "url": "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=UgNlCmZUCH3igoOIfLJh5OrB3UqALud99o4%2B2HaV9VJa%2Fm0WVG7tuGCsqAmjXhQf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 5,
+              "deviates": 7,
+              "missing": 7,
+              "not_sure": 7,
+              "coverage": 0.73
+            },
+            "failing": {
+              "R01 accessibility": "DEVIATES",
+              "R02 feeder breaker mounting": "DEVIATES",
+              "R03 enclosure support type": "DEVIATES",
+              "R07 bus material": "NOT_SURE",
+              "R08 equipment ground bus bar size": "MISSING",
+              "R09 main circuit breaker trip type": "not checked",
+              "R12 SPD surge current capability per phase": "NOT_SURE",
+              "R15 main bus ampere rating": "NOT_SURE",
+              "R17 main circuit breaker frame rating": "NOT_SURE"
+            },
+            "usd": 0.1037
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "SB04",
+        "failing_rows": 9,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Eaton",
+            "summary": {
+              "complies": 7,
+              "deviates": 1,
+              "missing": 11,
+              "not_sure": 3,
+              "coverage": 0.86
+            },
+            "failing": {
+              "M meter manufacturer and model": "MISSING",
+              "R05 bus material": "COMPLIES",
+              "R06 bus insulation": "not checked",
+              "R08 bus accessibility": "NOT_SURE",
+              "R11 mimic bus": "MISSING",
+              "R12 main device mounting": "COMPLIES",
+              "R13 distribution section devices mounting": "COMPLIES",
+              "R14 future provisions / spare spaces": "MISSING",
+              "R17 main bus continuous rating": "COMPLIES"
+            },
+            "usd": 0.0466
+          },
+          {
+            "url": "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "Siemens Industry, Inc.",
+            "summary": {
+              "complies": 2,
+              "deviates": 2,
+              "missing": 8,
+              "not_sure": 5,
+              "coverage": 0.71
+            },
+            "failing": {
+              "M meter manufacturer and model": "NOT_SURE",
+              "R05 bus material": "NOT_SURE",
+              "R06 bus insulation": "not checked",
+              "R08 bus accessibility": "DEVIATES",
+              "R11 mimic bus": "not checked",
+              "R12 main device mounting": "NOT_SURE",
+              "R13 distribution section devices mounting": "DEVIATES",
+              "R14 future provisions / spare spaces": "MISSING",
+              "R17 main bus continuous rating": "NOT_SURE"
+            },
+            "usd": 0.0384
+          },
+          {
+            "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "Eaton",
+            "summary": {
+              "complies": 7,
+              "deviates": 1,
+              "missing": 7,
+              "not_sure": 4,
+              "coverage": 0.79
+            },
+            "failing": {
+              "M meter manufacturer and model": "DEVIATES",
+              "R05 bus material": "MISSING",
+              "R06 bus insulation": "not checked",
+              "R08 bus accessibility": "COMPLIES",
+              "R11 mimic bus": "MISSING",
+              "R12 main device mounting": "MISSING",
+              "R13 distribution section devices mounting": "MISSING",
+              "R14 future provisions / spare spaces": "not checked",
+              "R17 main bus continuous rating": "COMPLIES"
+            },
+            "usd": 0.022
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "SB05",
+        "failing_rows": 9,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://www.vertiv.com/4a921f/globalassets/shared/vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 3,
+              "deviates": 2,
+              "missing": 4,
+              "not_sure": 5,
+              "coverage": 0.64
+            },
+            "failing": {
+              "R07 short-circuit current rating": "NOT_SURE",
+              "R08 service entrance rating": "MISSING",
+              "R09 enclosure type": "DEVIATES",
+              "R10 enclosure material": "MISSING",
+              "R13 bus bars material": "NOT_SURE",
+              "R14 bus contact surfaces plating": "NOT_SURE",
+              "R16 main breaker rating percentage": "not checked",
+              "R20 series rating acceptability": "not checked",
+              "R23 space heaters wattage": "MISSING"
+            },
+            "usd": 0.0388
+          },
+          {
+            "url": "https://gwmodular.com/datasheets/GW-Modular-UL891-Sales-Sheet.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 4,
+              "deviates": 5,
+              "missing": 2,
+              "not_sure": 4,
+              "coverage": 0.73
+            },
+            "failing": {
+              "R07 short-circuit current rating": "NOT_SURE",
+              "R08 service entrance rating": "MISSING",
+              "R09 enclosure type": "DEVIATES",
+              "R10 enclosure material": "DEVIATES",
+              "R13 bus bars material": "COMPLIES",
+              "R14 bus contact surfaces plating": "DEVIATES",
+              "R16 main breaker rating percentage": "not checked",
+              "R20 series rating acceptability": "not checked",
+              "R23 space heaters wattage": "not checked"
+            },
+            "usd": 0.0177
+          },
+          {
+            "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 6,
+              "deviates": 2,
+              "missing": 3,
+              "not_sure": 3,
+              "coverage": 0.79
+            },
+            "failing": {
+              "R07 short-circuit current rating": "NOT_SURE",
+              "R08 service entrance rating": "MISSING",
+              "R09 enclosure type": "DEVIATES",
+              "R10 enclosure material": "DEVIATES",
+              "R13 bus bars material": "NOT_SURE",
+              "R14 bus contact surfaces plating": "NOT_SURE",
+              "R16 main breaker rating percentage": "COMPLIES",
+              "R20 series rating acceptability": "not checked",
+              "R23 space heaters wattage": "MISSING"
+            },
+            "usd": 0.0229
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "GN01",
+        "failing_rows": 2,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Caterpillar",
+            "summary": {
+              "complies": 13,
+              "deviates": 1,
+              "missing": 2,
+              "not_sure": 4,
+              "coverage": 0.8
+            },
+            "failing": {
+              "R12 engine cylinder configuration": "not checked",
+              "R19 brake mean effective pressure (BMEP)": "not checked"
+            },
+            "usd": 0.0442
+          },
+          {
+            "url": "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "Cummins Inc. / Cummins Sales and Service",
+            "summary": {
+              "complies": 24,
+              "deviates": 6,
+              "missing": 1,
+              "not_sure": 0,
+              "coverage": 1
+            },
+            "failing": {
+              "R12 engine cylinder configuration": "DEVIATES",
+              "R19 brake mean effective pressure (BMEP)": "not checked"
+            },
+            "usd": 0.0694
+          },
+          {
+            "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf/_jcr_content/renditions/original./231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "mtu / Rolls-Royce",
+            "summary": {
+              "complies": 18,
+              "deviates": 4,
+              "missing": 3,
+              "not_sure": 4,
+              "coverage": 0.86
+            },
+            "failing": {
+              "R12 engine cylinder configuration": "DEVIATES",
+              "R19 brake mean effective pressure (BMEP)": "not checked"
+            },
+            "usd": 0.0609
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "GN02",
+        "failing_rows": 6,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "CAT / Caterpillar",
+            "summary": {
+              "complies": 16,
+              "deviates": 3,
+              "missing": 8,
+              "not_sure": 0,
+              "coverage": 1
+            },
+            "failing": {
+              "R10 motor starting kVA at 30% voltage dip": "COMPLIES",
+              "R11 excitation type": "DEVIATES",
+              "R12 cylinder count": "not checked",
+              "R16 fuel consumption at full load": "COMPLIES",
+              "R19 in-skid fuel tank listing": "MISSING",
+              "R20 in-skid fuel tank capacity": "MISSING"
+            },
+            "usd": 0.0617
+          },
+          {
+            "url": "https://resources.kohler.com/power/kohler/industrial/pdf/IndustrialProductGuide.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Kohler Co.",
+            "summary": {
+              "complies": 6,
+              "deviates": 0,
+              "missing": 17,
+              "not_sure": 4,
+              "coverage": 0.85
+            },
+            "failing": {
+              "R10 motor starting kVA at 30% voltage dip": "MISSING",
+              "R11 excitation type": "MISSING",
+              "R12 cylinder count": "not checked",
+              "R16 fuel consumption at full load": "MISSING",
+              "R19 in-skid fuel tank listing": "MISSING",
+              "R20 in-skid fuel tank capacity": "MISSING"
+            },
+            "usd": 0.0603
+          },
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "Caterpillar",
+            "summary": {
+              "complies": 11,
+              "deviates": 2,
+              "missing": 4,
+              "not_sure": 4,
+              "coverage": 0.81
+            },
+            "failing": {
+              "R10 motor starting kVA at 30% voltage dip": "COMPLIES",
+              "R11 excitation type": "NOT_SURE",
+              "R12 cylinder count": "not checked",
+              "R16 fuel consumption at full load": "DEVIATES",
+              "R19 in-skid fuel tank listing": "MISSING",
+              "R20 in-skid fuel tank capacity": "MISSING"
+            },
+            "usd": 0.0616
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "GN03",
+        "failing_rows": 3,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Caterpillar",
+            "summary": {
+              "complies": 11,
+              "deviates": 2,
+              "missing": 12,
+              "not_sure": 1,
+              "coverage": 0.96
+            },
+            "failing": {
+              "R04 finish paint": "MISSING",
+              "M manufacturer": "COMPLIES",
+              "R15 engine governor type": "COMPLIES"
+            },
+            "usd": 0.0556
+          },
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "Caterpillar",
+            "summary": {
+              "complies": 13,
+              "deviates": 3,
+              "missing": 18,
+              "not_sure": 1,
+              "coverage": 0.97
+            },
+            "failing": {
+              "R04 finish paint": "DEVIATES",
+              "M manufacturer": "COMPLIES",
+              "R15 engine governor type": "MISSING"
+            },
+            "usd": 0.0743
+          },
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Caterpillar",
+            "summary": {
+              "complies": 9,
+              "deviates": 1,
+              "missing": 12,
+              "not_sure": 3,
+              "coverage": 0.88
+            },
+            "failing": {
+              "R04 finish paint": "MISSING",
+              "M manufacturer": "COMPLIES",
+              "R15 engine governor type": "MISSING"
+            },
+            "usd": 0.0645
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "GN04",
+        "failing_rows": 2,
+        "verified": [
+          {
+            "manufacturer": "Caterpillar",
+            "model": "500 ekW/ 625 kVA",
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+            "summary": {
+              "complies": 6,
+              "deviates": 0,
+              "missing": 21,
+              "not_sure": 7,
+              "coverage": 0.79
+            }
+          }
+        ],
+        "candidates": [
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+            "outcome": "fixes every failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 6,
+              "deviates": 0,
+              "missing": 21,
+              "not_sure": 7,
+              "coverage": 0.79
+            },
+            "failing": {
+              "R05 rated power": "COMPLIES",
+              "R06 rated apparent power": "COMPLIES"
+            },
+            "usd": 0.0801
+          },
+          {
+            "url": "https://www.generac.com/globalassets/products/business/stationary-generators/gaseous-industrial-generators/spec-sheets/mg500-500kw-industrial-gaseous-generator-specsheet.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 14,
+              "deviates": 4,
+              "missing": 0,
+              "not_sure": 4,
+              "coverage": 0.82
+            },
+            "failing": {
+              "R05 rated power": "DEVIATES",
+              "R06 rated apparent power": "DEVIATES"
+            },
+            "usd": 0.0377
+          },
+          {
+            "url": "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 9,
+              "deviates": 6,
+              "missing": 1,
+              "not_sure": 5,
+              "coverage": 0.76
+            },
+            "failing": {
+              "R05 rated power": "DEVIATES",
+              "R06 rated apparent power": "DEVIATES"
+            },
+            "usd": 0.0605
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "GN05",
+        "failing_rows": 2,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://www.cummins.com/sites/default/files/2021-01/PSBU_026_KTAA19_600_625kVA_Rev-3.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "Cummins India Limited / Cummins Power Generation India",
+            "summary": {
+              "complies": 11,
+              "deviates": 4,
+              "missing": 1,
+              "not_sure": 9,
+              "coverage": 0.64
+            },
+            "failing": {
+              "M manufacturer": "COMPLIES",
+              "R07 engine cylinder count": "DEVIATES"
+            },
+            "usd": 0.0352
+          },
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "Caterpillar",
+            "summary": {
+              "complies": 13,
+              "deviates": 1,
+              "missing": 2,
+              "not_sure": 4,
+              "coverage": 0.8
+            },
+            "failing": {
+              "M manufacturer": "COMPLIES",
+              "R07 engine cylinder count": "not checked"
+            },
+            "usd": 0
+          },
+          {
+            "url": "https://techcomm.rehlko.com/techcomm/pdf/g5593.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "Rehlko",
+            "summary": {
+              "complies": 21,
+              "deviates": 7,
+              "missing": 0,
+              "not_sure": 2,
+              "coverage": 0.93
+            },
+            "failing": {
+              "M manufacturer": "NOT_SURE",
+              "R07 engine cylinder count": "DEVIATES"
+            },
+            "usd": 0.0359
+          }
+        ],
+        "rejected_before_engine": 5
+      },
+      {
+        "case_id": "GN06",
+        "failing_rows": 8,
+        "verified": [],
+        "candidates": [
+          {
+            "url": "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf",
+            "outcome": "deviates on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 14,
+              "deviates": 3,
+              "missing": 1,
+              "not_sure": 9,
+              "coverage": 0.67
+            },
+            "failing": {
+              "R02 voltage": "COMPLIES",
+              "R07 voltage regulation": "COMPLIES",
+              "R14 steady-state speed band": "not checked",
+              "R15 day tank containment construction": "NOT_SURE",
+              "R16 exhaust muffler grade": "NOT_SURE",
+              "R17 cranking cycle attempts": "not checked",
+              "R18 generator circuit breaker trip unit type": "DEVIATES",
+              "R19 generator circuit breaker continuous rating percentage": "DEVIATES"
+            },
+            "usd": 0.0497
+          },
+          {
+            "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 7,
+              "deviates": 0,
+              "missing": 17,
+              "not_sure": 10,
+              "coverage": 0.71
+            },
+            "failing": {
+              "R02 voltage": "COMPLIES",
+              "R07 voltage regulation": "MISSING",
+              "R14 steady-state speed band": "MISSING",
+              "R15 day tank containment construction": "MISSING",
+              "R16 exhaust muffler grade": "MISSING",
+              "R17 cranking cycle attempts": "not checked",
+              "R18 generator circuit breaker trip unit type": "NOT_SURE",
+              "R19 generator circuit breaker continuous rating percentage": "NOT_SURE"
+            },
+            "usd": 0.109
+          },
+          {
+            "url": "https://resources.kohler.com/power/kohler/industrial/pdf/g5625.pdf",
+            "outcome": "not sure / missing on a failing row",
+            "maker_model": "",
+            "summary": {
+              "complies": 15,
+              "deviates": 1,
+              "missing": 1,
+              "not_sure": 11,
+              "coverage": 0.61
+            },
+            "failing": {
+              "R02 voltage": "COMPLIES",
+              "R07 voltage regulation": "COMPLIES",
+              "R14 steady-state speed band": "COMPLIES",
+              "R15 day tank containment construction": "NOT_SURE",
+              "R16 exhaust muffler grade": "NOT_SURE",
+              "R17 cranking cycle attempts": "not checked",
+              "R18 generator circuit breaker trip unit type": "NOT_SURE",
+              "R19 generator circuit breaker continuous rating percentage": "NOT_SURE"
+            },
+            "usd": 0.0476
+          }
+        ],
+        "rejected_before_engine": 5
+      }
+    ]
+  }
+}

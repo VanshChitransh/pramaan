@@ -1,0 +1,159 @@
+{
+  "case_id": "GN06",
+  "split": "test",
+  "equipment_type": "Engine Generator",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R02 voltage",
+    "R07 voltage regulation",
+    "R14 steady-state speed band",
+    "R15 day tank containment construction",
+    "R16 exhaust muffler grade",
+    "R17 cranking cycle attempts",
+    "R18 generator circuit breaker trip unit type",
+    "R19 generator circuit breaker continuous rating percentage"
+  ],
+  "before_query": "Engine Generator 480 V 2 % 0.33 % 100 % critical grade type electronic-trip type datasheet",
+  "before": [
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9940-02-GS-EPG-9402589.pdf",
+    "https://resources.kohler.com/power/kohler/industrial/pdf/g5357.pdf",
+    "https://gillettegenerators.com/wp-content/uploads/2020/03/SP-3500-SUBMITTAL-SPECS-20200226.pdf"
+  ],
+  "queries": [
+    "Engine Generator 500000 kW 625000 kVA 480 V critical grade type electronic-trip type datasheet",
+    "Engine Generator 500000 kW 625000 kVA 480 V product data sheet pdf [OEM sites for generator]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.generac.com/globalassets/products/business/stationary-generators/gaseous-industrial-generators/spec-sheets/sg500-500kw-industrial-gaseous-generator-specsheet.pdf",
+      "title": "Codes and Standards",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: PDF is 22.3 MB; limit is 20 MB.",
+      "maker": "Generac"
+    },
+    {
+      "url": "https://www.larsonelectronics.com/images/product/Specsheet/314965.PDF",
+      "title": "500 kW/625 kVA Portable Diesel Generator – 480V 3-phase 60 Hz, 110 Gallon Fuel Tank –",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://www.larsonelectronics.com/images/product/Specsheet/314965.PDF"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf",
+      "title": "C15 500 ekW/ 625 kVA 60 Hz/ 1800 rpm",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf",
+      "title": "500 kW Industrial Diesel Generator",
+      "status": "rejected",
+      "reason": "manufacturer/model not identified in the datasheet",
+      "pages": 8
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.1.C.7 voltage regulation (MISSING)",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://resources.kohler.com/power/kohler/industrial/pdf/g5625.pdf",
+      "title": "G5-625",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.5.B.1 day tank containment construction (NOT_SURE)",
+      "maker": "Kohler / Rehlko",
+      "pages": 6
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.22020299999999998,
+  "gemini_usd": 0.22020299999999998,
+  "seconds": 376.3,
+  "sub_pages": 3,
+  "spec_pages": 22,
+  "checks": {
+    "https://www.genpowerusa.com/content/files/datasheet-500-kw-generator-GPJ50060T2.pdf": {
+      "summary": {
+        "complies": 14,
+        "deviates": 3,
+        "missing": 1,
+        "not_sure": 9,
+        "coverage": 0.67
+      },
+      "usd": 0.049686749999999336,
+      "failing": {
+        "R02 voltage": "COMPLIES",
+        "R07 voltage regulation": "COMPLIES",
+        "R14 steady-state speed band": "not checked",
+        "R15 day tank containment construction": "NOT_SURE",
+        "R16 exhaust muffler grade": "NOT_SURE",
+        "R17 cranking cycle attempts": "not checked",
+        "R18 generator circuit breaker trip unit type": "DEVIATES",
+        "R19 generator circuit breaker continuous rating percentage": "DEVIATES"
+      }
+    },
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf": {
+      "summary": {
+        "complies": 7,
+        "deviates": 0,
+        "missing": 17,
+        "not_sure": 10,
+        "coverage": 0.71
+      },
+      "usd": 0.10895174999999924,
+      "failing": {
+        "R02 voltage": "COMPLIES",
+        "R07 voltage regulation": "MISSING",
+        "R14 steady-state speed band": "MISSING",
+        "R15 day tank containment construction": "MISSING",
+        "R16 exhaust muffler grade": "MISSING",
+        "R17 cranking cycle attempts": "not checked",
+        "R18 generator circuit breaker trip unit type": "NOT_SURE",
+        "R19 generator circuit breaker continuous rating percentage": "NOT_SURE"
+      }
+    },
+    "https://resources.kohler.com/power/kohler/industrial/pdf/g5625.pdf": {
+      "summary": {
+        "complies": 15,
+        "deviates": 1,
+        "missing": 1,
+        "not_sure": 11,
+        "coverage": 0.61
+      },
+      "usd": 0.04756425000000064,
+      "failing": {
+        "R02 voltage": "COMPLIES",
+        "R07 voltage regulation": "COMPLIES",
+        "R14 steady-state speed band": "COMPLIES",
+        "R15 day tank containment construction": "NOT_SURE",
+        "R16 exhaust muffler grade": "NOT_SURE",
+        "R17 cranking cycle attempts": "not checked",
+        "R18 generator circuit breaker trip unit type": "NOT_SURE",
+        "R19 generator circuit breaker continuous rating percentage": "NOT_SURE"
+      }
+    }
+  },
+  "submittal": {},
+  "gemini_ledger_after": 23.13101649999997
+}

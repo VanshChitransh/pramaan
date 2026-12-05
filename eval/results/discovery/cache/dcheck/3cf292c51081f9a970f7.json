@@ -1,0 +1,737 @@
+{
+  "item_id": "26 24 13 · Eaton",
+  "spec_section": "26 24 13",
+  "equipment_type": "low voltage switchboard",
+  "manufacturer": "Eaton",
+  "findings": [
+    {
+      "req": {
+        "id": "M",
+        "article_ref": "1.4.A",
+        "attribute": "manufacturer",
+        "operator": "in",
+        "value": "Cutler-Hammer, Inc., General Electric Company, Square D Company, or Siemens",
+        "quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following: 1. Cutler-Hammer, Inc. 2. General Electric Company. 3. Square D Company. 4. Siemens.",
+        "page": 1
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Eaton",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 3,
+          "quote": "Eaton Panelboards and switchboards Pow-R-Line Xpert panelboards and switchboards",
+          "verified": true,
+          "match": "fuzzy"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "Manufacturers: Provide products complying with these specifications and produced by one of the following: 1. Cutler-Hammer, Inc. 2. General Electric Company. 3. Square D Company. 4. Siemens.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal is from Eaton, which owns Cutler-Hammer, but Cutler-Hammer is not explicitly identified in the catalog.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal is from Eaton, which owns Cutler-Hammer, but Cutler-Hammer is not explicitly identified in the catalog."
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "1.4.B",
+        "attribute": "UL 891 listing and service entrance labeling",
+        "operator": "=",
+        "value": "UL-labeled for service entrance and meet applicable requirements of UL 891",
+        "quote": "UL Labels: Provide switchboards which have been UL-labeled for service entrance and meet applicable requirements of UL 891.",
+        "page": 1
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "The bottom line: The PRL4X is designed for 1200 A and below, service entrance, power distribution and motor applications.",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "The bottom line: The PRL4X is designed for 1200 A and below, service entrance, power distribution and motor applications.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "UL Labels: Provide switchboards which have been UL-labeled for service entrance and meet applicable requirements of UL 891.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model says not stated, but p.2 has \"The bottom line: The PRL4X is designed for 1200 A and below, service entrance, power distribution and motor applications.\"",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal text mentions this property; a person should read that line before calling it missing."
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "1.4.C",
+        "attribute": "NEMA PB2 compliance",
+        "operator": "=",
+        "value": "Comply with NEMA PB2",
+        "quote": "NEMA Compliance: Comply with National Electrical Manufacturers' Association (NEMA) Standard PB2, SG-5 and ANSI C37.20.",
+        "page": 1
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 1,
+        "quote": "NEMA Compliance: Comply with National Electrical Manufacturers' Association (NEMA) Standard PB2, SG-5 and ANSI C37.20.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not reference NEMA PB2 compliance.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "2.2.A",
+        "attribute": "enclosure type",
+        "operator": "=",
+        "value": "NEMA 1",
+        "quote": "Provide a factory-assembled, dead front, NEMA 1 enclaves shall comply with conditions of NEC. indoor construction, metal-enclosed, self-supporting, switchboard of the voltage, phase, ampacity and short circuit bracing shown.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Provide a factory-assembled, dead front, NEMA 1 enclaves shall comply with conditions of NEC. indoor construction, metal-enclosed, self-supporting, switchboard of the voltage, phase, ampacity and short circuit bracing shown.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not state the NEMA enclosure rating.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.2.A.1",
+        "attribute": "access points",
+        "operator": "=",
+        "value": "Front and rear access; multi-section must have 3 access points (front, rear, & sides)",
+        "quote": "The switchboard shall be designed as a free-standing board with front and rear access. Multi-section must have 3 access points. Front, rear, & sides.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Front and/or rear accessible",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "• Front and/or rear accessible",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "The switchboard shall be designed as a free-standing board with front and rear access. Multi-section must have 3 access points. Front, rear, & sides.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "PRLX offers front and/or rear accessibility as an option, but side access points are not verified.",
+      "confidence": 0,
+      "reason_if_not_sure": "PRLX offers front and/or rear accessibility as an option, but side access points are not verified."
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.2.A.3",
+        "attribute": "future expansion provisions",
+        "operator": "=",
+        "value": "Minimum 30% anywhere",
+        "quote": "Switchboards shall have provisions for future expansion minimum 30% anywhere.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Switchboards shall have provisions for future expansion minimum 30% anywhere.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not document 30% spare capacity or expansion provisions.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.2.C",
+        "attribute": "bus material",
+        "operator": "=",
+        "value": "Silver-plated copper",
+        "quote": "Busing: The switchboard busing shall be silver-plated copper, and of sufficient cross-sectional area to continuously conduct rated full load current with a maximum temperature rise of 65°C above an ambient temperature of 40°C.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Busing: The switchboard busing shall be silver-plated copper, and of sufficient cross-sectional area to continuously conduct rated full load current with a maximum temperature rise of 65°C above an ambient temperature of 40°C.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal brochure does not state the bus material or plating.",
+      "confidence": 0.81
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.2.C",
+        "attribute": "bus temperature rise",
+        "operator": "=",
+        "value": "65°C maximum rise above 40°C ambient",
+        "quote": "maximum temperature rise of 65°C above an ambient temperature of 40°C.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "maximum temperature rise of 65°C above an ambient temperature of 40°C.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "No bus temperature rise rating is provided in the submittal.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.2.C.2",
+        "attribute": "neutral bus rating",
+        "operator": "=",
+        "value": "Full capacity rated (100%)",
+        "quote": "Neutral busing, where installed, shall be full capacity rated, unless noted otherwise.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Neutral busing, where installed, shall be full capacity rated, unless noted otherwise.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not indicate neutral bus sizing or capacity.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.2.D",
+        "attribute": "standard bus bracing / short circuit rating",
+        "operator": "=",
+        "value": 65000,
+        "unit": "A",
+        "quote": "The integrated equipment short circuit rating shall certify that all equipment is capable of withstanding the stresses of a fault equal to that shown in RMS symmetrical amperes.",
+        "page": 3
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "65 kAIC standard bus bracing",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "• 65 kAIC standard bus bracing; optional 100 or 200 kAIC",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "The integrated equipment short circuit rating shall certify that all equipment is capable of withstanding the stresses of a fault equal to that shown in RMS symmetrical amperes.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The PRLX switchboard line includes 65 kAIC standard bus bracing, meeting the 65,000 A requirement. [code's own reading, not used to overrule (the spec text names more than one kind of rating): model says COMPLIES (\"65 kAIC standard bus bracing\"); code says NOT_SURE: required bus bracing 65,000 A; offered interrupting rating 65,000 A]",
+      "confidence": 0.74
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.2.F.2",
+        "attribute": "molded case circuit breaker rating (1200A and larger)",
+        "operator": "=",
+        "value": "100% rated",
+        "quote": "Molded Case Circuit Breakers - 1200 amp Frame and Larger: Circuit breakers shall be 100% rated, 3-pole devices with ampere rating as shown on the Drawings and additional features as listed below.",
+        "page": 5
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "800A, 1200A 100% rated main available",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "• 800A, 1200A 100% rated main available",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "Molded Case Circuit Breakers - 1200 amp Frame and Larger: Circuit breakers shall be 100% rated, 3-pole devices with ampere rating as shown on the Drawings and additional features as listed below.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "100% rating is noted as available on PRLXCS up to 1200A, but 100% rating for the 3000A main on PRLX is not explicitly shown.",
+      "confidence": 0,
+      "reason_if_not_sure": "100% rating is noted as available on PRLXCS up to 1200A, but 100% rating for the 3000A main on PRLX is not explicitly shown."
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.2.F.2.d",
+        "attribute": "trip unit functions (1200A and larger)",
+        "operator": "=",
+        "value": "Solid-state electronic programmable trip device with adjustable LSIG (long-time, short-time, instantaneous, and ground fault pick-up and delay)",
+        "quote": "The solid-state electronic programmable trip device shall have the following features and tripping functions. 1) Adjustable current setting. 2) Adjustable long-time delay. 3) Adjustable instantaneous pick-up. 4) Adjustable short time delay. 5) Adjustable short time pick-up. 6) Adjustable ground fault delay. 7) Adjustable ground fault pick-up.",
+        "page": 5
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Adjustable L, S, I, G pickup and time (PXR 20 / PXR 25)",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 5,
+          "quote": "Adjustable L, S, I, G pickup and time ● ●",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 5,
+        "quote": "The solid-state electronic programmable trip device shall have the following features and tripping functions. 1) Adjustable current setting. 2) Adjustable long-time delay. 3) Adjustable instantaneous pick-up. 4) Adjustable short time delay. 5) Adjustable short time pick-up. 6) Adjustable ground fault delay. 7) Adjustable ground fault pick-up.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "model proposed COMPLIES (\"Adjustable L, S, I, G pickup and time (PXR 20 / PXR 25)\"); evidence not found on the cited page",
+      "confidence": 0,
+      "reason_if_not_sure": "evidence not found on the cited page: the value \"Adjustable L, S, I, G pickup and time (PXR 20 / PXR 25)\" is not written in its quote."
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "Schedule",
+        "attribute": "system voltage",
+        "operator": "=",
+        "value": 480,
+        "unit": "V",
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz, solidly grounded wye.",
+        "page": 9
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "600 Vac maximum",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "Maximum voltage 600 Vac 600 Vdc 2 W",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz, solidly grounded wye.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "equipment rated 600 V max ≥ 480Y/277 V system voltage required",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "Schedule",
+        "attribute": "main bus continuous current",
+        "operator": "=",
+        "value": 3000,
+        "unit": "A",
+        "quote": "Main bus: 3000 amperes, copper, full-length.",
+        "page": 9
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "6000 A main bus maximum",
+        "source": {
+          "doc": "eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+          "page": 2,
+          "quote": "Maximum amperage 6000 A main bus",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "Main bus: 3000 amperes, copper, full-length.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "6,000 A ≥ 3,000 A required",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "Schedule",
+        "attribute": "main circuit breaker frame size",
+        "operator": "=",
+        "value": "3000 A frame",
+        "quote": "Main device: 3000 A frame circuit breaker, 3-pole, 100% rated, electronic trip with ground fault (LSIG).",
+        "page": 9
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UH_262413_A__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "Main device: 3000 A frame circuit breaker, 3-pole, 100% rated, electronic trip with ground fault (LSIG).",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not identify or schedule the 3000 A frame main circuit breaker.",
+      "confidence": 0.83
+    }
+  ],
+  "summary": {
+    "complies": 3,
+    "deviates": 0,
+    "missing": 7,
+    "not_sure": 5,
+    "coverage": 0.67
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.2.A",
+      "text": "Work Included: Provide low voltage switchboard work as shown, scheduled, indicated, and as specified.",
+      "page": 1,
+      "reason": "Value is only as shown, scheduled, indicated, and as specified on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.3.A.11",
+      "text": "NEMA PB-2.1 Instructions for Safe Handling, Installation, Operation and Maintenance of Dead Front Switchboards Rated 600 Volts or Less.",
+      "page": 1,
+      "reason": "Instruction manual standard for handling, installation, operation, and maintenance.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.D",
+      "text": "Interrupting Ratings: Short circuit analysis and coordination study specified in Section 26 05 73 “Short Circuit Analysis/Coordination Study” shall be completed and submitted with switchboard submittal to confirm interrupting rating of submitted equipment is adequate",
+      "page": 1,
+      "reason": "Coordination study procedure requirement; interrupting rating value is determined by study.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1",
+      "text": "Switchboard cut sheets with all bus and overcurrent device ratings, capacities, characteristics, features and associated accessories clearly indicated. Cut sheets shall include information on switchboard indicating instruments and instrument transformers.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2",
+      "text": "Submit dimensioned drawings of switchboard showing accurately scaled basic units including, but not limited to, auxiliary compartments and components. Document provisions for future bus extension.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3",
+      "text": "Submit schematics and wiring diagrams for metering and controls.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.4",
+      "text": "The Short Circuit Analysis, Protective Device Coordination Study, Emergency Power System Selective Coordination Study and Arc Flash and Electrical Hazard Studies specified in Section 26 05 73, “Short Circuit Analysis/Coordination Study” shall be completed and submitted",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5",
+      "text": "Additional information as required in Section 26 00 01, “Electrical General Provisions”.",
+      "page": 2,
+      "reason": "Submittal procedure requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.A",
+      "text": "Deliver switchboards in factory-fabricated water-resistant wrapping, and mounted on shipping skids.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.A",
+      "text": "Deliver switchboards in factory-fabricated water-resistant wrapping, and mounted on shipping skids.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.B",
+      "text": "Handle in accordance with NEMA PB2.1 to avoid damage to material components, enclosure, and finish.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.C",
+      "text": "Store in a clean, dry space and protect from the weather. Maintain factory-wrapping or provide an additional heavy canvas or plastic cover.",
+      "page": 2,
+      "reason": "Delivery, storage, and handling requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.B.1",
+      "text": "Top and bottom conduit areas shall be clearly shown and dimensioned on the shop drawings.",
+      "page": 3,
+      "reason": "Shop drawing submittal requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.B.1",
+      "text": "Furnish bus stubs, factory-fabricated with unit, on top of switchboard for proper entrances and exits of busway when shown on the Drawings.",
+      "page": 3,
+      "reason": "Conditional provision where shown on the Drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.B.2",
+      "text": "Furnish bus stubs, factory-fabricated with the enclosure for proper entrance and exit of busway when shown on the Drawings.",
+      "page": 3,
+      "reason": "Conditional provision where shown on the Drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.1",
+      "text": "All bolted connections shall have Belleville washers and witness torque by authority having jurisdiction.",
+      "page": 3,
+      "reason": "Field execution and inspection requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.3",
+      "text": "Where \"space\" is shown on one line drawings, space shall be bused for installation of future switches sized as shown.",
+      "page": 3,
+      "reason": "Value and sizing defined on one line drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.3",
+      "text": "Add spare buss fingore, coordinate with maximum size of space.",
+      "page": 3,
+      "reason": "Coordinated with space size shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.C.4",
+      "text": "Service switchboard busing shall have lug provisions, where shown, for connection of fire pump feeders ahead of all other circuits.",
+      "page": 3,
+      "reason": "Conditional provision where shown",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.E.1",
+      "text": "primary/secondary ratio as required",
+      "page": 4,
+      "reason": "Value is as required/scheduled.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.E.2",
+      "text": "primary/secondary ratio as required",
+      "page": 4,
+      "reason": "Value is as required/scheduled.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.F.3",
+      "text": "ampere rating as shown on the Drawings and additional features as listed below.",
+      "page": 5,
+      "reason": "Value is as shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.G.2",
+      "text": "Ground fault protection shall be set at minimum settings for both current and time during construction.",
+      "page": 7,
+      "reason": "Field setting and execution procedure during construction.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.G.2",
+      "text": "The switchboard manufacturer shall include in the submittal data for the switchboard, the minimum setting of the devices and the recommended setting for normal building operation.",
+      "page": 7,
+      "reason": "Submittal content requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.G.3",
+      "text": "The ground fault system shall be factory-tested prior to shipment as specified herein",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.2.G.3.a",
+      "text": "The switchboard manufacturer shall provide a factory ground fault protection system test for circuit testing and verification of tripping characteristics.",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.2.G.3.b",
+      "text": "Additional auxiliary, pilot and control relays, electrically operated switches, shunt trip switches, and similar items shall have proper voltages applied to their circuits and satisfactory operation demonstrated.",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.2.G.3.c",
+      "text": "Upon completion of the factory ground fault protection system test, the current and time on each relay shall be set to their minimum values.",
+      "page": 7,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "3.1.A",
+      "text": "Install switchboards where shown, in accordance with the manufacturer's written instructions and recognized industry practices",
+      "page": 7,
+      "reason": "Field execution requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.B",
+      "text": "Comply with the requirements of NEMA and NEC standards and applicable portions of NECA's \"Standard of Installation\", for installation of switchboards.",
+      "page": 7,
+      "reason": "Field execution requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.C",
+      "text": "Torque bus connections must be witnessed by Authority having Jurisdiction and tighten mechanical fasteners.",
+      "page": 7,
+      "reason": "Field execution / inspection witnessing requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.D",
+      "text": "All fused over 200 a must be provide 3 spare.",
+      "page": 7,
+      "reason": "Extra attic stock / maintenance materials.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.E",
+      "text": "The housekeeping pad shall extend 3\" beyond the housing of the switchboard unless shown otherwise.",
+      "page": 7,
+      "reason": "Field installation requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.E",
+      "text": "Switchboard shall be bolted to the housekeeping pad using 3/8\" minimum galvanized bolts and anchors",
+      "page": 7,
+      "reason": "Field anchoring requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.E",
+      "text": "anchors on 30\" maximum centers.",
+      "page": 7,
+      "reason": "Field anchoring requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.F",
+      "text": "Adjust operating mechanisms for free mechanical movement.",
+      "page": 7,
+      "reason": "Field adjustment requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.1.G",
+      "text": "Touch-up scratched or marred surfaces to match original finish.",
+      "page": 7,
+      "reason": "Field execution requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.A",
+      "text": "Prior to energization, check switchboards for continuity of circuits and for short circuits.",
+      "page": 7,
+      "reason": "Field testing requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.A",
+      "text": "Must have Authority present for any over 200a.",
+      "page": 7,
+      "reason": "Field execution / witnessing procedure.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.B",
+      "text": "Tests shall be made using a Biddle Megger or equivalent test instrument at a voltage of not less than 1000 volt dc with resistance recorded after 30 and 60 seconds of operation at slip speed.",
+      "page": 8,
+      "reason": "Field testing requirement in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.B",
+      "text": "resistance recorded after 30 and 60 seconds of operation at slip speed.",
+      "page": 8,
+      "reason": "Field testing procedure in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.B",
+      "text": "Resistance shall be measured from phase-to-phase and from phase-to-ground.",
+      "page": 8,
+      "reason": "Field testing procedure in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.C",
+      "text": "the ground fault protection system shall be field-tested and reset to the manufacturer's settings for both current and time by a representative of the manufacturer's engineering service department.",
+      "page": 8,
+      "reason": "Field testing requirement in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.D",
+      "text": "Submit four copies of certified test results to Engineer for review.",
+      "page": 8,
+      "reason": "Submittal procedure / administrative requirement in PART 3 Execution.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "3.2.F",
+      "text": "Contractor shall notify the Owner’s Representative of these test dates 14 days in advance so the tests can be properly witnessed.",
+      "page": 8,
+      "reason": "Administrative / notice procedure in PART 3 Execution.",
+      "needs": "none"
+    }
+  ],
+  "cost_usd": 0.021836,
+  "latency_ms": 29000
+}

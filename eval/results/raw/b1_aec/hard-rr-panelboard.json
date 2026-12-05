@@ -1,0 +1,216 @@
+{
+ "system": "b1",
+ "case_id": "hard-rr-panelboard",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.037803,
+ "latency_ms": 53865,
+ "meta": {
+  "tokens_in": 10214,
+  "tokens_out": 8038,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.8.A",
+   "attribute": "manufacturer qualification certification",
+   "verdict": "MISSING",
+   "required_value": "ISO 9001 or 9002 certified",
+   "spec_quote": "Manufacturer Qualifications: ISO 9001 or 9002 certified.",
+   "spec_page": 2,
+   "note": "The submittal does not provide evidence of ISO 9001 or ISO 9002 certification."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "seismic testing standard",
+   "verdict": "MISSING",
+   "required_value": "IEEE 344",
+   "spec_quote": "Fabricate and test panelboards according to IEEE 344 to withstand seismic forces defined in Section 260548.16 \"Seismic Controls for Electrical Systems.\"",
+   "spec_page": 3,
+   "note": "The submittal does not indicate testing or fabrication in accordance with IEEE 344."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "listing and labeling",
+   "verdict": "MISSING",
+   "required_value": "Listed and labeled as defined in NFPA 70, by a qualified testing agency",
+   "spec_quote": "Electrical Components, Devices, and Accessories: Listed and labeled as defined in NFPA 70, by a qualified testing agency, and marked for intended location and application.",
+   "spec_page": 3,
+   "note": "The catalog sheet does not indicate NRTL listing or labeling per NFPA 70."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "panelboard standard compliance",
+   "verdict": "MISSING",
+   "required_value": "NEMA PB 1",
+   "spec_quote": "Comply with NEMA PB 1.",
+   "spec_page": 4,
+   "note": "Compliance with NEMA PB 1 is not mentioned in the submittal."
+  },
+  {
+   "article_ref": "2.1.E",
+   "attribute": "electrical code compliance",
+   "verdict": "MISSING",
+   "required_value": "NFPA 70",
+   "spec_quote": "Comply with NFPA 70.",
+   "spec_page": 4,
+   "note": "NFPA 70 compliance is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.F",
+   "attribute": "enclosure mounting types",
+   "verdict": "COMPLIES",
+   "required_value": "Flush and Surface-mounted",
+   "spec_quote": "Enclosures: Flush and Surface-mounted, dead-front cabinets.",
+   "spec_page": 4,
+   "submitted_value": "surface or flush front",
+   "submittal_quote": "Catalogue number begins with either S for surface or F for flush front (i.e. S32B or F32B).",
+   "submittal_page": 4,
+   "note": "Both surface and flush trims are available and offered."
+  },
+  {
+   "article_ref": "2.1.F.2",
+   "attribute": "enclosure maximum height",
+   "verdict": "COMPLIES",
+   "required_value": "84 inches maximum",
+   "spec_quote": "Height: 84 inches maximum.",
+   "spec_page": 4,
+   "submitted_value": "74 inches maximum",
+   "submittal_quote": "Height dimensions are equal to the last two digits of the box's catalogue number.",
+   "submittal_page": 4,
+   "note": "The largest box catalogue number is B74 (74 inches tall), which is under the 84-inch maximum limit."
+  },
+  {
+   "article_ref": "2.1.F.4",
+   "attribute": "hinged front cover hardware",
+   "verdict": "COMPLIES",
+   "required_value": "Concealed/hidden hinges and no exposed hardware",
+   "spec_quote": "Hinged Front Cover: Entire front trim hinged to box and with standard door within hinged trim cover. Trims shall cover all live parts and shall have no exposed hardware.",
+   "spec_page": 4,
+   "submitted_value": "hidden hinges and mounting hardware",
+   "submittal_quote": "Siemens standard trim has hidden hinges and mounting hardware for added safety.",
+   "submittal_page": 3,
+   "note": "Trims feature hidden hinges and hidden mounting hardware."
+  },
+  {
+   "article_ref": "2.1.G.1",
+   "attribute": "incoming mains feed location",
+   "verdict": "COMPLIES",
+   "required_value": "Top or Bottom",
+   "spec_quote": "Location: Top or Bottom.",
+   "spec_page": 4,
+   "submitted_value": "top to bottom feed",
+   "submittal_quote": "Interior is completely symmetrical allowing it to be changed from top to bottom feed by simply rotating the interior.",
+   "submittal_page": 3,
+   "note": "The symmetrical interior allows top or bottom feed configurations."
+  },
+  {
+   "article_ref": "2.1.G.2",
+   "attribute": "main lug field convertibility",
+   "verdict": "COMPLIES",
+   "required_value": "Main lug interiors up to 400 amperes shall be field convertible to main breaker",
+   "spec_quote": "Main Breaker: Main lug interiors up to 400 amperes shall be field convertible to main breaker.",
+   "spec_page": 4,
+   "submitted_value": "field convertible main breaker and main lug kits, (through 400 amps)",
+   "submittal_quote": "field convertible main breaker and main lug kits, (through 400 amps), will allow you to switch from main lug to main breaker, and vice versa with no change in box size or additional cabling.",
+   "submittal_page": 2,
+   "note": "Main lug interiors are field convertible to main breaker through 400 A."
+  },
+  {
+   "article_ref": "2.1.H.1",
+   "attribute": "bus material",
+   "verdict": "NOT_SURE",
+   "required_value": "Tin-plated aluminum",
+   "spec_quote": "Material: Tin-plated aluminum.",
+   "spec_page": 4,
+   "submitted_value": "Aluminum",
+   "submittal_quote": "Bus Material: Aluminum",
+   "submittal_page": 4,
+   "note": "The submittal lists aluminum bus material but does not state whether it is tin-plated."
+  },
+  {
+   "article_ref": "2.1.H.4",
+   "attribute": "extra-capacity neutral bus rating",
+   "verdict": "COMPLIES",
+   "required_value": "Neutral bus rated 200 percent of phase bus",
+   "spec_quote": "Extra-Capacity Neutral Bus: Neutral bus rated 200 percent of phase bus and listed and labeled by an NRTL acceptable to authority having jurisdiction, as suitable for nonlinear loads in electronic-grade panelboards and others designated on Drawings.",
+   "spec_page": 4,
+   "submitted_value": "200% neutral kits",
+   "submittal_quote": "Optional 200% neutral kits and 2/0 neutral kits are also available.",
+   "submittal_page": 3,
+   "note": "200% neutral kits are offered for 250A and 400A configurations."
+  },
+  {
+   "article_ref": "2.1.I.6",
+   "attribute": "feed-through lugs",
+   "verdict": "COMPLIES",
+   "required_value": "Mechanical type, suitable for use with conductor material. Locate at opposite end of bus from incoming lugs or main device.",
+   "spec_quote": "Feed-Through Lugs: Mechanical type, suitable for use with conductor material. Locate at opposite end of bus from incoming lugs or main device.",
+   "spec_page": 5,
+   "submitted_value": "feed through lug kits",
+   "submittal_quote": "feed through lug kits can be field installed without utilizing any of your feeder breaker positions or increasing your box height.",
+   "submittal_page": 2,
+   "note": "Feed-through lug kits are available for field installation."
+  },
+  {
+   "article_ref": "2.1.L.1",
+   "attribute": "short-circuit current rating (240 V or less)",
+   "verdict": "COMPLIES",
+   "required_value": "Not less than 10,000 A rms symmetrical",
+   "spec_quote": "Panelboards and overcurrent protective devices rated 240 V or less shall have short-circuit ratings as shown on Drawings, but not less than 10,000 A rms symmetrical.",
+   "spec_page": 5,
+   "submitted_value": "10k, 22k, 65k AIC",
+   "submittal_quote": "120/208V 120/240V Up to 100 Amps 10k BL, 22k BLH, 65k HBL",
+   "submittal_page": 7,
+   "note": "Available interrupting ratings for 120/208V and 120/240V are 10kA, 22kA, and 65kA, meeting the 10kA minimum."
+  },
+  {
+   "article_ref": "2.1.L.2",
+   "attribute": "short-circuit current rating (> 240 V and < 600 V)",
+   "verdict": "NOT_SURE",
+   "required_value": "Not less than 14,000 A rms symmetrical",
+   "spec_quote": "Panelboards and overcurrent protective devices rated above 240 V and less than 600 V shall have short-circuit ratings as shown on Drawings, but not less than 14,000 A rms symmetrical.",
+   "spec_page": 5,
+   "submitted_value": "10k / 25kA AIC",
+   "submittal_quote": "600/347V Up to 70 Amps 10k BQD6; Up to 125 Amps 25kA 3VA",
+   "submittal_page": 7,
+   "note": "At 600/347V, BQD6 is rated only 10kA (deviates from 14kA minimum), while 3VA is rated 25kA (complies); the specific selection is unconfirmed."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "integral surge protective device",
+   "verdict": "NOT_SURE",
+   "required_value": "Factory installed as an integral part of indicated panelboards, complying with UL 1449 SPD Type 2",
+   "spec_quote": "Surge Suppression: Factory installed as an integral part of indicated panelboards, complying with UL 1449 SPD Type 2.",
+   "spec_page": 5,
+   "submitted_value": "TPS4 (SPD) kit",
+   "submittal_quote": "The panel includes space to add (1) sub-feed breaker (max 250 amps), feed-thru lugs or TPS4 (SPD) kit.",
+   "submittal_page": 3,
+   "note": "A TPS4 SPD kit is accommodated, but UL 1449 Type 2 rating and factory installation are not detailed."
+  },
+  {
+   "article_ref": "2.4.A",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Eaton, General Electric Company, SIEMENS Industry, Inc., or Square D",
+   "spec_quote": "Manufacturers: Subject to compliance with requirements, available manufacturers offering products that may be incorporated into the Work include, but are not limited to, the following: 1. Eaton. 2. General Electric Company... 3. SIEMENS Industry, Inc... 4. Square D",
+   "spec_page": 6,
+   "submitted_value": "Siemens",
+   "submittal_quote": "Revised P1 Panels Ready to Assemble Panelboards SIEMENS",
+   "submittal_page": 1,
+   "note": "Siemens is one of the listed acceptable manufacturers."
+  },
+  {
+   "article_ref": "2.4.E",
+   "attribute": "door construction",
+   "verdict": "COMPLIES",
+   "required_value": "Door-in-door construction with concealed hinges",
+   "spec_quote": "Doors: Door-in-door construction with concealed hinges; secured with multipoint latch with tumbler lock; keyed alike. Outer door shall permit full access to the panel interior. Inner door shall permit access to breaker operating handles and labeling...",
+   "spec_page": 6,
+   "submitted_value": "door-in-door or hinged style trims",
+   "submittal_quote": "Box comes pre-punched for optional, field-installable door-in-door or hinged style trims.",
+   "submittal_page": 3,
+   "note": "The panel box accepts door-in-door trims and features hidden hinges."
+  }
+ ]
+}

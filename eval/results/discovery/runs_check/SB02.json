@@ -1,0 +1,161 @@
+{
+  "case_id": "SB02",
+  "split": "test",
+  "equipment_type": "low voltage switchboard",
+  "makers": [
+    "Cutler-Hammer, Inc.",
+    "General Electric Company",
+    "Square D Company",
+    "Siemens"
+  ],
+  "or_equal": false,
+  "failing": [
+    "M manufacturer",
+    "R06 future expansion space",
+    "R11 electronic metering device",
+    "R12 protective device mounting",
+    "R13 breaker continuous duty rating (1200 A frame and larger)",
+    "R16 fusible switch interrupting rating"
+  ],
+  "before_query": "low voltage switchboard 30 % 100 % 200000 A 65000 A UL 891 silver-plated copper datasheet",
+  "before": [
+    "https://library.e.abb.com/public/7b7dbbe3a40645fab0c2cc71ee5fdc9a/Tmax%20Link%209AKK107992A0974%20ver.%20A.pdf?x-sign=9InIlE4wC3itTx2SI8YIyPvc3S%2F2Rxt6oaUWQO3oGfzO%2F8DGDiGGJjYJqFgdqiaq",
+    "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+    "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf"
+  ],
+  "queries": [
+    "low voltage switchboard 200 kA 65 kA 480 V 3000 A UL 891 silver-plated copper datasheet",
+    "low voltage switchboard 200 kA 65 kA 480 V product data sheet pdf [spec's named makers: Eaton, GE Vernova (GE, Prolec GE), Schneider Electric (Square D), Siemens]"
+  ],
+  "considered": [
+    {
+      "url": "https://media.larsonelectronics.com/images/product/Specsheet/344917.PDF",
+      "title": "4000A 100%-Rated Low Voltage Switchgear - 3-Phase 480Y/277V, 4-Wire, 65kAIC, Drawout Air Circuit Breakers (2000A / 1600A / 800A Frames), Electronic LSIG Trip Units, ARMS - Walk-In NEMA 3R",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://media.larsonelectronics.com/images/product/Specsheet/344917.PDF"
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/magnum-ds-switchgear-technical-data-td01901001e.pdf",
+      "title": "Magnum DS metal-enclosed-low-voltage switchgear technical data",
+      "status": "rejected",
+      "reason": "screened out before any LLM: does not mention switchboard on its first pages (wrong equipment type?)",
+      "maker": "Eaton",
+      "pages": 40
+    },
+    {
+      "url": "https://datasheet.wiki/datasheet/industrialtechnologyproducts/SWITCHBOARD_MAXSB.pdf",
+      "title": "SWITCHBOARD_MAXSB - ABB",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 429 for https://datasheet.wiki/datasheet/industrialtechnologyproducts/SWITCHBOARD_MAXSB.pdf"
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-low-voltage-switchboards-switchgear-product-guide-catalogues-ca015002en-ca.pdf",
+      "title": "Low Voltage Switchboards and Switchgear",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 87 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 87
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/eaton-low-voltage-switchboards-switchgear-catalogues-ca015002en-ca.pdf",
+      "title": "Low Voltage Switchboards and Switchgear",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 82 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 82
+    },
+    {
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:2e262334-c909-437e-88a2-3dd7bea118b0/Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf",
+      "title": "Integrated Switchboard",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.A.3 future expansion space (MISSING)",
+      "maker": "Siemens",
+      "pages": 8
+    },
+    {
+      "url": "https://download.se.com/files?amp%3Bp_enDocType=Catalog&p_Doc_Ref=0100CT2401-SEC-11",
+      "title": "Switchboards and Switchgear: Digest Section 11",
+      "status": "rejected",
+      "reason": "\"Square D / Schneider Electric © 2025 Schneider Electric\" not found verbatim in the datasheet",
+      "maker": "Schneider Electric (Square D)",
+      "pages": 40
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+      "title": "Pow-R-Line Xpert panelboards and switchboards - Product guide book",
+      "status": "rejected",
+      "reason": "does not verifiably meet 1.4.A manufacturer (NOT_SURE)",
+      "maker": "Eaton",
+      "pages": 6
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.189441,
+  "gemini_usd": 0.189441,
+  "seconds": 256.3,
+  "sub_pages": 3,
+  "spec_pages": 9,
+  "checks": {
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:2e262334-c909-437e-88a2-3dd7bea118b0/Data-sheet-Microgrid-Integrated-Switchboard-MIS_original.pdf": {
+      "manufacturer": "Siemens",
+      "summary": {
+        "complies": 5,
+        "deviates": 3,
+        "missing": 6,
+        "not_sure": 13,
+        "coverage": 0.52
+      },
+      "usd": 0.07990799999999965,
+      "failing": {
+        "M manufacturer": "COMPLIES",
+        "R06 future expansion space": "MISSING",
+        "R11 electronic metering device": "not checked",
+        "R12 protective device mounting": "not checked",
+        "R13 breaker continuous duty rating (1200 A frame and larger)": "not checked",
+        "R16 fusible switch interrupting rating": "not checked"
+      }
+    },
+    "https://download.se.com/files?amp%3Bp_enDocType=Catalog&p_Doc_Ref=0100CT2401-SEC-11": {
+      "manufacturer": "Square D / Schneider Electric",
+      "summary": {
+        "complies": 7,
+        "deviates": 1,
+        "missing": 2,
+        "not_sure": 15,
+        "coverage": 0.4
+      },
+      "usd": 0.08769674999999921,
+      "failing": {
+        "M manufacturer": "COMPLIES",
+        "R06 future expansion space": "MISSING",
+        "R11 electronic metering device": "NOT_SURE",
+        "R12 protective device mounting": "NOT_SURE",
+        "R13 breaker continuous duty rating (1200 A frame and larger)": "not checked",
+        "R16 fusible switch interrupting rating": "not checked"
+      }
+    },
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf": {
+      "manufacturer": "Eaton",
+      "summary": {
+        "complies": 3,
+        "deviates": 0,
+        "missing": 7,
+        "not_sure": 5,
+        "coverage": 0.67
+      },
+      "usd": 0.021835500000001673,
+      "failing": {
+        "M manufacturer": "NOT_SURE",
+        "R06 future expansion space": "MISSING",
+        "R11 electronic metering device": "not checked",
+        "R12 protective device mounting": "not checked",
+        "R13 breaker continuous duty rating (1200 A frame and larger)": "NOT_SURE",
+        "R16 fusible switch interrupting rating": "not checked"
+      }
+    }
+  },
+  "submittal": {
+    "manufacturer": "Industrial Electric Mfg. (IEM)"
+  },
+  "gemini_ledger_after": 21.724875999999973
+}

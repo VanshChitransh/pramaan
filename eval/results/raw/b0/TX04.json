@@ -1,0 +1,172 @@
+{
+ "system": "b0",
+ "case_id": "TX04",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1.5.A.3",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "26%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5.A.3",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "201200%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5.A.3",
+   "attribute": "design guidelines electrical med",
+   "required_value": "20VOLT",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7.D",
+   "attribute": "comply doe dry type",
+   "required_value": "35 kV",
+   "spec_quote": "D. Comply with DOE 2016 (dry type up to 35 kV primary and 2500 kVA).",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7.D",
+   "attribute": "doe dry type primary",
+   "required_value": "2500 kVA",
+   "spec_quote": "D. Comply with DOE 2016 (dry type up to 35 kV primary and 2500 kVA).",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.9.A",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "26%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.9.A",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "201200%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.9.A",
+   "attribute": "design guidelines electrical med",
+   "required_value": "20VOLT",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.A.5",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "26%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.A.5",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "201200%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.A.5",
+   "attribute": "design guidelines electrical med",
+   "required_value": "20VOLT",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.3.A",
+   "attribute": "listing standard",
+   "required_value": "UL 1062",
+   "spec_quote": "A. Description: NEMA and ANSI C57 compliant and UL 1062, 2-winding transformers installed",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.3.H",
+   "attribute": "basic impulse level",
+   "required_value": "15 kV",
+   "spec_quote": "H. Basic Impulse Level: 95 for 15 kV.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.3.K",
+   "attribute": "enclosure type",
+   "required_value": "NEMA 1",
+   "spec_quote": "K. Heavy gauge, sheet steel NEMA 1 enclosure, ventilated, with removable panels for access to",
+   "spec_page": 4,
+   "verdict": "COMPLIES",
+   "submitted_value": "NEMA 1",
+   "submittal_quote": "Enclosure NEMA 1 ventilated, ANSI 61 grey",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.3.M",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "26%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.3.M",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "201200%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.3.M",
+   "attribute": "design guidelines electrical med",
+   "required_value": "20VOLT",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "26%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "construction design guidelines electrical",
+   "required_value": "201200%",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "design guidelines electrical med",
+   "required_value": "20VOLT",
+   "spec_quote": "Source: https://northwestern.edu/facilities/docs/construction/design_guidelines/26_electrical/NU_26%201200%20-%20MED%20VOLT%20TRANSFORMERS.pdf",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 295
+}

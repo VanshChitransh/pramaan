@@ -1,0 +1,1282 @@
+{
+  "item_id": "26 32 13",
+  "spec_section": "26 32 13",
+  "equipment_type": "Engine Generator",
+  "findings": [
+    {
+      "req": {
+        "id": "R01",
+        "article_ref": "2.1.A",
+        "attribute": "UL 2200 listing",
+        "operator": "=",
+        "value": "UL 2200",
+        "quote": "The engine generator system shall be in accordance with ASTM, IEEE, ICC, ISO, NEMA, NFPA and UL, as shown on the drawings, and as specified herein.",
+        "page": 7
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "UL 2200",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 1,
+          "quote": "cULus listing (UL 2200 and CSA C22.2 No. 100).",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "The engine generator system shall be in accordance with ASTM, IEEE, ICC, ISO, NEMA, NFPA and UL, as shown on the drawings, and as specified herein.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "UL 2200 stated in the evidence",
+      "confidence": 0.93
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "2.1.C.1",
+        "attribute": "power rating application",
+        "operator": "=",
+        "value": "Emergency Standby",
+        "quote": "1. Power Rating: Emergency Standby",
+        "page": 7
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Stationary Emergency Applications / Standby",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 1,
+          "quote": "Tier 2 EPA-Certified for Stationary Emergency Applications",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "1. Power Rating: Emergency Standby",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The generator set is rated for stationary emergency standby applications.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "2.1.C.2",
+        "attribute": "output voltage",
+        "operator": "=",
+        "value": "277/480V",
+        "quote": "2. Voltage: 277/480V",
+        "page": 7
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "277/480",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 1,
+          "quote": "277/480 3 60 750/935 1128",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "2. Voltage: 277/480V",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The generator provides 277/480V output.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "2.1.C.3",
+        "attribute": "rated power",
+        "operator": "=",
+        "value": "500 kW (625 kVA continuous)",
+        "quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+        "page": 7
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "750 kW (935 kVA standby) / 680 kW (850 kVA prime)",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 1,
+          "quote": "Standby: kW 670- 750 kVA 835- 935 Prime: kW 600- 680 kVA 750- 850",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submitted unit is rated at 750 kW / 935 kVA standby, deviating from the specified 500 kW (625 kVA).",
+      "confidence": 0.74,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.1.C.4",
+        "attribute": "power factor",
+        "operator": "=",
+        "value": "0.8 lagging",
+        "quote": "4. Power Factor: 0.8 lagging",
+        "page": 7
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "0.8 power factor",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 1,
+          "quote": "RATINGS: All three-phase units are rated at 0.8 power factor.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "4. Power Factor: 0.8 lagging",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The unit is rated at 0.8 power factor.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.1.C.6",
+        "attribute": "fuel type",
+        "operator": "=",
+        "value": "diesel",
+        "quote": "6. Fuel: diesel",
+        "page": 7
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Diesel (#2 Diesel ULSD)",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 2,
+          "quote": "Recommended fuel #2 Diesel ULSD / HVO / RD",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "6. Fuel: diesel",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The unit operates on #2 diesel fuel.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.1.C.7",
+        "attribute": "voltage regulation",
+        "operator": "=",
+        "value": 2,
+        "unit": "%",
+        "quote": "7. Voltage Regulation: + 2% (maximum) (No Load to Full Load)\n(standalone applications)",
+        "page": 7
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "±0.25%",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 3,
+          "quote": "Voltage regulation, no-load to full-load ±0.25%",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "7. Voltage Regulation: + 2% (maximum) (No Load to Full Load)\n(standalone applications)",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "0.25 % ≤ 2 % required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.1.C.8",
+        "attribute": "phases and wiring configuration",
+        "operator": "=",
+        "value": "3 Phase, Wye",
+        "quote": "8. Phases: 3 Phase, Wye",
+        "page": 7
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "3 Phase, Wye",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 1,
+          "quote": "Voltage Wye or 600 V",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 7,
+        "quote": "8. Phases: 3 Phase, Wye",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "model proposed COMPLIES (\"3 Phase, Wye\"); evidence not found on the cited page",
+      "confidence": 0,
+      "reason_if_not_sure": "evidence not found on the cited page: the value \"3 Phase, Wye\" is not written in its quote."
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.2.A",
+        "attribute": "generator coupling",
+        "operator": "=",
+        "value": "coupled directly to a generator",
+        "quote": "A. The engine shall be coupled directly to a generator.",
+        "page": 8
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Flexible Disc",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 3,
+          "quote": "Coupling type Flexible Disc",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 8,
+        "quote": "A. The engine shall be coupled directly to a generator.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The alternator uses direct flexible disc coupling to the engine.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.2.B",
+        "attribute": "cylinder count",
+        "operator": "=",
+        "value": "Minimum four cylinders",
+        "quote": "B. Minimum four cylinders.",
+        "page": 8
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "6 Inline",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 2,
+          "quote": "Cylinder arrangement 6 Inline",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 8,
+        "quote": "B. Minimum four cylinders.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The engine has 6 cylinders, meeting the minimum requirement of 4.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.2.D",
+        "attribute": "coolant jacket heater",
+        "operator": "=",
+        "value": "electric heater for maintaining the coolant temperature between 32-38 °C (90-100 °F)",
+        "quote": "D. The engine shall be equipped with electric heater for maintaining the\ncoolant temperature between 32-38 °C (90-100 °F), or as recommended by\nthe manufacturer.",
+        "page": 8
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Block Heater; 3000 W, 208 V / 3250 W, 240 V / 3000 W, 480 V",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Block Heater; 3000 W, 208 V, (select 1 Ph) *",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 8,
+        "quote": "D. The engine shall be equipped with electric heater for maintaining the\ncoolant temperature between 32-38 °C (90-100 °F), or as recommended by\nthe manufacturer.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Block heaters are listed as unselected optional equipment without indication of which voltage option is supplied.",
+      "confidence": 0,
+      "reason_if_not_sure": "Block heaters are listed as unselected optional equipment without indication of which voltage option is supplied."
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.3.A",
+        "attribute": "governor type",
+        "operator": "=",
+        "value": "Isochronous, electronic type",
+        "quote": "A. Isochronous, electronic type.",
+        "page": 8
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Electronic Control, Isochronous",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 2,
+          "quote": "Governor: type, make/model KODEC Electronic Control",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 8,
+        "quote": "A. Isochronous, electronic type.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The governor is an electronic control type with isochronous regulation.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "2.3.B",
+        "attribute": "steady-state speed band",
+        "operator": "=",
+        "value": 0.33,
+        "unit": "%",
+        "quote": "B. Steady-state speed band at 60 Hz shall not exceed plus or minus 0.33%.",
+        "page": 8
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "±0.25%",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 2,
+          "quote": "Frequency regulation, steady state ±0.25%",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 8,
+        "quote": "B. Steady-state speed band at 60 Hz shall not exceed plus or minus 0.33%.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "0.25 % ≤ 0.33 % required",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "2.4.A",
+        "attribute": "lubrication system type",
+        "operator": "=",
+        "value": "Pressurized type",
+        "quote": "A. Pressurized type.",
+        "page": 8
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Full Pressure",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 2,
+          "quote": "Type Full Pressure",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 8,
+        "quote": "A. Pressurized type.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The lubrication system is specified as full pressure type.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R15",
+        "article_ref": "2.4.E",
+        "attribute": "lube oil drain extension",
+        "operator": "=",
+        "value": "Extend lube oil sump drain line out through the skid base and terminate it with a drain valve and plug",
+        "quote": "E. Extend lube oil sump drain line out through the skid base and terminate\nit with a drain valve and plug.",
+        "page": 9
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Oil Drain and Coolant Drain Extension",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 4,
+          "quote": "Oil Drain and Coolant Drain Extension",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "E. Extend lube oil sump drain line out through the skid base and terminate\nit with a drain valve and plug.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Standard features include an oil drain extension.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R16",
+        "article_ref": "2.5.B.1",
+        "attribute": "integral day tank construction",
+        "operator": "=",
+        "value": "welded steel integral day tank with double-wall fuel containment",
+        "quote": "1. Each engine generator shall be provided with a welded steel\nintegral day tank with double-wall\nfuel containment.",
+        "page": 9
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "rectangular secondary containment tank mounts directly to the generator set, below the generator set skid (subbase)",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 6,
+          "quote": "The above-ground rectangular secondary containment\ntank mounts directly to the generator set, below the\ngenerator set skid (subbase).",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 9,
+        "quote": "1. Each engine generator shall be provided with a welded steel\nintegral day tank with double-wall\nfuel containment.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "A double-wall subbase tank is shown as an option, but no specific tank package is selected on the options page.",
+      "confidence": 0,
+      "reason_if_not_sure": "A double-wall subbase tank is shown as an option, but no specific tank package is selected on the options page."
+    },
+    {
+      "req": {
+        "id": "R17",
+        "article_ref": "2.7.A.1",
+        "attribute": "air cleaner restriction indicator",
+        "operator": "=",
+        "value": "Provide an engine-mounted air cleaner with replaceable dry filter and dirty filter indicator",
+        "quote": "1. Provide an engine-mounted air cleaner with replaceable dry filter\nand dirty filter indicator.",
+        "page": 12
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Air Cleaner Restriction Indicator",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Air Cleaner Restriction Indicator",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 12,
+        "quote": "1. Provide an engine-mounted air cleaner with replaceable dry filter\nand dirty filter indicator.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Air cleaner restriction indicator is listed as an unchecked optional accessory.",
+      "confidence": 0,
+      "reason_if_not_sure": "Air cleaner restriction indicator is listed as an unchecked optional accessory."
+    },
+    {
+      "req": {
+        "id": "R18",
+        "article_ref": "2.7.B.2",
+        "attribute": "exhaust muffler grade",
+        "operator": "=",
+        "value": "critical grade type",
+        "quote": "2. Exhaust Muffler: Shall be critical grade type and capable of the\nfollowing noise attenuation:",
+        "page": 12
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Exhaust Silencer, Critical (kits: PA-354894 qty. 1)",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Exhaust Silencer, Critical\n(kits: PA-354894 qty. 1)",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 12,
+        "quote": "2. Exhaust Muffler: Shall be critical grade type and capable of the\nfollowing noise attenuation:",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Critical silencer is listed as an open unselected option on the options schedule.",
+      "confidence": 0,
+      "reason_if_not_sure": "Critical silencer is listed as an open unselected option on the options schedule."
+    },
+    {
+      "req": {
+        "id": "R19",
+        "article_ref": "2.8.C",
+        "attribute": "starting battery type",
+        "operator": "=",
+        "value": "lead-acid high discharge rate type",
+        "quote": "C. Batteries shall be lead-acid high discharge rate\ntype.",
+        "page": 14
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "2, 925, WET / Battery, 2/12V, Wet",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Battery, 2/12V, Wet",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 14,
+        "quote": "C. Batteries shall be lead-acid high discharge rate\ntype.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Wet lead-acid batteries are offered under available options but the option is unchecked.",
+      "confidence": 0,
+      "reason_if_not_sure": "Wet lead-acid batteries are offered under available options but the option is unchecked."
+    },
+    {
+      "req": {
+        "id": "R20",
+        "article_ref": "2.8.D.1",
+        "attribute": "battery charger",
+        "operator": "=",
+        "value": "current-limiting battery charger, conforming to UL 1236",
+        "quote": "1. A current-limiting battery charger, conforming to UL 1236, shall be\nprovided and shall automatically recharge the batteries.",
+        "page": 14
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Battery Charger",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Battery Charger",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 14,
+        "quote": "1. A current-limiting battery charger, conforming to UL 1236, shall be\nprovided and shall automatically recharge the batteries.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The battery charger is listed as an available option with an unchecked box.",
+      "confidence": 0,
+      "reason_if_not_sure": "The battery charger is listed as an available option with an unchecked box."
+    },
+    {
+      "req": {
+        "id": "R21",
+        "article_ref": "2.11.A",
+        "attribute": "generator construction",
+        "operator": "=",
+        "value": "Synchronous, amortisseur windings, bracket-bearing, self-venting, rotating-field type",
+        "quote": "A. Synchronous, amortisseur windings, bracket-bearing, self-venting,\nrotating-field type connected directly to the engine.",
+        "page": 14
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "4-Pole, Rotating-Field, Full amortisseur windings, Self-ventilated",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 3,
+          "quote": "Type 4-Pole, Rotating-Field",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 14,
+        "quote": "A. Synchronous, amortisseur windings, bracket-bearing, self-venting,\nrotating-field type connected directly to the engine.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The alternator meets the rotating-field, amortisseur winding, and self-ventilated requirements.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R22",
+        "article_ref": "2.11.G",
+        "attribute": "excitation system",
+        "operator": "=",
+        "value": "brushless excitation system or static-exciter-regulator assembly",
+        "quote": "G. Furnished with brushless excitation system or static-exciter-regulator\nassembly.",
+        "page": 15
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Brushless, Permanent-Magnet Pilot Exciter",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 3,
+          "quote": "Exciter type Brushless, Permanent-Magnet Pilot Exciter",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 15,
+        "quote": "G. Furnished with brushless excitation system or static-exciter-regulator\nassembly.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The alternator features a brushless permanent-magnet pilot exciter.",
+      "confidence": 0.71
+    },
+    {
+      "req": {
+        "id": "R23",
+        "article_ref": "2.12.A",
+        "attribute": "circuit breaker rating and trip unit",
+        "operator": "=",
+        "value": "molded-case, electronic-trip type, and 100% rated, complying with UL 489. Tripping characteristics shall be adjustable long-time and short-time delay and instantaneous",
+        "quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type,\nand 100% rated, complying with UL 489. Tripping characteristics shall\nbe adjustable long-time and short-time delay and instantaneous.",
+        "page": 15
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Electronic Trip with Short Time (LSI), 100% Rating",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Electronic Trip with Short Time (LSI)",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 15,
+        "quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type,\nand 100% rated, complying with UL 489. Tripping characteristics shall\nbe adjustable long-time and short-time delay and instantaneous.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Electronic LSI trip and 100% rating are listed as available options, but no selection has been marked.",
+      "confidence": 0,
+      "reason_if_not_sure": "Electronic LSI trip and 100% rating are listed as available options, but no selection has been marked."
+    },
+    {
+      "req": {
+        "id": "R24",
+        "article_ref": "2.14.A",
+        "attribute": "remote manual stop station",
+        "operator": "=",
+        "value": "red mushroom-head push-button switch per NFPA 110",
+        "quote": "A. Shall be provided per NFPA 110, and shall be a red mushroom-head push-\nbutton switch.",
+        "page": 21
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Remote Emergency Stop Switch",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Remote Emergency Stop Switch",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 21,
+        "quote": "A. Shall be provided per NFPA 110, and shall be a red mushroom-head push-\nbutton switch.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The remote emergency stop switch is listed as an unchecked available option.",
+      "confidence": 0,
+      "reason_if_not_sure": "The remote emergency stop switch is listed as an unchecked available option."
+    },
+    {
+      "req": {
+        "id": "R25",
+        "article_ref": "2.15.A",
+        "attribute": "remote annunciator panel",
+        "operator": "=",
+        "value": "remote annunciator panel shall be installed",
+        "quote": "A. A remote annunciator panel shall be installed at location as shown on the drawings.",
+        "page": 21
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Remote Serial Annunciator Panel",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Remote Serial Annunciator Panel",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 21,
+        "quote": "A. A remote annunciator panel shall be installed at location as shown on the drawings.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The remote serial annunciator panel is an unchecked option on the submittal sheet.",
+      "confidence": 0,
+      "reason_if_not_sure": "The remote serial annunciator panel is an unchecked option on the submittal sheet."
+    },
+    {
+      "req": {
+        "id": "R26",
+        "article_ref": "2.16.A",
+        "attribute": "sound-attenuated enclosure",
+        "operator": "=",
+        "value": "outdoor weatherproof enclosure",
+        "quote": "A. The engine generator and related equipment shall be housed in an\noutdoor weatherproof enclosure.",
+        "page": 21
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "Sound Level 1, 2, or 3 Enclosure",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 5,
+          "quote": "Sound Level 1 Enclosure/Fuel Tank Package",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 21,
+        "quote": "A. The engine generator and related equipment shall be housed in an\noutdoor weatherproof enclosure.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "Sound-attenuated enclosure packages are available options but no specific enclosure option is selected.",
+      "confidence": 0,
+      "reason_if_not_sure": "Sound-attenuated enclosure packages are available options but no specific enclosure option is selected."
+    },
+    {
+      "req": {
+        "id": "R27",
+        "article_ref": "2.16.E",
+        "attribute": "enclosure wind load rating",
+        "operator": "=",
+        "value": "suitable for winds up to 193 km/h (120 miles per hour)",
+        "quote": "Enclosure shall be suitable for winds up\nto 193 km/h (120 miles per hour)",
+        "page": 21
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "150 mph (241 kph) / 200 mph (322 kph)",
+        "source": {
+          "doc": "g5625.pdf",
+          "page": 6,
+          "quote": "Sound level 1 enclosure is designed to 150 mph (241 kph)\nwind load rating.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 21,
+        "quote": "Enclosure shall be suitable for winds up\nto 193 km/h (120 miles per hour)",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "All offered enclosure options are rated for at least 150 mph (241 kph), exceeding the required 120 mph.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R28",
+        "article_ref": "2.17.A",
+        "attribute": "spare parts filters",
+        "operator": "=",
+        "value": "Six lubricating oil filters, six primary fuel oil filters, six secondary fuel oil filters, six intake air filters",
+        "quote": "A. For each engine generator:\n1. Six lubricating oil filters.\n2. Six primary fuel oil filters.\n3. Six secondary fuel oil filters.\n4. Six intake air filters.",
+        "page": 22
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "VA_263213_STANDBY__SYNTHETIC-ALTERED.pdf",
+        "page": 22,
+        "quote": "A. For each engine generator:\n1. Six lubricating oil filters.\n2. Six primary fuel oil filters.\n3. Six secondary fuel oil filters.\n4. Six intake air filters.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not indicate the provision of spare oil, fuel, or air filters.",
+      "confidence": 0.85
+    }
+  ],
+  "summary": {
+    "complies": 15,
+    "deviates": 1,
+    "missing": 1,
+    "not_sure": 11,
+    "coverage": 0.61
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.1.A",
+      "text": "This section specifies the furnishing, installation, connection, and\ntesting of the engine generator(s) and all related components.",
+      "page": 1,
+      "reason": "General description and administrative scope of work statement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.3.A",
+      "text": "Quality assurance shall be in accordance with Paragraph, QUALIFICATIONS\n(PRODUCTS AND SERVICES), in Section 26 05 11, REQUIREMENTS FOR\nELECTRICAL INSTALLATIONS.",
+      "page": 1,
+      "reason": "Administrative cross-reference to general qualifications.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.A",
+      "text": "Factory Tests shall be performed in the factory by the equipment manufacturer.",
+      "page": 2,
+      "reason": "Factory testing procedure/administrative execution requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.A",
+      "text": "Factory Tests shall comply with all Factory Tests requirements stated in Section 26 05 11, REQUIREMENTS FOR ELECTRICAL INSTALLATIONS, and the requirements stated in this section.",
+      "page": 2,
+      "reason": "Testing procedure reference to Section 26 05 11",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.B",
+      "text": "Load Test: Shall include two hours while the engine generator is delivering 100% of the specified kW",
+      "page": 2,
+      "reason": "Factory test procedure / execution requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.B",
+      "text": "and four hours while the engine generator is delivering 80% of the specified kW.",
+      "page": 2,
+      "reason": "Factory test procedure / execution requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.B",
+      "text": "During this test, record the following data at 20-minute intervals:",
+      "page": 2,
+      "reason": "Factory test data recording procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.C",
+      "text": "Cold Start Test: Record time required for the engine generator to develop specified voltage, frequency, and kW load from a standstill condition with engine at ambient temperature.",
+      "page": 2,
+      "reason": "Factory test procedure / execution requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.4.D",
+      "text": "The manufacturer shall furnish fuel, load banks, testing instruments, and all other equipment necessary to perform these tests.",
+      "page": 2,
+      "reason": "Manufacturer scope / testing procedure requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A",
+      "text": "Submit in accordance with Paragraph, SUBMITTALS, in Section 26 05 11, REQUIREMENTS FOR ELECTRICAL INSTALLATIONS, and the following requirements:",
+      "page": 2,
+      "reason": "Submittal administrative procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1.a",
+      "text": "Submit sufficient information to demonstrate compliance with drawings and specifications.",
+      "page": 2,
+      "reason": "Submittal administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.1.b",
+      "text": "Scaled drawings, showing plan views, side views, elevations, and cross-sections.",
+      "page": 2,
+      "reason": "Submittal administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.2.a",
+      "text": "Control system diagrams, control sequence diagrams or tables, wiring diagrams, interconnections diagrams (between local control cubicles, remote annunciator panels, remote monitoring panels, and fuel storage tanks, as applicable), and other like items.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3.a",
+      "text": "Published ratings, catalog cuts, pictures, and manufacturer’s specifications for engine generator, governor, voltage regulator, radiator, muffler, dampers, day tank, pumps, fuel tank, batteries and charger, jacket heaters, torsional vibration, and control and supervisory equipment.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3.b",
+      "text": "Description of operation.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3.c",
+      "text": "Short-circuit current capacity and subtransient reactance.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.3.d",
+      "text": "Sound power level data.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.4.a",
+      "text": "Calculated performance derations appropriate to installed environment.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5.a",
+      "text": "When submitting the shop drawings, submit complete maintenance and operating manuals, to include the following:",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5.a.1",
+      "text": "Technical data sheets.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5.a.2",
+      "text": "Wiring diagrams.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5.a.3",
+      "text": "Include information for testing, repair, troubleshooting, and factory recommended periodic maintenance procedures and frequency.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5.a.4",
+      "text": "Provide a replacement and spare parts list. Include a list of tools and instruments for testing and maintenance purposes.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.5.b",
+      "text": "If changes have been made to the maintenance and operating manuals originally submitted, submit updated maintenance and operating manuals two weeks prior to the final inspection.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.6.a",
+      "text": "Submit certified factory test reports for approval.",
+      "page": 3,
+      "reason": "Submittal procedure / administrative requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.7.b",
+      "text": "Prior to installation of the engine generator at the job site, submit certified factory test data.",
+      "page": 4,
+      "reason": "Submittal procedure / administrative timing requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.7.c.1",
+      "text": "Certification by the manufacturer that the engine generators conform to the requirements of the drawings and specifications.",
+      "page": 4,
+      "reason": "Administrative certification submittal procedure",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.A.7.c.2",
+      "text": "Certification by the Contractor that the engine generators have been properly installed, adjusted, and tested.",
+      "page": 4,
+      "reason": "Field execution and contractor closeout certification",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.A",
+      "text": "Engine generators shall withstand shipping and handling stresses in addition to the electrical and mechanical stresses which occur during operation of the system.",
+      "page": 5,
+      "reason": "Shipping and handling requirement cannot be checked on a product submittal data sheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.A",
+      "text": "Protect radiator core with wood sheet.",
+      "page": 5,
+      "reason": "Packaging/protection requirement for delivery cannot be checked on a product data sheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.6.B",
+      "text": "Store the engine generators in a location approved by the Resident Engineer/COR.",
+      "page": 5,
+      "reason": "Field storage procedure cannot be verified via product submittal data sheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.7.A",
+      "text": "Job conditions shall conform to the arrangements and details shown on the drawings.",
+      "page": 5,
+      "reason": "Value is only as shown on the drawings with no specific value in the spec.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.7.A",
+      "text": "The dimensions, enclosures, and arrangements of the engine generator system shall permit the operating personnel to safely and conveniently operate and maintain the system in the space designated for installation.",
+      "page": 5,
+      "reason": "Space layout and operational clearance cannot be verified on a standard product data sheet alone.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.1.F",
+      "text": "Connections between components of the system shall conform to the\nrecommendations of the manufacturer.",
+      "page": 7,
+      "reason": "General conformity statement without specific testable criteria",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.B.3",
+      "text": "Secure, pipe, and connect the tank adequately for maximum protection from fire hazards, including oil leaks.",
+      "page": 9,
+      "reason": "Installation/execution requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.B.4",
+      "text": "Terminate the vent piping outdoors with mushroom vent cap.",
+      "page": 9,
+      "reason": "Field piping installation requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.B.6",
+      "text": "Day tank and engine supply line elevations shall be below the elevation of the injector return outlet on the engine.",
+      "page": 10,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.5.C.1",
+      "text": "When the fuel is used for cooling components of the fuel injection system, the engine's fuel return line shall be returned to the main storage tank, rather than the day tank.",
+      "page": 10,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.5.D.1",
+      "text": "The engine and the day tank as shown on the drawings.",
+      "page": 10,
+      "reason": "Routing and configuration is as shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.D.2",
+      "text": "The day tank and the supply and return connections at the underground storage tank as shown on the drawings.",
+      "page": 10,
+      "reason": "Routing and configuration is as shown on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.7.B.3",
+      "text": "Pressure drop in the complete exhaust system shall be small enough for satisfactory operation of the engine generator while it is delivering 100% of its specified rating.",
+      "page": 12,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.7.B.4",
+      "text": "Pipe size from muffler to air discharge shall be two pipe sizes larger than engine exhaust pipe.",
+      "page": 12,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.7.E.2",
+      "text": "Insulation shall be as specified in Section 23 07 11, HVAC, PLUMBING, AND BOILER PLANT INSULATION.",
+      "page": 13,
+      "reason": "Cross-reference to another specification section; specific criteria not detailed here.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.8.C.4",
+      "text": "Battery racks shall be metal with an alkali-resistant finish and\nthermal insulation, and secured to the floor.",
+      "page": 14,
+      "reason": "Installation/mounting requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.13.B.4",
+      "text": "Coordinate controls with the automatic transfer switches shown on the drawings so that the systems will operate as specified.",
+      "page": 16,
+      "reason": "Coordination procedure between systems as shown on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.13.B.5.c",
+      "text": "Panels shall be wall-mounted or incorporated in other equipment as indicated on the drawings or as specified.",
+      "page": 16,
+      "reason": "Mounting arrangement as indicated on drawings.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.13.B.10",
+      "text": "The manufacturer shall coordinate the interconnection and programming of the generator controls with all related equipment, including automatic transfer switches.",
+      "page": 16,
+      "reason": "Coordination and programming requirement between equipment.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.13.C.3.h",
+      "text": "Install the audible alarm just outside the engine generator room in a location as directed by the Resident Engineer/COR.",
+      "page": 19,
+      "reason": "Field installation requirement directed by Resident Engineer/COR.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.14.B",
+      "text": "Shall be connected to the main generator control panel to provide emergency shutdown of the generator.",
+      "page": 21,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.14.C",
+      "text": "Shall be located outside the room housing the generator.",
+      "page": 21,
+      "reason": "Field location requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.17.A.1",
+      "text": "Six lubricating oil filters.",
+      "page": 22,
+      "reason": "Maintenance spare parts provision; not verifiable on product datasheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.17.A.2",
+      "text": "Six primary fuel oil filters.",
+      "page": 22,
+      "reason": "Maintenance spare parts provision; not verifiable on product datasheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.17.A.3",
+      "text": "Six secondary fuel oil filters.",
+      "page": 22,
+      "reason": "Maintenance spare parts provision; not verifiable on product datasheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.17.A.4",
+      "text": "Six intake air filters.",
+      "page": 22,
+      "reason": "Maintenance spare parts provision; not verifiable on product datasheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.17.B.1",
+      "text": "Three complete sets of fuses.",
+      "page": 22,
+      "reason": "Maintenance spare parts provision; not verifiable on product datasheet.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.17.C.1",
+      "text": "Three complete sets of fuses, if applicable.",
+      "page": 22,
+      "reason": "Maintenance spare parts provision; not verifiable on product datasheet.",
+      "needs": "none"
+    }
+  ],
+  "cost_usd": 0.047564,
+  "latency_ms": 41326
+}

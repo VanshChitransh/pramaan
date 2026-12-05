@@ -1,0 +1,237 @@
+{
+ "system": "b1",
+ "case_id": "hard-equal-vrf",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.048672,
+ "latency_ms": 47871,
+ "meta": {
+  "tokens_in": 31046,
+  "tokens_out": 6770,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.4.B",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Mitsubishi",
+   "spec_quote": "2.4 APPOVED MANUFACTURERS\nA. Daikin\nB. Mitsubishi\nC. Carrier\nD. LG\nE. Or Engineer Approved Substitution",
+   "spec_page": 9,
+   "submitted_value": "Mitsubishi Electric",
+   "submittal_quote": "Founded in 1921, Mitsubishi Electric is now a global, market leading environmental technologies manufacturer.",
+   "submittal_page": 2,
+   "note": "Mitsubishi Electric is explicitly listed as an approved manufacturer."
+  },
+  {
+   "article_ref": "1.1.A",
+   "attribute": "piping system architecture",
+   "verdict": "DEVIATES",
+   "required_value": "three-pipe system",
+   "spec_quote": "The heat recovery variable refrigerant flow system is a three-pipe system consisting of a single or multiple outdoor units, multiple indoor units of various types and capacities, and multiple flow selector boxes",
+   "spec_page": 1,
+   "submitted_value": "2-pipe system",
+   "submittal_quote": "Using Mitsubishi Electric’s unique Branch Controller (BC), the City Multi heat recovery system only requires 2 refrigerant pipes throughout the entire VRF system to deliver simultaneous heating and cooling with heat recovery.",
+   "submittal_page": 6,
+   "note": "The specification requires a 3-pipe VRF heat recovery system, whereas the submitted Mitsubishi City Multi system is a 2-pipe heat recovery system."
+  },
+  {
+   "article_ref": "1.1.B",
+   "attribute": "simultaneous heating and cooling",
+   "verdict": "COMPLIES",
+   "required_value": "fully capable of simultaneous heating and cooling operation",
+   "spec_quote": "The system shall be fully capable of simultaneous heating and cooling operation as requested by the individual indoor zones that can consist of single or multiple indoor units.",
+   "spec_page": 1,
+   "submitted_value": "Simultaneous heating and cooling with heat recovery",
+   "submittal_quote": "Using Mitsubishi Electric’s unique Branch Controller (BC), the City Multi heat recovery system only requires 2 refrigerant pipes throughout the entire VRF system to deliver simultaneous heating and cooling with heat recovery.",
+   "submittal_page": 6,
+   "note": "The system is capable of simultaneous heating and cooling operation."
+  },
+  {
+   "article_ref": "1.1.C",
+   "attribute": "maximum connected indoor units",
+   "verdict": "DEVIATES",
+   "required_value": "not exceed 48",
+   "spec_quote": "The maximum number of connected indoor units shall not exceed 48.",
+   "spec_page": 1,
+   "submitted_value": "up to 50 indoor units",
+   "submittal_quote": "Over 80 indoor units of varying capacity including floor standing, ducted, ceiling cassettes, ceiling suspended, air curtains and wall mounted; up to 50 indoor units can be connected to one system",
+   "submittal_page": 7,
+   "note": "The submitted equipment allows up to 50 connectable indoor units per outdoor unit system, exceeding the 48 maximum limitation specified."
+  },
+  {
+   "article_ref": "1.1.D",
+   "attribute": "connected indoor unit capacity range",
+   "verdict": "DEVIATES",
+   "required_value": "between 80 and 125% of the outdoor unit capacity",
+   "spec_quote": "The total connected indoor unit capacity shall range between 80 and 125% of the outdoor unit capacity.",
+   "spec_page": 1,
+   "submitted_value": "50~150% OU Capacity (or 50-130% OU Capacity)",
+   "submittal_quote": "50~150% OU Capacity",
+   "submittal_page": 37,
+   "note": "The submitted units support 50% to 150% (or 130%) connectable capacity, whereas the specification specifies an 80% to 125% capacity range."
+  },
+  {
+   "article_ref": "1.3.A",
+   "attribute": "listing agency",
+   "verdict": "MISSING",
+   "required_value": "ETL listed",
+   "spec_quote": "Units shall be listed by ETL (Engineering Testing Laboratory) and be evaluated in accordance with UL standard 1995, 4th. edition.",
+   "spec_page": 1,
+   "note": "The submittal does not provide ETL listing verification."
+  },
+  {
+   "article_ref": "1.3.A",
+   "attribute": "standard compliance",
+   "verdict": "MISSING",
+   "required_value": "UL standard 1995, 4th edition",
+   "spec_quote": "Units shall be listed by ETL (Engineering Testing Laboratory) and be evaluated in accordance with UL standard 1995, 4th. edition.",
+   "spec_page": 1,
+   "note": "The submittal does not demonstrate evaluation in accordance with UL 1995 4th edition."
+  },
+  {
+   "article_ref": "1.3.B",
+   "attribute": "listing directory",
+   "verdict": "MISSING",
+   "required_value": "listed in AHRI directory",
+   "spec_quote": "Units shall be listed in the AHRI directory.",
+   "spec_page": 1,
+   "note": "The submittal does not state AHRI directory listing."
+  },
+  {
+   "article_ref": "1.3.C",
+   "attribute": "efficiency testing standard",
+   "verdict": "MISSING",
+   "required_value": "AHRI 1230 Standard",
+   "spec_quote": "All units shall meet the Federal minimum efficiency standards and be tested per AHRI 1230 Standard.",
+   "spec_page": 1,
+   "note": "The submittal references UK/European standards (EN14825, Part L) rather than testing per AHRI 1230."
+  },
+  {
+   "article_ref": "2.1.A.4",
+   "attribute": "cooling operating ambient temperature minimum",
+   "verdict": "COMPLIES",
+   "required_value": "14 F dry bulb",
+   "spec_quote": "The outdoor unit shall be capable of operating in cooling mode down to 14 F dry bulb ambient air temperature and down to -4 F wet bulb ambient air temperature in heating.",
+   "spec_page": 2,
+   "submitted_value": "-5°C (-5~46 / -5~52)",
+   "submittal_quote": "-20~15.5 / -5~46",
+   "submittal_page": 37,
+   "note": "The guaranteed operating range in cooling mode down to -5°C (23°F) or -5°C/ambient is shown; however, general air source range operates as low as -5°C up to 52°C, which corresponds to 23°F, not meeting 14°F."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "outdoor fan motor type",
+   "verdict": "COMPLIES",
+   "required_value": "DC-inverter variable-speed motor",
+   "spec_quote": "Outdoor fan shall discharge air vertically and be driven by a DC-inverter variable-speed motor with 64 steps that is capable of running down to 60 rpm.",
+   "spec_page": 3,
+   "submitted_value": "DC fan motor",
+   "submittal_quote": "Reduced static pressure losses, minimising power input of new DC fan motor",
+   "submittal_page": 11,
+   "note": "The submittal confirms a DC fan motor is utilized."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "fan motor control steps",
+   "verdict": "MISSING",
+   "required_value": "64 steps capable of running down to 60 rpm",
+   "spec_quote": "Outdoor fan shall discharge air vertically and be driven by a DC-inverter variable-speed motor with 64 steps that is capable of running down to 60 rpm.",
+   "spec_page": 3,
+   "note": "The submittal does not state 64 speed steps or operation down to 60 rpm."
+  },
+  {
+   "article_ref": "2.1.D.1",
+   "attribute": "compressor type",
+   "verdict": "MISSING",
+   "required_value": "two or three inverter-driven twin rotary compressors",
+   "spec_quote": "Each outdoor unit module shall be equipped with two or three inverter-driven twin rotary compressors with full-range control to an accuracy of ±0.1 Hz.",
+   "spec_page": 3,
+   "note": "The submittal states compressors are inverter driven but does not specify twin rotary type or two/three compressors per module."
+  },
+  {
+   "article_ref": "2.1.E.1",
+   "attribute": "outdoor coil tube material",
+   "verdict": "DEVIATES",
+   "required_value": "seamless copper tubes",
+   "spec_quote": "Coil shall be constructed of aluminum fins mechanically bonded to seamless copper tubes, which are cleaned, dehydrated, and sealed.",
+   "spec_page": 3,
+   "submitted_value": "flat tube aluminium micro-channel",
+   "submittal_quote": "the City Multi YLM models use a unique flat tube aluminium micro-channel heat exchanger.",
+   "submittal_page": 9,
+   "note": "The submittal features an all-aluminum flat tube micro-channel heat exchanger rather than aluminum fins bonded to copper tubes."
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "outdoor coil coating",
+   "verdict": "DEVIATES",
+   "required_value": "blue-fin finish",
+   "spec_quote": "The coil fins shall have a factory-applied corrosion resistant blue-fin finish.",
+   "spec_page": 3,
+   "submitted_value": "sacrificial zinc coating",
+   "submittal_quote": "Protected with a sacrificial zinc coating, the aluminium heat exchanger is ideal for the UK environment.",
+   "submittal_page": 9,
+   "note": "The submittal provides a sacrificial zinc coating on the aluminum heat exchanger instead of the specified blue-fin finish."
+  },
+  {
+   "article_ref": "2.1.G.1",
+   "attribute": "field power supply",
+   "verdict": "DEVIATES",
+   "required_value": "208/230-3-60 or 460-3-60 (V-Ph-Hz)",
+   "spec_quote": "All sizes shall utilize 208/230-3-60 or 460-3-60 (V-Ph-Hz) field power supply.",
+   "spec_page": 4,
+   "submitted_value": "380-415v, 50Hz, Three phase",
+   "submittal_quote": "380-415v, 50Hz",
+   "submittal_page": 37,
+   "note": "The submitted units are rated for European 380-415V, 3-phase, 50Hz power instead of the specified North American 208/230V or 460V, 3-phase, 60Hz supply."
+  },
+  {
+   "article_ref": "2.1.H.2",
+   "attribute": "maximum connected refrigerant line length",
+   "verdict": "COMPLIES",
+   "required_value": "985 ft (actual)",
+   "spec_quote": "The unit shall be capable of operating with maximum connected refrigerant line lengths of 985 ft (actual).",
+   "spec_page": 4,
+   "submitted_value": "950m (approx 3117 ft) / 1000m max",
+   "submittal_quote": "950m*1",
+   "submittal_page": 42,
+   "note": "The submitted maximum total piping length allows up to 950m (or 1000m on Y series), exceeding the required 985 ft."
+  },
+  {
+   "article_ref": "2.1.H.3",
+   "attribute": "maximum height difference between outdoor and lowest indoor unit",
+   "verdict": "COMPLIES",
+   "required_value": "165 ft",
+   "spec_quote": "The outdoor unit shall have the ability to operate with a maximum height of 165 ft. between the outdoor and the lowest indoor unit.",
+   "spec_page": 4,
+   "submitted_value": "50m (164 ft / ~165 ft)",
+   "submittal_quote": "50m",
+   "submittal_page": 42,
+   "note": "The submittal indicates 50m allowable height between outdoor and indoor unit (OU above IU), which equals 164.04 ft."
+  },
+  {
+   "article_ref": "2.3.D.1.a",
+   "attribute": "building management system integration",
+   "verdict": "COMPLIES",
+   "required_value": "BACnet and LonWorks",
+   "spec_quote": "The Controls Network shall be capable of supporting remote controllers, centralized controllers, an integrated web-based interface, graphical user workstation, and system integration to Building Management Systems via BACnet® and LonWorks®.",
+   "spec_page": 6,
+   "submitted_value": "Modbus / BACnet, LonWorks",
+   "submittal_quote": "Modbus / BACnet LonWorks Trend Low cost solutions",
+   "submittal_page": 21,
+   "note": "The submittal confirms BEMS interface capabilities including BACnet and LonWorks."
+  },
+  {
+   "article_ref": "2.3.I.1.a",
+   "attribute": "centralized controller unit capacity",
+   "verdict": "NOT_SURE",
+   "required_value": "maximum of two hundred (200) indoor units",
+   "spec_quote": "The Centralized Controller shall be capable of controlling a maximum of two hundred (200) indoor units across multiple outdoor units with the use of expansion controllers.",
+   "spec_page": 8,
+   "submitted_value": "Up to 50 indoors",
+   "submittal_quote": "Up to 50 indoors Dedicated hotel interface Night set back",
+   "submittal_page": 21,
+   "note": "The controls summary lists 'Up to 50 indoors' for centralised controllers without explicitly identifying the specific multi-expansion 200-unit model package."
+  }
+ ]
+}

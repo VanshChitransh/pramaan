@@ -1,0 +1,423 @@
+{
+ "system": "ours_v1",
+ "case_id": "PB01",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "3.A",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Square D (NF, NQ, or I-line Series), Eaton /Cutler-Hammer (PRL Series), or General Electric (Series A or CCB)",
+   "spec_quote": "Approved Manufacturers:\nSquare D (NF, NQ, or I-line Series)\nEaton /Cutler-Hammer (PRL Series)\nGeneral Electric (Series A or CCB)",
+   "spec_page": 1,
+   "submitted_value": "Square D by Schneider Electric, NF panelboard",
+   "submittal_quote": "Manufacturer: Square D by Schneider Electric\nProduct: NF panelboard, 480Y/277 Vac (Digest section 9 pages attached)",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "Square D by Schneider Electric, NF panelboard is a listed manufacturer (Square D (NF, NQ, or I-line Series))"
+  },
+  {
+   "article_ref": "3.B",
+   "attribute": "phase bus material",
+   "verdict": "DEVIATES",
+   "required_value": "copper",
+   "spec_quote": "Provide full length 75oC copper busbars, ratings as required.",
+   "spec_page": 1,
+   "submitted_value": "Tin-plated aluminum",
+   "submittal_quote": "Phase bus Tin-plated aluminum (standard interior, no C suffix)",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Specification requires copper busbars, but submittal specifies tin-plated aluminum."
+  },
+  {
+   "article_ref": "3.B",
+   "attribute": "subfeed lugs",
+   "verdict": "COMPLIES",
+   "required_value": "not permitted",
+   "spec_quote": "Subfeed lug arrangements are not permitted.",
+   "spec_page": 1,
+   "submitted_value": "None",
+   "submittal_quote": "Sub-feed / feed-through lugs None",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "No subfeed or feed-through lugs are provided."
+  },
+  {
+   "article_ref": "3.C",
+   "attribute": "neutral bus material",
+   "verdict": "DEVIATES",
+   "required_value": "copper",
+   "spec_quote": "Provide full length 75oC copper neutral busbar.",
+   "spec_page": 1,
+   "submitted_value": "aluminum",
+   "submittal_quote": "Neutral 100% rated, aluminum, solid neutral included with interior",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Specification requires copper neutral busbar, but submittal specifies aluminum."
+  },
+  {
+   "article_ref": "3.C",
+   "attribute": "neutral bus capacity",
+   "verdict": "DEVIATES",
+   "required_value": "200",
+   "spec_quote": "Panelboards feeding computer equipment shall be provided with 200% neutral bus and shall have neutral conductors sized appropriately.",
+   "spec_page": 1,
+   "submitted_value": "100% rated",
+   "submittal_quote": "Neutral 100% rated, aluminum, solid neutral included with interior",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "100 % ≠ 200 % required"
+  },
+  {
+   "article_ref": "3.D",
+   "attribute": "ground bus material",
+   "verdict": "DEVIATES",
+   "required_value": "copper",
+   "spec_quote": "Provide copper ground bus. Lugs shall be provided and sized appropriately for each out-going circuit.",
+   "spec_page": 1,
+   "submitted_value": "Aluminum",
+   "submittal_quote": "Ground bar Aluminum equipment ground bar kit PK27GTA",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "Specification requires copper ground bus, but submittal provides an aluminum ground bar kit."
+  },
+  {
+   "article_ref": "3.E",
+   "attribute": "main circuit breaker installation",
+   "verdict": "COMPLIES",
+   "required_value": "factory installed",
+   "spec_quote": "Provide a factory installed main circuit breaker in all panelboards. Branch mounted main circuit breakers are not permitted.",
+   "spec_page": 1,
+   "submitted_value": "factory assembled",
+   "submittal_quote": "Main breaker JGL36225 PowerPacT J, 225 A, 3 pole, factory assembled",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "Main circuit breaker is factory assembled in the panelboard."
+  },
+  {
+   "article_ref": "3.F",
+   "attribute": "branch circuit breaker mounting type",
+   "verdict": "COMPLIES",
+   "required_value": "bolt-on type",
+   "spec_quote": "Circuit breakers shall be thermal-magnetic, molded-case bolt-on type with permanent inverse time-current overload and instantaneous magnetic tripping units",
+   "spec_page": 1,
+   "submitted_value": "bolt-on",
+   "submittal_quote": "Branch breakers EGB bolt-on E-frame thermal-magnetic, 35 kA at 480Y/277 V",
+   "submittal_page": 1,
+   "confidence": 0.71,
+   "note": "Branch circuit breakers are bolt-on thermal-magnetic molded case circuit breakers."
+  },
+  {
+   "article_ref": "3.F",
+   "attribute": "branch breaker HACR rating",
+   "verdict": "COMPLIES",
+   "required_value": "suited for load / HACR",
+   "spec_quote": "suited for the particular load which they serve. (i.e. HACR for heating, air conditioning, and refrigerating equipment, etc.).",
+   "spec_page": 1,
+   "submitted_value": "UL Listed as HACR Type",
+   "submittal_quote": "NOTE: All EDB, EGB, and EJB circuit breakers are UL Listed as HACR Type.",
+   "submittal_page": 4,
+   "confidence": 0.74,
+   "note": "Submitted branch circuit breakers are UL listed as HACR type."
+  },
+  {
+   "article_ref": "3.F",
+   "attribute": "plug-in assemblies",
+   "verdict": "COMPLIES",
+   "required_value": "not permitted",
+   "spec_quote": "Plug-in assemblies are not permitted.",
+   "spec_page": 1,
+   "submitted_value": "bolt-on",
+   "submittal_quote": "Branch breakers EGB bolt-on E-frame thermal-magnetic, 35 kA at 480Y/277 V",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Bolt-on breakers are provided rather than plug-in assemblies."
+  },
+  {
+   "article_ref": "3.L",
+   "attribute": "spare space capacity",
+   "verdict": "NOT_SURE",
+   "required_value": "25% spare capacity for space",
+   "spec_quote": "Provide 25% spare capacity in each panelboard for both demand and space.",
+   "spec_page": 2,
+   "submitted_value": "6 spaces (14.3%)",
+   "submittal_quote": "Circuits 42 circuits: 36 poles with breakers, 6 spaces",
+   "submittal_page": 1,
+   "confidence": 0,
+   "note": "model proposed DEVIATES (\"6 spaces (14.3%)\"); evidence not found on the cited page | evidence not found on the cited page: the value \"6 spaces (14.3%)\" is not written in its quote."
+  },
+  {
+   "article_ref": "3.M",
+   "attribute": "trim front type",
+   "verdict": "DEVIATES",
+   "required_value": "door-in-door / hinged trim",
+   "spec_quote": "Provide door-in-door / hinged trim for all panels.",
+   "spec_page": 2,
+   "submitted_value": "standard trim front NC56S (screw-on cover, no hinged door)",
+   "submittal_quote": "standard trim front NC56S (screw-on cover, no hinged door)",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "A screw-on cover without a hinged door is submitted instead of door-in-door/hinged trim."
+  },
+  {
+   "article_ref": "3.N",
+   "attribute": "enclosure NEMA rating",
+   "verdict": "COMPLIES",
+   "required_value": "NEMA 1",
+   "spec_quote": "Match NEMA rating of panelboard to associated environment.",
+   "spec_page": 2,
+   "submitted_value": "NEMA Type 1",
+   "submittal_quote": "MH56 box, NEMA Type 1, surface; standard trim front NC56S",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "NEMA 1 = NEMA 1 required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "voltage",
+   "verdict": "COMPLIES",
+   "required_value": "480",
+   "spec_quote": "Panel: LP-5A, 480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 4,
+   "submitted_value": "480Y/277 V",
+   "submittal_quote": "System 480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "480Y/277 V = 480Y/277 V required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "phase and wiring configuration",
+   "verdict": "COMPLIES",
+   "required_value": "3",
+   "spec_quote": "Panel: LP-5A, 480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 4,
+   "submitted_value": "3 phase, 4 wire",
+   "submittal_quote": "System 480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "3-phase = 3-phase required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60",
+   "spec_quote": "Panel: LP-5A, 480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 4,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "System 480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "60 Hz = 60 Hz required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "bus rating",
+   "verdict": "COMPLIES",
+   "required_value": "225",
+   "spec_quote": "Bus rating: 225 A; main: 225 A 3-pole main circuit breaker",
+   "spec_page": 4,
+   "submitted_value": "225 A",
+   "submittal_quote": "Mains 225 A, main circuit breaker interior NF442L2",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "225 A ≥ 225 A required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "main circuit breaker rating",
+   "verdict": "COMPLIES",
+   "required_value": "225",
+   "spec_quote": "Bus rating: 225 A; main: 225 A 3-pole main circuit breaker",
+   "spec_page": 4,
+   "submitted_value": "225 A, 3 pole",
+   "submittal_quote": "Main breaker JGL36225 PowerPacT J, 225 A, 3 pole, factory assembled",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "225 A ≥ 225 A required (offered figure does not say it is a continuous rating)"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "circuit capacity",
+   "verdict": "COMPLIES",
+   "required_value": "42",
+   "spec_quote": "Circuits: 42; short circuit rating: 35 kA RMS symmetrical, fully rated (no series ratings)",
+   "spec_page": 4,
+   "submitted_value": "42 circuits",
+   "submittal_quote": "Circuits 42 circuits: 36 poles with breakers, 6 spaces",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "42 circuits = 42 circuits required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "short-circuit current rating",
+   "verdict": "COMPLIES",
+   "required_value": "35000",
+   "spec_quote": "short circuit rating: 35 kA RMS symmetrical, fully rated (no series ratings)",
+   "spec_page": 4,
+   "submitted_value": "35 kA RMS symmetrical, fully rated",
+   "submittal_quote": "Short circuit rating 35 kA RMS symmetrical, fully rated",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "35,000 A ≥ 35,000 A required"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "mounting",
+   "verdict": "COMPLIES",
+   "required_value": "surface",
+   "spec_quote": "Mounting: surface; location: indoor electrical room (NEMA 1 environment); not service entrance",
+   "spec_page": 4,
+   "submitted_value": "surface",
+   "submittal_quote": "MH56 box, NEMA Type 1, surface; standard trim front NC56S",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Mounting type matches schedule."
+  },
+  {
+   "article_ref": "1.A",
+   "attribute": "Panelboards shall be utilized within electrical distribution system to provide a",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Panelboards shall be utilized within electrical distribution system to provide a central location for sub-feed distribution assemblies and branch circuits to originate.",
+   "spec_page": 1,
+   "note": "General descriptive statement / system design intent"
+  },
+  {
+   "article_ref": "3.G",
+   "attribute": "The use of breakers for switching purposes shall only be utilized with approval ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The use of breakers for switching purposes shall only be utilized with approval from Duke Utility & Engineering Services (DUES).",
+   "spec_page": 1,
+   "note": "Administrative approval requirement"
+  },
+  {
+   "article_ref": "3.J",
+   "attribute": "Load centers shall only be utilized with approval from Duke Utility & Engineerin",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Load centers shall only be utilized with approval from Duke Utility & Engineering services.",
+   "spec_page": 2,
+   "note": "Administrative approval requirement"
+  },
+  {
+   "article_ref": "4.A",
+   "attribute": "All panelboards, both existing and new, associated with the project shall have a",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "All panelboards, both existing and new, associated with the project shall have a panel schedule.",
+   "spec_page": 2,
+   "note": "Submittal and documentation requirement"
+  },
+  {
+   "article_ref": "4.B",
+   "attribute": "Provide load summary and the NEC required monitoring data for all existing to re",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide load summary and the NEC required monitoring data for all existing to remain panelboards being utilized within the project.",
+   "spec_page": 2,
+   "note": "Documentation requirement for existing panelboards"
+  },
+  {
+   "article_ref": "5.A",
+   "attribute": "Neatly train and bundle all feeders and branch circuit conductors . Identify bra",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Neatly train and bundle all feeders and branch circuit conductors . Identify branch circuit inside panelboard and at wiring device with self-adhesive wire tag attached to the wire.",
+   "spec_page": 2,
+   "note": "Installation / field work requirement"
+  },
+  {
+   "article_ref": "5.B",
+   "attribute": "Provide typed panelboard directory. Handwritten directories are not permitted. W",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide typed panelboard directory. Handwritten directories are not permitted. When circuiting at existing panelboard is changed, a new typed circuit directory shall be provided.",
+   "spec_page": 2,
+   "note": "Field execution requirement"
+  },
+  {
+   "article_ref": "5.C",
+   "attribute": "Provide self-adhesive label that indicates the flash boundary and available inci",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide self-adhesive label that indicates the flash boundary and available incident energy at panelboard. Neatly affix label to exterior portion of panelboard door.",
+   "spec_page": 2,
+   "note": "Field labeling requirement"
+  },
+  {
+   "article_ref": "5.D",
+   "attribute": "Perform an infrared camera scan on each panelboard. Open to expose all connectio",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Perform an infrared camera scan on each panelboard. Open to expose all connections.",
+   "spec_page": 2,
+   "note": "Field testing requirement"
+  },
+  {
+   "article_ref": "5.E",
+   "attribute": "Measure and record steady state load currents at each panelboard feeder. If diff",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Measure and record steady state load currents at each panelboard feeder. If difference at any panelboard between phases exceeds 10%, rearrange circuits in panelboard to balance phase loads, unless otherwise noted.",
+   "spec_page": 2,
+   "note": "Field testing / balancing requirement"
+  },
+  {
+   "article_ref": "5.F",
+   "attribute": "Torque all connections to manufacturers recommendations, vacuum, and wipe clean.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Torque all connections to manufacturers recommendations, vacuum, and wipe clean.",
+   "spec_page": 3,
+   "note": "Field execution and cleaning work."
+  },
+  {
+   "article_ref": "5.G",
+   "attribute": "Refer to Section 26 08 01 for Electrical Equipment Acceptance Testing.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Refer to Section 26 08 01 for Electrical Equipment Acceptance Testing.",
+   "spec_page": 3,
+   "note": "Cross-reference to testing specification section."
+  },
+  {
+   "article_ref": "6.A",
+   "attribute": "Provide a certified report that identifies the scanning results for all panelboa",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide a certified report that identifies the scanning results for all panelboards.",
+   "spec_page": 3,
+   "note": "Post-installation as-built certified test report."
+  },
+  {
+   "article_ref": "6.B",
+   "attribute": "Provide electronic copies of as-built panel schedules",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide electronic copies of as-built panel schedules",
+   "spec_page": 3,
+   "note": "Closeout/as-built submittal documentation."
+  },
+  {
+   "article_ref": "6.C",
+   "attribute": "Provide time current curves",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide time current curves",
+   "spec_page": 3,
+   "note": "As-built documentation requirement."
+  },
+  {
+   "article_ref": "6.D",
+   "attribute": "Provide settings of all over-current protective devices",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide settings of all over-current protective devices",
+   "spec_page": 3,
+   "note": "As-built documentation/settings record."
+  }
+ ],
+ "cost_usd": 0.030217,
+ "latency_ms": 34024,
+ "meta": {
+  "spec_usd": 0.05113275,
+  "summary": {
+   "complies": 15,
+   "deviates": 5,
+   "missing": 0,
+   "not_sure": 1,
+   "coverage": 0.95
+  },
+  "manufacturer": "Square D by Schneider Electric, NF panelboard",
+  "replay_ms": 53,
+  "note": "same saved model reading as ours_v2, decided by the v1 code path (noOcr + legacyRecheck); cost = that reading, no OCR"
+ }
+}

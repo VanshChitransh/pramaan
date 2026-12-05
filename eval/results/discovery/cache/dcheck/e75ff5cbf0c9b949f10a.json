@@ -1,0 +1,610 @@
+{
+  "item_id": "26 24 13",
+  "spec_section": "26 24 13",
+  "equipment_type": "Switchboards",
+  "findings": [
+    {
+      "req": {
+        "id": "R01",
+        "article_ref": "2.2",
+        "attribute": "product standard - UL 891",
+        "operator": "=",
+        "value": "UL 891",
+        "quote": "NEMA PB 2 and UL 891.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "UL891 Certified Switchboard",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "UL891 Certified Switchboard",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "NEMA PB 2 and UL 891.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "UL 891 stated in the evidence",
+      "confidence": 0.95
+    },
+    {
+      "req": {
+        "id": "R02",
+        "article_ref": "2.2",
+        "attribute": "product standard - NEMA PB 2",
+        "operator": "=",
+        "value": "NEMA PB 2",
+        "quote": "NEMA PB 2 and UL 891.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "NEMA PB 2 and UL 891.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not state compliance with NEMA PB 2.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R03",
+        "article_ref": "2.2.1.a",
+        "attribute": "voltage rating",
+        "operator": "=",
+        "value": "480Y/277 volts AC",
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "up to 480V",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Voltage Class rating of up to 480V and available in 3 wire or 4 wire configurations.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal lists an unselected voltage class range up to 480V rather than confirming 480Y/277V.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists an unselected voltage class range up to 480V rather than confirming 480Y/277V."
+    },
+    {
+      "req": {
+        "id": "R04",
+        "article_ref": "2.2.1.a",
+        "attribute": "phase and wire configuration",
+        "operator": "=",
+        "value": "three-phase, 4-wire",
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "available in 3 wire or 4 wire configurations",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Voltage Class rating of up to 480V and available in 3 wire or 4 wire configurations.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Voltage rating: 480Y/277 volts AC, three-phase, 4-wire.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal lists both 3-wire and 4-wire configurations without selecting the required configuration.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists both 3-wire and 4-wire configurations without selecting the required configuration."
+    },
+    {
+      "req": {
+        "id": "R05",
+        "article_ref": "2.2.1.b",
+        "attribute": "main bus continuous current rating",
+        "operator": "=",
+        "value": "4000 amperes",
+        "quote": "Continuous current rating of the main bus: 4000 amperes.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "up to 4000 amps",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Available amperages up to 4000 amps.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Continuous current rating of the main bus: 4000 amperes.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal states a product line range up to 4000A without marking the specific rating supplied.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal states a product line range up to 4000A without marking the specific rating supplied."
+    },
+    {
+      "req": {
+        "id": "R06",
+        "article_ref": "2.2.1.c",
+        "attribute": "short-circuit current rating",
+        "operator": "=",
+        "value": "100,000 rms symmetrical amperes",
+        "quote": "Short-circuit current rating: 100,000 rms symmetrical amperes.",
+        "page": 2
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "up to 100kAIC",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Interruption ratings up to 100kAIC.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Short-circuit current rating: 100,000 rms symmetrical amperes.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal indicates available ratings up to 100kAIC without indicating the rating for this project.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal indicates available ratings up to 100kAIC without indicating the rating for this project."
+    },
+    {
+      "req": {
+        "id": "R07",
+        "article_ref": "2.2.1.d",
+        "attribute": "service entrance listing",
+        "operator": "=",
+        "value": "UL listed and labeled as service entrance equipment",
+        "quote": "UL listed and labeled as service entrance equipment.",
+        "page": 2
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "UL listed and labeled as service entrance equipment.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal does not state that the switchboard is UL listed and labeled as service entrance equipment.",
+      "confidence": 0.85
+    },
+    {
+      "req": {
+        "id": "R08",
+        "article_ref": "2.2.2.b",
+        "attribute": "circuit breaker accessibility",
+        "operator": "=",
+        "value": "front accessible",
+        "quote": "All circuit breakers: front accessible.",
+        "page": 2
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Front access only.",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Front access only.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "All circuit breakers: front accessible.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal specifies front access only.",
+      "confidence": 0.75
+    },
+    {
+      "req": {
+        "id": "R09",
+        "article_ref": "2.2.2.d",
+        "attribute": "load connection accessibility",
+        "operator": "=",
+        "value": "rear accessible load connections",
+        "quote": "Front and rear aligned switchboards: rear accessible load connections.",
+        "page": 2
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "Front access only.",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Front access only.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 2,
+        "quote": "Front and rear aligned switchboards: rear accessible load connections.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The spec requires rear accessible load connections, but the submittal specifies front access only.",
+      "confidence": 0.74,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R10",
+        "article_ref": "2.2.2.1.a",
+        "attribute": "enclosure NEMA rating",
+        "operator": "=",
+        "value": [
+          "NEMA 4X"
+        ],
+        "quote": "Enclosure: NEMA ICS 6 Type 4X fabricated entirely of 12 gauge ASTM A240/A240M type 304 or 304L stainless steel.",
+        "page": 3
+      },
+      "verdict": "DEVIATES",
+      "submitted": {
+        "value": "type NEMA 1",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Available in type NEMA 1 for indoor applications.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Enclosure: NEMA ICS 6 Type 4X fabricated entirely of 12 gauge ASTM A240/A240M type 304 or 304L stainless steel.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "NEMA 1 does not provide every NEMA 250 protection of NEMA 4X (missing: dripping water, circulating dust, settling dust, windblown dust, rain/snow/sleet, hosedown, outdoor use, corrosion)",
+      "confidence": 0.93,
+      "verified": true
+    },
+    {
+      "req": {
+        "id": "R11",
+        "article_ref": "2.2.2.1.a",
+        "attribute": "enclosure material",
+        "operator": "=",
+        "value": "12 gauge ASTM A240/A240M type 304 or 304L stainless steel",
+        "quote": "Enclosure: NEMA ICS 6 Type 4X fabricated entirely of 12 gauge ASTM A240/A240M type 304 or 304L stainless steel.",
+        "page": 3
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Enclosure: NEMA ICS 6 Type 4X fabricated entirely of 12 gauge ASTM A240/A240M type 304 or 304L stainless steel.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not specify 12 gauge type 304 or 304L stainless steel enclosure fabrication.",
+      "confidence": 0.83
+    },
+    {
+      "req": {
+        "id": "R12",
+        "article_ref": "2.2.2.2.a",
+        "attribute": "bus bar material and plating",
+        "operator": "=",
+        "value": "copper with silver-plated contact surfaces",
+        "quote": "Bus bars: copper with silver-plated contact surfaces.",
+        "page": 3
+      },
+      "verdict": "NOT_SURE",
+      "submitted": {
+        "value": "tin-plated aluminum or copper busbar",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Fully rated tin-plated aluminum or copper busbar.",
+          "verified": true,
+          "match": "exact"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 3,
+        "quote": "Bus bars: copper with silver-plated contact surfaces.",
+        "verified": true,
+        "match": "exact"
+      },
+      "comparison_text": "The submittal lists tin-plated aluminum or copper options and does not confirm copper with silver-plated contact surfaces.",
+      "confidence": 0,
+      "reason_if_not_sure": "The submittal lists tin-plated aluminum or copper options and does not confirm copper with silver-plated contact surfaces."
+    },
+    {
+      "req": {
+        "id": "R13",
+        "article_ref": "2.2.5.d.8",
+        "attribute": "arc energy reduction switch",
+        "operator": "=",
+        "value": "energy-reducing maintenance switch with local status indicator",
+        "quote": "For electronic trip units that are rated for or can be adjusted to 1,200 amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.",
+        "page": 4
+      },
+      "verdict": "COMPLIES",
+      "submitted": {
+        "value": "Energy reduction maintenance switches for 1200A and above breaker size.",
+        "source": {
+          "doc": "vertiv-powerboardgo-ul891switchboard_datasheet_na-english_sl-80112_r0426.pdf",
+          "page": 1,
+          "quote": "Energy reduction maintenance switches for 1200A and above breaker size.",
+          "verified": true,
+          "match": "normalized"
+        }
+      },
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "For electronic trip units that are rated for or can be adjusted to 1,200 amperes or higher, provide arc energy reduction capability with an energy-reducing maintenance switch with local status indicator.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal includes energy reduction maintenance switches for 1200A and above breaker sizes.",
+      "confidence": 0.72
+    },
+    {
+      "req": {
+        "id": "R14",
+        "article_ref": "2.2.8",
+        "attribute": "space heaters",
+        "operator": "=",
+        "value": "120-volt heaters, 250 watts minimum per switchboard section, thermostatically controlled",
+        "quote": "Provide 120-volt heaters in each switchboard section. Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat located in the section.",
+        "page": 4
+      },
+      "verdict": "MISSING",
+      "spec_source": {
+        "doc": "UFGS_262413_B__SYNTHETIC-ALTERED.pdf",
+        "page": 4,
+        "quote": "Provide 120-volt heaters in each switchboard section. Provide heaters of sufficient capacity to control moisture condensation in the section, 250 watts minimum, and controlled by a thermostat located in the section.",
+        "verified": true,
+        "match": "normalized"
+      },
+      "comparison_text": "The submittal does not include space heaters or thermostats.",
+      "confidence": 0.83
+    }
+  ],
+  "summary": {
+    "complies": 3,
+    "deviates": 2,
+    "missing": 4,
+    "not_sure": 5,
+    "coverage": 0.64
+  },
+  "not_checkable": [
+    {
+      "article_ref": "1.4",
+      "text": "Submit the following in accordance with Section 01 33 00 SUBMITTAL PROCEDURES:",
+      "page": 1,
+      "reason": "Submittal procedural requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.1.a",
+      "text": "Circuit breaker type, interrupting rating, and trip devices, including available settings.",
+      "page": 1,
+      "reason": "Submittal content requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.1.b",
+      "text": "Manufacturer's instruction manuals and published time-current curves (in electronic format) of the main secondary breaker and largest secondary feeder device.",
+      "page": 1,
+      "reason": "Submittal content requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.2",
+      "text": "Include wiring diagrams and installation details of equipment indicating proposed location, layout and arrangement, control panels, accessories, piping, ductwork, and other items that must be shown to ensure a coordinated installation.",
+      "page": 1,
+      "reason": "Shop drawing content requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.3",
+      "text": "Provide equipment, materials, installation, and workmanship in accordance with the mandatory and advisory provisions of NFPA 70 unless more stringent requirements are specified or indicated.",
+      "page": 2,
+      "reason": "Advisory/installation regulatory compliance statement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.4.a",
+      "text": "Have been in satisfactory commercial or industrial use for 2 years prior to bid opening including applications of equipment and materials under similar circumstances and of similar size.",
+      "page": 2,
+      "reason": "Manufacturer prior operational history requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.4.b",
+      "text": "Have been on sale on the commercial market through advertisements, manufacturers' catalogs, or brochures during the 2-year period.",
+      "page": 2,
+      "reason": "Manufacturer prior marketing history requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.5.4.2",
+      "text": "Products manufactured more than one year prior to date of delivery to site are not acceptable.",
+      "page": 2,
+      "reason": "Delivery timing requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "1.7",
+      "text": "Provide equipment items that are supported by service organizations reasonably convenient to the equipment installation in order to render satisfactory service to the equipment on a regular and emergency basis during the warranty period of the contract.",
+      "page": 2,
+      "reason": "Administrative warranty/service capability requirement",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.2.e",
+      "text": "Where indicated, \"space for future\" or \"space\" means to include a vertical bus provided behind a blank front cover.",
+      "page": 2,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.2.2.e",
+      "text": "Where indicated, \"provision for future\" means full hardware provided to mount a breaker suitable for the location.",
+      "page": 2,
+      "reason": "needs shop drawings, not a product data sheet",
+      "needs": "shop_drawing"
+    },
+    {
+      "article_ref": "2.2.3",
+      "text": "Provide main and branch protective devices as indicated.",
+      "page": 3,
+      "reason": "Value is scheduled/indicated on drawings with no specific value in specification.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.3.3.b",
+      "text": "Breaker frame size: as indicated.",
+      "page": 4,
+      "reason": "Value is as indicated on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.2.5.b",
+      "text": "Trip unit ampere rating: as indicated.",
+      "page": 4,
+      "reason": "Value is as indicated on drawings",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.2",
+      "text": "2.5.2 Switchboard Design Tests\nNEMA PB 2 and UL 891.",
+      "page": 4,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.2",
+      "text": "2.5.2 Switchboard Design Tests\nNEMA PB 2 and UL 891.",
+      "page": 4,
+      "reason": "needs a test report, not a product data sheet",
+      "needs": "test_report"
+    },
+    {
+      "article_ref": "2.5.2.1",
+      "text": "Furnish documentation showing the results of design tests on a product of the same series and rating as that provided by this specification.",
+      "page": 5,
+      "reason": "Design test reports submittal requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.2.1.a",
+      "text": "a. Short-circuit current test.",
+      "page": 5,
+      "reason": "Design test report submittal requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.2.1.b",
+      "text": "b. Enclosure tests.",
+      "page": 5,
+      "reason": "Design test report submittal requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.2.1.c",
+      "text": "c. Dielectric test.",
+      "page": 5,
+      "reason": "Design test report submittal requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.3",
+      "text": "NEMA PB 2 and UL 891. Furnish reports which include results of production tests performed on the actual equipment for this project.",
+      "page": 5,
+      "reason": "Production test report submittal requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.3",
+      "text": "NEMA PB 2 and UL 891. Furnish reports which include results of production tests performed on the actual equipment for this project.",
+      "page": 5,
+      "reason": "Production test report submittal requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.3",
+      "text": "Furnish reports which include results of production tests performed on the actual equipment for this project.",
+      "page": 5,
+      "reason": "Production test report submittal requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.3.a",
+      "text": "a. 60-hertz dielectric tests.",
+      "page": 5,
+      "reason": "Production test report requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.3.b",
+      "text": "b. Mechanical operation tests.",
+      "page": 5,
+      "reason": "Production test report requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.3.c",
+      "text": "c. Electrical operation and control wiring tests.",
+      "page": 5,
+      "reason": "Production test report requirement.",
+      "needs": "none"
+    },
+    {
+      "article_ref": "2.5.3.d",
+      "text": "d. Ground fault sensing equipment test.",
+      "page": 5,
+      "reason": "Production test report requirement.",
+      "needs": "none"
+    }
+  ],
+  "cost_usd": 0.038774,
+  "latency_ms": 62382
+}

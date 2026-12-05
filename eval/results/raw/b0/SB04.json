@@ -1,0 +1,49 @@
+{
+ "system": "b0",
+ "case_id": "SB04",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1.02.A",
+   "attribute": "front enclosed switchboards application",
+   "required_value": "600 volts",
+   "spec_quote": "A. This section includes enclosed dead-front enclosed switchboards for application at 600 volts",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.02.A",
+   "attribute": "switchboard deadfront construction",
+   "required_value": "600V",
+   "spec_quote": "A. Switchboard shall be deadfront construction, rated 600V and shall operate on a 480/277 or",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.02.A",
+   "attribute": "V",
+   "required_value": "120 volt",
+   "spec_quote": "208/120 volt, three-phase, solidly grounded wye, 60 Hz system. The switchboard shall be",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.02.A",
+   "attribute": "phase solidly grounded wye",
+   "required_value": "60 Hz",
+   "spec_quote": "208/120 volt, three-phase, solidly grounded wye, 60 Hz system. The switchboard shall be",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.02.C.1",
+   "attribute": "insulated copper current density",
+   "required_value": "1000A",
+   "spec_quote": "1. The bus shall be insulated copper with a current density of 1000A/ in 2. The insulation",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 129
+}

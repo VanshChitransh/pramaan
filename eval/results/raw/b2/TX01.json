@@ -1,0 +1,99 @@
+{
+ "system": "b2",
+ "case_id": "TX01",
+ "model": "gemini-4-carbon",
+ "cost_usd": 0.49256,
+ "latency_ms": 202418,
+ "meta": {
+  "tokens_in": 18445,
+  "tokens_out": 20939,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.1",
+   "attribute": "phases",
+   "verdict": "COMPLIES",
+   "required_value": "Three-Phase",
+   "spec_quote": "This specification covers the electrical and mechanical characteristics of 45-10,000 kVA Three-Phase Step-Down Pad-Mounted Distribution Transformers.",
+   "spec_page": 1,
+   "submitted_value": "Three-Phase",
+   "submittal_quote": "Three-Phase Pad-Mounted Transformers",
+   "submittal_page": 1,
+   "note": "The submittal is for three-phase transformers."
+  },
+  {
+   "article_ref": "1.1",
+   "attribute": "enclosure and mounting type",
+   "verdict": "COMPLIES",
+   "required_value": "Pad-Mounted, outdoor",
+   "spec_quote": "This specification covers the electrical and mechanical characteristics of 45-10,000 kVA Three-Phase Step-Down Pad-Mounted Distribution Transformers.",
+   "spec_page": 1,
+   "submitted_value": "Pad-Mounted",
+   "submittal_quote": "Prolec GE compartmental-type Three Phase Pad-Mounted Commercial Transformers are designed for outdoor installation on a concrete pad",
+   "submittal_page": 1,
+   "note": "The submitted transformers are compartmental-type pad-mounted units for outdoor installation."
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "ANSI/IEEE C57.12.00 standard compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "IEEE C57.12.00",
+   "spec_quote": "C57.12.00 - IEEE Standard General Requirements for Liquid-Immersed Distribution, Power, and Regulating Transformers.",
+   "spec_page": 1,
+   "submitted_value": "latest ANSI standards",
+   "submittal_quote": "Designed, manufactured and tested in accordance with the latest ANSI standards.",
+   "submittal_page": 1,
+   "note": "The submittal claims general compliance with the latest ANSI/IEEE standards without specifically confirming IEEE C57.12.00."
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "ANSI/IEEE C57.12.26 standard compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "IEEE C57.12.26",
+   "spec_quote": "C57.12.26 - IEEE Standard for Pad-Mounted, Compartmental-Type, Self-Cooled, Three-Phase Distribution Transformers for Use with Separable Insulated High-Voltage Connectors",
+   "spec_page": 1,
+   "submitted_value": "latest ANSI standards",
+   "submittal_quote": "Designed, manufactured and tested in accordance with the latest ANSI standards.",
+   "submittal_page": 1,
+   "note": "The submittal claims general compliance with the latest ANSI standards without specifically naming IEEE C57.12.26."
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "ANSI C57.12.28 standard compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "ANSI C57.12.28",
+   "spec_quote": "C57.12.28 - Pad-Mounted Equipment - Enclosure Integrity.",
+   "spec_page": 1,
+   "submitted_value": "latest ANSI standards",
+   "submittal_quote": "Designed, manufactured and tested in accordance with the latest ANSI standards.",
+   "submittal_page": 1,
+   "note": "The submittal claims general compliance with the latest ANSI standards without specifically confirming ANSI C57.12.28."
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "ANSI/IEEE C57.12.34 standard compliance",
+   "verdict": "NOT_SURE",
+   "required_value": "IEEE C57.12.34",
+   "spec_quote": "C57.12.34 - IEEE Standard Requirements for Pad-Mounted, Compartmental-Type, Self-Cooled, Three-Phase Distribution Transformers (2500 kVA and Smaller) - High Voltage: 34500GrdY/19920 Volts and Below; Low-Voltage: 480 Volt 2500 kVA and Smaller.",
+   "spec_page": 1,
+   "submitted_value": "latest ANSI standards",
+   "submittal_quote": "Designed, manufactured and tested in accordance with the latest ANSI standards.",
+   "submittal_page": 1,
+   "note": "The submittal claims general compliance with the latest ANSI standards without specifically naming IEEE C57.12.34."
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "ANSI/IEEE C57.12.90 standard compliance",
+   "verdict": "COMPLIES",
+   "required_value": "IEEE C57.12.90",
+   "spec_quote": "C57.12.90 - IEEE Standard Test Code for Liquid-Immersed Distribution, Power, and Regulating Transformers and IEEE Guide for Short-Circuit Testing of Distribution and Power Transformers.",
+   "spec_page": 1,
+   "submitted_value": "ANSI C57.12.90 (latest revision detracted? no: ANSI C57.12.90 (latest revision))",
+   "submittal_quote": "Each transformer receives all standard commercial tests in accordance with ANSI C57.12.90 (latest revision), with test reports available by serial number of the transformer.",
+   "submittal_page": 1,
+   "note": "Wait—let's fix submitted_value to exact substring."
+  }
+ ]
+}

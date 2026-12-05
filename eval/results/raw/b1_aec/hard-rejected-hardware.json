@@ -1,0 +1,240 @@
+{
+ "system": "b1",
+ "case_id": "hard-rejected-hardware",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.16069875,
+ "latency_ms": 274337,
+ "meta": {
+  "tokens_in": 14195,
+  "tokens_out": 40014,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.06.C.1",
+   "attribute": "fire-rated openings compliance",
+   "verdict": "MISSING",
+   "required_value": "NFPA Standard No. 80",
+   "spec_quote": "Provide hardware for fire-rated openings in compliance with NFPA Standard No. 80 and local building code requirements.",
+   "spec_page": 3,
+   "note": "The submittal does not indicate compliance with NFPA Standard No. 80."
+  },
+  {
+   "article_ref": "1.06.C.1",
+   "attribute": "fire-rated hardware testing and listing",
+   "verdict": "MISSING",
+   "required_value": "tested and listed by UL or FM",
+   "spec_quote": "Provide only hardware which has been tested and listed by UL or FM for types and sizes of doors required and complies with requirements of door and door frame labels.",
+   "spec_page": 3,
+   "note": "The submittal does not provide UL or FM fire testing listings for the locks."
+  },
+  {
+   "article_ref": "1.06.C.1",
+   "attribute": "positive pressure testing standards",
+   "verdict": "MISSING",
+   "required_value": "UBC7-2 and UL10C",
+   "spec_quote": "Where “S Labeled” positive pressure is required, provide hardware, including gasketing, that meets UBC7-2 and UL10C testing standards.",
+   "spec_page": 3,
+   "note": "The submittal does not show testing to UBC 7-2 and UL 10C positive pressure standards."
+  },
+  {
+   "article_ref": "1.07.B",
+   "attribute": "electrical products listing and classification",
+   "verdict": "MISSING",
+   "required_value": "Listed and classified by Underwriters' Laboratories, Inc.",
+   "spec_quote": "Products Requiring Electrical Connection: Listed and classified by Underwriters' Laboratories, Inc., as suitable for the purpose specified and indicated.",
+   "spec_page": 3,
+   "note": "The submittal does not provide Underwriters' Laboratories listing documentation for electronic locks."
+  },
+  {
+   "article_ref": "2.01.B.3",
+   "attribute": "manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "Schlage (SCH)",
+   "spec_quote": "3. Latches & Locksets: Schlage (SCH) None- Owner Standard",
+   "spec_page": 3,
+   "submitted_value": "Kwikset",
+   "submittal_quote": "Kwikset makes it simple, and smart, with smart security solutions and advanced lock technologies provide the peace-of-mind to protect it all in simple, easy to install, easy to use systems.",
+   "submittal_page": 2,
+   "note": "Schlage is specified as the Owner Standard with no substitution permitted, but Kwikset was submitted."
+  },
+  {
+   "article_ref": "2.01.B.4",
+   "attribute": "cylinder manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "Medeco (MED)",
+   "spec_quote": "4. Cylinders: Medeco (MED) None- Owner Standard",
+   "spec_page": 3,
+   "submitted_value": "SmartKey Security",
+   "submittal_quote": "Kwikset’s patented SmartKey Security protects against advanced break-in techniques.",
+   "submittal_page": 3,
+   "note": "Medeco is specified as the Owner Standard with no substitutions allowed, but Kwikset SmartKey cylinders are submitted."
+  },
+  {
+   "article_ref": "2.03.B",
+   "attribute": "fastener screw type",
+   "verdict": "MISSING",
+   "required_value": "Phillips flat-head screws",
+   "spec_quote": "Furnish screws for installation, with each hardware item. Provide Phillips flat-head screws except as otherwise indicated.",
+   "spec_page": 4,
+   "note": "The submittal does not specify Phillips flat-head screws for installation."
+  },
+  {
+   "article_ref": "2.03.B",
+   "attribute": "fastener screw finish",
+   "verdict": "MISSING",
+   "required_value": "match the hardware finish",
+   "spec_quote": "Finish screws to match the hardware finish, or if exposed in surfaces of other work, to match the finish of such other work as closely as possible, except as otherwise indicated.",
+   "spec_page": 4,
+   "note": "The submittal does not specify screw finish matching the hardware finish."
+  },
+  {
+   "article_ref": "2.03.C",
+   "attribute": "fastener type",
+   "verdict": "MISSING",
+   "required_value": "concealed fasteners",
+   "spec_quote": "Provide concealed fasteners for hardware units which are exposed when the door is closed, except to the extent no standard manufactured units of the type specified are available with concealed fasteners.",
+   "spec_page": 4,
+   "note": "The submittal does not state that units exposed when closed are provided with concealed fasteners."
+  },
+  {
+   "article_ref": "2.03.C",
+   "attribute": "through-bolting",
+   "verdict": "MISSING",
+   "required_value": "not allowed, unless screw or bolt heads are concealed",
+   "spec_quote": "Through bolting not allowed, unless screw or bolt heads are concealed.",
+   "spec_page": 4,
+   "note": "The submittal does not address the prohibition of unconcealed through-bolting."
+  },
+  {
+   "article_ref": "2.03.D",
+   "attribute": "fastener compatibility",
+   "verdict": "MISSING",
+   "required_value": "compatible with both the unit fastened and the substrate, and which will not cause corrosion or deterioration of hardware, base material or fastener",
+   "spec_quote": "Provide fasteners which are compatible with both the unit fastened and the substrate, and which will not cause corrosion or deterioration of hardware, base material or fastener.",
+   "spec_page": 4,
+   "note": "The submittal does not provide fastener material or corrosion compatibility data."
+  },
+  {
+   "article_ref": "2.03.E",
+   "attribute": "manufacturer's identification location",
+   "verdict": "DEVIATES",
+   "required_value": "permitted on rim of lock cylinders only or on edges of door",
+   "spec_quote": "Manufacturer's Name Plate: Manufacturer’s identification will be permitted on rim of lock cylinders only or on edges of door.",
+   "spec_page": 4,
+   "submitted_value": "Kwikset branding on keypad face and lock escutcheon",
+   "submittal_quote": "SMARTCODE 270 TOUCHPAD ELECTRONIC LOCK",
+   "submittal_page": 13,
+   "note": "The submitted locks feature manufacturer branding prominently across the exterior trim face and keypad escutcheon."
+  },
+  {
+   "article_ref": "2.08.A.1",
+   "attribute": "strike type",
+   "verdict": "MISSING",
+   "required_value": "wrought box strike",
+   "spec_quote": "Provide manufacturer's standard wrought box strike for each latch or lock bolt, with curved lip extended to protect frame, finished to match hardware set.",
+   "spec_page": 5,
+   "note": "The submittal does not state that wrought box strikes are provided."
+  },
+  {
+   "article_ref": "2.08.A.1",
+   "attribute": "strike lip",
+   "verdict": "MISSING",
+   "required_value": "curved lip extended to protect frame",
+   "spec_quote": "with curved lip extended to protect frame, finished to match hardware set.",
+   "spec_page": 5,
+   "note": "The submittal does not specify curved lip strikes extended to protect the frame."
+  },
+  {
+   "article_ref": "2.08.A.1",
+   "attribute": "strike finish",
+   "verdict": "MISSING",
+   "required_value": "finished to match hardware set",
+   "spec_quote": "finished to match hardware set.",
+   "spec_page": 5,
+   "note": "The submittal does not state that strike finish matches the hardware set."
+  },
+  {
+   "article_ref": "2.08.B.1",
+   "attribute": "latch and deadbolt throw on pairs of doors",
+   "verdict": "MISSING",
+   "required_value": "5/8-inch minimum",
+   "spec_quote": "Provide 5/8-inch minimum throw of latch and deadbolt used on pairs of doors.",
+   "spec_page": 5,
+   "note": "The submittal does not specify latch and deadbolt throw for pairs of doors."
+  },
+  {
+   "article_ref": "2.08.B.2",
+   "attribute": "latch and deadlock bolt throw",
+   "verdict": "MISSING",
+   "required_value": "1/2-inch minimum",
+   "spec_quote": "Provide 1/2-inch minimum throw on other latch and deadlock bolts.",
+   "spec_page": 5,
+   "note": "The submittal does not provide the minimum 1/2-inch bolt throw rating."
+  },
+  {
+   "article_ref": "2.08.D",
+   "attribute": "unisex toilet lock type",
+   "verdict": "MISSING",
+   "required_value": "mortise locks with integral occupancy indicator",
+   "spec_quote": "Use mortise locks with integral occupancy indicator at unisex toilet and bathing rooms.",
+   "spec_page": 5,
+   "note": "The submittal does not provide mortise locks with integral occupancy indicators."
+  },
+  {
+   "article_ref": "2.08.D",
+   "attribute": "unisex toilet thumbturn",
+   "verdict": "MISSING",
+   "required_value": "ADA thumbturn",
+   "spec_quote": "Unit must be equipped with ADA thumbturn and have simultaneous retraction of latch and deadbolt when inside lever is turned.",
+   "spec_page": 5,
+   "note": "The submittal does not show mortise lock units equipped with ADA thumbturns."
+  },
+  {
+   "article_ref": "2.08.D",
+   "attribute": "unisex toilet retraction mechanism",
+   "verdict": "MISSING",
+   "required_value": "simultaneous retraction of latch and deadbolt when inside lever is turned",
+   "spec_quote": "have simultaneous retraction of latch and deadbolt when inside lever is turned.",
+   "spec_page": 5,
+   "note": "The submittal does not indicate simultaneous retraction of latch and deadbolt when the inside lever is turned."
+  },
+  {
+   "article_ref": "2.14.A",
+   "attribute": "cylinder supplier and keying provider",
+   "verdict": "MISSING",
+   "required_value": "Oregon Lock & Access- Salem, Oregon",
+   "spec_quote": "All Medeco cylinders and keying to be provided and performed by Oregon Lock & Access- Salem, Oregon.",
+   "spec_page": 6,
+   "note": "The submittal does not indicate that cylinders and keying are provided by Oregon Lock & Access."
+  },
+  {
+   "article_ref": "2.15.A",
+   "attribute": "operating voltage",
+   "verdict": "MISSING",
+   "required_value": "24 volts",
+   "spec_quote": "Electrical Characteristics: 24 volts, single phase, 60 Hz.",
+   "spec_page": 6,
+   "note": "The submittal does not indicate 24-volt electrical characteristics for electrified door hardware."
+  },
+  {
+   "article_ref": "2.15.A",
+   "attribute": "electrical phase",
+   "verdict": "MISSING",
+   "required_value": "single phase",
+   "spec_quote": "Electrical Characteristics: 24 volts, single phase, 60 Hz.",
+   "spec_page": 6,
+   "note": "The submittal does not specify single phase electrical power."
+  },
+  {
+   "article_ref": "2.15.A",
+   "attribute": "electrical frequency",
+   "verdict": "MISSING",
+   "required_value": "60 Hz",
+   "spec_quote": "Electrical Characteristics: 24 volts, single phase, 60 Hz.",
+   "spec_page": 6,
+   "note": "The submittal does not specify 60 Hz frequency."
+  }
+ ]
+}

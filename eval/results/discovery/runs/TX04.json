@@ -1,0 +1,102 @@
+{
+  "case_id": "TX04",
+  "split": "hidden",
+  "equipment_type": "Medium-Voltage Transformer",
+  "makers": [
+    "ABB",
+    "Cooper Industries; Cooper Power Systems Division",
+    "Cutler-Hammer",
+    "GE Electrical Distribution & Control",
+    "Square D; Schneider Electric"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R01 manufacturer (closed list)",
+    "R04 insulation system",
+    "R06 BIL",
+    "R08 fan cooling increase",
+    "R15 surge arresters"
+  ],
+  "before_query": "Medium-Voltage Transformer 95 kV 33 % 115 °C 5.75 % UL 1062 copper datasheet",
+  "before": [
+    "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Catalog-Dry-Type-Medium-Voltage.pdf",
+    "https://iportal.se.com/Contents/docs/DIGEST%20SECITON%2014_TRANSFORMERS_CATALOGUE.PDF",
+    "https://federalpacific.com/wp-content/uploads/2026/04/Federal-Pacific-Medium-Voltage-Transformer-Catalog.pdf"
+  ],
+  "queries": [
+    "Medium-Voltage Transformer 1500 kVA 2000 kVA 95 kV 12470 V UL 1062 copper datasheet",
+    "Medium-Voltage Transformer 1500 kVA 2000 kVA 95 kV product data sheet pdf [spec's named makers: ABB, Eaton, GE Vernova (GE, Prolec GE), Schneider Electric (Square D)]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/functional-specification-for-three-phase-substation-distribution-transformers-300-12000-kva-ps202005en.pdf",
+      "title": "Functional specification for three-phase substation distribution transformers 300–12,000 kVA (PDF)",
+      "status": "rejected",
+      "reason": "screened out before any LLM: reads like a specification (124× \"shall\"), not a product datasheet",
+      "maker": "Eaton",
+      "pages": 13
+    },
+    {
+      "url": "https://www.prolec.energy/wp-content/uploads/2024/07/Prolec_DT-latam2024_CMYK.pdf",
+      "title": "Soluciones en Transformadores de Principio a Fin",
+      "status": "rejected",
+      "reason": "screened out before any LLM: does not mention transformer on its first pages (wrong equipment type?)",
+      "maker": "GE Vernova (GE, Prolec GE)",
+      "pages": 20
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/peak-three-phase-pad-mounted-transformer-catalog-ca202002en.pdf",
+      "title": "PEAK three-phase pad-mounted transformer catalog",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Eaton",
+      "pages": 12
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/peak-substation-transformers-catalog-ca202004en.pdf",
+      "title": "PEAK substation transformers catalog",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Eaton",
+      "pages": 12
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/eaton-mv-transformer-selector-guide-td202005en.pdf",
+      "title": "Medium-voltage transformer",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Eaton",
+      "pages": 2
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/substation-transformers-unit-and-open-types-ca202001en.pdf",
+      "title": "Substation transformers-unit and open types",
+      "status": "unverified",
+      "reason": "passed the code screen (5 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 12
+    },
+    {
+      "url": "https://www.gevernova.com/electrification/sites/default/files/resources/products/brochures/substation.pdf",
+      "title": "Substation Transformers",
+      "status": "unverified",
+      "reason": "passed the code screen (5 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "GE Vernova (GE, Prolec GE)",
+      "pages": 2
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/three-phase-pad-mounted-compartmental-type-transformer-ca202003en.pdf",
+      "title": "Three-phase pad-mounted compartmental type transformer",
+      "status": "unverified",
+      "reason": "passed the code screen (5 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 12
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.014,
+  "gemini_usd": 0,
+  "seconds": 2.8,
+  "sub_pages": 2,
+  "spec_pages": 7
+}

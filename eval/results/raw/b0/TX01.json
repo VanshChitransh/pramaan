@@ -1,0 +1,725 @@
+{
+ "system": "b0",
+ "case_id": "TX01",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1",
+   "attribute": "transformers secondary voltages exceeding",
+   "required_value": "700V",
+   "spec_quote": "for transformers with secondary voltages not exceeding 700V are 45-3,750 kVA,",
+   "spec_page": 1,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1",
+   "attribute": "secondary voltages exceeding are",
+   "required_value": "3,750 kVA",
+   "spec_quote": "for transformers with secondary voltages not exceeding 700V are 45-3,750 kVA,",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1",
+   "attribute": "transformers secondary voltages greater",
+   "required_value": "700V",
+   "spec_quote": "while KVA ratings for transformers with secondary voltages greater than 700V are",
+   "spec_page": 1,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1",
+   "attribute": "kVA",
+   "required_value": "10,000 kVA",
+   "spec_quote": "1,000-10,000 kVA. Product is per Cooper Power System’s catalog section 210-12.",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1",
+   "attribute": "volts below",
+   "required_value": "2500 kVA",
+   "spec_quote": "Volts and Below; 2500 kVA and Smaller).",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1",
+   "attribute": "smaller high voltage grdy",
+   "required_value": "19920 Volts",
+   "spec_quote": "kVA and Smaller) - High Voltage: 34500GrdY/19920 Volts and",
+   "spec_page": 1,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1",
+   "attribute": "below low voltage",
+   "required_value": "480 Volt",
+   "spec_quote": "Below; Low-Voltage: 480 Volt 2500 kVA and Smaller. (issued in",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1",
+   "attribute": "below low voltage volt",
+   "required_value": "2500 kVA",
+   "spec_quote": "Below; Low-Voltage: 480 Volt 2500 kVA and Smaller. (issued in",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "also specified this project",
+   "required_value": "1500 kVA",
+   "spec_quote": "3750, 5000, 7500, 10,000 (range may also be specified). Rating for this project: 1500 kVA.",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "bil delta",
+   "required_value": "95 kV",
+   "spec_quote": "(BIL) shall be 12470 Delta, 95 kV BIL. Dual voltages are also available.",
+   "spec_page": 1,
+   "verdict": "DEVIATES",
+   "submitted_value": "150 kV",
+   "submittal_quote": "• HV BIL 45 – 150 kV (Dead Front) 200 kV (Live Front).",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "delta all",
+   "required_value": "30 kV",
+   "spec_quote": "2400 Delta 60 208Y/120 All 30 kV",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.2",
+   "attribute": "grdy voltages over",
+   "required_value": "700 V",
+   "spec_quote": "8320GrdY/4800 75 voltages over 700 V",
+   "spec_page": 2,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "secondary voltage",
+   "required_value": "30 kV",
+   "spec_quote": "secondary voltage shall be 480Y/277, 30 kV BIL.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "transformer exceed",
+   "required_value": "55°C",
+   "spec_quote": "the transformer rating, shall not exceed 55°C and when tested at 112% of the base",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "exceed",
+   "required_value": "65°C",
+   "spec_quote": "rating, shall not exceed 65°C.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "kva low voltage",
+   "required_value": "700 V",
+   "spec_quote": "KVA Rating (Low voltage < 700 V) Impedance",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "kva low voltage",
+   "required_value": "700 V",
+   "spec_quote": "KVA Rating Low voltage > 700 V (all nominal values)",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "150 kV",
+   "spec_quote": "<=150 kV BIL 200 kV BIL 250 kV BIL",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "bil",
+   "required_value": "200 kV",
+   "spec_quote": "<=150 kV BIL 200 kV BIL 250 kV BIL",
+   "spec_page": 3,
+   "verdict": "DEVIATES",
+   "submitted_value": "150 kV",
+   "submittal_quote": "• HV BIL 45 – 150 kV (Dead Front) 200 kV (Live Front).",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "bil bil",
+   "required_value": "250 kV",
+   "spec_quote": "<=150 kV BIL 200 kV BIL 250 kV BIL",
+   "spec_page": 3,
+   "verdict": "DEVIATES",
+   "submitted_value": "150 kV",
+   "submittal_quote": "• HV BIL 45 – 150 kV (Dead Front) 200 kV (Live Front).",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "25 KV",
+   "spec_quote": "FOR 15/25 KV DEADFRONT, FOR CURRENTS BELOW 200 AMPS: The high",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "deadfront currents below",
+   "required_value": "200 AMPS",
+   "spec_quote": "FOR 15/25 KV DEADFRONT, FOR CURRENTS BELOW 200 AMPS: The high",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "voltage bushings",
+   "required_value": "25 kV",
+   "spec_quote": "voltage bushings shall be 15/25 kV 200A bushing wells with bushing well inserts",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "voltage bushings",
+   "required_value": "200A",
+   "spec_quote": "voltage bushings shall be 15/25 kV 200A bushing wells with bushing well inserts",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "35 KV",
+   "spec_quote": "FOR 35 KV DEADFRONT, FOR CURRENTS BELOW 200 AMPS: The high voltage",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "deadfront currents below",
+   "required_value": "200 AMPS",
+   "spec_quote": "FOR 35 KV DEADFRONT, FOR CURRENTS BELOW 200 AMPS: The high voltage",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "bushing one piece",
+   "required_value": "150 kV",
+   "spec_quote": "bushing shall be a one-piece, 150 kV, 200-amp large interface load-break bushing.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "35 KV",
+   "spec_quote": "FOR 15/25/35 KV DEADFRONT, FOR CURRENTS ABOVE 200 AMPS: The high",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "deadfront currents above",
+   "required_value": "200 AMPS",
+   "spec_quote": "FOR 15/25/35 KV DEADFRONT, FOR CURRENTS ABOVE 200 AMPS: The high",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "voltage bushing",
+   "required_value": "600A",
+   "spec_quote": "voltage bushing shall be a 600A Deadbreak Primary One-Piece Bushing externally",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "removable integral design",
+   "required_value": "900 A",
+   "spec_quote": "removable, 3o rated, integral design. 900 A can also be achieved using copper",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "46 kV",
+   "spec_quote": "FOR UP TO 46 kV (250 KV BIL) DEADFRONT APPLICATIONS: The high voltage",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "250 KV",
+   "spec_quote": "FOR UP TO 46 kV (250 KV BIL) DEADFRONT APPLICATIONS: The high voltage",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "35 KV",
+   "spec_quote": "15/25/35 KV LIVEFRONT, 200 KV BIL MAX: The high voltage bushing shall be a",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "livefront",
+   "required_value": "200 KV",
+   "spec_quote": "15/25/35 KV LIVEFRONT, 200 KV BIL MAX: The high voltage bushing shall be a",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "25 KV",
+   "spec_quote": "15/25 KV RADIAL FEED DEADFRONT: The transformer shall be provided with three",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "A",
+   "required_value": "4a",
+   "spec_quote": "4a specific dimensions also available) of ANSI C57.12.34 for radial feed",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "25 KV",
+   "spec_quote": "15/25 KV LOOP FEED DEADFRONT: The transformer shall be provided with six (6)",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "accordance figure dimensions figure",
+   "required_value": "5a",
+   "spec_quote": "high voltage bushings in accordance Figure 2 minimum dimensions (Figure 5a",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "35 KV",
+   "spec_quote": "35 KV RADIAL FEED DEADFRONT: The transformer shall be provided with three (3)",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "35 KV",
+   "spec_quote": "35 KV LOOP FEED DEADFRONT: The transformer shall be provided with six (6) high",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "250 KV",
+   "spec_quote": "250 KV BIL DEADFRONT: The transformer shall be provided with 3 bushings",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "35 KV",
+   "spec_quote": "15/25/35 KV LIVEFRONT, 150 KV BIL MAX: The transformer shall be provided with",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "livefront",
+   "required_value": "150 KV",
+   "spec_quote": "15/25/35 KV LIVEFRONT, 150 KV BIL MAX: The transformer shall be provided with",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "V",
+   "required_value": "200 KV",
+   "spec_quote": "200 KV BIL LIVEFRONT: The transformer shall be provided with 3 bushings with",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.3",
+   "attribute": "phase ground clearances adequate",
+   "required_value": "200 kV",
+   "spec_quote": "phase-to-phase and phase-to-ground clearances adequate for 200 kV BIL.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.4",
+   "attribute": "voltages",
+   "required_value": "700 Volts",
+   "spec_quote": "For voltages less than 700 Volts: The transformer shall be provided with tin-plated",
+   "spec_page": 4,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.4",
+   "attribute": "accordance figure",
+   "required_value": "11a",
+   "spec_quote": "accordance with Figure 11a minimum dimensions (Figure 12a specific dimensions",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.4",
+   "attribute": "accordance figure dimensions figure",
+   "required_value": "12a",
+   "spec_quote": "accordance with Figure 11a minimum dimensions (Figure 12a specific dimensions",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.4",
+   "attribute": "voltages greater",
+   "required_value": "700 Volts",
+   "spec_quote": "For voltages greater than 700 Volts: Refer to section 3.1 for the bushing type.",
+   "spec_page": 5,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "current limiting fuses available",
+   "required_value": "130 amps",
+   "spec_quote": "Bayonet with or without current limiting fuses: (available up to 130 amps of full-load",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "transformer current",
+   "required_value": "34.5 kV",
+   "spec_quote": "transformer current, up to 34.5 kV grounded wye, or 17.1 kV delta). The high-voltage",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "transformer current grounded wye",
+   "required_value": "17.1 kV",
+   "spec_quote": "transformer current, up to 34.5 kV grounded wye, or 17.1 kV delta). The high-voltage",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "limiting back fuses interrupting",
+   "required_value": "50,000 A",
+   "spec_quote": "partial-range current-limiting back-up fuses with an interrupting rating of 50,000 A.",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "magnex interrupter equivalent available",
+   "required_value": "42 amps",
+   "spec_quote": "Magnex® Interrupter or equivalent: (available up to 42 amps of full-load transformer",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "current",
+   "required_value": "35 kV",
+   "spec_quote": "current, up to 35 kV), The high-voltage overcurrent protection scheme provided with",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "fuses interrupting",
+   "required_value": "50,000 A",
+   "spec_quote": "fuses with an interrupting rating of 50,000 A. (Example: Cooper Power Systems",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "interrupter vfi available from",
+   "required_value": "13 amps",
+   "spec_quote": "Integral Vacuum Fault Interrupter (VFI): (available from 13 amps up to 712 amps of",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "vfi available from amps",
+   "required_value": "712 amps",
+   "spec_quote": "Integral Vacuum Fault Interrupter (VFI): (available from 13 amps up to 712 amps of",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "full load transformer current",
+   "required_value": "34.5 kV",
+   "spec_quote": "full-load transformer current, up to 34.5 kV, grounded wye or delta) The high-voltage",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "interrupting",
+   "required_value": "12000A",
+   "spec_quote": "interrupting rating of 12000A RMS symmetrical with resettable fault protection up",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "through",
+   "required_value": "35kV",
+   "spec_quote": "through 35kV. The VFI shall also include a Tri-Phase electronic breaker control with",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "setting",
+   "required_value": "100 amps",
+   "spec_quote": "setting shall be 100 amps, and curve profile shall be the EF, KF, TF, F, or H.",
+   "spec_page": 5,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "deadfront bushings",
+   "required_value": "150 kV",
+   "spec_quote": "With DEADFRONT bushings: (150 kV BIL, for voltages up to 22 kV delta and 35 kV",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "deadfront bushings bil voltages",
+   "required_value": "22 kV",
+   "spec_quote": "With DEADFRONT bushings: (150 kV BIL, for voltages up to 22 kV delta and 35 kV",
+   "spec_page": 6,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "bushings bil voltages delta",
+   "required_value": "35 kV",
+   "spec_quote": "With DEADFRONT bushings: (150 kV BIL, for voltages up to 22 kV delta and 35 kV",
+   "spec_page": 6,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "primary bushings are",
+   "required_value": "600 amp",
+   "spec_quote": "55 and 235-65) If primary bushings are 600 amp or 900 amp, T-OP II elbow",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "primary bushings are amp",
+   "required_value": "900 amp",
+   "spec_quote": "55 and 235-65) If primary bushings are 600 amp or 900 amp, T-OP II elbow",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "under oil voltages",
+   "required_value": "35 kV",
+   "spec_quote": "UNDER OIL: (for voltages up to 35 kV). Internally mounted, Distribution Class",
+   "spec_page": 6,
+   "verdict": "DEVIATES",
+   "submitted_value": "34.5 kV",
+   "submittal_quote": "With high voltages up to 34.5 kV and ratings up to 5,000",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "1.5",
+   "attribute": "livefront bushings",
+   "required_value": "200 KV",
+   "spec_quote": "With LIVEFRONT bushings: (up to 200 KV BIL). Intermediate class, Distribution",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.6",
+   "attribute": "tank constructed withstand",
+   "required_value": "7 psi",
+   "spec_quote": "6.3.6. The tank shall be constructed to withstand 7 psi without permanent deformation,",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.6",
+   "attribute": "psi",
+   "required_value": "15 psi",
+   "spec_quote": "and 15 psi without rupture. The tank shall include a 15 psig pressure relief valve",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "bolted main tank cover",
+   "required_value": "1000 kVA",
+   "spec_quote": "• Bolted main tank cover (1000 kVA & below)",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "tank cover bolted handhole",
+   "required_value": "1500 kVA",
+   "spec_quote": "• Welded main tank cover with bolted handhole (1500 kVA & above)",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "drain plug compartment",
+   "required_value": "500 kVA",
+   "spec_quote": "• 1.0” drain plug in LV compartment (500 kVA & below)",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "valve sampling device compartment",
+   "required_value": "750 kVA",
+   "spec_quote": "• 1.0” drain valve w/ sampling device in LV compartment (750 kVA & above)",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "deep cabinet",
+   "required_value": "2500 kVA",
+   "spec_quote": "• 20” deep cabinet (2500 kVA & below)",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "deep cabinet",
+   "required_value": "3000 kVA",
+   "spec_quote": "• 24” deep cabinet (3000 kVA & above)",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "valve sampling device compartment",
+   "required_value": "500 kVA",
+   "spec_quote": "• 1.0” drain valve w/ sampling device in (LV or HV) compartment (500 kVA &",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.7",
+   "attribute": "nema efficiency design",
+   "required_value": "2500 kVA",
+   "spec_quote": "• NEMA TP-1 Efficiency design (2500 kVA and below)",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.8",
+   "attribute": "units",
+   "required_value": "1000 kVA",
+   "spec_quote": "Units 1000 kVA and below shall be palletized. Units 1500 kVA and larger shall be",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.8",
+   "attribute": "kva below palletized units",
+   "required_value": "1500 kVA",
+   "spec_quote": "Units 1000 kVA and below shall be palletized. Units 1500 kVA and larger shall be",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.9",
+   "attribute": "load",
+   "required_value": "85°C",
+   "spec_quote": "• No-Load (85°C) losses at rated current",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.9",
+   "attribute": "total",
+   "required_value": "85°C",
+   "spec_quote": "• Total (85°C) losses at rated current",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.9",
+   "attribute": "percent impedance",
+   "required_value": "85°C",
+   "spec_quote": "• Percent Impedance (85°C) at rated current",
+   "spec_page": 9,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 76
+}

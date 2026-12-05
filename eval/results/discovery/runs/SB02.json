@@ -1,0 +1,97 @@
+{
+  "case_id": "SB02",
+  "split": "test",
+  "equipment_type": "low voltage switchboard",
+  "makers": [
+    "Cutler-Hammer, Inc.",
+    "General Electric Company",
+    "Square D Company",
+    "Siemens"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R01 manufacturer (closed list)",
+    "R05 future expansion provisions",
+    "R11 protective device mounting",
+    "R12 MCCB 1200 A frame and larger rating basis",
+    "R15 fusible switch interrupting rating",
+    "R16 electronic metering device",
+    "R19 mimic bus"
+  ],
+  "before_query": "low voltage switchboard 30 % 200000 A 65 °C rise over 40 °C 3000 A individually mounted 100% rated datasheet",
+  "before": [
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/dsii-low-voltage-switchgear-technical-data-td44b01ate.pdf",
+    "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/eaton-low-voltage-switchboards-switchgear-catalogues-ca015002en-ca.pdf"
+  ],
+  "queries": [
+    "low voltage switchboard 200 kA 3000 A 65 kA 60 Hz individually mounted 100% rated datasheet",
+    "low voltage switchboard 200 kA 3000 A 65 kA product data sheet pdf [spec's named makers: Eaton, GE Vernova (GE, Prolec GE), Schneider Electric (Square D), Siemens]"
+  ],
+  "considered": [
+    {
+      "url": "https://media.larsonelectronics.com/images/product/Specsheet/344917.PDF",
+      "title": "4000A 100%-Rated Low Voltage Switchgear - 3-Phase 480Y/277V, 4-Wire, 65kAIC, Drawout Air Circuit Breakers (2000A / 1600A / 800A Frames), Electronic LSIG Trip Units, ARMS - Walk-In NEMA 3R",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://media.larsonelectronics.com/images/product/Specsheet/344917.PDF"
+    },
+    {
+      "url": "https://media.larsonelectronics.com/images/product/SubmittalSpecSheet/339731.PDF",
+      "title": "60Hz - NEMA 1",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://media.larsonelectronics.com/images/product/SubmittalSpecSheet/339731.PDF"
+    },
+    {
+      "url": "https://productinfo.se.com/2746ct0101catalog/2746ct0101/2746CT0101%20Power%20Style%20QED%20Rear%20Connected%20Switchboard%20Catalog/en/2746CT0101%20(bookmap).pdf",
+      "title": "Power-Style™ QED-6 Rear-Connected Switchboard with MasterPacT™ and PowerPacT™ Circuit Breakers  Catalog",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: PDF is 25.8 MB; limit is 20 MB.",
+      "maker": "Schneider Electric (Square D)"
+    },
+    {
+      "url": "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+      "title": "ABB MaxSB Low Voltage Switchboard",
+      "status": "rejected",
+      "reason": "screened out before any LLM: ABB is not among the spec's listed makers and the spec allows no equal",
+      "maker": "ABB",
+      "pages": 40
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/eaton-low-voltage-switchboards-switchgear-catalogues-ca015002en-ca.pdf",
+      "title": "Low Voltage Switchboards and Switchgear",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 82 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 82
+    },
+    {
+      "url": "https://documents.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-switchboard-catalogue-ca015017en-en-gb-ca.pdf",
+      "title": "Low Voltage Switchboards",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: The operation was aborted due to timeout",
+      "maker": "Eaton"
+    },
+    {
+      "url": "https://download.se.com/files?amp%3Bp_enDocType=Catalog&p_Doc_Ref=0100CT2401-SEC-11",
+      "title": "Switchboards and Switchgear: Digest Section 11",
+      "status": "unverified",
+      "reason": "passed the code screen (6 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Schneider Electric (Square D)",
+      "pages": 40
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+      "title": "Pow-R-Line Xpert panelboards and switchboards - Product guide book",
+      "status": "unverified",
+      "reason": "passed the code screen (4 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Eaton",
+      "pages": 6
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.007,
+  "gemini_usd": 0,
+  "seconds": 32.1,
+  "sub_pages": 3,
+  "spec_pages": 9
+}

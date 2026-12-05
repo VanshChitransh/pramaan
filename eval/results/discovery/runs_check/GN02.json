@@ -1,0 +1,166 @@
+{
+  "case_id": "GN02",
+  "split": "dev",
+  "equipment_type": "engine-driven generator set",
+  "makers": [
+    "Caterpillar Tractor Company",
+    "Cummins Power Generation/Onan Corporation",
+    "Detroit Diesel Allison Division",
+    "Kohler Company",
+    "Stewart & Stevenson",
+    "Waukesha-Pearce Industries"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R10 motor starting kVA at 30% voltage dip",
+    "R11 excitation type",
+    "R12 cylinder count",
+    "R16 fuel consumption at full load",
+    "R19 in-skid fuel tank listing",
+    "R20 in-skid fuel tank capacity"
+  ],
+  "before_query": "engine-driven generator set 0.583333 gpm 500000 kW 625000 kVA 480 V 1,100 kVA 8, 12, or 16 cylinder datasheet",
+  "before": [
+    "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231225_PG_Spec_12V4000DS1250G04_1135kW_3F_FC_60Hz_50C.pdf",
+    "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd1000-1000kw-diesel-generator-specsheet.pdf",
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE1350-04.pdf"
+  ],
+  "queries": [
+    "engine-driven generator set 500000 kW 625000 kVA 480 V 60 Hz 1,100 kVA 8, 12, or 16 cylinder datasheet",
+    "engine-driven generator set 500000 kW 625000 kVA 480 V product data sheet pdf [spec's named makers: Caterpillar, Cummins, MTU (Rolls-Royce), Kohler / Rehlko]"
+  ],
+  "considered": [
+    {
+      "url": "https://incal.cummins.com/www/common/templatehtml/technicaldocument/SpecSheets/Rental/s-1279.pdf",
+      "title": "",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: URL did not return a PDF (content-type: text/html; charset=utf-8): https://incal.cummins.com/www/common/templatehtml/tec",
+      "maker": "Cummins"
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1017-02-GS-EPG-9628178.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/pubdirect.ashx?media_string_id=LEHE0480-00.pdf",
+      "title": "",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://www.powersystems.rehlko.com/sea/wp-content/uploads/d-series/d500u-0525.pdf",
+      "title": "Industrial Generator Set - D500U",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Kohler / Rehlko",
+      "pages": 5
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.1.C.2 excitation type (DEVIATES)",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://resources.kohler.com/power/kohler/industrial/pdf/IndustrialProductGuide.pdf",
+      "title": "STANDBY 60 Hz (kW/kVA)",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.1.C.1 motor starting kVA at 30% voltage dip (MISSING)",
+      "maker": "Kohler / Rehlko",
+      "pages": 2
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.1.C.2 excitation type (NOT_SURE)",
+      "maker": "Caterpillar",
+      "pages": 3
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.19769599999999998,
+  "gemini_usd": 0.19769599999999998,
+  "seconds": 292.1,
+  "sub_pages": 2,
+  "spec_pages": 11,
+  "checks": {
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf": {
+      "manufacturer": "CAT / Caterpillar",
+      "summary": {
+        "complies": 16,
+        "deviates": 3,
+        "missing": 8,
+        "not_sure": 0,
+        "coverage": 1
+      },
+      "usd": 0.06173174999999986,
+      "failing": {
+        "R10 motor starting kVA at 30% voltage dip": "COMPLIES",
+        "R11 excitation type": "DEVIATES",
+        "R12 cylinder count": "not checked",
+        "R16 fuel consumption at full load": "COMPLIES",
+        "R19 in-skid fuel tank listing": "MISSING",
+        "R20 in-skid fuel tank capacity": "MISSING"
+      }
+    },
+    "https://resources.kohler.com/power/kohler/industrial/pdf/IndustrialProductGuide.pdf": {
+      "manufacturer": "Kohler Co.",
+      "summary": {
+        "complies": 6,
+        "deviates": 0,
+        "missing": 17,
+        "not_sure": 4,
+        "coverage": 0.85
+      },
+      "usd": 0.06033299999999997,
+      "failing": {
+        "R10 motor starting kVA at 30% voltage dip": "MISSING",
+        "R11 excitation type": "MISSING",
+        "R12 cylinder count": "not checked",
+        "R16 fuel consumption at full load": "MISSING",
+        "R19 in-skid fuel tank listing": "MISSING",
+        "R20 in-skid fuel tank capacity": "MISSING"
+      }
+    },
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf": {
+      "manufacturer": "Caterpillar",
+      "summary": {
+        "complies": 11,
+        "deviates": 2,
+        "missing": 4,
+        "not_sure": 4,
+        "coverage": 0.81
+      },
+      "usd": 0.0616304999999997,
+      "failing": {
+        "R10 motor starting kVA at 30% voltage dip": "COMPLIES",
+        "R11 excitation type": "NOT_SURE",
+        "R12 cylinder count": "not checked",
+        "R16 fuel consumption at full load": "DEVIATES",
+        "R19 in-skid fuel tank listing": "MISSING",
+        "R20 in-skid fuel tank capacity": "MISSING"
+      }
+    }
+  },
+  "submittal": {
+    "manufacturer": "Cat / Caterpillar"
+  },
+  "gemini_ledger_after": 22.480973499999973
+}

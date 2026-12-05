@@ -1,0 +1,84 @@
+{
+ "system": "b1",
+ "case_id": "easy-rr-painting",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.043728,
+ "latency_ms": 64795,
+ "meta": {
+  "tokens_in": 9814,
+  "tokens_out": 9698,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.1.A.1",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Sherwin-Williams Company",
+   "spec_quote": "Sherwin-Williams Company; “Pro-Mar 200 Zero VOC “.",
+   "spec_page": 3,
+   "submitted_value": "THE SHERWIN-WILLIAMS COMPANY",
+   "submittal_quote": "Manufacturer : Manufactured by: THE SHERWIN-WILLIAMS COMPANY",
+   "submittal_page": 1,
+   "note": "The manufacturer matches the specified manufacturer."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "MPI Approved Products List listing",
+   "verdict": "MISSING",
+   "required_value": "Listed in MPI Approved Products Lists",
+   "spec_quote": "Products shall comply with MPI standards indicated and shall be listed in its \"MPI Approved Products Lists.\"",
+   "spec_page": 3,
+   "note": "The submittal does not state or demonstrate listing in the MPI Approved Products List."
+  },
+  {
+   "article_ref": "2.2.A.1",
+   "attribute": "product line grade",
+   "verdict": "COMPLIES",
+   "required_value": "Manufacturer's premium or professional product line",
+   "spec_quote": "Provide products from manufacturer's premium or professional product line.",
+   "spec_page": 3,
+   "submitted_value": "PROMAR® 200",
+   "submittal_quote": "PROMAR® 200 Zero VOC Interior Latex Eg-Shel",
+   "submittal_page": 1,
+   "note": "ProMar 200 is Sherwin-Williams' professional product line and is designated as the basis of design."
+  },
+  {
+   "article_ref": "2.2.A.2",
+   "attribute": "basis of design",
+   "verdict": "COMPLIES",
+   "required_value": "Sherwin Williams pro-mar 200 Zero VOC, or equal",
+   "spec_quote": "Basis of Design: Sherwin Williams pro-mar 200 Zero VOC, or equal.",
+   "spec_page": 3,
+   "submitted_value": "PROMAR® 200 Zero VOC Interior Latex Eg-Shel",
+   "submittal_quote": "PROMAR® 200 Zero VOC Interior Latex Eg-Shel",
+   "submittal_page": 1,
+   "note": "The submitted product is the specified basis of design product line."
+  },
+  {
+   "article_ref": "2.2.C.2",
+   "attribute": "VOC content",
+   "verdict": "NOT_SURE",
+   "required_value": "5 g/L",
+   "spec_quote": "Nonflat Paints and Coatings: 5 g/L.",
+   "spec_page": 3,
+   "submitted_value": "Zero VOC",
+   "submittal_quote": "PROMAR® 200 Zero VOC Interior Latex Eg-Shel",
+   "submittal_page": 1,
+   "note": "The product name indicates 'Zero VOC', but the submittal does not state an explicit numerical VOC test value in g/L."
+  },
+  {
+   "article_ref": "3.7.E.1.c",
+   "attribute": "topcoat gloss level",
+   "verdict": "NOT_SURE",
+   "required_value": "MPI Gloss Level 3, unless otherwise indicated",
+   "spec_quote": "Topcoat: Latex, interior, high performance architectural (MPI Gloss Level 3, unless otherwise indicated).",
+   "spec_page": 7,
+   "submitted_value": "Eg-Shel",
+   "submittal_quote": "PROMAR® 200 Zero VOC Interior Latex Eg-Shel",
+   "submittal_page": 1,
+   "note": "The submittal indicates an eggshell finish which typically corresponds to MPI Gloss Level 3, but does not provide ASTM D 523 gloss units or MPI gloss level certification."
+  }
+ ]
+}

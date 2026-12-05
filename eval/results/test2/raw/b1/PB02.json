@@ -1,0 +1,213 @@
+{
+ "system": "b1",
+ "case_id": "PB02",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.04269675,
+ "latency_ms": 39777,
+ "meta": {
+  "tokens_in": 5014,
+  "tokens_out": 10383,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.1",
+   "attribute": "manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "General Electric or Siemens",
+   "spec_quote": "2.1 Preferred vendors:\n a. General Electric\n b. Siemens",
+   "spec_page": 1,
+   "submitted_value": "Square D by Schneider Electric",
+   "submittal_quote": "Manufacturer: Square D by Schneider Electric",
+   "submittal_page": 1,
+   "note": "The specification lists General Electric and Siemens as preferred vendors with no equal permitted, but Square D was submitted."
+  },
+  {
+   "article_ref": "2.2",
+   "attribute": "door construction",
+   "verdict": "COMPLIES",
+   "required_value": "door-in-door type",
+   "spec_quote": "2.2 All circuit breaker panelboards will be specified as door-in-door type.",
+   "spec_page": 1,
+   "submitted_value": "Hinged door-in-door trim front",
+   "submittal_quote": "Front Hinged door-in-door trim front",
+   "submittal_page": 1,
+   "note": "The submitted panelboard features a hinged door-in-door trim front."
+  },
+  {
+   "article_ref": "2.7",
+   "attribute": "circuit breaker mounting type",
+   "verdict": "DEVIATES",
+   "required_value": "built-on type",
+   "spec_quote": "2.7 All circuit breakers shall be built-on type.",
+   "spec_page": 1,
+   "submitted_value": "QO plug-on",
+   "submittal_quote": "Branch breakers QO plug-on, 10 kA interrupting rating",
+   "submittal_page": 1,
+   "note": "The specification requires built-on circuit breakers, but plug-on circuit breakers are submitted."
+  },
+  {
+   "article_ref": "2.8",
+   "attribute": "interrupting rating indication",
+   "verdict": "COMPLIES",
+   "required_value": "indicated on panel schedules",
+   "spec_quote": "2.8 Interrupting ratings shall be indicated on panel schedules.",
+   "spec_page": 1,
+   "submitted_value": "shown on panel schedule",
+   "submittal_quote": "Interrupting rating 10 kA RMS symmetrical, shown on panel schedule",
+   "submittal_page": 1,
+   "note": "The submittal confirms the interrupting rating is indicated on the panel schedule."
+  },
+  {
+   "article_ref": "3.4",
+   "attribute": "exterior nameplate",
+   "verdict": "COMPLIES",
+   "required_value": "large engraved label permanently affixed on its exterior that clearly identifies the panel feed, voltage and phase designation, and normal vs. emergency and capacity",
+   "spec_quote": "3.4 The panel shall have a large engraved label permanently affixed on its exterior that clearly identifies the panel feed, voltage and phase designation, and normal vs. emergency and capacity.",
+   "spec_page": 2,
+   "submitted_value": "Engraved laminated plastic: panel feed, voltage and phase, EMERGENCY, capacity",
+   "submittal_quote": "Nameplate Engraved laminated plastic: panel feed, voltage and phase,\nEMERGENCY, capacity",
+   "submittal_page": 1,
+   "note": "The submitted engraved laminated plastic nameplate includes all specified exterior identification details."
+  },
+  {
+   "article_ref": "3.6",
+   "attribute": "enclosure material",
+   "verdict": "MISSING",
+   "required_value": "galvanized steel",
+   "spec_quote": "3.6 Enclosure: Code gauge galvanized steel, with a minimum of 16 gauge.",
+   "spec_page": 2,
+   "note": "The submittal identifies the box model as MH50 but does not state the material is galvanized steel."
+  },
+  {
+   "article_ref": "3.6",
+   "attribute": "enclosure steel thickness",
+   "verdict": "MISSING",
+   "required_value": "minimum of 16 gauge",
+   "spec_quote": "3.6 Enclosure: Code gauge galvanized steel, with a minimum of 16 gauge.",
+   "spec_page": 2,
+   "note": "The submittal does not state the steel gauge of the enclosure."
+  },
+  {
+   "article_ref": "3.7",
+   "attribute": "locks and keys",
+   "verdict": "DEVIATES",
+   "required_value": "four (4) Yale S511 locks with No. 47 key – two (2) on the outer door and two (2) on the inner door",
+   "spec_quote": "3.7 Panelboards with 42 or more circuit breaker slots shall be secured with four (4) Yale S511 locks with No. 47 key – two (2) on the outer door and two (2) on the inner door.",
+   "spec_page": 2,
+   "submitted_value": "One Square D standard lock on inner door",
+   "submittal_quote": "Locks One Square D standard lock on inner door",
+   "submittal_page": 1,
+   "note": "The 42-slot panel requires four Yale S511 locks with No. 47 key, but only one Square D standard lock on the inner door is provided."
+  },
+  {
+   "article_ref": "3.8",
+   "attribute": "spare circuit breakers",
+   "verdict": "DEVIATES",
+   "required_value": "minimum of 20 percent",
+   "spec_quote": "3.8 Provide a minimum of 20 percent spare circuit breakers in each panel",
+   "spec_page": 2,
+   "submitted_value": "4 spare breakers",
+   "submittal_quote": "Circuits 42 slots: 38 active breakers, 4 spare breakers",
+   "submittal_page": 1,
+   "note": "Four spare breakers out of 42 slots represents only 9.5%, which fails the 20 percent minimum requirement."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "voltage",
+   "verdict": "COMPLIES",
+   "required_value": "208Y/120 V",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "208Y/120 V",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "note": "The submitted voltage matches the schedule."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "phases",
+   "verdict": "COMPLIES",
+   "required_value": "3 phase",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "3 phase",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "note": "The submitted 3-phase configuration complies with the schedule."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "wires",
+   "verdict": "COMPLIES",
+   "required_value": "4 wire",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "4 wire",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "note": "The submitted 4-wire system complies with the schedule."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60 Hz",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "note": "The submitted frequency matches 60 Hz."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "main circuit breaker rating",
+   "verdict": "COMPLIES",
+   "required_value": "225 A main circuit breaker",
+   "spec_quote": "Main: 225 A main circuit breaker; circuits: 42 breaker slots",
+   "spec_page": 3,
+   "submitted_value": "225 A main circuit breaker",
+   "submittal_quote": "Mains 225 A main circuit breaker, interior NQ42L2C, copper bus",
+   "submittal_page": 1,
+   "note": "The submitted main circuit breaker rating is 225 A as scheduled."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "breaker slots",
+   "verdict": "COMPLIES",
+   "required_value": "42 breaker slots",
+   "spec_quote": "Main: 225 A main circuit breaker; circuits: 42 breaker slots",
+   "spec_page": 3,
+   "submitted_value": "42 slots",
+   "submittal_quote": "Circuits 42 slots: 38 active breakers, 4 spare breakers",
+   "submittal_page": 1,
+   "note": "The panelboard has 42 breaker slots as scheduled."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "interrupting rating",
+   "verdict": "COMPLIES",
+   "required_value": "10 kA RMS symmetrical (all breakers)",
+   "spec_quote": "Interrupting rating: 10 kA RMS symmetrical (all breakers)",
+   "spec_page": 3,
+   "submitted_value": "10 kA RMS symmetrical",
+   "submittal_quote": "Interrupting rating 10 kA RMS symmetrical, shown on panel schedule",
+   "submittal_page": 1,
+   "note": "The submittal confirms an interrupting rating of 10 kA RMS symmetrical."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "mounting",
+   "verdict": "COMPLIES",
+   "required_value": "flush",
+   "spec_quote": "Mounting: flush; indoor corridor closet",
+   "spec_page": 3,
+   "submitted_value": "flush",
+   "submittal_quote": "Enclosure MH50 box, NEMA Type 1, flush",
+   "submittal_page": 1,
+   "note": "The enclosure mounting specified in the submittal is flush."
+  }
+ ]
+}

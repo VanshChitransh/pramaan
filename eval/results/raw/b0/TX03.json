@@ -1,0 +1,249 @@
+{
+ "system": "b0",
+ "case_id": "TX03",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "2.1",
+   "attribute": "V",
+   "required_value": "15 KV",
+   "spec_quote": ".1 15 KV primary copper bussing, minimum capacity 600 amps, 300 MVA bracing.",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1",
+   "attribute": "primary copper bussing capacity",
+   "required_value": "600 amps",
+   "spec_quote": ".1 15 KV primary copper bussing, minimum capacity 600 amps, 300 MVA bracing.",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2",
+   "attribute": "provide three",
+   "required_value": "15.3 kV",
+   "spec_quote": ".1 Provide three 15.3 kV MCOV distribution class surge arrestors. Install immediately upstream",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "step down voltage from",
+   "required_value": "12.48 KV",
+   "spec_quote": ".1 Substation transformer(s) to step down voltage from 12.48 KV to 347/600V or 120/208V",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "step down voltage from",
+   "required_value": "600V",
+   "spec_quote": ".1 Substation transformer(s) to step down voltage from 12.48 KV to 347/600V or 120/208V",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "step down voltage from",
+   "required_value": "208V",
+   "spec_quote": ".1 Substation transformer(s) to step down voltage from 12.48 KV to 347/600V or 120/208V",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "insulation system class",
+   "required_value": "185 °C",
+   "spec_quote": ".6 Insulation system shall be Class F (185 °C) but the average winding temperature rise shall",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "185 °C",
+   "submittal_quote": "Insulation system 185 °C (Class F)",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "C",
+   "required_value": "80 °C",
+   "spec_quote": "be 80 °C maximum, at rated voltage and full load.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "induction from three phase",
+   "required_value": "60 HZ",
+   "spec_quote": "120% of rated voltage when energized by induction from a three phase, 60 HZ or higher",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "continuous",
+   "required_value": "1500 KVA",
+   "spec_quote": ".1 Continuous 1500 KVA rated output.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "1500 kVA",
+   "submittal_quote": "Continuous rating 1500 kVA AN",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "kVA",
+   "required_value": "2250 KVA",
+   "spec_quote": ".2 2250 KVA fan cooled rated output.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "insulation class",
+   "required_value": "185 °C",
+   "spec_quote": ".3 Insulation Class - F 185 °C maximum winding temperature.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "185 °C",
+   "submittal_quote": "Insulation system 185 °C (Class F)",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "temperature rise design",
+   "required_value": "80 °C",
+   "spec_quote": ".4 Temperature Rise Design - 80 °C average winding temp rise.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "80°C",
+   "submittal_quote": "80°C temperature rise",
+   "submittal_page": 2
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "frequency",
+   "required_value": "60 Hz",
+   "spec_quote": ".5 Frequency – 60 Hz.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "60 Hz",
+   "submittal_quote": "Frequency 60 Hz",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "primary voltage",
+   "required_value": "12,480V",
+   "spec_quote": ".6 Rated Primary voltage – 12,480V.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "12,480 V",
+   "submittal_quote": "Primary 12,480 V delta",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "secondary voltage",
+   "required_value": "600V",
+   "spec_quote": ".7 Rated secondary voltage 347/600V.",
+   "spec_page": 2,
+   "verdict": "DEVIATES",
+   "submitted_value": "347 V",
+   "submittal_quote": "Secondary 600Y/347 V, grounded wye",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "basic impulse level",
+   "required_value": "95 KV",
+   "spec_quote": ".11 Basic Impulse Level – 95 KV.",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "95 kV",
+   "submittal_quote": "Basic impulse level 95 kV BIL (primary)",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "noise level",
+   "required_value": "65 dBA",
+   "spec_quote": ".14 Maximum noise level 65 dBA at full load at one meter.",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.5",
+   "attribute": "transformer cubicle ground bus",
+   "required_value": "12 KV",
+   "spec_quote": ".2 Connect grounding bus in transformer cubicle with ground bus in 12 KV switchgear.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8",
+   "attribute": "C",
+   "required_value": "80 °C",
+   "spec_quote": ".1 80 °C Alert.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8",
+   "attribute": "C",
+   "required_value": "100 °C",
+   "spec_quote": ".2 100 °C Alarm.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8",
+   "attribute": "C",
+   "required_value": "120 °C",
+   "spec_quote": ".3 120 °C Trip.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.12",
+   "attribute": "third octave bank between",
+   "required_value": "50 Hz",
+   "spec_quote": "exceeding 60 decibels measured in any third octave bank between 50 Hz and 1000 Hz",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.12",
+   "attribute": "third octave bank between",
+   "required_value": "1000 Hz",
+   "spec_quote": "exceeding 60 decibels measured in any third octave bank between 50 Hz and 1000 Hz",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.12",
+   "attribute": "based",
+   "required_value": "300 KVA",
+   "spec_quote": "based on a 300 KVA transformer.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.12",
+   "attribute": "kVA",
+   "required_value": "300 KVA",
+   "spec_quote": "300 KVA.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.12",
+   "attribute": "transformer enclosure size members",
+   "required_value": "140 Hz",
+   "spec_quote": "independent of the transformer enclosure, size the members for a 140 Hz",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 84
+}

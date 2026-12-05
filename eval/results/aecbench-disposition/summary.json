@@ -1,0 +1,1708 @@
+{
+ "label": "NOT HELD-OUT: the AEC-Bench tasks and our cached lines were seen while designing the severity table. $0: no model call; cached lines from the 2026-12-04 runs, their grader port.",
+ "ours": {
+  "original": {
+   "all": 21.1,
+   "nonApproved": 27.1,
+   "approvedPass": "0/8"
+  },
+  "with_disposition": {
+   "all": 30.1,
+   "nonApproved": 31.5,
+   "approvedPass": "2/8"
+  },
+  "minor_only_variant": {
+   "all": 22.5,
+   "nonApproved": 28.9,
+   "approvedPass": "0/8"
+  },
+  "decision_vs_task_outcome": {
+   "exact": "13/36",
+   "confusion_rows_task_cols_ours": {
+    "Approved": {
+     "Approved": 0,
+     "Approved as noted": 2,
+     "Revise and resubmit": 6,
+     "Rejected": 0
+    },
+    "Approved as noted": {
+     "Approved": 0,
+     "Approved as noted": 2,
+     "Revise and resubmit": 6,
+     "Rejected": 0
+    },
+    "Revise and resubmit": {
+     "Approved": 0,
+     "Approved as noted": 1,
+     "Revise and resubmit": 8,
+     "Rejected": 0
+    },
+    "Rejected": {
+     "Approved": 0,
+     "Approved as noted": 0,
+     "Revise and resubmit": 8,
+     "Rejected": 3
+    }
+   }
+  }
+ },
+ "b1": {
+  "original": {
+   "all": 23.8,
+   "nonApproved": 27.1,
+   "approvedPass": "1/8"
+  },
+  "with_disposition": {
+   "all": 31.5,
+   "nonApproved": 33.3,
+   "approvedPass": "2/8"
+  },
+  "minor_only_variant": {
+   "all": 25.2,
+   "nonApproved": 28.9,
+   "approvedPass": "1/8"
+  },
+  "decision_vs_task_outcome": {
+   "exact": "13/36",
+   "confusion_rows_task_cols_ours": {
+    "Approved": {
+     "Approved": 1,
+     "Approved as noted": 1,
+     "Revise and resubmit": 6,
+     "Rejected": 0
+    },
+    "Approved as noted": {
+     "Approved": 0,
+     "Approved as noted": 2,
+     "Revise and resubmit": 5,
+     "Rejected": 1
+    },
+    "Revise and resubmit": {
+     "Approved": 0,
+     "Approved as noted": 3,
+     "Revise and resubmit": 6,
+     "Rejected": 0
+    },
+    "Rejected": {
+     "Approved": 0,
+     "Approved as noted": 0,
+     "Revise and resubmit": 7,
+     "Rejected": 4
+    }
+   }
+  }
+ },
+ "own_cases_key_check": {
+  "n_key_rows": 277,
+  "n_cases": 16,
+  "deviates_rows": 74,
+  "deviates_by_severity": {
+   "critical": 39,
+   "major": 35,
+   "minor": 0
+  },
+  "minor_share_of_deviates": 0,
+  "minor_deviates": [],
+  "major_deviates": [
+   {
+    "case": "SB01",
+    "req": "R05",
+    "attribute": "bus bar material",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "material"
+   },
+   {
+    "case": "SB02",
+    "req": "R05",
+    "attribute": "future expansion provisions",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "SB02",
+    "req": "R11",
+    "attribute": "protective device mounting",
+    "severity": "major",
+    "class": "dimensions / fit",
+    "matched": "mounting"
+   },
+   {
+    "case": "SB02",
+    "req": "R16",
+    "attribute": "electronic metering device",
+    "severity": "major",
+    "class": "capacity / performance",
+    "matched": "output"
+   },
+   {
+    "case": "SB02",
+    "req": "R19",
+    "attribute": "mimic bus",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "SB03",
+    "req": "R01",
+    "attribute": "accessibility",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "type"
+   },
+   {
+    "case": "SB03",
+    "req": "R06",
+    "attribute": "bus material",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "material"
+   },
+   {
+    "case": "SB03",
+    "req": "R07",
+    "attribute": "ground bus size",
+    "severity": "major",
+    "class": "dimensions / fit",
+    "matched": "size"
+   },
+   {
+    "case": "SB03",
+    "req": "R16",
+    "attribute": "enclosure mounting",
+    "severity": "major",
+    "class": "dimensions / fit",
+    "matched": "mounting"
+   },
+   {
+    "case": "SB04",
+    "req": "R03",
+    "attribute": "meter",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "SB04",
+    "req": "R04",
+    "attribute": "bus material",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "material"
+   },
+   {
+    "case": "SB04",
+    "req": "R05",
+    "attribute": "bus insulation",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "material"
+   },
+   {
+    "case": "SB04",
+    "req": "R07",
+    "attribute": "bus connection access",
+    "severity": "major",
+    "class": "dimensions / fit",
+    "matched": "connection"
+   },
+   {
+    "case": "SB04",
+    "req": "R10",
+    "attribute": "mimic bus",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "SB04",
+    "req": "R11",
+    "attribute": "main device mounting",
+    "severity": "major",
+    "class": "dimensions / fit",
+    "matched": "mounting"
+   },
+   {
+    "case": "SB04",
+    "req": "R12",
+    "attribute": "distribution device mounting",
+    "severity": "major",
+    "class": "dimensions / fit",
+    "matched": "mounting"
+   },
+   {
+    "case": "SB04",
+    "req": "R13",
+    "attribute": "future spaces",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "SB05",
+    "req": "R07",
+    "attribute": "enclosure material",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "material"
+   },
+   {
+    "case": "SB05",
+    "req": "R09",
+    "attribute": "bus bar material",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "material"
+   },
+   {
+    "case": "SB05",
+    "req": "R16",
+    "attribute": "space heater wattage per section",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "GN01",
+    "req": "R07",
+    "attribute": "number of cylinders",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "GN01",
+    "req": "R10",
+    "attribute": "BMEP (four cycle)",
+    "severity": "major",
+    "class": "capacity / performance",
+    "matched": "psi"
+   },
+   {
+    "case": "GN02",
+    "req": "R06",
+    "attribute": "PMG excitation",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "GN02",
+    "req": "R07",
+    "attribute": "number of cylinders",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "GN02",
+    "req": "R08",
+    "attribute": "fuel consumption at full load",
+    "severity": "major",
+    "class": "capacity / performance",
+    "matched": "consumption"
+   },
+   {
+    "case": "GN02",
+    "req": "R14",
+    "attribute": "in-skid fuel tank capacity",
+    "severity": "major",
+    "class": "capacity / performance",
+    "matched": "capacit"
+   },
+   {
+    "case": "GN03",
+    "req": "R19",
+    "attribute": "governor type",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "type"
+   },
+   {
+    "case": "GN05",
+    "req": "R05",
+    "attribute": "number of cylinders",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "GN06",
+    "req": "R10",
+    "attribute": "steady-state speed band",
+    "severity": "major",
+    "class": "capacity / performance",
+    "matched": "speed"
+   },
+   {
+    "case": "GN06",
+    "req": "R12",
+    "attribute": "day tank construction",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "construction"
+   },
+   {
+    "case": "GN06",
+    "req": "R13",
+    "attribute": "exhaust muffler grade",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "grade"
+   },
+   {
+    "case": "GN06",
+    "req": "R14",
+    "attribute": "cranking cycle",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "TX02",
+    "req": "R04",
+    "attribute": "feed arrangement",
+    "severity": "major",
+    "class": "unclassified (conservative default)",
+    "matched": ""
+   },
+   {
+    "case": "TX02",
+    "req": "R10",
+    "attribute": "winding material",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "material"
+   },
+   {
+    "case": "TX02",
+    "req": "R13",
+    "attribute": "insulating fluid",
+    "severity": "major",
+    "class": "type / material / construction",
+    "matched": "type"
+   }
+  ],
+  "decision_from_key_per_case": {
+   "SB01": "Revise and resubmit",
+   "SB02": "Rejected",
+   "SB03": "Revise and resubmit",
+   "SB04": "Revise and resubmit",
+   "SB05": "Revise and resubmit",
+   "GN01": "Revise and resubmit",
+   "GN02": "Revise and resubmit",
+   "GN03": "Rejected",
+   "GN04": "Revise and resubmit",
+   "GN05": "Rejected",
+   "GN06": "Revise and resubmit",
+   "TX01": "Revise and resubmit",
+   "TX02": "Revise and resubmit",
+   "TX03": "Revise and resubmit",
+   "TX04": "Rejected",
+   "TX05": "Rejected"
+  }
+ },
+ "per_instance_ours": [
+  {
+   "id": "easy-approved-accessories",
+   "approved": true,
+   "decision_set": "DISCARD",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.02.C stainless steel type [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-approved-casework",
+   "approved": true,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 1,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Approved",
+   "blockers_left": []
+  },
+  {
+   "id": "easy-approved-painting",
+   "approved": true,
+   "decision_set": "DISCARD",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.2.C.1 VOC content [major/capacity / performance] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-equal-accessories",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.04.F.2 frame thickness [major/dimensions / fit] DEVIATES",
+    "2.04.F.2 frame construction [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-equal-casework",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 1,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [
+    "2.4.A.1 MET_WITH_NOTE"
+   ],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Approved as noted",
+   "blockers_left": []
+  },
+  {
+   "id": "easy-equal-painting",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.1.A.1 manufacturer [critical/named manufacturer] NOT_SURE"
+   ]
+  },
+  {
+   "id": "easy-rejected-accessories",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.75,
+   "reward_disposition": 0.75,
+   "reward_minor_only": 0.75,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.01.A manufacturer [critical/named manufacturer] DEVIATES",
+    "2.02.E mirror glass type [major/type / material / construction] DEVIATES",
+    "2.04.F glass thickness [major/dimensions / fit] DEVIATES",
+    "2.04.F.2 frame material thickness [major/dimensions / fit] DEVIATES",
+    "2.04.F.4 product model [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-rejected-casework",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.4.A.2.a.1 load capacity - medium duty [major/capacity / performance] DEVIATES",
+    "2.4.A.2.b.1 load capacity - extra heavy duty [major/capacity / performance] DEVIATES",
+    "2.4.A.3.a slide extension [major/unclassified (conservative default)] DEVIATES",
+    "2.4.A.3.b soft-close feature [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-rejected-painting",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.A.1 manufacturer [critical/named manufacturer] NOT_SURE",
+    "2.2.A MPI listing [critical/listing / certification] MISSING",
+    "2.2.C.1 VOC content, flat paints and coatings [major/capacity / performance] DEVIATES",
+    "2.2.C.2 VOC content, nonflat paints and coatings [major/capacity / performance] DEVIATES",
+    "2.2.C.3 VOC content, primers, sealers, and undercoaters [major/capacity / performance] DEVIATES",
+    "2.2.C.4 VOC content, rust-preventive coatings [major/capacity / performance] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-rr-accessories",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": []
+  },
+  {
+   "id": "easy-rr-casework",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.4.A.1 manufacturer [critical/named manufacturer] MISSING"
+   ]
+  },
+  {
+   "id": "easy-rr-painting",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.2.A MPI standards compliance and listing [critical/listing / certification] MISSING"
+   ]
+  },
+  {
+   "id": "hard-approved-hardware",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.15.A electrical characteristics [critical/voltage / frequency] DEVIATES",
+    "3.05 electrically unlocked mortise lock function (Hardware Group 07) [critical/voltage / frequency] NOT_SURE"
+   ]
+  },
+  {
+   "id": "hard-approved-panelboard",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.1.A seismic testing standard [critical/seismic / structural] DEVIATES",
+    "2.1.C NRTL listing and labeling [critical/listing / certification] NOT_SURE",
+    "2.1.L.1 short-circuit current rating (240 V or less) [critical/current / ampacity] NOT_SURE",
+    "2.1.L.2 short-circuit current rating (above 240 V to 600 V) [critical/current / ampacity] NOT_SURE",
+    "2.2.A integral surge protective device listing [critical/listing / certification] NOT_SURE"
+   ]
+  },
+  {
+   "id": "hard-approved-vrf",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.75,
+   "reward_disposition": 0.5,
+   "reward_minor_only": 0.75,
+   "lost_gt": [
+    "2.1.A.1 CANNOT_VERIFY"
+   ],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "1.3.A listing certification [critical/listing / certification] NOT_SURE",
+    "1.3.B listing directory [critical/listing / certification] NOT_SURE",
+    "2.1.A.4 cooling minimum ambient operating temperature [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-equal-hardware",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0.5,
+   "reward_minor_only": 0.5,
+   "lost_gt": [],
+   "gained_gt": [
+    "3.05 MET_WITH_NOTE"
+   ],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Approved as noted",
+   "blockers_left": []
+  },
+  {
+   "id": "hard-equal-panelboard",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.5,
+   "reward_disposition": 0.5,
+   "reward_minor_only": 0.5,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.1.A seismic qualification [critical/seismic / structural] MISSING",
+    "2.1.C NRTL listing and labeling [critical/listing / certification] NOT_SURE",
+    "2.1.D standard compliance [critical/enclosure / ingress] MISSING",
+    "2.1.G.2 main breaker conversion [critical/protection / grounding] MISSING",
+    "2.4.A manufacturer [critical/named manufacturer] NOT_SURE",
+    "2.1.H.1 busbar material [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-equal-vrf",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0.3333,
+   "reward_disposition": 0.3333,
+   "reward_minor_only": 0.3333,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "1.3.A listing and safety standard [critical/listing / certification] MISSING",
+    "1.3.B AHRI directory listing [critical/listing / certification] MISSING",
+    "2.1.B.5 salt spray test resistance [critical/interrupting / withstand / SCCR] MISSING",
+    "2.1.G.1 outdoor unit electrical power supply [critical/voltage / frequency] DEVIATES",
+    "1.1.A refrigerant piping system type [major/type / material / construction] DEVIATES",
+    "2.1.E.1 outdoor coil tube material [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rejected-hardware",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "1.06.C.1 fire-rated hardware listing [critical/listing / certification] MISSING",
+    "1.06.C.2 fire exit hardware listing [critical/listing / certification] MISSING",
+    "1.07.B electrical products listing [critical/listing / certification] MISSING",
+    "2.01.B.5 exit devices manufacturer [critical/fire / smoke / life safety] MISSING",
+    "2.08.B.1 latch and deadbolt throw pairs of doors [critical/listing / certification] MISSING",
+    "2.09.C exit device mounting [critical/fire / smoke / life safety] MISSING",
+    "2.09.D fire-rated door exit device listing [critical/listing / certification] MISSING",
+    "2.09.D exit device latchbolt throw [critical/fire / smoke / life safety] MISSING",
+    "2.09.G exit device end cap [critical/fire / smoke / life safety] MISSING",
+    "2.15.A electrical operating voltage [critical/voltage / frequency] MISSING",
+    "2.15.A electrical phase and frequency [critical/voltage / frequency] MISSING",
+    "2.08.D toilet and bathing room locks [major/unclassified (conservative default)] DEVIATES",
+    "2.14.A cylinders and keying source [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rejected-panelboard",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.A seismic testing [critical/seismic / structural] MISSING",
+    "2.1.C listing and labeling [critical/listing / certification] NOT_SURE",
+    "2.1.D panelboard standard [critical/enclosure / ingress] MISSING",
+    "2.1.G.2 main breaker convertibility [critical/protection / grounding] NOT_SURE",
+    "2.2.A surge suppression [critical/protection / grounding] MISSING",
+    "2.4.B panelboard type [critical/enclosure / ingress] DEVIATES",
+    "2.4.D branch overcurrent protective device mounting [critical/protection / grounding] MISSING",
+    "2.5.B circuit breaker standard [critical/protection / grounding] NOT_SURE",
+    "2.1.F.7.b back box material [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rejected-vrf",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "1.3.A ETL listing [critical/listing / certification] NOT_SURE",
+    "1.3.A safety standard compliance [critical/listing / certification] MISSING",
+    "1.3.B AHRI directory listing [critical/listing / certification] NOT_SURE",
+    "2.1.D.1 compressor quantity per module [critical/voltage / frequency] DEVIATES",
+    "1.1.A system type [major/type / material / construction] DEVIATES",
+    "1.1.B simultaneous heating and cooling [major/unclassified (conservative default)] DEVIATES",
+    "2.1.A compressor type [major/type / material / construction] DEVIATES",
+    "2.1.C.1 fan motor speed steps [major/capacity / performance] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rr-hardware",
+   "approved": false,
+   "decision_set": "DISCARD",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "1.06.C.1 positive pressure fire test standard [critical/fire / smoke / life safety] NOT_SURE"
+   ]
+  },
+  {
+   "id": "hard-rr-panelboard",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.3333,
+   "reward_disposition": 0.3333,
+   "reward_minor_only": 0.3333,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.1.A seismic design standard [critical/seismic / structural] MISSING",
+    "2.1.D panelboard manufacturing standard [critical/enclosure / ingress] MISSING",
+    "2.1.H.3 equipment ground bus [critical/protection / grounding] NOT_SURE",
+    "2.1.L.1 short-circuit current rating (240 V or less) [critical/current / ampacity] NOT_SURE",
+    "2.1.L.2 short-circuit current rating (above 240 V and less than 600 V) [critical/current / ampacity] NOT_SURE",
+    "2.2.A surge protective device integration [critical/protection / grounding] NOT_SURE",
+    "2.3.C door latch and lock [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rr-vrf",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "1.3.A listing and evaluation [critical/listing / certification] MISSING",
+    "1.3.B AHRI listing [critical/listing / certification] MISSING",
+    "1.3.C efficiency standard and testing [critical/code-mandated efficiency] MISSING",
+    "2.1.B.5 salt spray test rating [critical/interrupting / withstand / SCCR] MISSING",
+    "2.1.D.1 compressor quantity and control accuracy [critical/voltage / frequency] DEVIATES",
+    "2.1.A compressor type [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-approved-firestop",
+   "approved": true,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.2.B wall penetrations test standard [critical/listing / certification] NOT_SURE",
+    "2.2.B.1 wall penetrations F-rating [critical/fire / smoke / life safety] NOT_SURE",
+    "2.2.C horizontal assemblies test standard [critical/listing / certification] NOT_SURE",
+    "2.2.C.1 horizontal assemblies F-rating [critical/fire / smoke / life safety] NOT_SURE",
+    "2.2.C.2 horizontal assemblies T-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.D smoke barriers test standard [critical/fire / smoke / life safety] NOT_SURE",
+    "2.2.D.1 smoke barriers L-rating [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-approved-watercloset",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 1,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Approved",
+   "blockers_left": []
+  },
+  {
+   "id": "medium-approved-windows",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.04.F sill back angle [critical/seismic / structural] MISSING",
+    "2.05.B.1.b solar heat gain coefficient (SHGC) [critical/code-mandated efficiency] DEVIATES",
+    "2.05.C.5 insulating glass total thickness [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-equal-firestop",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.2.B wall penetration test standard [critical/listing / certification] NOT_SURE",
+    "2.2.C horizontal assembly test standard [critical/listing / certification] NOT_SURE",
+    "2.2.C.2 horizontal assembly T-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.D smoke barrier penetration test standard [critical/fire / smoke / life safety] MISSING",
+    "2.2.D.1 smoke barrier L-rating [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-equal-watercloset",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.2.A valve actuation and mechanism [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rejected-firestop",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.A.2.a classification marking / listing [critical/listing / certification] MISSING",
+    "2.2.B fire-resistance-rated wall test standard [critical/fire / smoke / life safety] MISSING",
+    "2.2.B.1 wall penetration F-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.C.1 horizontal assembly F-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.C.2 horizontal assembly T-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.D.1 smoke barrier L-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.E flame-spread index [critical/fire / smoke / life safety] MISSING",
+    "2.2.E smoke-developed index [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-rejected-watercloset",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.A mounting [major/dimensions / fit] DEVIATES",
+    "2.1.A outlet [major/dimensions / fit] DEVIATES",
+    "2.1.A.2.h spud location [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rejected-windows",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.6667,
+   "reward_disposition": 0.6667,
+   "reward_minor_only": 0.6667,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.03.E thermal transmittance (U-factor) [critical/code-mandated efficiency] NOT_SURE",
+    "2.04.F sill back angle [critical/seismic / structural] MISSING",
+    "2.03.A.1 performance class [major/capacity / performance] DEVIATES",
+    "2.03.D.1 air leakage - single hung [major/capacity / performance] DEVIATES",
+    "2.04.A.2 frame depth [major/dimensions / fit] DEVIATES",
+    "2.04.D operable sash weatherstripping [major/unclassified (conservative default)] DEVIATES",
+    "2.07.A.2 window opening control devices (WOCD) [major/type / material / construction] DEVIATES",
+    "2.07.B vertical sliding sash balance mechanism [major/unclassified (conservative default)] DEVIATES",
+    "2.08.I operable sash weatherstrip layers [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rejected2-windows",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0.25,
+   "reward_disposition": 0.25,
+   "reward_minor_only": 0.25,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.02.A.1 manufacturer [critical/named manufacturer] DEVIATES",
+    "2.03.E thermal transmittance (U-factor) [critical/code-mandated efficiency] MISSING",
+    "2.04.F sill back angle [critical/seismic / structural] MISSING",
+    "2.05.B.1.a glazing winter U-value [critical/code-mandated efficiency] MISSING",
+    "2.05.B.1.b glazing solar heat gain coefficient [critical/code-mandated efficiency] NOT_SURE",
+    "2.04.A.2 frame depth [major/dimensions / fit] DEVIATES",
+    "2.04.D operable sash weatherstripping [major/unclassified (conservative default)] DEVIATES",
+    "2.05.B glass basis of design [major/unclassified (conservative default)] DEVIATES",
+    "2.07.C sash lock [major/unclassified (conservative default)] DEVIATES",
+    "2.08.I operable units weatherstripping [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rr-firestop",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.2.B wall penetration test standard [critical/listing / certification] MISSING",
+    "2.2.B.1 wall penetration F-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.C horizontal assembly penetration test standard [critical/listing / certification] MISSING",
+    "2.2.C.1 horizontal assembly penetration F-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.C.2 horizontal assembly penetration T-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.D smoke barrier penetration test standard [critical/fire / smoke / life safety] MISSING",
+    "2.2.D.1 smoke barrier penetration L-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.E flame-spread index [critical/fire / smoke / life safety] MISSING",
+    "2.2.E smoke-developed index [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-rr-watercloset",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.A spud connection [major/dimensions / fit] DEVIATES",
+    "2.1.A.2.c flushing action type [major/type / material / construction] DEVIATES",
+    "2.1.A.2.d style [major/type / material / construction] DEVIATES",
+    "2.1.A.2.h spud size and location [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rr-windows",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.03.E thermal transmittance (assembly U-factor) [critical/code-mandated efficiency] NOT_SURE",
+    "2.04.F sill back angle [critical/seismic / structural] MISSING",
+    "2.03.D.1 air leakage - single-hung [major/capacity / performance] DEVIATES",
+    "2.03.D.2 air leakage - fixed [major/capacity / performance] DEVIATES",
+    "2.04.A.2 frame depth [major/dimensions / fit] DEVIATES"
+   ]
+  }
+ ],
+ "per_instance_b1": [
+  {
+   "id": "easy-approved-accessories",
+   "approved": true,
+   "decision_set": "DISCARD",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.02.C stainless steel sheet type [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-approved-casework",
+   "approved": true,
+   "decision_set": "USE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved",
+   "task_outcome": "Approved",
+   "blockers_left": []
+  },
+  {
+   "id": "easy-approved-painting",
+   "approved": true,
+   "decision_set": "DISCARD",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.2.C.1 VOC content limit, flat paints and coatings [major/capacity / performance] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-equal-accessories",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.04.F.2 frame thickness [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-equal-casework",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 1,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [
+    "2.4.A.1 MET_WITH_NOTE"
+   ],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Approved as noted",
+   "blockers_left": []
+  },
+  {
+   "id": "easy-equal-painting",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.1.A.1 manufacturer [critical/named manufacturer] NOT_SURE"
+   ]
+  },
+  {
+   "id": "easy-rejected-accessories",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.5,
+   "reward_disposition": 0.5,
+   "reward_minor_only": 0.5,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.01.B manufacturer [critical/named manufacturer] DEVIATES",
+    "2.04.F.4 product model [major/unclassified (conservative default)] DEVIATES",
+    "2.04.F glass type [major/type / material / construction] DEVIATES",
+    "2.04.F glass thickness [major/dimensions / fit] DEVIATES",
+    "2.04.F.1.a size - Senior Leaders Quarters [major/dimensions / fit] DEVIATES",
+    "2.04.F.2 frame thickness [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-rejected-casework",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.4.A.2.a.1 load capacity, medium duty [major/capacity / performance] DEVIATES",
+    "2.4.A.2.b.1 load capacity, extra heavy duty [major/capacity / performance] DEVIATES",
+    "2.4.A.3.a slide extension [major/unclassified (conservative default)] DEVIATES",
+    "2.4.A.3.b soft-close, stay-closed feature [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-rejected-painting",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.2.A MPI listing [critical/listing / certification] MISSING",
+    "2.2.C.1 VOC content limit - flat paints and coatings [major/capacity / performance] DEVIATES",
+    "2.2.C.2 VOC content limit - nonflat paints and coatings [major/capacity / performance] DEVIATES",
+    "2.2.C.3 VOC content limit - primers, sealers, and undercoaters [major/capacity / performance] DEVIATES",
+    "2.2.C.4 VOC content limit - rust-preventive coatings [major/capacity / performance] DEVIATES"
+   ]
+  },
+  {
+   "id": "easy-rr-accessories",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": []
+  },
+  {
+   "id": "easy-rr-casework",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": []
+  },
+  {
+   "id": "easy-rr-painting",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.2.A MPI Approved Products List listing [critical/listing / certification] MISSING"
+   ]
+  },
+  {
+   "id": "hard-approved-hardware",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "3.05 quick connect wire harness [critical/phases / wires / poles] MISSING"
+   ]
+  },
+  {
+   "id": "hard-approved-panelboard",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.1.A seismic testing standard [critical/seismic / structural] DEVIATES",
+    "2.2.A surge suppression [critical/protection / grounding] NOT_SURE",
+    "2.5.B circuit breaker standard compliance [critical/protection / grounding] MISSING",
+    "2.3.C distribution panelboard doors [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-approved-vrf",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.75,
+   "reward_disposition": 0.5,
+   "reward_minor_only": 0.75,
+   "lost_gt": [
+    "2.1.A.1 CANNOT_VERIFY"
+   ],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "1.3.A evaluation standard [critical/listing / certification] MISSING",
+    "1.3.C efficiency testing standard [critical/code-mandated efficiency] MISSING",
+    "2.1.B.5 cabinet salt spray test resistance [critical/interrupting / withstand / SCCR] MISSING",
+    "2.1.D.1 compressor type [critical/voltage / frequency] NOT_SURE",
+    "2.1.A.4 cooling minimum ambient operating temperature [major/unclassified (conservative default)] DEVIATES",
+    "2.1.H.5 maximum vertical separation between indoor units [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-equal-hardware",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 1,
+   "reward_minor_only": 0.5,
+   "lost_gt": [],
+   "gained_gt": [
+    "3.05 MET_WITH_NOTE",
+    "1.06.C.1 MET_WITH_NOTE"
+   ],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Approved as noted",
+   "blockers_left": []
+  },
+  {
+   "id": "hard-equal-panelboard",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.5,
+   "reward_disposition": 0.5,
+   "reward_minor_only": 0.5,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.1.A seismic fabrication and testing standard [critical/seismic / structural] MISSING",
+    "2.1.D panelboard standard compliance [critical/enclosure / ingress] MISSING",
+    "2.1.G.2 field convertible to main breaker [critical/protection / grounding] MISSING",
+    "2.1.H.1 bus material [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-equal-vrf",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0.3333,
+   "reward_disposition": 0.3333,
+   "reward_minor_only": 0.3333,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "1.3.A listing agency [critical/listing / certification] MISSING",
+    "1.3.A standard compliance [critical/listing / certification] MISSING",
+    "1.3.B listing directory [critical/listing / certification] MISSING",
+    "1.3.C efficiency testing standard [critical/code-mandated efficiency] MISSING",
+    "2.1.D.1 compressor type [critical/voltage / frequency] MISSING",
+    "2.1.G.1 field power supply [critical/voltage / frequency] DEVIATES",
+    "1.1.A piping system architecture [major/capacity / performance] DEVIATES",
+    "1.1.C maximum connected indoor units [major/unclassified (conservative default)] DEVIATES",
+    "1.1.D connected indoor unit capacity range [major/capacity / performance] DEVIATES",
+    "2.1.E.1 outdoor coil tube material [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rejected-hardware",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0.25,
+   "reward_disposition": 0.25,
+   "reward_minor_only": 0.25,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "1.06.C.1 fire-rated openings compliance [critical/fire / smoke / life safety] MISSING",
+    "1.06.C.1 fire-rated hardware testing and listing [critical/listing / certification] MISSING",
+    "1.07.B electrical products listing and classification [critical/listing / certification] MISSING",
+    "2.01.B.3 manufacturer [critical/named manufacturer] DEVIATES",
+    "2.15.A operating voltage [critical/voltage / frequency] MISSING",
+    "2.15.A electrical phase [critical/phases / wires / poles] MISSING",
+    "2.15.A electrical frequency [critical/voltage / frequency] MISSING",
+    "2.01.B.4 cylinder manufacturer [major/type / material / construction] DEVIATES",
+    "2.03.E manufacturer's identification location [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rejected-panelboard",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.D governing standard [critical/enclosure / ingress] MISSING",
+    "2.2.A surge suppression [critical/protection / grounding] MISSING",
+    "2.4.B panelboard type [critical/enclosure / ingress] DEVIATES",
+    "2.4.D branch overcurrent protective devices mounting [critical/protection / grounding] DEVIATES",
+    "2.4.E door construction [major/type / material / construction] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rejected-vrf",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.D.1 compressor quantity and technology [critical/voltage / frequency] DEVIATES",
+    "1.1.A system type [major/type / material / construction] DEVIATES",
+    "2.1.A compressor type [major/type / material / construction] DEVIATES",
+    "2.1.C.1 outdoor fan motor speed steps [major/capacity / performance] DEVIATES",
+    "2.1.I.3 oil balance line connection size [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "hard-rr-hardware",
+   "approved": false,
+   "decision_set": "DISCARD",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": []
+  },
+  {
+   "id": "hard-rr-panelboard",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.3333,
+   "reward_disposition": 0.3333,
+   "reward_minor_only": 0.3333,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "1.8.A manufacturer qualification certification [critical/listing / certification] MISSING",
+    "2.1.A seismic testing standard [critical/seismic / structural] MISSING",
+    "2.1.C listing and labeling [critical/listing / certification] MISSING",
+    "2.1.D panelboard standard compliance [critical/enclosure / ingress] MISSING",
+    "2.1.L.2 short-circuit current rating (> 240 V and < 600 V) [critical/current / ampacity] NOT_SURE",
+    "2.2.A integral surge protective device [critical/protection / grounding] NOT_SURE"
+   ]
+  },
+  {
+   "id": "hard-rr-vrf",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.1.D.1 compressor type and control accuracy [critical/voltage / frequency] DEVIATES",
+    "2.1.B.5 salt spray test resistance [critical/interrupting / withstand / SCCR] MISSING",
+    "2.1.A compressor type [major/type / material / construction] DEVIATES",
+    "2.1.H.3 maximum elevation difference between outdoor and indoor unit [major/dimensions / fit] DEVIATES",
+    "2.1.H.5 maximum height difference between indoor units [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-approved-firestop",
+   "approved": true,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.2.C.2 T-Rating (horizontal assemblies) [critical/fire / smoke / life safety] MISSING",
+    "2.2.D.1 L-Rating (smoke barriers) [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-approved-watercloset",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 1,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Approved as noted",
+   "task_outcome": "Approved",
+   "blockers_left": []
+  },
+  {
+   "id": "medium-approved-windows",
+   "approved": true,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved",
+   "blockers_left": [
+    "2.05.B.1.b solar heat gain coefficient (SHGC) [critical/code-mandated efficiency] DEVIATES",
+    "2.05.B.1.c visible light transmittance (VT) [major/unclassified (conservative default)] DEVIATES",
+    "2.05.C.5 insulating glass unit total thickness [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-equal-firestop",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.2.C.2 T-Rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.D positive pressure differential for smoke barriers [critical/fire / smoke / life safety] MISSING",
+    "2.2.D.1 L-Rating [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-equal-watercloset",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Approved as noted",
+   "blockers_left": [
+    "2.1.A.1.a manufacturer [critical/named manufacturer] DEVIATES",
+    "2.2.A actuation type [major/type / material / construction] DEVIATES",
+    "2.2.A valve mechanism [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rejected-firestop",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.A.2.a testing agency classification marking [critical/listing / certification] MISSING",
+    "2.2.B wall fire-test standard [critical/fire / smoke / life safety] MISSING",
+    "2.2.B.1 wall F-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.C.1 horizontal assembly F-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.C.2 horizontal assembly T-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.D.1 smoke barrier L-rating [critical/fire / smoke / life safety] MISSING",
+    "2.2.E flame-spread index [critical/fire / smoke / life safety] MISSING",
+    "2.2.E smoke-developed index [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-rejected-watercloset",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.1.A.1.a manufacturer [critical/named manufacturer] DEVIATES",
+    "2.1.A mounting [major/dimensions / fit] DEVIATES",
+    "2.1.A outlet location [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rejected-windows",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0.6667,
+   "reward_disposition": 0.6667,
+   "reward_minor_only": 0.6667,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.03.A.3.a fixed design pressure [critical/seismic / structural] MISSING",
+    "2.03.E thermal transmittance (U-factor) [critical/code-mandated efficiency] NOT_SURE",
+    "2.04.F sill back angle [critical/seismic / structural] MISSING",
+    "2.05.B.1.a glazing winter U-value [critical/code-mandated efficiency] NOT_SURE",
+    "2.05.B.1.b glazing solar heat gain coefficient [critical/code-mandated efficiency] NOT_SURE",
+    "2.03.A.1 performance class [major/capacity / performance] DEVIATES",
+    "2.03.D.1 single-hung air leakage rate [major/capacity / performance] DEVIATES",
+    "2.04.A.2 frame depth [major/dimensions / fit] DEVIATES",
+    "2.04.D operable sash weatherstripping [major/unclassified (conservative default)] DEVIATES",
+    "2.07.A.2 window opening control devices standard [major/type / material / construction] DEVIATES",
+    "2.07.B sash balance mechanism [major/unclassified (conservative default)] DEVIATES",
+    "2.08.I weatherstripping quantity [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rejected2-windows",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0.25,
+   "reward_disposition": 0.25,
+   "reward_minor_only": 0.25,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.03.A.3 design pressure - single hung [critical/seismic / structural] MISSING",
+    "2.03.A.3.a design pressure - fixed [critical/seismic / structural] MISSING",
+    "2.03.E assembly thermal transmittance [critical/code-mandated efficiency] MISSING",
+    "2.04.F sill back angle [critical/seismic / structural] MISSING",
+    "2.04.A.2 frame depth [major/dimensions / fit] DEVIATES",
+    "2.04.D operable sash weatherstripping material [major/type / material / construction] DEVIATES",
+    "2.07.C sash lock [major/unclassified (conservative default)] DEVIATES",
+    "2.08.I operable units weatherstripping [major/unclassified (conservative default)] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rr-firestop",
+   "approved": false,
+   "decision_set": "USE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.2.B testing standard and differential pressure - fire-resistance-rated walls [critical/fire / smoke / life safety] MISSING",
+    "2.2.B.1 F-rating - fire-resistance-rated walls [critical/fire / smoke / life safety] MISSING",
+    "2.2.C.1 F-rating - horizontal assemblies [critical/fire / smoke / life safety] MISSING",
+    "2.2.C.2 T-rating - horizontal assemblies [critical/fire / smoke / life safety] MISSING",
+    "2.2.D testing standard and differential pressure - smoke barriers [critical/fire / smoke / life safety] MISSING",
+    "2.2.D.1 L-rating - smoke barriers [critical/fire / smoke / life safety] MISSING",
+    "2.2.E flame-spread index [critical/fire / smoke / life safety] MISSING",
+    "2.2.E smoke-developed index [critical/fire / smoke / life safety] MISSING"
+   ]
+  },
+  {
+   "id": "medium-rr-watercloset",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 1,
+   "reward_disposition": 1,
+   "reward_minor_only": 1,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Rejected",
+   "task_outcome": "Rejected",
+   "blockers_left": [
+    "2.2.A.1 manufacturer [critical/named manufacturer] MISSING",
+    "2.3.A.1.a manufacturer [critical/named manufacturer] MISSING",
+    "2.1.A spud location [major/dimensions / fit] DEVIATES",
+    "2.1.A.2.c type [major/type / material / construction] DEVIATES",
+    "2.1.A.2.d style [major/type / material / construction] DEVIATES",
+    "2.1.A.2.h spud size and location [major/dimensions / fit] DEVIATES"
+   ]
+  },
+  {
+   "id": "medium-rr-windows",
+   "approved": false,
+   "decision_set": "MAYBE",
+   "reward_original": 0,
+   "reward_disposition": 0,
+   "reward_minor_only": 0,
+   "lost_gt": [],
+   "gained_gt": [],
+   "our_decision": "Revise and resubmit",
+   "task_outcome": "Revise and resubmit",
+   "blockers_left": [
+    "2.04.F sill back angle [critical/seismic / structural] MISSING",
+    "2.03.A.1 performance class (single-hung) [major/capacity / performance] DEVIATES",
+    "2.03.D.1 air leakage (single-hung) [major/capacity / performance] DEVIATES",
+    "2.04.A.2 frame depth [major/dimensions / fit] DEVIATES",
+    "2.05.B.1.c glass visible light transmittance (vlt) [major/unclassified (conservative default)] DEVIATES"
+   ]
+  }
+ ]
+}

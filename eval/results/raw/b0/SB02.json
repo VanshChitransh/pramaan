@@ -1,0 +1,205 @@
+{
+ "system": "b0",
+ "case_id": "SB02",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1.3.A.11",
+   "attribute": "dead front switchboards",
+   "required_value": "600 Volts",
+   "spec_quote": "- of Dead Front Switchboards Rated 600 Volts or Less.",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "listing standard",
+   "required_value": "UL 891",
+   "spec_quote": "applicable requirements of UL 891.",
+   "spec_page": 1,
+   "verdict": "COMPLIES",
+   "submitted_value": "UL 891",
+   "submittal_quote": "Product: Low voltage switchboard, UL 891 (product sheet attached)",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "enclosure type",
+   "required_value": "NEMA 1",
+   "spec_quote": "A. General: Provide a factory-assembled, dead front, NEMA 1 enclaves shall comply with",
+   "spec_page": 2,
+   "verdict": "COMPLIES",
+   "submitted_value": "NEMA 1",
+   "submittal_quote": "Enclosure NEMA Type 1, indoor, free standing",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.B.1",
+   "attribute": "enclosure type",
+   "required_value": "NEMA 1",
+   "spec_quote": "1. NEMA 1 switchboard sections shall have an open bottom and individually removable top",
+   "spec_page": 3,
+   "verdict": "COMPLIES",
+   "submitted_value": "NEMA 1",
+   "submittal_quote": "Enclosure NEMA Type 1, indoor, free standing",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.C",
+   "attribute": "rise",
+   "required_value": "65°C",
+   "spec_quote": "rise of 65°C above an ambient temperature of 40°C.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.C",
+   "attribute": "rise above ambient temperature",
+   "required_value": "40°C",
+   "spec_quote": "rise of 65°C above an ambient temperature of 40°C.",
+   "spec_page": 3,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.E.1",
+   "attribute": "current transformers ansi",
+   "required_value": "5 ampere",
+   "spec_quote": "1. Current Transformers: ANSI C57.13; 5 ampere secondary, window type,",
+   "spec_page": 4,
+   "verdict": "COMPLIES",
+   "submitted_value": "5 A",
+   "submittal_quote": "Current transformers 5 A secondary, window type",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.E.1",
+   "attribute": "metering relay devices",
+   "required_value": "60 Hz",
+   "spec_quote": "metering and relay devices, 60 Hz.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.E.2",
+   "attribute": "potential transformers ansi",
+   "required_value": "120 volt",
+   "spec_quote": "2. Potential Transformers: ANSI C57.13; 120 volt secondary, disconnecting type with",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.E.2",
+   "attribute": "connected metering relay devices",
+   "required_value": "60 Hz",
+   "spec_quote": "consistent with connected metering and relay devices, 60 Hz.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.E.3",
+   "attribute": "listing standard",
+   "required_value": "UL508",
+   "spec_quote": "Westinghouse. The unit shall be Underwriters' Laboratory listed per UL508.",
+   "spec_page": 4,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.F.2",
+   "attribute": "molded case circuit breakers",
+   "required_value": "1200 amp",
+   "spec_quote": "2. Molded Case Circuit Breakers - 1200 amp Frame and Larger: Circuit breakers shall be",
+   "spec_page": 5,
+   "verdict": "DEVIATES",
+   "submitted_value": "3000 A",
+   "submittal_quote": "Main device 3000 A frame insulated case circuit breaker, 3 pole, 100%",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.F.7.e",
+   "attribute": "ers have symmetrical interrupting",
+   "required_value": "65,000 amperes",
+   "spec_quote": "e. Breakers shall have a minimum symmetrical interrupting rating of 65,000 amperes",
+   "spec_page": 5,
+   "verdict": "COMPLIES",
+   "submitted_value": "65 kA",
+   "submittal_quote": "Short-circuit rating 65 kA rms symmetrical at 480 V",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.F.3",
+   "attribute": "molded case circuit breakers",
+   "required_value": "800 amp",
+   "spec_quote": "3. Molded Case Circuit Breakers - 800 amp Frame and Smaller: Circuit breakers shall be",
+   "spec_page": 5,
+   "verdict": "DEVIATES",
+   "submitted_value": "3000 A",
+   "submittal_quote": "Main device 3000 A frame insulated case circuit breaker, 3 pole, 100%",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.F.7.d",
+   "attribute": "ers have symmetrical interrupting",
+   "required_value": "65,000 amperes",
+   "spec_quote": "d. Breakers shall have a minimum symmetrical interrupting rating of 65,000 amperes",
+   "spec_page": 6,
+   "verdict": "COMPLIES",
+   "submitted_value": "65 kA",
+   "submittal_quote": "Short-circuit rating 65 kA rms symmetrical at 480 V",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.F.4",
+   "attribute": "main switches branch switches",
+   "required_value": "1200 amperes",
+   "spec_quote": "4. Bolted Pressure Contact Switches: Main switches and branch switches 1200 amperes",
+   "spec_page": 6,
+   "verdict": "DEVIATES",
+   "submitted_value": "3000 A",
+   "submittal_quote": "Main bus 3000 A, silver-plated copper",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.F.5",
+   "attribute": "fusible switches branch switches",
+   "required_value": "800 amperes",
+   "spec_quote": "5. Fusible Switches: Branch switches 800 amperes and smaller shall be quick-make quick-",
+   "spec_page": 6,
+   "verdict": "COMPLIES",
+   "submitted_value": "800 A",
+   "submittal_quote": "Fusible switches (800 A and smaller) Group mounted, Class R clips, 100 kA at 480 V",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.F.5",
+   "attribute": "aic fuses larger",
+   "required_value": "600 ampere",
+   "spec_quote": "AIC. Fuses larger than 600 ampere shall be Class \"L\" bolt-in.",
+   "spec_page": 6,
+   "verdict": "DEVIATES",
+   "submitted_value": "1200 A",
+   "submittal_quote": "MCCB 1200 A frame and larger 80% rated",
+   "submittal_page": 1
+  },
+  {
+   "article_ref": "2.2.G",
+   "attribute": "currents field adjustable from",
+   "required_value": "100 amperes",
+   "spec_quote": "unit with adjustable pickup for ground fault currents, field-adjustable from 100 amperes to",
+   "spec_page": 6,
+   "verdict": "DEVIATES",
+   "submitted_value": "100kA",
+   "submittal_quote": "UL 100kA at 600V from 2000A to 12,000A",
+   "submittal_page": 3
+  },
+  {
+   "article_ref": "2.2.G",
+   "attribute": "A",
+   "required_value": "1200 amperes",
+   "spec_quote": "1200 amperes and instantaneous to 60 cycle time delay. The ground fault protection system",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 190
+}

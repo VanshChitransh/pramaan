@@ -1,0 +1,151 @@
+{
+  "case_id": "GN01",
+  "split": "test",
+  "equipment_type": "engine-driven generator set",
+  "makers": [
+    "Caterpillar Tractor Company",
+    "Cummins Power Generation/Onan Corporation",
+    "Detroit Diesel Allison Division",
+    "Kohler Company",
+    "Stewart & Stevenson",
+    "Waukesha-Pearce Industries"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R12 engine cylinder configuration",
+    "R19 brake mean effective pressure (BMEP)"
+  ],
+  "before_query": "engine-driven generator set 16 cylinder 625000 kVA 3 phase 60 Hz 500 kW 0.8-PF datasheet",
+  "before": [
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=SS-8135246-1000028916-035.pdf",
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+    "https://www.generac.com/globalassets/products/business/stationary-generators/diesel-industrial-generators/spec-sheets/sd600-600kw-diesel-generator-mps-specsheet.pdf"
+  ],
+  "queries": [
+    "engine-driven generator set 625000 kVA 60 Hz 500 kW 0.8-PF datasheet",
+    "engine-driven generator set 625000 kVA 60 Hz 500 kW product data sheet pdf [spec's named makers: Caterpillar, Cummins, MTU (Rolls-Royce), Kohler / Rehlko]"
+  ],
+  "considered": [
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8165-03-GS-EPG-9465775.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM9831-02-GS-EPG-9578437.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0480-00.pdf",
+      "title": "PRIME 500 ekW 625 kVA",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=LEHE0719-00.pdf",
+      "title": "STANDBY 500 ekW 625 kVA",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 6
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM1112-05-GS-EPG-13041453.pdf",
+      "title": "C18 500 ekW/ 625 kVA 60 Hz/ 1800 rpm/ 480 V",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf",
+      "title": "ELECTRIC POWER - Technical Spec Sheet",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.1.D engine cylinder configuration (not checked)",
+      "maker": "Caterpillar",
+      "pages": 3
+    },
+    {
+      "url": "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf",
+      "title": "A042J403 GTA 28 Engine Specification Sheet.fm",
+      "status": "rejected",
+      "reason": "\"Cummins Inc. / Cummins Sales and Service Gaseous Fuel\" not found verbatim in the datasheet",
+      "maker": "Cummins",
+      "pages": 5
+    },
+    {
+      "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf/_jcr_content/renditions/original./231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf",
+      "title": "mtu 6R0269 DS500",
+      "status": "rejected",
+      "reason": "\"mtu / Rolls-Royce mtu 6R0269 DS500\" not found verbatim in the datasheet",
+      "maker": "MTU (Rolls-Royce)",
+      "pages": 4
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.188485,
+  "gemini_usd": 0.188485,
+  "seconds": 253.8,
+  "sub_pages": 5,
+  "spec_pages": 11,
+  "checks": {
+    "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-EM0177-07-GS-EPG-7143981.pdf": {
+      "manufacturer": "Caterpillar",
+      "summary": {
+        "complies": 13,
+        "deviates": 1,
+        "missing": 2,
+        "not_sure": 4,
+        "coverage": 0.8
+      },
+      "usd": 0.04417799999999872,
+      "failing": {
+        "R12 engine cylinder configuration": "not checked",
+        "R19 brake mean effective pressure (BMEP)": "not checked"
+      }
+    },
+    "https://www.cummins.com/sites/default/files/2018-09/C500N6B_A042J403.pdf": {
+      "manufacturer": "Cummins Inc. / Cummins Sales and Service",
+      "summary": {
+        "complies": 24,
+        "deviates": 6,
+        "missing": 1,
+        "not_sure": 0,
+        "coverage": 1
+      },
+      "usd": 0.06940425000000161,
+      "failing": {
+        "R12 engine cylinder configuration": "DEVIATES",
+        "R19 brake mean effective pressure (BMEP)": "not checked"
+      }
+    },
+    "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf/_jcr_content/renditions/original./231301_PG_Spec_6R0269%20DS500_500kW_3D_T2_60Hz.pdf": {
+      "manufacturer": "mtu / Rolls-Royce",
+      "summary": {
+        "complies": 18,
+        "deviates": 4,
+        "missing": 3,
+        "not_sure": 4,
+        "coverage": 0.86
+      },
+      "usd": 0.06090299999999971,
+      "failing": {
+        "R12 engine cylinder configuration": "DEVIATES",
+        "R19 brake mean effective pressure (BMEP)": "not checked"
+      }
+    }
+  },
+  "submittal": {
+    "manufacturer": "Cummins Inc."
+  },
+  "gemini_ledger_after": 22.297278249999973
+}

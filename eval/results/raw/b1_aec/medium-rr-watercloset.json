@@ -1,0 +1,357 @@
+{
+ "system": "b1",
+ "case_id": "medium-rr-watercloset",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.1399005,
+ "latency_ms": 245888,
+ "meta": {
+  "tokens_in": 3974,
+  "tokens_out": 36512,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.1.A",
+   "attribute": "mounting",
+   "verdict": "COMPLIES",
+   "required_value": "Floor mounted",
+   "spec_quote": "Water Closets: Floor mounted, bottom outlet, top spud.",
+   "spec_page": 1,
+   "submitted_value": "Floor-mount",
+   "submittal_quote": "Toilet type: Two-piece, Floor-mount",
+   "submittal_page": 2,
+   "note": "The submittal confirms the toilet is floor mounted."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "outlet location",
+   "verdict": "COMPLIES",
+   "required_value": "bottom outlet",
+   "spec_quote": "Water Closets: Floor mounted, bottom outlet, top spud.",
+   "spec_page": 1,
+   "submitted_value": "Floor",
+   "submittal_quote": "Waste Outlet: Floor",
+   "submittal_page": 2,
+   "note": "Floor waste outlet meets the bottom outlet requirement."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "spud location",
+   "verdict": "DEVIATES",
+   "required_value": "top spud",
+   "spec_quote": "Water Closets: Floor mounted, bottom outlet, top spud.",
+   "spec_page": 1,
+   "submitted_value": "Two-piece toilet",
+   "submittal_quote": "Two-piece toilet.",
+   "submittal_page": 1,
+   "note": "The submitted toilet is a two-piece tank toilet and does not have a top spud."
+  },
+  {
+   "article_ref": "2.1.A.1.a",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Kohler Co.",
+   "spec_quote": "Basis-of-Design Product: Subject to compliance with requirements, provide product indicated on Drawings:\na. Kohler Co.",
+   "spec_page": 1,
+   "submitted_value": "KOHLER",
+   "submittal_quote": "KOHLER",
+   "submittal_page": 1,
+   "note": "The submitted product is manufactured by Kohler Co."
+  },
+  {
+   "article_ref": "2.1.A.2.a",
+   "attribute": "standard",
+   "verdict": "COMPLIES",
+   "required_value": "ASME A112.19.2/CSA B45.1",
+   "spec_quote": "Standards: ASME A112.19.2/CSA B45.1 and ASME A112.19.5.",
+   "spec_page": 2,
+   "submitted_value": "ASME A112.19.2/CSA B45.1",
+   "submittal_quote": "ASME A112.19.2/CSA B45.1",
+   "submittal_page": 1,
+   "note": "The submittal indicates compliance with ASME A112.19.2/CSA B45.1."
+  },
+  {
+   "article_ref": "2.1.A.2.a",
+   "attribute": "standard",
+   "verdict": "MISSING",
+   "required_value": "ASME A112.19.5",
+   "spec_quote": "Standards: ASME A112.19.2/CSA B45.1 and ASME A112.19.5.",
+   "spec_page": 2,
+   "note": "The submittal does not state compliance with ASME A112.19.5."
+  },
+  {
+   "article_ref": "2.1.A.2.b",
+   "attribute": "material",
+   "verdict": "MISSING",
+   "required_value": "Vitreous china",
+   "spec_quote": "Material: Vitreous china.",
+   "spec_page": 2,
+   "note": "The submittal does not explicitly state that the bowl material is vitreous china."
+  },
+  {
+   "article_ref": "2.1.A.2.c",
+   "attribute": "type",
+   "verdict": "DEVIATES",
+   "required_value": "Siphon jet",
+   "spec_quote": "Type: Siphon jet.",
+   "spec_page": 2,
+   "submitted_value": "Class Five®",
+   "submittal_quote": "Flush type: Class Five®",
+   "submittal_page": 2,
+   "note": "The submittal provides Class Five gravity flushing technology instead of siphon jet."
+  },
+  {
+   "article_ref": "2.1.A.2.d",
+   "attribute": "style",
+   "verdict": "DEVIATES",
+   "required_value": "Flushometer valve",
+   "spec_quote": "Style: Flushometer valve.",
+   "spec_page": 2,
+   "submitted_value": "Two-piece",
+   "submittal_quote": "Toilet type: Two-piece, Floor-mount",
+   "submittal_page": 2,
+   "note": "The submitted toilet is a two-piece tank toilet rather than a flushometer valve style."
+  },
+  {
+   "article_ref": "2.1.A.2.e",
+   "attribute": "height",
+   "verdict": "COMPLIES",
+   "required_value": "Standard, Child, or Handicapped/elderly, complying with ICC/ANSI A117.1 as scheduled",
+   "spec_quote": "Height: Standard, Child, or Handicapped/elderly, complying with ICC/ANSI A117.1 as scheduled.",
+   "spec_page": 2,
+   "submitted_value": "14-1/2\" (368 mm)",
+   "submittal_quote": "14-1/2\"\n(368 mm)",
+   "submittal_page": 2,
+   "note": "The submittal indicates a standard bowl rim height of 14-1/2 inches."
+  },
+  {
+   "article_ref": "2.1.A.2.f",
+   "attribute": "rim contour",
+   "verdict": "COMPLIES",
+   "required_value": "Elongated",
+   "spec_quote": "Rim Contour: Elongated.",
+   "spec_page": 2,
+   "submitted_value": "Elongated",
+   "submittal_quote": "Bowl shape: Elongated",
+   "submittal_page": 2,
+   "note": "The submittal confirms an elongated bowl contour."
+  },
+  {
+   "article_ref": "2.1.A.2.g",
+   "attribute": "water consumption",
+   "verdict": "COMPLIES",
+   "required_value": "1.28 gal. or 1.6 gal. per flush as scheduled",
+   "spec_quote": "Water Consumption: 1.28 gal. or 1.6 gal. per flush as scheduled.",
+   "spec_page": 2,
+   "submitted_value": "1.28 gpf (4.8 lpf)",
+   "submittal_quote": "1.28 gpf (4.8 lpf)",
+   "submittal_page": 1,
+   "note": "The submitted water consumption is 1.28 gpf, which meets the 1.28 gal. option."
+  },
+  {
+   "article_ref": "2.1.A.2.h",
+   "attribute": "spud size and location",
+   "verdict": "DEVIATES",
+   "required_value": "NPS 1-1/2; top",
+   "spec_quote": "Spud Size and Location: NPS 1-1/2; top.",
+   "spec_page": 2,
+   "submitted_value": "3/8\" NPT Supply",
+   "submittal_quote": "3/8\" NPT Supply",
+   "submittal_page": 2,
+   "note": "The unit does not feature an NPS 1-1/2 top spud connection, using a 3/8-inch supply for the tank instead."
+  },
+  {
+   "article_ref": "2.1.A.2.i",
+   "attribute": "color",
+   "verdict": "NOT_SURE",
+   "required_value": "White",
+   "spec_quote": "Color: [White] <Insert color>.",
+   "spec_page": 2,
+   "submitted_value": "0 White",
+   "submittal_quote": "0 White",
+   "submittal_page": 1,
+   "note": "The submittal lists several available colors without marking or specifying that White is selected."
+  },
+  {
+   "article_ref": "2.1.A.3",
+   "attribute": "bowl-to-drain connecting fitting standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM A 1045 or ASME A112.4.3",
+   "spec_quote": "Bowl-to-Drain Connecting Fitting: ASTM A 1045 or ASME A112.4.3.",
+   "spec_page": 2,
+   "note": "The submittal does not state compliance with ASTM A 1045 or ASME A112.4.3 for drain fittings."
+  },
+  {
+   "article_ref": "2.2.A.1",
+   "attribute": "manufacturer",
+   "verdict": "MISSING",
+   "required_value": "Gerber Plumbing Fixtures LLC, Sloan Valve Company, or Zurn Industries, LLC; Commercial Brass and Fixtures",
+   "spec_quote": "Basis-of-Design Product: Subject to compliance with requirements, provide product indicated on Drawings or comparable product by one of the following:\na. Gerber Plumbing Fixtures LLC.\nb. Sloan Valve Company.\nc. Zurn Industries, LLC; Commercial Brass and Fixtures.",
+   "spec_page": 2,
+   "note": "No flushometer valve manufacturer is submitted."
+  },
+  {
+   "article_ref": "2.2.A.2",
+   "attribute": "standard",
+   "verdict": "MISSING",
+   "required_value": "ASSE 1037",
+   "spec_quote": "Standard: ASSE 1037.",
+   "spec_page": 2,
+   "note": "No product data is submitted showing compliance with ASSE 1037."
+  },
+  {
+   "article_ref": "2.2.A.3",
+   "attribute": "minimum pressure rating",
+   "verdict": "MISSING",
+   "required_value": "125 psig",
+   "spec_quote": "Minimum Pressure Rating: 125 psig.",
+   "spec_page": 2,
+   "note": "No flushometer valve pressure rating is submitted."
+  },
+  {
+   "article_ref": "2.2.A.4",
+   "attribute": "features",
+   "verdict": "MISSING",
+   "required_value": "Include integral check stop and backflow-prevention device",
+   "spec_quote": "Features: Include integral check stop and backflow-prevention device.",
+   "spec_page": 2,
+   "note": "The submittal does not include flushometer valve features."
+  },
+  {
+   "article_ref": "2.2.A.5",
+   "attribute": "material",
+   "verdict": "MISSING",
+   "required_value": "Brass body with corrosion-resistant components",
+   "spec_quote": "Material: Brass body with corrosion-resistant components.",
+   "spec_page": 2,
+   "note": "The submittal does not specify flushometer valve materials."
+  },
+  {
+   "article_ref": "2.2.A.6",
+   "attribute": "finish",
+   "verdict": "MISSING",
+   "required_value": "Chrome plated",
+   "spec_quote": "Exposed Flushometer-Valve Finish: Chrome plated.",
+   "spec_page": 2,
+   "note": "No flushometer valve finish is submitted."
+  },
+  {
+   "article_ref": "2.2.A.7",
+   "attribute": "style",
+   "verdict": "MISSING",
+   "required_value": "Exposed",
+   "spec_quote": "Style: Exposed.",
+   "spec_page": 2,
+   "note": "No exposed flushometer valve product data is submitted."
+  },
+  {
+   "article_ref": "2.2.A.8",
+   "attribute": "consumption",
+   "verdict": "MISSING",
+   "required_value": "1.28 gal. or 1.6 gal. per flush as scheduled",
+   "spec_quote": "Consumption: 1.28 gal. or 1.6 gal. per flush as scheduled.",
+   "spec_page": 2,
+   "note": "No flushometer valve flush volume is submitted."
+  },
+  {
+   "article_ref": "2.2.A.9",
+   "attribute": "minimum inlet",
+   "verdict": "MISSING",
+   "required_value": "NPS 1",
+   "spec_quote": "Minimum Inlet: NPS 1.",
+   "spec_page": 2,
+   "note": "No flushometer valve inlet size is submitted."
+  },
+  {
+   "article_ref": "2.2.A.10",
+   "attribute": "minimum outlet",
+   "verdict": "MISSING",
+   "required_value": "NPS 1-1/4",
+   "spec_quote": "Minimum Outlet: NPS 1-1/4.",
+   "spec_page": 2,
+   "note": "No flushometer valve outlet size is submitted."
+  },
+  {
+   "article_ref": "2.3.A.1.a",
+   "attribute": "manufacturer",
+   "verdict": "MISSING",
+   "required_value": "Kohler Co.",
+   "spec_quote": "Manufacturers: Subject to compliance with requirements, available manufacturers offering products that may be incorporated into the Work include, but are not limited to, the following:\na. Kohler Co.",
+   "spec_page": 2,
+   "note": "The submittal states toilet seats are sold separately and does not submit one."
+  },
+  {
+   "article_ref": "2.3.A.2",
+   "attribute": "standard",
+   "verdict": "MISSING",
+   "required_value": "IAPMO/ANSI Z124.5",
+   "spec_quote": "Standard: IAPMO/ANSI Z124.5.",
+   "spec_page": 2,
+   "note": "No toilet seat data is submitted showing compliance with IAPMO/ANSI Z124.5."
+  },
+  {
+   "article_ref": "2.3.A.3",
+   "attribute": "material",
+   "verdict": "MISSING",
+   "required_value": "Plastic",
+   "spec_quote": "Material: Plastic.",
+   "spec_page": 2,
+   "note": "No toilet seat material data is submitted."
+  },
+  {
+   "article_ref": "2.3.A.4",
+   "attribute": "type",
+   "verdict": "MISSING",
+   "required_value": "Commercial (Standard)",
+   "spec_quote": "Type: Commercial (Standard).",
+   "spec_page": 2,
+   "note": "No toilet seat product data is submitted."
+  },
+  {
+   "article_ref": "2.3.A.5",
+   "attribute": "shape",
+   "verdict": "MISSING",
+   "required_value": "Elongated rim, open front",
+   "spec_quote": "Shape: Elongated rim, open front.",
+   "spec_page": 3,
+   "note": "No open front toilet seat is submitted."
+  },
+  {
+   "article_ref": "2.3.A.6",
+   "attribute": "hinge",
+   "verdict": "MISSING",
+   "required_value": "Self-sustaining",
+   "spec_quote": "Hinge: Self-sustaining.",
+   "spec_page": 3,
+   "note": "No toilet seat hinge data is submitted."
+  },
+  {
+   "article_ref": "2.3.A.7",
+   "attribute": "hinge material",
+   "verdict": "MISSING",
+   "required_value": "Noncorroding metal",
+   "spec_quote": "Hinge Material: Noncorroding metal.",
+   "spec_page": 3,
+   "note": "No toilet seat hinge material data is submitted."
+  },
+  {
+   "article_ref": "2.3.A.8",
+   "attribute": "seat cover",
+   "verdict": "MISSING",
+   "required_value": "Not required",
+   "spec_quote": "Seat Cover: Not required.",
+   "spec_page": 3,
+   "note": "No toilet seat product data is submitted."
+  },
+  {
+   "article_ref": "2.3.A.9",
+   "attribute": "color",
+   "verdict": "MISSING",
+   "required_value": "White",
+   "spec_quote": "Color: White.",
+   "spec_page": 3,
+   "note": "No toilet seat color is submitted."
+  }
+ ]
+}

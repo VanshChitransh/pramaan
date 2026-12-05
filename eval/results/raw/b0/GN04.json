@@ -1,0 +1,185 @@
+{
+ "system": "b0",
+ "case_id": "GN04",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1.8.G",
+   "attribute": "enclosures electrical equipment",
+   "required_value": "1000 Volts",
+   "spec_quote": "250-20..................Enclosures for Electrical Equipment (1000 Volts",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C.2",
+   "attribute": "voltage",
+   "required_value": "480V",
+   "spec_quote": "2. Voltage: 277/480V",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "power",
+   "required_value": "500 kW",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "power",
+   "required_value": "625 kVA",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "air temperature ranging from",
+   "required_value": "4 °C",
+   "spec_quote": "average ambient air temperature ranging from a minimum of 4 °C (40 °F) in winter to",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "C",
+   "required_value": "40 °C",
+   "spec_quote": "maximum of 40 °C (104 °F) in summer.",
+   "spec_page": 7,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.2.D",
+   "attribute": "coolant temperature between",
+   "required_value": "38 °C",
+   "spec_quote": "coolant temperature between 32-38 °C (90-100 °F), or as recommended by",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.3.B",
+   "attribute": "steady state speed band",
+   "required_value": "60 Hz",
+   "spec_quote": "B. Steady-state speed band at 60 Hz shall not exceed plus or minus 0.33%.",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8.D.1",
+   "attribute": "listing standard",
+   "required_value": "UL 1236",
+   "spec_quote": "1. A current-limiting battery charger, conforming to UL 1236, shall be",
+   "spec_page": 14,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.9.A",
+   "attribute": "temperature within plus minus",
+   "required_value": "1.7 °C",
+   "spec_quote": "maintain the oil temperature within plus or minus 1.7 °C (3 °F) of the",
+   "spec_page": 14,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.10.A",
+   "attribute": "plus minus",
+   "required_value": "1.7 °C",
+   "spec_quote": "plus or minus 1.7 °C (3 °F) of the temperature recommended by the",
+   "spec_page": 14,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "listing standard",
+   "required_value": "UL 489",
+   "spec_quote": "and 100% rated, complying with UL 489. Tripping characteristics shall",
+   "spec_page": 15,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.13.B.1",
+   "attribute": "listing standard",
+   "required_value": "UL 508",
+   "spec_quote": "1. Control equipment shall be in accordance with UL 508, NEMA ICS-4,",
+   "spec_page": 16,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.13.B.2",
+   "attribute": "listing standard",
+   "required_value": "UL 50",
+   "spec_quote": "2. Panels shall be in accordance with UL 50.",
+   "spec_page": 16,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.13.B.3",
+   "attribute": "listing standard",
+   "required_value": "UL 891",
+   "spec_quote": "3. Cubicles shall be in accordance with UL 891.",
+   "spec_page": 16,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.13.B.6",
+   "attribute": "wiring insulated",
+   "required_value": "600 V",
+   "spec_quote": "6. Wiring: Insulated, rated at 600 V.",
+   "spec_page": 16,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.13.C.1.c",
+   "attribute": "Hz",
+   "required_value": "58 Hz",
+   "spec_quote": "less than 58 Hz, the remote devices shall transfer the load to",
+   "spec_page": 17,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.13.C.2.h",
+   "attribute": "engineer cor audible alarm",
+   "required_value": "85 dB",
+   "spec_quote": "Engineer/COR. The audible alarm shall be rated for 85 dB at 3 M",
+   "spec_page": 19,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.16.B",
+   "attribute": "wired panelboard",
+   "required_value": "20A",
+   "spec_quote": "wired panelboard, 20A 120V receptacles, and compact fluorescent light",
+   "spec_page": 21,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.16.B",
+   "attribute": "wired panelboard",
+   "required_value": "120V",
+   "spec_quote": "wired panelboard, 20A 120V receptacles, and compact fluorescent light",
+   "spec_page": 21,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.16.C",
+   "attribute": "closure weatherproof sound attenuated",
+   "required_value": "85 dBA",
+   "spec_quote": "C. Enclosure shall be weatherproof and sound-attenuated (maximum 85 dBA at",
+   "spec_page": 21,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.16.C",
+   "attribute": "any side top bottom",
+   "required_value": "75 dBA",
+   "spec_quote": "1525 mm (5 feet) from any side, top and bottom to no more than 75 dBA",
+   "spec_page": 21,
+   "verdict": "MISSING"
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 189
+}

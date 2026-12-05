@@ -1,0 +1,1566 @@
+{
+ "system": "b2",
+ "case_id": "GN04",
+ "model": "gemini-4-carbon",
+ "cost_usd": 1.304872,
+ "latency_ms": 528478,
+ "meta": {
+  "tokens_in": 94408,
+  "tokens_out": 46362,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "1.5.A.7.a.3",
+   "attribute": "exhaust emissions regulatory compliance",
+   "verdict": "DEVIATES",
+   "required_value": "meet applicable federal, state, and local regulations and restrictions",
+   "spec_quote": "3) A certification from the engine manufacturer stating that the engine exhaust emissions meet the applicable federal, state, and local regulations and restrictions.",
+   "spec_page": 4,
+   "submitted_value": "EPA NSPS Stationary Emergency Tier 2",
+   "submittal_quote": "Emissions level: EPA NSPS Stationary Emergency Tier 2",
+   "submittal_page": 1,
+   "note": "The submitted engine is certified only to EPA NSPS Stationary Emergency Tier 2, which does not comply with federal EPA regulations for the specified Prime Power application, and no emission factors are provided."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "ISO standard compliance",
+   "verdict": "COMPLIES",
+   "required_value": "ISO (ISO 8528-1)",
+   "spec_quote": "A. The engine generator system shall be in accordance with ASTM, IEEE, ICC, ISO, NEMA, NFPA and UL, as shown on the drawings, and as specified herein.",
+   "spec_page": 7,
+   "submitted_value": "ISO 8528",
+   "submittal_quote": "Prime Power (PRP) is in accordance with ISO 8528.",
+   "submittal_page": 4,
+   "note": "The submittal states that the generator set ratings are in accordance with ISO 8528."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "UL listing and compliance",
+   "verdict": "MISSING",
+   "required_value": "UL (UL 2200)",
+   "spec_quote": "A. The engine generator system shall be in accordance with ASTM, IEEE, ICC, ISO, NEMA, NFPA and UL, as shown on the drawings, and as specified herein.",
+   "spec_page": 7,
+   "note": "The submittal does not state UL 2200 or other UL compliance for the generator set."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "NFPA standard compliance",
+   "verdict": "MISSING",
+   "required_value": "NFPA (NFPA 70, NFPA 110)",
+   "spec_quote": "A. The engine generator system shall be in accordance with ASTM, IEEE, ICC, ISO, NEMA, NFPA and UL, as shown on the drawings, and as specified herein.",
+   "spec_page": 7,
+   "note": "The submittal does not state compliance with NFPA standards."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "ICC seismic/building code compliance",
+   "verdict": "MISSING",
+   "required_value": "ICC (IBC-21)",
+   "spec_quote": "A. The engine generator system shall be in accordance with ASTM, IEEE, ICC, ISO, NEMA, NFPA and UL, as shown on the drawings, and as specified herein.",
+   "spec_page": 7,
+   "note": "The submittal does not state ICC/IBC compliance."
+  },
+  {
+   "article_ref": "2.1.B",
+   "attribute": "system assembly and automation",
+   "verdict": "MISSING",
+   "required_value": "factory-assembled, wired, complete, fully automatic engine generator system",
+   "spec_quote": "B. Provide a factory-assembled, wired (except for field connections), complete, fully automatic engine generator system, as well as all associate equipment and devices intended for the operating, control, monitoring, and remote manual stop functions.",
+   "spec_page": 7,
+   "note": "The submittal datasheet does not confirm a complete factory-assembled, wired, fully automatic system with associated control and remote stop devices."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "power rating classification",
+   "verdict": "DEVIATES",
+   "required_value": "Prime Power",
+   "spec_quote": "1. Power Rating: Prime Power",
+   "spec_page": 7,
+   "submitted_value": "500 Standby 455 Prime",
+   "submittal_quote": "kW rating: 500 Standby 455 Prime Emissions level: EPA NSPS Stationary Emergency Tier 2",
+   "submittal_page": 1,
+   "note": "The submitted unit is certified for Stationary Emergency Tier 2 use rather than Prime Power and only achieves the required 500 kW rating at Standby rather than Prime."
+  },
+  {
+   "article_ref": "2.1.C.2",
+   "attribute": "voltage",
+   "verdict": "COMPLIES",
+   "required_value": "277/480V",
+   "spec_quote": "2. Voltage: 277/480V",
+   "spec_page": 7,
+   "submitted_value": "277/480",
+   "submittal_quote": "277/480",
+   "submittal_page": 5,
+   "note": "Highlighted alternator feature code B246 is rated for 277/480 V."
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "rated real power",
+   "verdict": "DEVIATES",
+   "required_value": "500 kW",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "submitted_value": "455 Prime",
+   "submittal_quote": "kW rating: 500 Standby 455 Prime",
+   "submittal_page": 1,
+   "note": "At the required Prime Power classification, the submitted unit is rated only 455 kW (500 kW is only a Standby rating, and Continuous rating is unavailable)."
+  },
+  {
+   "article_ref": "2.1.C.3",
+   "attribute": "rated apparent power",
+   "verdict": "DEVIATES",
+   "required_value": "625 kVA continuous",
+   "spec_quote": "3. Rated Power: 500 kW (625 kVA continuous)",
+   "spec_page": 7,
+   "submitted_value": "455 (569)",
+   "submittal_quote": "Ratings 500 (625) 455 (569)",
+   "submittal_page": 1,
+   "note": "The Prime apparent power rating is only 569 kVA (625 kVA is only for Standby), and the Continuous kVA rating column is blank."
+  },
+  {
+   "article_ref": "2.1.C.4",
+   "attribute": "power factor",
+   "verdict": "COMPLIES",
+   "required_value": "0.8 lagging",
+   "spec_quote": "4. Power Factor: 0.8 lagging",
+   "spec_page": 7,
+   "submitted_value": "0.8",
+   "submittal_quote": "Voltage x 1.73 x 0.8",
+   "submittal_page": 5,
+   "note": "The three-phase output ratings (500 kW / 625 kVA and 455 kW / 569 kVA) and three-phase current formula reflect a 0.8 power factor per ISO 8528."
+  },
+  {
+   "article_ref": "2.1.C.5",
+   "attribute": "engine generator application",
+   "verdict": "MISSING",
+   "required_value": "stand-alone",
+   "spec_quote": "5. Engine Generator Application: stand-alone",
+   "spec_page": 7,
+   "note": "The submittal does not state whether the unit is configured for stand-alone or paralleled operation."
+  },
+  {
+   "article_ref": "2.1.C.6",
+   "attribute": "fuel type",
+   "verdict": "COMPLIES",
+   "required_value": "diesel",
+   "spec_quote": "6. Fuel: diesel",
+   "spec_page": 7,
+   "submitted_value": "Diesel",
+   "submittal_quote": "Fuel type: Diesel",
+   "submittal_page": 1,
+   "note": "The submittal specifies Diesel as the fuel type."
+  },
+  {
+   "article_ref": "2.1.C.7",
+   "attribute": "voltage regulation",
+   "verdict": "MISSING",
+   "required_value": "+ 2% (maximum) (No Load to Full Load)",
+   "spec_quote": "7. Voltage Regulation: + 2% (maximum) (No Load to Full Load) (standalone applications)",
+   "spec_page": 7,
+   "note": "The submittal does not state no-load to full-load voltage regulation."
+  },
+  {
+   "article_ref": "2.1.C.8",
+   "attribute": "number of phases",
+   "verdict": "COMPLIES",
+   "required_value": "3 Phase",
+   "spec_quote": "8. Phases: 3 Phase, Wye",
+   "spec_page": 7,
+   "submitted_value": "Three phase",
+   "submittal_quote": "Three phase output",
+   "submittal_page": 5,
+   "note": "Three-phase output is highlighted on the alternator data page."
+  },
+  {
+   "article_ref": "2.1.C.8",
+   "attribute": "winding connection",
+   "verdict": "NOT_SURE",
+   "required_value": "Wye",
+   "spec_quote": "8. Phases: 3 Phase, Wye",
+   "spec_page": 7,
+   "submitted_value": "277/480",
+   "submittal_quote": "277/480",
+   "submittal_page": 5,
+   "note": "Although 277/480 V three-phase implies a wye connection, wye winding connection is not explicitly stated in the submittal."
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "operating altitude",
+   "verdict": "COMPLIES",
+   "required_value": "305 meters (1,000 feet) above sea level",
+   "spec_quote": "9. Each component of the engine generator system shall be capable of operating at 305 meters (1,000 feet) above sea level in a ventilated room which will have average ambient air temperature ranging from a minimum of 4 °C (40 °F) in winter to maximum of 40 °C (104 °F) in summer.",
+   "spec_page": 7,
+   "submitted_value": "up to 2250 m (7382 ft)",
+   "submittal_quote": "Genset may be operated at up to 2250 m (7382 ft) and 40°C (104°F) without power deration.",
+   "submittal_page": 4,
+   "note": "The generator set operates without deration up to 2250 m (Prime) and 1400 m (Standby) at 40 °C, exceeding 305 m (1,000 ft)."
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "minimum ambient operating temperature",
+   "verdict": "MISSING",
+   "required_value": "4 °C (40 °F)",
+   "spec_quote": "9. Each component of the engine generator system shall be capable of operating at 305 meters (1,000 feet) above sea level in a ventilated room which will have average ambient air temperature ranging from a minimum of 4 °C (40 °F) in winter to maximum of 40 °C (104 °F) in summer.",
+   "spec_page": 7,
+   "note": "The submittal does not state the minimum ambient operating temperature."
+  },
+  {
+   "article_ref": "2.1.C.9",
+   "attribute": "maximum ambient operating temperature",
+   "verdict": "COMPLIES",
+   "required_value": "40 °C (104 °F)",
+   "spec_quote": "9. Each component of the engine generator system shall be capable of operating at 305 meters (1,000 feet) above sea level in a ventilated room which will have average ambient air temperature ranging from a minimum of 4 °C (40 °F) in winter to maximum of 40 °C (104 °F) in summer.",
+   "spec_page": 7,
+   "submitted_value": "50°C (122°F)",
+   "submittal_quote": "Genset may be operated at up to 1600 m (5249 ft) and 50°C (122°F) without power deration.",
+   "submittal_page": 4,
+   "note": "The highlighted optional radiator cooling is designed for 50 °C (122 °F) ambient and the genset operates up to 50 °C (122 °F) without deration, exceeding 40 °C (104 °F)."
+  },
+  {
+   "article_ref": "2.1.E",
+   "attribute": "unit finish",
+   "verdict": "MISSING",
+   "required_value": "factory-painted with manufacturer's primer and standard finishes",
+   "spec_quote": "E. Engine Generator Unit shall be factory-painted with manufacturer's primer and standard finishes.",
+   "spec_page": 7,
+   "note": "The submittal does not state primer or paint finish details."
+  },
+  {
+   "article_ref": "2.1.G",
+   "attribute": "moving parts guards",
+   "verdict": "MISSING",
+   "required_value": "metal, ruggedly constructed, rigidly fastened, and readily removable guards enclosing couplings, shafts, and moving parts",
+   "spec_quote": "G. Couplings, shafts, and other moving parts shall be enclosed and guarded. Guards shall be metal, ruggedly constructed, rigidly fastened,",
+   "spec_page": 7,
+   "note": "The submittal does not describe guards for couplings, shafts, and moving parts."
+  },
+  {
+   "article_ref": "2.1.H.1",
+   "attribute": "mounting base",
+   "verdict": "MISSING",
+   "required_value": "factory-mounted on a common, rigid, welded, structural steel base",
+   "spec_quote": "1. Factory-mounted on a common, rigid, welded, structural steel base.",
+   "spec_page": 8,
+   "note": "The submittal does not state structural steel base construction."
+  },
+  {
+   "article_ref": "2.1.H.2",
+   "attribute": "maximum vibration displacement",
+   "verdict": "MISSING",
+   "required_value": "0.15 mm (0.0059 inch) in horizontal, vertical, and axial directions",
+   "spec_quote": "2. Engine generator shall be statically and dynamically balanced so that the maximum vibration in the horizontal, vertical, and axial directions shall be limited to 0.15 mm (0.0059 inch), with an overall velocity limit of 24 mm/sec (0.866 inch per second) RMS, for all speeds.",
+   "spec_page": 8,
+   "note": "The submittal does not state vibration displacement limits."
+  },
+  {
+   "article_ref": "2.1.H.2",
+   "attribute": "maximum vibration velocity",
+   "verdict": "MISSING",
+   "required_value": "24 mm/sec (0.866 inch per second) RMS",
+   "spec_quote": "2. Engine generator shall be statically and dynamically balanced so that the maximum vibration in the horizontal, vertical, and axial directions shall be limited to 0.15 mm (0.0059 inch), with an overall velocity limit of 24 mm/sec (0.866 inch per second) RMS, for all speeds.",
+   "spec_page": 8,
+   "note": "The submittal does not state vibration velocity limits."
+  },
+  {
+   "article_ref": "2.1.H.3",
+   "attribute": "vibration isolator restraints capacity",
+   "verdict": "MISSING",
+   "required_value": "static forces in any direction equal to twice the weight of the supported equipment",
+   "spec_quote": "3. The isolators shall be constrained with restraints capable of withstanding static forces in any direction equal to twice the weight of the supported equipment.",
+   "spec_page": 8,
+   "note": "The submittal does not describe vibration isolators or restraint force ratings."
+  },
+  {
+   "article_ref": "2.1.H.4",
+   "attribute": "operating hours between major overhauls",
+   "verdict": "MISSING",
+   "required_value": "not fewer than 10,000 hours",
+   "spec_quote": "4. Shall be capable of operating satisfactorily as specified for not fewer than 10,000 hours between major overhauls.",
+   "spec_page": 8,
+   "note": "The submittal does not state the operating interval between major overhauls."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "engine-to-generator coupling",
+   "verdict": "MISSING",
+   "required_value": "coupled directly to a generator",
+   "spec_quote": "A. The engine shall be coupled directly to a generator.",
+   "spec_page": 8,
+   "note": "The submittal does not explicitly state direct coupling between engine and generator."
+  },
+  {
+   "article_ref": "2.2.B",
+   "attribute": "number of cylinders",
+   "verdict": "COMPLIES",
+   "required_value": "Minimum four cylinders",
+   "spec_quote": "B. Minimum four cylinders.",
+   "spec_page": 8,
+   "submitted_value": "in-line 6 cylinder",
+   "submittal_quote": "Cast iron with replaceable wet cylinder liners, in-line 6 cylinder",
+   "submittal_page": 1,
+   "note": "The engine has 6 cylinders, exceeding the minimum requirement of four cylinders."
+  },
+  {
+   "article_ref": "2.2.C",
+   "attribute": "cold start capability without starting aids",
+   "verdict": "MISSING",
+   "required_value": "4.5 °C (40 °F) ambient temperature without glow plugs or ether injections",
+   "spec_quote": "C. The engine shall be able to start in a 4.5 ?C (40 ?F) ambient temperature while using No. 2 diesel fuel oil without the use of starting aids such as glow plugs and ether injections.",
+   "spec_page": 8,
+   "note": "The submittal does not state minimum cold-start ambient temperature without starting aids."
+  },
+  {
+   "article_ref": "2.2.C",
+   "attribute": "diesel fuel grade",
+   "verdict": "NOT_SURE",
+   "required_value": "No. 2 diesel fuel oil",
+   "spec_quote": "C. The engine shall be able to start in a 4.5 ?C (40 ?F) ambient temperature while using No. 2 diesel fuel oil without the use of starting aids such as glow plugs and ether injections.",
+   "spec_page": 8,
+   "submitted_value": "Diesel",
+   "submittal_quote": "Fuel type: Diesel",
+   "submittal_page": 1,
+   "note": "The submittal specifies Diesel fuel generally but does not explicitly confirm No. 2 diesel fuel oil."
+  },
+  {
+   "article_ref": "2.2.D",
+   "attribute": "engine coolant heater temperature range",
+   "verdict": "MISSING",
+   "required_value": "32-38 °C (90-100 °F), or as recommended by the manufacturer",
+   "spec_quote": "D. The engine shall be equipped with electric heater for maintaining the coolant temperature between 32-38 °C (90-100 °F), or as recommended by the manufacturer.",
+   "spec_page": 8,
+   "note": "The submittal does not mention an electric engine coolant heater."
+  },
+  {
+   "article_ref": "2.2.D.1",
+   "attribute": "coolant heater controls and protection",
+   "verdict": "MISSING",
+   "required_value": "thermostatic controls, contactors, and circuit breaker-protected circuits",
+   "spec_quote": "1. Install thermostatic controls, contactors, and circuit breaker- protected circuits for the heaters.",
+   "spec_page": 8,
+   "note": "The submittal does not mention heater controls, contactors, or circuit breaker protection."
+  },
+  {
+   "article_ref": "2.3.A",
+   "attribute": "governor type",
+   "verdict": "MISSING",
+   "required_value": "Isochronous, electronic type",
+   "spec_quote": "A. Isochronous, electronic type.",
+   "spec_page": 8,
+   "note": "The submittal does not state the governor type."
+  },
+  {
+   "article_ref": "2.3.B",
+   "attribute": "rated frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60 Hz",
+   "spec_quote": "B. Steady-state speed band at 60 Hz shall not exceed plus or minus 0.33%.",
+   "spec_page": 8,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "Frequency: 60 Hz",
+   "submittal_page": 1,
+   "note": "The submittal highlights a rated frequency of 60 Hz."
+  },
+  {
+   "article_ref": "2.3.B",
+   "attribute": "steady-state speed band",
+   "verdict": "MISSING",
+   "required_value": "plus or minus 0.33% maximum at 60 Hz",
+   "spec_quote": "B. Steady-state speed band at 60 Hz shall not exceed plus or minus 0.33%.",
+   "spec_page": 8,
+   "note": "The submittal does not state the governor steady-state speed band."
+  },
+  {
+   "article_ref": "2.4.A",
+   "attribute": "lubrication oil system type",
+   "verdict": "MISSING",
+   "required_value": "Pressurized type",
+   "spec_quote": "A. Pressurized type.",
+   "spec_page": 8,
+   "note": "The submittal states lube oil capacity only and does not specify a pressurized lubrication system."
+  },
+  {
+   "article_ref": "2.4.B",
+   "attribute": "lubrication oil pump",
+   "verdict": "MISSING",
+   "required_value": "Positive-displacement pump driven by engine crankshaft",
+   "spec_quote": "B. Positive-displacement pump driven by engine crankshaft.",
+   "spec_page": 8,
+   "note": "The submittal does not describe the lubrication oil pump type or drive."
+  },
+  {
+   "article_ref": "2.4.C",
+   "attribute": "lubrication oil strainer and filters",
+   "verdict": "MISSING",
+   "required_value": "Full-flow strainer and full-flow or by-pass filters",
+   "spec_quote": "C. Full-flow strainer and full-flow or by-pass filters.",
+   "spec_page": 8,
+   "note": "The submittal does not describe oil strainers or filter configuration."
+  },
+  {
+   "article_ref": "2.4.D",
+   "attribute": "lubrication oil filter filtration rating",
+   "verdict": "MISSING",
+   "required_value": "cleanable or replaceable type removing particles as small as 3 microns",
+   "spec_quote": "D. Filters shall be cleanable or replaceable type and shall remove particles as small as 3 microns without removing the additives in the oil. For by-pass filters, flow shall be diverted without flow interruption.",
+   "spec_page": 8,
+   "note": "The submittal does not state oil filter type or micron filtration rating."
+  },
+  {
+   "article_ref": "2.4.E",
+   "attribute": "lube oil sump drain",
+   "verdict": "MISSING",
+   "required_value": "extended out through skid base with drain valve and plug",
+   "spec_quote": "E. Extend lube oil sump drain line out through the skid base and terminate it with a drain valve and plug.",
+   "spec_page": 9,
+   "note": "The submittal does not describe lube oil sump drain piping, valve, or plug."
+  },
+  {
+   "article_ref": "2.5.A",
+   "attribute": "fuel system NFPA 30 compliance",
+   "verdict": "MISSING",
+   "required_value": "NFPA 30",
+   "spec_quote": "A. Shall comply with NFPA 30 and NFPA 37, and have the following features:",
+   "spec_page": 9,
+   "note": "The submittal does not state fuel system compliance with NFPA 30."
+  },
+  {
+   "article_ref": "2.5.A",
+   "attribute": "fuel system NFPA 37 compliance",
+   "verdict": "MISSING",
+   "required_value": "NFPA 37",
+   "spec_quote": "A. Shall comply with NFPA 30 and NFPA 37, and have the following features:",
+   "spec_page": 9,
+   "note": "The submittal does not state fuel system compliance with NFPA 37."
+  },
+  {
+   "article_ref": "2.5.A.1",
+   "attribute": "fuel injection components",
+   "verdict": "MISSING",
+   "required_value": "Injection pump(s) and nozzles",
+   "spec_quote": "1. Injection pump(s) and nozzles.",
+   "spec_page": 9,
+   "note": "The submittal does not describe fuel injection pumps and nozzles."
+  },
+  {
+   "article_ref": "2.5.A.2",
+   "attribute": "injection plunger construction",
+   "verdict": "MISSING",
+   "required_value": "carefully lapped for precision fit without packing",
+   "spec_quote": "2. Plungers shall be carefully lapped for precision fit and shall not require any packing.",
+   "spec_page": 9,
+   "note": "The submittal does not describe injection plungers."
+  },
+  {
+   "article_ref": "2.5.A.3",
+   "attribute": "injection system internal filters/screens",
+   "verdict": "MISSING",
+   "required_value": "no filters or screens requiring periodic cleaning or replacement permitted in injection assemblies",
+   "spec_quote": "3. Filters or screens that require periodic cleaning or replacement shall not be permitted in the injection system assemblies.",
+   "spec_page": 9,
+   "note": "The submittal does not address filters or screens in the injection assemblies."
+  },
+  {
+   "article_ref": "2.5.A.5.a",
+   "attribute": "primary fuel filters",
+   "verdict": "MISSING",
+   "required_value": "Dual primary filters between main fuel oil storage and day tank",
+   "spec_quote": "a. Dual primary filters shall be located between the main fuel oil storage and day tank.",
+   "spec_page": 9,
+   "note": "The submittal does not include dual primary fuel filters."
+  },
+  {
+   "article_ref": "2.5.A.5.b",
+   "attribute": "secondary fuel filters",
+   "verdict": "MISSING",
+   "required_value": "engine-mounted secondary filters",
+   "spec_quote": "b. Secondary filters (engine-mounted) shall be located such that the oil will be thoroughly filtered before it reaches the injection system assemblies.",
+   "spec_page": 9,
+   "note": "The submittal does not describe engine-mounted secondary fuel filters."
+  },
+  {
+   "article_ref": "2.5.A.5.c",
+   "attribute": "fuel filter water separation",
+   "verdict": "MISSING",
+   "required_value": "cleanable or replaceable type that entraps and removes water from oil",
+   "spec_quote": "c. Filters shall be cleanable or replaceable type and shall entrap and remove water from oil as recommended by the engine manufacturer.",
+   "spec_page": 9,
+   "note": "The submittal does not describe fuel filter water separation capability."
+  },
+  {
+   "article_ref": "2.5.B.1",
+   "attribute": "day tank construction",
+   "verdict": "MISSING",
+   "required_value": "welded steel integral day tank with double-wall fuel containment",
+   "spec_quote": "1. Each engine generator shall be provided with a welded steel integral day tank with double-wall fuel containment.",
+   "spec_page": 9,
+   "note": "The submittal does not include an integral double-wall welded steel day tank."
+  },
+  {
+   "article_ref": "2.5.B.2",
+   "attribute": "day tank fuel capacity",
+   "verdict": "MISSING",
+   "required_value": "4-hour period at 100% rated load (stopping fill at 90% of ultimate tank volume)",
+   "spec_quote": "2. Each day tank shall have capacity to supply fuel to the engine for a 4-hour period at 100% rated load without being refilled, including fuel that is returned to the main fuel storage tank.",
+   "spec_page": 9,
+   "note": "The submittal does not include a day tank or state day tank fuel capacity."
+  },
+  {
+   "article_ref": "2.5.B.4",
+   "attribute": "day tank fittings",
+   "verdict": "MISSING",
+   "required_value": "vent with mushroom vent cap, drain cock, shutoff cocks, and gauge glass",
+   "spec_quote": "4. Incorporate a vent, drain cock, shutoff cocks, and gauge glass. Terminate the vent piping outdoors with mushroom vent cap.",
+   "spec_page": 9,
+   "note": "The submittal does not include day tank fittings or vent accessories."
+  },
+  {
+   "article_ref": "2.5.B.5.a",
+   "attribute": "day tank pump start float switch setting",
+   "verdict": "MISSING",
+   "required_value": "one-third of the total volume of the tank",
+   "spec_quote": "a. The float switch contacts controlling the fuel oil transfer pump shall be set to energize the pump when the liquid level in the tank reaches one-third of the total volume of the tank.",
+   "spec_page": 10,
+   "note": "The submittal does not include a day tank float switch."
+  },
+  {
+   "article_ref": "2.5.B.5.b",
+   "attribute": "day tank low fuel alarm float switch setting",
+   "verdict": "MISSING",
+   "required_value": "one-quarter of the total volume of the tank",
+   "spec_quote": "b. The float switch contacts that actuate the low fuel oil day tank alarm device shall be set to alarm and energize the second fuel transfer pump when the liquid level in the tank reaches one- quarter of the total volume of the tank.",
+   "spec_page": 10,
+   "note": "The submittal does not include low-fuel day tank float switch settings."
+  },
+  {
+   "article_ref": "2.5.C.1",
+   "attribute": "fuel transfer pump configuration",
+   "verdict": "MISSING",
+   "required_value": "Electric motor-driven, duplex, close-coupled, single-stage, positive-displacement type with built-in pressure relief valves",
+   "spec_quote": "1. Electric motor-driven, duplex arrangement, close-coupled, single- stage, positive-displacement type with built-in pressure relief valves.",
+   "spec_page": 10,
+   "note": "The submittal does not include duplex electric fuel transfer pumps."
+  },
+  {
+   "article_ref": "2.5.C.2",
+   "attribute": "fuel transfer pump controls",
+   "verdict": "MISSING",
+   "required_value": "heavy-duty automatic alternator and H-O-A selector switch",
+   "spec_quote": "2. Include a heavy-duty automatic alternator and H-O-A switch to alternate sequence of pumps.",
+   "spec_page": 10,
+   "note": "The submittal does not include fuel transfer pump alternator or H-O-A controls."
+  },
+  {
+   "article_ref": "2.5.C.3",
+   "attribute": "fuel transfer pump flow rate",
+   "verdict": "MISSING",
+   "required_value": "at least four times the engine's fuel pumping rate",
+   "spec_quote": "3. For all engines, the related transfer pump and its electrical and plumbing connections shall be sized to provide a flow rate of at least four times the engine's fuel pumping rate.",
+   "spec_page": 10,
+   "note": "The submittal does not include a fuel transfer pump or flow rate."
+  },
+  {
+   "article_ref": "2.5.C.4",
+   "attribute": "manual backup fuel transfer pump",
+   "verdict": "MISSING",
+   "required_value": "manually-operated, rotary-type transfer pump in parallel",
+   "spec_quote": "4. Provide a manually-operated, rotary-type transfer pump connected in parallel with the electric motor-driven transfer pumps so that oil can be pumped to the day tank while the electric motor-driven pumps are inoperative.",
+   "spec_page": 10,
+   "note": "The submittal does not include a manual rotary fuel transfer pump."
+  },
+  {
+   "article_ref": "2.5.D",
+   "attribute": "fuel piping material",
+   "verdict": "MISSING",
+   "required_value": "Black steel standard weight ASTM A-53 pipe with flexible fuel connections at engine",
+   "spec_quote": "D. Piping System: Black steel standard weight ASTM A-53 pipe and necessary valves and pressure gauges between:",
+   "spec_page": 10,
+   "note": "The submittal does not specify fuel piping materials."
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "cooling medium",
+   "verdict": "COMPLIES",
+   "required_value": "Liquid-cooled",
+   "spec_quote": "A. Liquid-cooled, closed loop, with fin-tube radiator mounted on the engine generator, and integral engine driven circulating pump, as shown on the drawings.",
+   "spec_page": 11,
+   "submitted_value": "L (US gal) 57.9 (15.3)",
+   "submittal_quote": "Coolant capacity (with radiator), L (US gal) 57.9 (15.3)",
+   "submittal_page": 2,
+   "note": "The unit is liquid-cooled with a stated radiator coolant capacity of 57.9 L (15.3 US gal)."
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "cooling loop type",
+   "verdict": "MISSING",
+   "required_value": "closed loop",
+   "spec_quote": "A. Liquid-cooled, closed loop, with fin-tube radiator mounted on the engine generator, and integral engine driven circulating pump, as shown on the drawings.",
+   "spec_page": 11,
+   "note": "The submittal does not explicitly state that the cooling system is closed loop."
+  },
+  {
+   "article_ref": "2.6.A",
+   "attribute": "radiator type and mounting",
+   "verdict": "NOT_SURE",
+   "required_value": "fin-tube radiator mounted on the engine generator",
+   "spec_quote": "A. Liquid-cooled, closed loop, with fin-tube radiator mounted on the engine generator, and integral engine driven circulating pump, as shown on the drawings.",
+   "spec_page": 11,
+   "submitted_value": "Optional set-mounted radiator cooling",
+   "submittal_quote": "Optional set-mounted radiator cooling",
+   "submittal_page": 2,
+   "note": "The submittal highlights set-mounted radiator cooling, but does not confirm fin-tube radiator construction."
+  },
+  {
+   "article_ref": "2.6.C",
+   "attribute": "water circulating pump",
+   "verdict": "MISSING",
+   "required_value": "centrifugal type driven by engine with pressure relief devices",
+   "spec_quote": "C. Water circulating pumps shall be the centrifugal type driven by engine. Incorporate pressure relief devices where required to prevent excessive pressure increase after the engine stops.",
+   "spec_page": 11,
+   "note": "The submittal does not describe the water circulating pump type, drive, or pressure relief devices."
+  },
+  {
+   "article_ref": "2.6.D",
+   "attribute": "coolant mixture",
+   "verdict": "MISSING",
+   "required_value": "extended-life antifreeze solution, 50% ethylene glycol and 50% soft water, with corrosion inhibitor additive",
+   "spec_quote": "D. Coolant shall be extended-life antifreeze solution, 50% ethylene glycol and 50% soft water, with corrosion inhibitor additive as recommended by the manufacturer.",
+   "spec_page": 11,
+   "note": "The submittal does not state the coolant composition or corrosion inhibitor."
+  },
+  {
+   "article_ref": "2.6.E",
+   "attribute": "cooling fan drive",
+   "verdict": "MISSING",
+   "required_value": "driven by multiple belts from engine shaft",
+   "spec_quote": "E. Fan shall be driven by multiple belts from engine shaft.",
+   "spec_page": 11,
+   "note": "The submittal gives fan kW load but does not specify a multiple-belt drive from the engine shaft."
+  },
+  {
+   "article_ref": "2.6.F",
+   "attribute": "coolant hoses",
+   "verdict": "MISSING",
+   "required_value": "flexible",
+   "spec_quote": "F. Coolant hoses shall be flexible, per manufacturer's recommendation.",
+   "spec_page": 11,
+   "note": "The submittal does not mention flexible coolant hoses."
+  },
+  {
+   "article_ref": "2.6.G",
+   "attribute": "coolant thermostatic-control valve",
+   "verdict": "MISSING",
+   "required_value": "Self-contained thermostatic-control valve modulating coolant flow",
+   "spec_quote": "G. Self-contained thermostatic-control valve shall modulate coolant flow to maintain optimum constant coolant temperature, as recommended by the engine manufacturer.",
+   "spec_page": 11,
+   "note": "The submittal does not mention a thermostatic-control valve."
+  },
+  {
+   "article_ref": "2.7.A.1",
+   "attribute": "air cleaner",
+   "verdict": "MISSING",
+   "required_value": "engine-mounted air cleaner with replaceable dry filter and dirty filter indicator",
+   "spec_quote": "1. Provide an engine-mounted air cleaner with replaceable dry filter and dirty filter indicator.",
+   "spec_page": 12,
+   "note": "The submittal lists maximum air cleaner restriction only and does not describe replaceable dry filters or a dirty filter indicator."
+  },
+  {
+   "article_ref": "2.7.B.1",
+   "attribute": "turbocharger construction and lubrication",
+   "verdict": "NOT_SURE",
+   "required_value": "engine-mounted, driven by engine gases, securely braced against vibration, and lubricated by engine's filtered lubrication system",
+   "spec_quote": "1. Where a turbocharger is required, they shall be engine-mounted, driven by the engine gases, securely braced against vibration and adequately lubricated by the engine's filtered lubrication system.",
+   "spec_page": 12,
+   "submitted_value": "Turbocharged with air-to-air charge air-cooling",
+   "submittal_quote": "Aspiration Turbocharged with air-to-air charge air-cooling",
+   "submittal_page": 1,
+   "note": "The submittal confirms a turbocharger, but does not state engine mounting, exhaust-gas drive, vibration bracing, or lubrication source."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "exhaust muffler grade",
+   "verdict": "MISSING",
+   "required_value": "critical grade type",
+   "spec_quote": "2. Exhaust Muffler: Shall be critical grade type and capable of the following noise attenuation:",
+   "spec_page": 12,
+   "note": "The submittal does not include an exhaust muffler."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 31 Hz",
+   "verdict": "MISSING",
+   "required_value": "5 dB minimum",
+   "spec_quote": "Octave Band Hertz Minimum db Attenuation (Mid Frequency) (.0002 Microbar Reference) 31 5",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 63 Hz",
+   "verdict": "MISSING",
+   "required_value": "10 dB minimum",
+   "spec_quote": "Octave Band Hertz Minimum db Attenuation (Mid Frequency) (.0002 Microbar Reference) 31 5 63 10",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 125 Hz",
+   "verdict": "MISSING",
+   "required_value": "27 dB minimum",
+   "spec_quote": "63 10 125 27 500 37",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 500 Hz",
+   "verdict": "MISSING",
+   "required_value": "37 dB minimum",
+   "spec_quote": "125 27 500 37 1000 31",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 1000 Hz",
+   "verdict": "MISSING",
+   "required_value": "31 dB minimum",
+   "spec_quote": "500 37 1000 31 2000 26",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 2000 Hz",
+   "verdict": "MISSING",
+   "required_value": "26 dB minimum",
+   "spec_quote": "1000 31 2000 26 4000 25",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 4000 Hz",
+   "verdict": "MISSING",
+   "required_value": "25 dB minimum",
+   "spec_quote": "2000 26 4000 25 8000 26",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.2",
+   "attribute": "muffler attenuation at 8000 Hz",
+   "verdict": "MISSING",
+   "required_value": "26 dB minimum",
+   "spec_quote": "2000 26 4000 25 8000 26",
+   "spec_page": 12,
+   "note": "The submittal does not provide muffler octave-band attenuation data."
+  },
+  {
+   "article_ref": "2.7.B.5",
+   "attribute": "flexible exhaust connection",
+   "verdict": "MISSING",
+   "required_value": "flexible exhaust pipe with welded bolted pipe flanges at each end",
+   "spec_quote": "5. Connections at the engine exhaust outlet shall be made with a flexible exhaust pipe. Provide bolted type pipe flanges welded to each end of the flexible section.",
+   "spec_page": 12,
+   "note": "The submittal does not include a flanged flexible exhaust connector."
+  },
+  {
+   "article_ref": "2.7.C",
+   "attribute": "muffler condensate drain",
+   "verdict": "MISSING",
+   "required_value": "schedule 40 black steel pipe through a petcock",
+   "spec_quote": "C. Condensate drain at muffler shall be made with schedule 40 black steel pipe through a petcock.",
+   "spec_page": 13,
+   "note": "The submittal does not include a muffler or condensate drain."
+  },
+  {
+   "article_ref": "2.7.D",
+   "attribute": "exhaust piping material",
+   "verdict": "MISSING",
+   "required_value": "Black steel pipe, ASTM A-53 standard weight with welded fittings",
+   "spec_quote": "D. Exhaust Piping and Supports: Black steel pipe, ASTM A-53 standard weight with welded fittings.",
+   "spec_page": 13,
+   "note": "The submittal does not specify exhaust piping materials."
+  },
+  {
+   "article_ref": "2.7.G",
+   "attribute": "exhaust rain cover",
+   "verdict": "MISSING",
+   "required_value": "hinged, gravity-operated, self-closing rain cover",
+   "spec_quote": "G. Vertical exhaust piping shall be provided with a hinged, gravity- operated, self-closing rain cover.",
+   "spec_page": 13,
+   "note": "The submittal does not include an exhaust rain cover."
+  },
+  {
+   "article_ref": "2.8.A",
+   "attribute": "engine starting flywheel capability",
+   "verdict": "MISSING",
+   "required_value": "start the engine at any position of the flywheel",
+   "spec_quote": "A. The engine starting system shall start the engine at any position of the flywheel.",
+   "spec_page": 13,
+   "note": "The submittal does not describe the engine starting system."
+  },
+  {
+   "article_ref": "2.8.B.1",
+   "attribute": "electric cranking motor mounting",
+   "verdict": "MISSING",
+   "required_value": "engine-mounted",
+   "spec_quote": "1. Shall be engine-mounted.",
+   "spec_page": 13,
+   "note": "The submittal does not describe the electric cranking motor."
+  },
+  {
+   "article_ref": "2.8.B.2",
+   "attribute": "electric cranking motor drive",
+   "verdict": "MISSING",
+   "required_value": "gear drive",
+   "spec_quote": "2. Shall crank the engine via a gear drive.",
+   "spec_page": 13,
+   "note": "The submittal does not state the cranking motor drive mechanism."
+  },
+  {
+   "article_ref": "2.8.B.3",
+   "attribute": "electric cranking motor duty rating",
+   "verdict": "MISSING",
+   "required_value": "five consecutive starting attempts of 10 seconds cranking each at 10-second intervals (50 seconds total) without damage",
+   "spec_quote": "3. Rating shall be adequate for cranking the cold engine at the voltage provided by the battery system, and at the required RPM during five consecutive starting attempts of 10 seconds cranking each at 10-second intervals, for a total of 50 seconds of actual cranking without damage",
+   "spec_page": 13,
+   "note": "The submittal does not state cranking motor duty cycle ratings."
+  },
+  {
+   "article_ref": "2.8.C",
+   "attribute": "starting battery type",
+   "verdict": "MISSING",
+   "required_value": "lead-acid high discharge rate type",
+   "spec_quote": "C. Batteries shall be lead-acid high discharge rate type.",
+   "spec_page": 14,
+   "note": "The submittal does not include starting batteries."
+  },
+  {
+   "article_ref": "2.8.C.1",
+   "attribute": "battery cell indicators and vent cap",
+   "verdict": "MISSING",
+   "required_value": "minimum and maximum electrolyte level indicators and flip-top flame arrestor vent cap",
+   "spec_quote": "1. Each battery cell shall have minimum and maximum electrolyte level indicators and a flip-top flame arrestor vent cap.",
+   "spec_page": 14,
+   "note": "The submittal does not include battery cell features."
+  },
+  {
+   "article_ref": "2.8.C.2",
+   "attribute": "battery connector covers",
+   "verdict": "MISSING",
+   "required_value": "connector covers for external short-circuit protection",
+   "spec_quote": "2. Batteries shall have connector covers for protection against external short circuits.",
+   "spec_page": 14,
+   "note": "The submittal does not include battery connector covers."
+  },
+  {
+   "article_ref": "2.8.C.3",
+   "attribute": "battery cranking voltage retention capacity",
+   "verdict": "MISSING",
+   "required_value": "system voltage not below 85% of nominal during five 10-second cranking attempts at 10-second intervals (50 seconds total)",
+   "spec_quote": "3. With the charger disconnected, the batteries shall have sufficient capacity so that the total system voltage does not fall below 85% of the nominal system voltage with the following demands:",
+   "spec_page": 14,
+   "note": "The submittal does not include battery capacity data."
+  },
+  {
+   "article_ref": "2.8.C.4",
+   "attribute": "battery rack construction",
+   "verdict": "MISSING",
+   "required_value": "metal with alkali-resistant finish and thermal insulation",
+   "spec_quote": "4. Battery racks shall be metal with an alkali-resistant finish and thermal insulation, and secured to the floor.",
+   "spec_page": 14,
+   "note": "The submittal does not include battery racks."
+  },
+  {
+   "article_ref": "2.8.D.1",
+   "attribute": "battery charger UL listing",
+   "verdict": "MISSING",
+   "required_value": "current-limiting automatic charger conforming to UL 1236",
+   "spec_quote": "1. A current-limiting battery charger, conforming to UL 1236, shall be provided and shall automatically recharge the batteries.",
+   "spec_page": 14,
+   "note": "The submittal does not include a battery charger."
+  },
+  {
+   "article_ref": "2.8.D.1",
+   "attribute": "battery charger recharge time and modes",
+   "verdict": "MISSING",
+   "required_value": "equalize-charging rate recharging fully depleted batteries within 24 hours and floating charge rate",
+   "spec_quote": "The charger shall be capable of an equalize-charging rate for recharging fully depleted batteries within 24 hours and a floating charge rate for maintaining the batteries at fully charged condition.",
+   "spec_page": 14,
+   "note": "The submittal does not include battery charger charging rates or recharge times."
+  },
+  {
+   "article_ref": "2.8.D.2",
+   "attribute": "battery charger metering",
+   "verdict": "MISSING",
+   "required_value": "ammeter and voltmeter",
+   "spec_quote": "2. An ammeter shall be provided to indicate charging rate. A voltmeter shall be provided to indicate charging voltage.",
+   "spec_page": 14,
+   "note": "The submittal does not include battery charger metering."
+  },
+  {
+   "article_ref": "2.9.A",
+   "attribute": "lubricating oil heater",
+   "verdict": "MISSING",
+   "required_value": "thermostatically-controlled electric heater maintaining oil temperature within ± 1.7 °C (3 °F)",
+   "spec_quote": "A. Provide a thermostatically-controlled electric heater to automatically maintain the oil temperature within plus or minus 1.7 °C (3 °F) of the control temperature.",
+   "spec_page": 14,
+   "note": "The submittal does not include a lubricating oil heater."
+  },
+  {
+   "article_ref": "2.10.A",
+   "attribute": "jacket coolant heater",
+   "verdict": "MISSING",
+   "required_value": "thermostatically-controlled electric heater maintaining coolant within ± 1.7 °C (3 °F)",
+   "spec_quote": "A. Provide a thermostatically-controlled electric heater mounted in the engine coolant jacketing to automatically maintain the coolant within plus or minus 1.7 °C (3 °F) of the temperature recommended by the engine manufacturer to meet the starting time specified at the minimum winter outdoor temperature.",
+   "spec_page": 14,
+   "note": "The submittal does not include a jacket coolant heater."
+  },
+  {
+   "article_ref": "2.11.A",
+   "attribute": "generator electrical type",
+   "verdict": "MISSING",
+   "required_value": "Synchronous, amortisseur windings, rotating-field type",
+   "spec_quote": "A. Synchronous, amortisseur windings, bracket-bearing, self-venting, rotating-field type connected directly to the engine.",
+   "spec_page": 14,
+   "note": "The submittal does not state synchronous, amortisseur-winding, rotating-field construction."
+  },
+  {
+   "article_ref": "2.11.A",
+   "attribute": "generator bearing and ventilation",
+   "verdict": "MISSING",
+   "required_value": "bracket-bearing, self-venting",
+   "spec_quote": "A. Synchronous, amortisseur windings, bracket-bearing, self-venting, rotating-field type connected directly to the engine.",
+   "spec_page": 14,
+   "note": "The submittal states alternator cooling airflow only and does not specify bracket-bearing, self-venting construction."
+  },
+  {
+   "article_ref": "2.11.B",
+   "attribute": "generator lifting lugs",
+   "verdict": "MISSING",
+   "required_value": "lifting lugs for connection to and removal from engine",
+   "spec_quote": "B. Lifting lugs designed for convenient connection to and removal from the engine.",
+   "spec_page": 14,
+   "note": "The submittal does not mention generator lifting lugs."
+  },
+  {
+   "article_ref": "2.11.C",
+   "attribute": "generator rotor pole construction",
+   "verdict": "MISSING",
+   "required_value": "Integral poles and spider, or individual poles dove-tailed to the spider",
+   "spec_quote": "C. Integral poles and spider, or individual poles dove-tailed to the spider.",
+   "spec_page": 15,
+   "note": "The submittal does not describe rotor pole and spider construction."
+  },
+  {
+   "article_ref": "2.11.D",
+   "attribute": "sustained short-circuit current capability",
+   "verdict": "NOT_SURE",
+   "required_value": "sustained short-circuit currents in conformance with NEMA Standards",
+   "spec_quote": "D. Designed for sustained short-circuit currents in conformance with NEMA Standards.",
+   "spec_page": 15,
+   "submitted_value": "PMG",
+   "submittal_quote": "PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "note": "Highlighted alternator B246 includes PMG excitation, but sustained short-circuit current capability and NEMA conformance are not stated."
+  },
+  {
+   "article_ref": "2.11.E",
+   "attribute": "sustained operation at rated RPM",
+   "verdict": "COMPLIES",
+   "required_value": "100% of specified RPM without damage",
+   "spec_quote": "E. Designed for sustained operation at 100% of the RPM specified for the engine generator without damage.",
+   "spec_page": 15,
+   "submitted_value": "rpm 1800",
+   "submittal_quote": "Rated speed, rpm 1800",
+   "submittal_page": 1,
+   "note": "The generator set is rated for 1800 rpm continuous/unlimited-hour Prime operation with an overspeed limit of 2150 ± 50 rpm."
+  },
+  {
+   "article_ref": "2.11.F",
+   "attribute": "telephone influence factor",
+   "verdict": "MISSING",
+   "required_value": "conform to NEMA MG 1",
+   "spec_quote": "F. Telephone influence factor shall conform to NEMA MG 1.",
+   "spec_page": 15,
+   "note": "The submittal does not state telephone influence factor or NEMA MG 1 compliance."
+  },
+  {
+   "article_ref": "2.11.G",
+   "attribute": "generator excitation system",
+   "verdict": "NOT_SURE",
+   "required_value": "brushless excitation system or static-exciter-regulator assembly",
+   "spec_quote": "G. Furnished with brushless excitation system or static-exciter-regulator assembly.",
+   "spec_page": 15,
+   "submitted_value": "PMG",
+   "submittal_quote": "PMG 2429 2208 2208 2429 2208 2429 1896",
+   "submittal_page": 5,
+   "note": "The submittal shows PMG excitation for highlighted alternator B246, without explicitly confirming brushless construction or a static-exciter-regulator assembly."
+  },
+  {
+   "article_ref": "2.11.H",
+   "attribute": "generator nameplate data",
+   "verdict": "MISSING",
+   "required_value": "manufacturer's name, ID, serial number, voltage, field current, kW/kVA, PF, time rating, temp rise, RPM, full load current, phases, frequency, date",
+   "spec_quote": "H. Nameplates attached to the generator shall show the manufacturer's name, equipment identification, serial number, voltage ratings, field current ratings, kW/kVA output ratings, power factor rating, time rating, temperature rise ratings, RPM ratings, full load current rating,",
+   "spec_page": 15,
+   "note": "The submittal does not describe generator nameplate markings."
+  },
+  {
+   "article_ref": "2.11.I",
+   "attribute": "neutral conductor isolation and termination",
+   "verdict": "MISSING",
+   "required_value": "electrically isolated from equipment ground and terminated in same junction box as phase conductors",
+   "spec_quote": "I. The grounded (neutral) conductor shall be electrically isolated from equipment ground and terminated in the same junction box as the phase conductors.",
+   "spec_page": 15,
+   "note": "The submittal does not describe neutral isolation or junction box terminations."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker type",
+   "verdict": "MISSING",
+   "required_value": "molded-case, electronic-trip type",
+   "spec_quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type, and 100% rated, complying with UL 489.",
+   "spec_page": 15,
+   "note": "The submittal does not include a generator circuit breaker."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker continuous rating",
+   "verdict": "MISSING",
+   "required_value": "100% rated",
+   "spec_quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type, and 100% rated, complying with UL 489.",
+   "spec_page": 15,
+   "note": "The submittal does not include a 100%-rated generator circuit breaker."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker UL standard",
+   "verdict": "MISSING",
+   "required_value": "UL 489",
+   "spec_quote": "A. Generator circuit breaker shall be molded-case, electronic-trip type, and 100% rated, complying with UL 489.",
+   "spec_page": 15,
+   "note": "The submittal does not mention UL 489 circuit breaker compliance."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker trip functions",
+   "verdict": "MISSING",
+   "required_value": "adjustable long-time and short-time delay and instantaneous",
+   "spec_quote": "Tripping characteristics shall be adjustable long-time and short-time delay and instantaneous.",
+   "spec_page": 15,
+   "note": "The submittal does not include circuit breaker trip unit settings."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "generator circuit breaker shunt trip",
+   "verdict": "MISSING",
+   "required_value": "shunt trip",
+   "spec_quote": "Provide shunt trip to trip breaker when engine generator is shut down by other protective devices.",
+   "spec_page": 15,
+   "note": "The submittal does not include a circuit breaker shunt trip."
+  },
+  {
+   "article_ref": "2.12.D",
+   "attribute": "ground-fault alarm indication",
+   "verdict": "MISSING",
+   "required_value": "integrated with engine generator alarm indications",
+   "spec_quote": "D. Integrate ground-fault indication with other engine generator alarm indications.",
+   "spec_page": 16,
+   "note": "The submittal does not describe ground-fault indication."
+  },
+  {
+   "article_ref": "2.12.E",
+   "attribute": "breaker cubicle neutral and ground terminations",
+   "verdict": "MISSING",
+   "required_value": "terminations for neutral and equipment grounding conductors",
+   "spec_quote": "E. Overcurrent protective device cubicle shall contain terminations for neutral and equipment grounding conductors as necessary.",
+   "spec_page": 16,
+   "note": "The submittal does not include an overcurrent protective device cubicle."
+  },
+  {
+   "article_ref": "2.13.A",
+   "attribute": "generator control cubicle",
+   "verdict": "MISSING",
+   "required_value": "Engine Generator Control Cubicle(s)",
+   "spec_quote": "A. Shall include Engine Generator Control Cubicle(s).",
+   "spec_page": 16,
+   "note": "The submittal does not include a generator control cubicle."
+  },
+  {
+   "article_ref": "2.13.B.1",
+   "attribute": "control equipment UL 508 compliance",
+   "verdict": "MISSING",
+   "required_value": "UL 508",
+   "spec_quote": "1. Control equipment shall be in accordance with UL 508, NEMA ICS-4, ICS-6, and ANSI C37.90.1.",
+   "spec_page": 16,
+   "note": "The submittal does not mention UL 508 compliance."
+  },
+  {
+   "article_ref": "2.13.B.1",
+   "attribute": "control equipment NEMA ICS-4 compliance",
+   "verdict": "MISSING",
+   "required_value": "NEMA ICS-4",
+   "spec_quote": "1. Control equipment shall be in accordance with UL 508, NEMA ICS-4, ICS-6, and ANSI C37.90.1.",
+   "spec_page": 16,
+   "note": "The submittal does not mention NEMA ICS-4 compliance."
+  },
+  {
+   "article_ref": "2.13.B.1",
+   "attribute": "control equipment NEMA ICS-6 compliance",
+   "verdict": "MISSING",
+   "required_value": "NEMA ICS-6",
+   "spec_quote": "1. Control equipment shall be in accordance with UL 508, NEMA ICS-4, ICS-6, and ANSI C37.90.1.",
+   "spec_page": 16,
+   "note": "The submittal does not mention NEMA ICS-6 compliance."
+  },
+  {
+   "article_ref": "2.13.B.1",
+   "attribute": "control equipment ANSI C37.90.1 compliance",
+   "verdict": "MISSING",
+   "required_value": "ANSI C37.90.1",
+   "spec_quote": "1. Control equipment shall be in accordance with UL 508, NEMA ICS-4, ICS-6, and ANSI C37.90.1.",
+   "spec_page": 16,
+   "note": "The submittal does not mention ANSI C37.90.1 compliance."
+  },
+  {
+   "article_ref": "2.13.B.2",
+   "attribute": "control panels UL 50 compliance",
+   "verdict": "MISSING",
+   "required_value": "UL 50",
+   "spec_quote": "2. Panels shall be in accordance with UL 50.",
+   "spec_page": 16,
+   "note": "The submittal does not mention UL 50 compliance for panels."
+  },
+  {
+   "article_ref": "2.13.B.3",
+   "attribute": "control cubicles UL 891 compliance",
+   "verdict": "MISSING",
+   "required_value": "UL 891",
+   "spec_quote": "3. Cubicles shall be in accordance with UL 891.",
+   "spec_page": 16,
+   "note": "The submittal does not mention UL 891 compliance for cubicles."
+  },
+  {
+   "article_ref": "2.13.B.5.a",
+   "attribute": "control cubicle material and finish",
+   "verdict": "MISSING",
+   "required_value": "heavy gauge code gauge steel with factory primer and light gray finish",
+   "spec_quote": "a. Code gauge steel: manufacturer's recommended heavy gauge steel with factory primer and light gray finish.",
+   "spec_page": 16,
+   "note": "The submittal does not describe control cubicle steel or finish."
+  },
+  {
+   "article_ref": "2.13.B.5.b",
+   "attribute": "control cubicle doors",
+   "verdict": "MISSING",
+   "required_value": "gasketed, concealed or semi-concealed hinges, and permanent closed-position latching",
+   "spec_quote": "b. Doors shall be gasketed, attached with concealed or semi- concealed hinges, and shall have a permanent means of latching in closed position.",
+   "spec_page": 16,
+   "note": "The submittal does not describe control cubicle doors, hinges, or latches."
+  },
+  {
+   "article_ref": "2.13.B.5.d",
+   "attribute": "control panel and cubicle door locks",
+   "verdict": "MISSING",
+   "required_value": "keyed identically to operate from a single key",
+   "spec_quote": "d. Door locks for panels and cubicles shall be keyed identically to operate from a single key.",
+   "spec_page": 16,
+   "note": "The submittal does not mention cubicle door locks."
+  },
+  {
+   "article_ref": "2.13.B.6",
+   "attribute": "control wiring voltage rating",
+   "verdict": "MISSING",
+   "required_value": "Insulated, rated at 600 V",
+   "spec_quote": "6. Wiring: Insulated, rated at 600 V.",
+   "spec_page": 16,
+   "note": "The submittal does not specify control wiring insulation rating."
+  },
+  {
+   "article_ref": "2.13.B.6.b",
+   "attribute": "external control wiring terminal blocks",
+   "verdict": "MISSING",
+   "required_value": "heavy duty, pressure-type terminal blocks",
+   "spec_quote": "b. Terminate all external wiring at heavy duty, pressure-type, terminal blocks.",
+   "spec_page": 16,
+   "note": "The submittal does not mention terminal blocks."
+  },
+  {
+   "article_ref": "2.13.B.8",
+   "attribute": "enclosed wiring diagrams",
+   "verdict": "MISSING",
+   "required_value": "laminated or mounted under plexiglass inside cubicles and panels",
+   "spec_quote": "8. The appropriate wiring diagrams shall be laminated or mounted under plexiglass within the frame on the inside of the cubicles and panels.",
+   "spec_page": 16,
+   "note": "The submittal does not mention laminated or plexiglass-mounted wiring diagrams."
+  },
+  {
+   "article_ref": "2.13.B.9",
+   "attribute": "indicating lamps and switches mounting",
+   "verdict": "MISSING",
+   "required_value": "accessible and mounted on cubicle doors",
+   "spec_quote": "9. All indicating lamps and switches shall be accessible and mounted on the cubicle doors.",
+   "spec_page": 16,
+   "note": "The submittal does not describe cubicle door lamps and switches."
+  },
+  {
+   "article_ref": "2.13.C.1.a",
+   "attribute": "mode selector switch and warning light",
+   "verdict": "MISSING",
+   "required_value": "three-position maintained-contact switch (AUTOMATIC, OFF, MANUAL) with flashing amber light for OFF and MANUAL",
+   "spec_quote": "a. A three-position, maintained-contact type selector switch with positions marked \"AUTOMATIC,\" \"OFF,\" and \"MANUAL.\" Provide flashing amber light for OFF and MANUAL positions.",
+   "spec_page": 17,
+   "note": "The submittal does not include starting/stopping selector switch details."
+  },
+  {
+   "article_ref": "2.13.C.1.b",
+   "attribute": "manual start/stop push-button switch",
+   "verdict": "MISSING",
+   "required_value": "momentary contact push-button switch marked MANUAL START and MANUAL STOP",
+   "spec_quote": "b. A momentary contact push-button switch with positions marked \"MANUAL START\" and \"MANUAL STOP.\"",
+   "spec_page": 17,
+   "note": "The submittal does not include manual start/stop push-buttons."
+  },
+  {
+   "article_ref": "2.13.C.1.c",
+   "attribute": "automatic load transfer pickup thresholds",
+   "verdict": "MISSING",
+   "required_value": "not less than 90% rated voltage and not less than 58 Hz frequency",
+   "spec_quote": "When the generator's output voltage increases to not less than 90% of its rated voltage, and its frequency increases to not less than 58 Hz, the remote devices shall transfer the load to the generator.",
+   "spec_page": 17,
+   "note": "The submittal does not describe automatic start and load transfer pickup settings."
+  },
+  {
+   "article_ref": "2.13.C.1.c",
+   "attribute": "unloaded cool-down time delay relay",
+   "verdict": "MISSING",
+   "required_value": "0 to 15 minute adjustable range",
+   "spec_quote": "An adjustable time delay relay, in the 0 to 15 minute range, shall cause the engine generator to continue operating without any load after completion of the period of operation with load.",
+   "spec_page": 17,
+   "note": "The submittal does not include an adjustable 0 to 15 minute cool-down timer."
+  },
+  {
+   "article_ref": "2.13.C.1.f",
+   "attribute": "local emergency stop push-button",
+   "verdict": "MISSING",
+   "required_value": "maintained-contact, red mushroom-head push-button marked EMERGENCY STOP",
+   "spec_quote": "f. A maintained-contact, red mushroom-head push-button switch marked \"EMERGENCY STOP\" will cause the engine to stop without a cool- down period, independent of the position of the selector switch.",
+   "spec_page": 17,
+   "note": "The submittal does not include an emergency stop push-button."
+  },
+  {
+   "article_ref": "2.13.C.2.b",
+   "attribute": "engine cranking cycle sequence",
+   "verdict": "MISSING",
+   "required_value": "four starting attempts of 10 seconds each with 10 seconds between attempts",
+   "spec_quote": "b. The controls shall crank the engine through one complete cranking cycle, consisting of four starting attempts of 10 seconds each with 10 seconds between each attempt.",
+   "spec_page": 17,
+   "note": "The submittal does not describe engine cranking control cycles."
+  },
+  {
+   "article_ref": "2.13.C.2.c",
+   "attribute": "total cranking cycle duration",
+   "verdict": "MISSING",
+   "required_value": "40 seconds during a 70-second interval",
+   "spec_quote": "c. Total actual cranking time for the complete cranking cycle shall be 40 seconds during a 70-second interval.",
+   "spec_page": 17,
+   "note": "The submittal does not state cranking cycle timing."
+  },
+  {
+   "article_ref": "2.13.C.2.d",
+   "attribute": "cranking termination switch",
+   "verdict": "MISSING",
+   "required_value": "self-contained, speed-sensitive switch",
+   "spec_quote": "Termination of the cranking shall be controlled by self-contained, speed-sensitive switch.",
+   "spec_page": 17,
+   "note": "The submittal does not describe a speed-sensitive cranking termination switch."
+  },
+  {
+   "article_ref": "2.13.C.3.a.1",
+   "attribute": "overcrank alarm and lockout",
+   "verdict": "MISSING",
+   "required_value": "OVERCRANK signal light, audible alarm, and manual-reset lockout after four failed attempts",
+   "spec_quote": "1) When the cranking control system completes one cranking cycle (four starting attempts), without starting the engine, the OVERCRANK signal light and the audible alarm shall be energized.",
+   "spec_page": 18,
+   "note": "The submittal does not include overcrank alarm or lockout controls."
+  },
+  {
+   "article_ref": "2.13.C.3.b.3",
+   "attribute": "high coolant temperature stage differential",
+   "verdict": "MISSING",
+   "required_value": "approximately -12 °C (10 °F) between first-stage alarm and second-stage shutdown",
+   "spec_quote": "3) The difference between the first and second stage temperature settings shall be approximately -12 ?C (10 ?F).",
+   "spec_page": 18,
+   "note": "The submittal does not describe two-stage high coolant temperature alarms or shutdown settings."
+  },
+  {
+   "article_ref": "2.13.C.3.b.5",
+   "attribute": "low coolant temperature alarm",
+   "verdict": "MISSING",
+   "required_value": "LOW COOLANT TEMPERATURE light and audible alarm below 21 °C (70 °F)",
+   "spec_quote": "5) When the coolant temperature drops to below 21 ?C (70 ?F), the \"LOW COOLANT TEMPERATURE\" signal light and the audible alarm shall be energized.",
+   "spec_page": 18,
+   "note": "The submittal does not include a low coolant temperature alarm."
+  },
+  {
+   "article_ref": "2.13.C.3.c",
+   "attribute": "low coolant level alarm",
+   "verdict": "MISSING",
+   "required_value": "LOW COOLANT LEVEL signal light and audible alarm",
+   "spec_quote": "c. Low Coolant Level: When the coolant level falls below the minimum level recommended by the manufacturer, the LOW COOLANT LEVEL signal light and audible alarm shall be energized.",
+   "spec_page": 18,
+   "note": "The submittal does not include a low coolant level alarm."
+  },
+  {
+   "article_ref": "2.13.C.3.d.3",
+   "attribute": "low oil pressure stage differential",
+   "verdict": "MISSING",
+   "required_value": "approximately 15% of oil pressure between first-stage alarm and second-stage shutdown",
+   "spec_quote": "3) The difference between the first and second stage pressure settings shall be approximately 15% of the oil pressure.",
+   "spec_page": 19,
+   "note": "The submittal does not describe two-stage low lubricating oil pressure alarms or shutdown."
+  },
+  {
+   "article_ref": "2.13.C.3.e.1",
+   "attribute": "overspeed automatic engine shutdown",
+   "verdict": "NOT_SURE",
+   "required_value": "stop engine when RPM exceeds manufacturer's maximum recommended RPM",
+   "spec_quote": "1) When the engine RPM exceeds the maximum RPM recommended by the manufacturer of the engine, the engine shall stop.",
+   "spec_page": 19,
+   "submitted_value": "rpm 2150 ± 50",
+   "submittal_quote": "Overspeed limit, rpm 2150 ± 50",
+   "submittal_page": 1,
+   "note": "The submittal states an overspeed limit of 2150 ± 50 rpm, but does not explicitly confirm automatic engine shutdown controls."
+  },
+  {
+   "article_ref": "2.13.C.3.e.2",
+   "attribute": "overspeed signal light and audible alarm",
+   "verdict": "MISSING",
+   "required_value": "OVERSPEED signal light and audible alarm",
+   "spec_quote": "2) Simultaneously, the OVERSPEED signal light and the audible alarm shall be energized.",
+   "spec_page": 19,
+   "note": "The submittal does not include overspeed signal light and audible alarm indications."
+  },
+  {
+   "article_ref": "2.13.C.3.f",
+   "attribute": "low fuel day tank alarm",
+   "verdict": "MISSING",
+   "required_value": "LOW FUEL DAY TANK light and audible alarm",
+   "spec_quote": "When the fuel oil level in the day tank decreases to less than the level at which the fuel oil transfer pump should start to refill the tank, the LOW FUEL DAY TANK light and the audible alarm shall be energized.",
+   "spec_page": 19,
+   "note": "The submittal does not include a low fuel day tank alarm."
+  },
+  {
+   "article_ref": "2.13.C.3.g",
+   "attribute": "low fuel main storage tank alarm",
+   "verdict": "MISSING",
+   "required_value": "LOW FUEL-MAIN STORAGE TANK light and audible alarm at less than one-third capacity",
+   "spec_quote": "When the fuel oil level in the storage tank decreases to less than one-third of total tank capacity, the LOW FUEL-MAIN STORAGE TANK signal light and audible alarm shall be energized.",
+   "spec_page": 19,
+   "note": "The submittal does not include a low fuel main storage tank alarm."
+  },
+  {
+   "article_ref": "2.13.C.3.h",
+   "attribute": "audible alarm sound rating",
+   "verdict": "MISSING",
+   "required_value": "85 dB at 3 M (10 feet)",
+   "spec_quote": "The audible alarm shall be rated for 85 dB at 3 M (10 feet).",
+   "spec_page": 19,
+   "note": "The submittal does not include an external audible alarm or dB rating."
+  },
+  {
+   "article_ref": "2.13.C.3.i.1",
+   "attribute": "generator breaker status light and alarm",
+   "verdict": "MISSING",
+   "required_value": "flashing green light and audible alarm when breaker is OPEN or TRIPPED",
+   "spec_quote": "1) A flashing green light shall be energized when the engine generator circuit breaker is in the OPEN or TRIPPED position.",
+   "spec_page": 20,
+   "note": "The submittal does not include generator breaker status indications."
+  },
+  {
+   "article_ref": "2.13.C.4.a",
+   "attribute": "water temperature and oil pressure gauges",
+   "verdict": "MISSING",
+   "required_value": "Electric type gauges for cooling water temperatures and lubricating oil pressures",
+   "spec_quote": "a. Electric type gauges for the cooling water temperatures and lubricating oil pressures. These gauges may be engine mounted with proper vibration isolation.",
+   "spec_page": 20,
+   "note": "The submittal does not include water temperature or oil pressure gauges."
+  },
+  {
+   "article_ref": "2.13.C.4.b",
+   "attribute": "running time indicator and tachometer",
+   "verdict": "MISSING",
+   "required_value": "running time indicator totalizing not fewer than 9,999 hours and electric tachometer",
+   "spec_quote": "b. A running time indicator, totalizing not fewer than 9,999 hours, and an electric type tachometer.",
+   "spec_page": 20,
+   "note": "The submittal does not include a running time meter or electric tachometer."
+  },
+  {
+   "article_ref": "2.13.C.4.c",
+   "attribute": "front-panel electrical meters and voltage adjustment",
+   "verdict": "MISSING",
+   "required_value": "voltmeter, ammeter, frequency meter, kilowatt meter, and manual output voltage adjusting knob",
+   "spec_quote": "c. A voltmeter, ammeter, frequency meter, kilowatt meter, manual adjusting knob for the output voltage, and the other items shown on the drawings shall be mounted on the front of the generator control panels.",
+   "spec_page": 20,
+   "note": "The submittal does not include control panel electrical meters or voltage adjusting knob."
+  },
+  {
+   "article_ref": "2.13.C.4.f",
+   "attribute": "lamp test switch",
+   "verdict": "MISSING",
+   "required_value": "LAMP TEST momentary contact switch actuating alarm buzzer and all indicating lamps",
+   "spec_quote": "f. Lamp Test: The LAMP TEST momentary contact switch shall momentarily actuate the alarm buzzer and all the indicating lamps.",
+   "spec_page": 20,
+   "note": "The submittal does not include a lamp test switch."
+  },
+  {
+   "article_ref": "2.13.C.5.b",
+   "attribute": "automatic voltage regulator rheostat",
+   "verdict": "MISSING",
+   "required_value": "voltage level rheostat inside control cubicle",
+   "spec_quote": "b. Shall include voltage level rheostat located inside the control cubicle.",
+   "spec_page": 20,
+   "note": "The submittal does not describe an automatic voltage regulator or voltage level rheostat."
+  },
+  {
+   "article_ref": "2.13.C.5.c",
+   "attribute": "automatic voltage regulator sensing and immunity",
+   "verdict": "MISSING",
+   "required_value": "3-phase automatic voltage regulator immune to waveform distortion",
+   "spec_quote": "c. Provide a 3-phase automatic voltage regulator immune to waveform distortion.",
+   "spec_page": 20,
+   "note": "The submittal does not include specifications for a 3-phase automatic voltage regulator."
+  },
+  {
+   "article_ref": "2.14.A",
+   "attribute": "remote manual stop station",
+   "verdict": "MISSING",
+   "required_value": "red mushroom-head push-button switch per NFPA 110 labeled EMERGENCY STOP",
+   "spec_quote": "A. Shall be provided per NFPA 110, and shall be a red mushroom-head push- button switch.",
+   "spec_page": 21,
+   "note": "The submittal does not include a remote manual stop station."
+  },
+  {
+   "article_ref": "2.15.B",
+   "attribute": "remote annunciator panel",
+   "verdict": "MISSING",
+   "required_value": "indicate alarm conditions per NFPA 110",
+   "spec_quote": "B. The annunciator shall indicate alarm conditions as required by NFPA 110.",
+   "spec_page": 21,
+   "note": "The submittal does not include a remote annunciator panel."
+  },
+  {
+   "article_ref": "2.16.A",
+   "attribute": "outdoor enclosure",
+   "verdict": "MISSING",
+   "required_value": "outdoor weatherproof enclosure",
+   "spec_quote": "A. The engine generator and related equipment shall be housed in an outdoor weatherproof enclosure.",
+   "spec_page": 21,
+   "note": "The submittal does not include an outdoor weatherproof enclosure."
+  },
+  {
+   "article_ref": "2.16.B",
+   "attribute": "enclosure electrical distribution and lighting",
+   "verdict": "MISSING",
+   "required_value": "factory-installed and wired panelboard, 20A 120V receptacles, and compact fluorescent light fixtures with guards and switches",
+   "spec_quote": "B. The enclosure shall be provided with a factory-installed and factory- wired panelboard, 20A 120V receptacles, and compact fluorescent light fixtures with guards and switches.",
+   "spec_page": 21,
+   "note": "The submittal does not include enclosure panelboard, receptacles, or lighting."
+  },
+  {
+   "article_ref": "2.16.C",
+   "attribute": "enclosure sound level at 1525 mm (5 feet)",
+   "verdict": "MISSING",
+   "required_value": "maximum 85 dBA at full load",
+   "spec_quote": "C. Enclosure shall be weatherproof and sound-attenuated (maximum 85 dBA at 1525 mm (5 feet) from any side, top and bottom to no more than 75 dBA when measured at 15 m (50 feet) horizontally from any part of the enclosure).",
+   "spec_page": 21,
+   "note": "The submittal references sound data sheet MSP-177 by document number only and provides no enclosure or sound attenuation dBA values."
+  },
+  {
+   "article_ref": "2.16.C",
+   "attribute": "enclosure sound level at 15 m (50 feet)",
+   "verdict": "MISSING",
+   "required_value": "no more than 75 dBA at full load",
+   "spec_quote": "C. Enclosure shall be weatherproof and sound-attenuated (maximum 85 dBA at 1525 mm (5 feet) from any side, top and bottom to no more than 75 dBA when measured at 15 m (50 feet) horizontally from any part of the enclosure).",
+   "spec_page": 21,
+   "note": "The submittal provides no sound level data at 15 m (50 feet)."
+  },
+  {
+   "article_ref": "2.16.E",
+   "attribute": "enclosure airflow configuration",
+   "verdict": "MISSING",
+   "required_value": "intake through rear of unit and discharge air vertically up",
+   "spec_quote": "E. Airflow configuration shall be intake through rear of unit, and discharge air vertically up.",
+   "spec_page": 21,
+   "note": "The submittal does not include an enclosure or airflow direction details."
+  },
+  {
+   "article_ref": "2.16.E",
+   "attribute": "enclosure wind load rating",
+   "verdict": "MISSING",
+   "required_value": "up to 193 km/h (120 miles per hour)",
+   "spec_quote": "Enclosure shall be suitable for winds up to 193 km/h (120 miles per hour) roof load shall be equal to or greater",
+   "spec_page": 21,
+   "note": "The submittal does not include an enclosure or wind load rating."
+  },
+  {
+   "article_ref": "2.16.E",
+   "attribute": "enclosure roof load rating",
+   "verdict": "MISSING",
+   "required_value": "equal to or greater than 200 kg/sq m (40 pounds per square foot)",
+   "spec_quote": "than 200 kg/sq m (40 pounds per square foot) Non-distributed loading as required.",
+   "spec_page": 22,
+   "note": "The submittal does not include an enclosure or roof load rating."
+  },
+  {
+   "article_ref": "2.16.F.1",
+   "attribute": "enclosure radiator exhaust ducting",
+   "verdict": "MISSING",
+   "required_value": "ducted through the end of the enclosure",
+   "spec_quote": "1. Radiator exhaust outlet shall be ducted through the end of the enclosure.",
+   "spec_page": 22,
+   "note": "The submittal does not include enclosure radiator ducting."
+  },
+  {
+   "article_ref": "2.16.F.2",
+   "attribute": "enclosure exterior finish",
+   "verdict": "MISSING",
+   "required_value": "factory-painted with industrial enamel",
+   "spec_quote": "2. All exterior surfaces shall be factory-painted with industrial enamel.",
+   "spec_page": 22,
+   "note": "The submittal does not include enclosure paint specifications."
+  },
+  {
+   "article_ref": "2.16.F.3",
+   "attribute": "enclosure animal guards",
+   "verdict": "MISSING",
+   "required_value": "guards preventing entrance by small animals",
+   "spec_quote": "3. Unit shall have sufficient guards to prevent entrance by small animals.",
+   "spec_page": 22,
+   "note": "The submittal does not mention small-animal guards."
+  },
+  {
+   "article_ref": "2.16.F.4",
+   "attribute": "enclosure battery placement",
+   "verdict": "MISSING",
+   "required_value": "inside enclosure alongside engine generator (not under generator)",
+   "spec_quote": "4. Batteries shall fit inside enclosure and alongside the engine generator. Batteries under the generator are not acceptable.",
+   "spec_page": 22,
+   "note": "The submittal does not include an enclosure or battery placement details."
+  },
+  {
+   "article_ref": "2.16.F.5",
+   "attribute": "enclosure muffler mounting and insulation",
+   "verdict": "MISSING",
+   "required_value": "mounted and thermally-insulated inside the enclosure",
+   "spec_quote": "5. The muffler shall be mounted and thermally-insulated inside the enclosure.",
+   "spec_page": 22,
+   "note": "The submittal does not include an enclosure-mounted insulated muffler."
+  }
+ ]
+}

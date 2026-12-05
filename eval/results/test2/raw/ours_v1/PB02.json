@@ -1,0 +1,391 @@
+{
+ "system": "ours_v1",
+ "case_id": "PB02",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "2.1",
+   "attribute": "manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "General Electric or Siemens",
+   "spec_quote": "2.1 Preferred vendors: a. General Electric b. Siemens",
+   "spec_page": 1,
+   "submitted_value": "Square D by Schneider Electric",
+   "submittal_quote": "Manufacturer: Square D by Schneider Electric",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "Square D by Schneider Electric is not among the listed manufacturers (General Electric, Siemens) and the spec allows no equal"
+  },
+  {
+   "article_ref": "2.2",
+   "attribute": "panelboard construction type",
+   "verdict": "COMPLIES",
+   "required_value": "door-in-door type",
+   "spec_quote": "2.2 All circuit breaker panelboards will be specified as door-in-door type.",
+   "spec_page": 1,
+   "submitted_value": "Hinged door-in-door trim front",
+   "submittal_quote": "Front Hinged door-in-door trim front",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submittal provides a hinged door-in-door trim front."
+  },
+  {
+   "article_ref": "2.7",
+   "attribute": "circuit breaker mounting type",
+   "verdict": "DEVIATES",
+   "required_value": "built-on type",
+   "spec_quote": "2.7 All circuit breakers shall be built-on type.",
+   "spec_page": 1,
+   "submitted_value": "QO plug-on",
+   "submittal_quote": "Branch breakers QO plug-on, 10 kA interrupting rating",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The specification requires built-on type circuit breakers, but plug-on circuit breakers are provided."
+  },
+  {
+   "article_ref": "2.8",
+   "attribute": "interrupting ratings schedule indication",
+   "verdict": "COMPLIES",
+   "required_value": "indicated on panel schedules",
+   "spec_quote": "2.8 Interrupting ratings shall be indicated on panel schedules.",
+   "spec_page": 1,
+   "submitted_value": "shown on panel schedule",
+   "submittal_quote": "Interrupting rating 10 kA RMS symmetrical, shown on panel schedule",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Interrupting ratings are indicated on the panel schedule."
+  },
+  {
+   "article_ref": "3.4",
+   "attribute": "exterior engraved label",
+   "verdict": "COMPLIES",
+   "required_value": "large engraved label permanently affixed on exterior identifying panel feed, voltage and phase designation, normal vs. emergency, and capacity",
+   "spec_quote": "3.4 The panel shall have a large engraved label permanently affixed on its exterior that clearly identifies the panel feed, voltage and phase designation, and normal vs. emergency and capacity.",
+   "spec_page": 2,
+   "submitted_value": "Engraved laminated plastic: panel feed, voltage and phase, EMERGENCY, capacity",
+   "submittal_quote": "Nameplate Engraved laminated plastic: panel feed, voltage and phase, EMERGENCY, capacity",
+   "submittal_page": 1,
+   "confidence": 0.72,
+   "note": "The submittal provides an engraved exterior nameplate indicating all required parameters."
+  },
+  {
+   "article_ref": "3.5",
+   "attribute": "door-in-door construction",
+   "verdict": "COMPLIES",
+   "required_value": "door-in-door construction",
+   "spec_quote": "3.5 Provide door-in-door construction.",
+   "spec_page": 2,
+   "submitted_value": "Hinged door-in-door trim front",
+   "submittal_quote": "Front Hinged door-in-door trim front",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The front trim features door-in-door construction."
+  },
+  {
+   "article_ref": "3.6",
+   "attribute": "enclosure material",
+   "verdict": "MISSING",
+   "required_value": "galvanized steel",
+   "spec_quote": "3.6 Enclosure: Code gauge galvanized steel, with a minimum of 16 gauge.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not specify whether the enclosure is galvanized steel."
+  },
+  {
+   "article_ref": "3.6",
+   "attribute": "enclosure minimum thickness",
+   "verdict": "MISSING",
+   "required_value": "minimum of 16 gauge",
+   "spec_quote": "3.6 Enclosure: Code gauge galvanized steel, with a minimum of 16 gauge.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not state the sheet steel gauge of the enclosure."
+  },
+  {
+   "article_ref": "3.7",
+   "attribute": "door locks",
+   "verdict": "DEVIATES",
+   "required_value": "four (4) Yale S511 locks with No. 47 key – two (2) on the outer door and two (2) on the inner door",
+   "spec_quote": "3.7 Panelboards with 42 or more circuit breaker slots shall be secured with four (4) Yale S511 locks with No. 47 key – two (2) on the outer door and two (2) on the inner door.",
+   "spec_page": 2,
+   "submitted_value": "One Square D standard lock on inner door",
+   "submittal_quote": "Locks One Square D standard lock on inner door",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "For a 42-slot panel, four Yale S511 locks with No. 47 key are required, but only one Square D standard lock on the inner door is provided."
+  },
+  {
+   "article_ref": "3.8",
+   "attribute": "spare circuit breakers percentage",
+   "verdict": "DEVIATES",
+   "required_value": "minimum of 20 percent spare circuit breakers",
+   "spec_quote": "3.8 Provide a minimum of 20 percent spare circuit breakers in each panel",
+   "spec_page": 2,
+   "submitted_value": "4 spare breakers (out of 42 slots)",
+   "submittal_quote": "Circuits 42 slots: 38 active breakers, 4 spare breakers",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Providing 4 spare breakers out of 42 slots is 9.5%, which fails the 20 percent minimum requirement."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "voltage",
+   "verdict": "COMPLIES",
+   "required_value": "208",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "208Y/120 V",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "208Y/120 V = 208Y/120 V required"
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "phase",
+   "verdict": "COMPLIES",
+   "required_value": "3",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "3 phase",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "3-phase = 3-phase required"
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "wiring configuration",
+   "verdict": "COMPLIES",
+   "required_value": "4",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "4 wire",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "4-wire = 4-wire required"
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60",
+   "spec_quote": "Panel: EP-9 (emergency), 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "spec_page": 3,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "System 208Y/120 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "60 Hz = 60 Hz required"
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "main rating",
+   "verdict": "COMPLIES",
+   "required_value": "225",
+   "spec_quote": "Main: 225 A main circuit breaker; circuits: 42 breaker slots",
+   "spec_page": 3,
+   "submitted_value": "225 A",
+   "submittal_quote": "Mains 225 A main circuit breaker, interior NQ42L2C, copper bus",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "225 A = 225 A required"
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "main disconnect type",
+   "verdict": "COMPLIES",
+   "required_value": "main circuit breaker",
+   "spec_quote": "Main: 225 A main circuit breaker; circuits: 42 breaker slots",
+   "spec_page": 3,
+   "submitted_value": "main circuit breaker",
+   "submittal_quote": "Mains 225 A main circuit breaker, interior NQ42L2C, copper bus",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The panel is equipped with a main circuit breaker as required."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "circuits / breaker slots",
+   "verdict": "COMPLIES",
+   "required_value": "42 breaker slots",
+   "spec_quote": "Main: 225 A main circuit breaker; circuits: 42 breaker slots",
+   "spec_page": 3,
+   "submitted_value": "42 slots",
+   "submittal_quote": "Circuits 42 slots: 38 active breakers, 4 spare breakers",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The panelboard provides 42 slots as scheduled."
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "interrupting rating",
+   "verdict": "COMPLIES",
+   "required_value": "10000",
+   "spec_quote": "Interrupting rating: 10 kA RMS symmetrical (all breakers)",
+   "spec_page": 3,
+   "submitted_value": "10 kA RMS symmetrical",
+   "submittal_quote": "Interrupting rating 10 kA RMS symmetrical, shown on panel schedule",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "10,000 A ≥ 10,000 A required"
+  },
+  {
+   "article_ref": "PROJECT PANELBOARD SCHEDULE",
+   "attribute": "mounting",
+   "verdict": "COMPLIES",
+   "required_value": "flush",
+   "spec_quote": "Mounting: flush; indoor corridor closet",
+   "spec_page": 3,
+   "submitted_value": "flush",
+   "submittal_quote": "Enclosure MH50 box, NEMA Type 1, flush",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Flush mounting is provided as required."
+  },
+  {
+   "article_ref": "1.1",
+   "attribute": "This section applies to panelboards.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "This section applies to panelboards.",
+   "spec_page": 1,
+   "note": "General scope statement."
+  },
+  {
+   "article_ref": "2.3",
+   "attribute": "All branch circuits from the panel will conform to Columbia University’s conduit",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "All branch circuits from the panel will conform to Columbia University’s conduit\nrequirements.",
+   "spec_page": 1,
+   "note": "Field wiring/conduit installation requirement."
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "There will be a comprehensive and accurate schedule of circuits distributed from",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "There will be a comprehensive and accurate schedule of circuits distributed from the\npanel in the design documents.",
+   "spec_page": 1,
+   "note": "Design document administrative requirement."
+  },
+  {
+   "article_ref": "2.4",
+   "attribute": "The Engineer of Record will verify the panel directories to\nbe accurate before f",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The Engineer of Record will verify the panel directories to\nbe accurate before final acceptance.",
+   "spec_page": 1,
+   "note": "Field verification and administrative acceptance requirement."
+  },
+  {
+   "article_ref": "2.5",
+   "attribute": "Prior to connecting to existing panels, verify panel capacity, wire capacity fee",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Prior to connecting to existing panels, verify panel capacity, wire capacity feeding it, total\nload on the panel, and total load on the feeder.",
+   "spec_page": 1,
+   "note": "Field verification requirement prior to connection."
+  },
+  {
+   "article_ref": "2.6",
+   "attribute": "Engineer of Record will verify capacity, loading and condition of source prior t",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Engineer of Record will verify capacity, loading and condition of source prior to\nconnecting new panels. Verify viability of electrical sources prior to issuing final design\ndocuments.",
+   "spec_page": 1,
+   "note": "Design/engineering verification requirement."
+  },
+  {
+   "article_ref": "3.1",
+   "attribute": "Wire nuts are not permitted within panels.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Wire nuts are not permitted within panels.",
+   "spec_page": 1,
+   "note": "Installation/execution requirement."
+  },
+  {
+   "article_ref": "3.1",
+   "attribute": "All terminations will be with contiguous wire. If a mistake is made, new wire mu",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "All terminations will be with contiguous wire. If a mistake is made, new wire must be pulled.",
+   "spec_page": 1,
+   "note": "Installation/execution requirement."
+  },
+  {
+   "article_ref": "3.2",
+   "attribute": "There shall be no main lug connections to subpanels, temporary equipment or weld",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "There shall be no main lug connections to subpanels, temporary equipment or welding\nmachines unless specifically approved by the University’s Operations department.",
+   "spec_page": 1,
+   "note": "Installation/execution requirement."
+  },
+  {
+   "article_ref": "3.3",
+   "attribute": "A typed panel directory that has been field verified and reviewed & accepted by ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A typed panel directory that has been field verified and reviewed & accepted by the\nEngineer of Record will be supplied before final acceptance by the University.",
+   "spec_page": 1,
+   "note": "Field documentation and execution requirement."
+  },
+  {
+   "article_ref": "3.3",
+   "attribute": "Hand written panel directories will not be accepted.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Hand written panel directories will not be accepted.",
+   "spec_page": 1,
+   "note": "Field documentation and execution requirement."
+  },
+  {
+   "article_ref": "3.3",
+   "attribute": "For modifications to existing panels, type",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "For modifications to existing panels, type",
+   "spec_page": 1,
+   "note": "Field execution requirement."
+  },
+  {
+   "article_ref": "3.3",
+   "attribute": "type the circuit designation on a label and affix it to the existing directory, ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "type the circuit designation on a label and affix it to the existing directory, or replace the entire directory.",
+   "spec_page": 2,
+   "note": "Execution/administrative requirement for modifying existing directories in the field."
+  },
+  {
+   "article_ref": "3.9",
+   "attribute": "Upon completion and after testing, balancing and adjusting, fill out panelboard ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Upon completion and after testing, balancing and adjusting, fill out panelboard circuit directory card with a label maker. Description for specific pieces of equipment shall also include room numbers.",
+   "spec_page": 2,
+   "note": "Field execution task performed upon completion after testing, balancing, and adjusting."
+  },
+  {
+   "article_ref": "3.10",
+   "attribute": "Required field tests shall include: a. Continuity tests.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Required field tests shall include: a. Continuity tests.",
+   "spec_page": 2,
+   "note": "Part 3 field execution and testing requirement."
+  },
+  {
+   "article_ref": "3.11",
+   "attribute": "Arrange conductors into groups and bundle and wrap with ties after installation ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Arrange conductors into groups and bundle and wrap with ties after installation is complete and after load balancing.",
+   "spec_page": 2,
+   "note": "Field installation and workmanship procedure."
+  }
+ ],
+ "cost_usd": 0.054596,
+ "latency_ms": 55487,
+ "meta": {
+  "spec_usd": 0.0322155,
+  "summary": {
+   "complies": 13,
+   "deviates": 4,
+   "missing": 2,
+   "not_sure": 0,
+   "coverage": 1
+  },
+  "manufacturer": "Square D by Schneider Electric",
+  "replay_ms": 88,
+  "note": "same saved model reading as ours_v2, decided by the v1 code path (noOcr + legacyRecheck); cost = that reading, no OCR"
+ }
+}

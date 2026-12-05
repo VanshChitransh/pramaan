@@ -1,0 +1,1963 @@
+{
+ "generated": "2026-12-05T15:38:59.619Z",
+ "widen_fit": {
+  "core_constant": [
+   2,
+   1.4
+  ],
+  "chosen": [
+   2,
+   1.4
+  ],
+  "symmetric_first_attempt": 1.8,
+  "symmetric_curve": [
+   {
+    "k": 1,
+    "n": 89,
+    "coverage": 0.629,
+    "below": 19,
+    "above": 14,
+    "mae": 19.2
+   },
+   {
+    "k": 1.2,
+    "n": 89,
+    "coverage": 0.697,
+    "below": 17,
+    "above": 10,
+    "mae": 19.5
+   },
+   {
+    "k": 1.4,
+    "n": 89,
+    "coverage": 0.719,
+    "below": 17,
+    "above": 8,
+    "mae": 20.1
+   },
+   {
+    "k": 1.6,
+    "n": 89,
+    "coverage": 0.764,
+    "below": 17,
+    "above": 4,
+    "mae": 21.3
+   },
+   {
+    "k": 1.8,
+    "n": 89,
+    "coverage": 0.809,
+    "below": 16,
+    "above": 1,
+    "mae": 22.8
+   },
+   {
+    "k": 2,
+    "n": 89,
+    "coverage": 0.809,
+    "below": 16,
+    "above": 1,
+    "mae": 25.2
+   },
+   {
+    "k": 2.5,
+    "n": 89,
+    "coverage": 0.843,
+    "below": 14,
+    "above": 0,
+    "mae": 33
+   },
+   {
+    "k": 3,
+    "n": 89,
+    "coverage": 0.82,
+    "below": 16,
+    "above": 0,
+    "mae": 42.8
+   }
+  ],
+  "pair_grid": [
+   {
+    "k_low": 1,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.629,
+    "below": 19,
+    "above": 14,
+    "mae": 19.2
+   },
+   {
+    "k_low": 1,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.663,
+    "below": 21,
+    "above": 9,
+    "mae": 20.3
+   },
+   {
+    "k_low": 1,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.663,
+    "below": 23,
+    "above": 7,
+    "mae": 22.7
+   },
+   {
+    "k_low": 1,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.685,
+    "below": 25,
+    "above": 3,
+    "mae": 25.8
+   },
+   {
+    "k_low": 1,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.697,
+    "below": 26,
+    "above": 1,
+    "mae": 29.2
+   },
+   {
+    "k_low": 1,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.674,
+    "below": 28,
+    "above": 1,
+    "mae": 32.9
+   },
+   {
+    "k_low": 1.2,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.652,
+    "below": 16,
+    "above": 15,
+    "mae": 19.2
+   },
+   {
+    "k_low": 1.2,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.697,
+    "below": 17,
+    "above": 10,
+    "mae": 19.5
+   },
+   {
+    "k_low": 1.2,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.708,
+    "below": 19,
+    "above": 7,
+    "mae": 20.9
+   },
+   {
+    "k_low": 1.2,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.73,
+    "below": 21,
+    "above": 3,
+    "mae": 23.4
+   },
+   {
+    "k_low": 1.2,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.742,
+    "below": 22,
+    "above": 1,
+    "mae": 26.6
+   },
+   {
+    "k_low": 1.2,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.719,
+    "below": 24,
+    "above": 1,
+    "mae": 30.1
+   },
+   {
+    "k_low": 1.4,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.663,
+    "below": 12,
+    "above": 18,
+    "mae": 19.5
+   },
+   {
+    "k_low": 1.4,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.685,
+    "below": 17,
+    "above": 11,
+    "mae": 19.2
+   },
+   {
+    "k_low": 1.4,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.719,
+    "below": 17,
+    "above": 8,
+    "mae": 20.1
+   },
+   {
+    "k_low": 1.4,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.764,
+    "below": 17,
+    "above": 4,
+    "mae": 22
+   },
+   {
+    "k_low": 1.4,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.775,
+    "below": 19,
+    "above": 1,
+    "mae": 24.8
+   },
+   {
+    "k_low": 1.4,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.753,
+    "below": 21,
+    "above": 1,
+    "mae": 28.3
+   },
+   {
+    "k_low": 1.6,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.685,
+    "below": 9,
+    "above": 19,
+    "mae": 19.9
+   },
+   {
+    "k_low": 1.6,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.742,
+    "below": 11,
+    "above": 12,
+    "mae": 19.1
+   },
+   {
+    "k_low": 1.6,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.753,
+    "below": 14,
+    "above": 8,
+    "mae": 19.6
+   },
+   {
+    "k_low": 1.6,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.764,
+    "below": 17,
+    "above": 4,
+    "mae": 21.3
+   },
+   {
+    "k_low": 1.6,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.798,
+    "below": 17,
+    "above": 1,
+    "mae": 23.5
+   },
+   {
+    "k_low": 1.6,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.798,
+    "below": 17,
+    "above": 1,
+    "mae": 26.9
+   },
+   {
+    "k_low": 1.8,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.73,
+    "below": 5,
+    "above": 19,
+    "mae": 20.4
+   },
+   {
+    "k_low": 1.8,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.787,
+    "below": 7,
+    "above": 12,
+    "mae": 19.4
+   },
+   {
+    "k_low": 1.8,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.764,
+    "below": 13,
+    "above": 8,
+    "mae": 19.3
+   },
+   {
+    "k_low": 1.8,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.798,
+    "below": 14,
+    "above": 4,
+    "mae": 20.8
+   },
+   {
+    "k_low": 1.8,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.809,
+    "below": 16,
+    "above": 1,
+    "mae": 22.8
+   },
+   {
+    "k_low": 1.8,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.798,
+    "below": 17,
+    "above": 1,
+    "mae": 26
+   },
+   {
+    "k_low": 2,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.742,
+    "below": 4,
+    "above": 19,
+    "mae": 21
+   },
+   {
+    "k_low": 2,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.809,
+    "below": 5,
+    "above": 12,
+    "mae": 19.8
+   },
+   {
+    "k_low": 2,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.831,
+    "below": 7,
+    "above": 8,
+    "mae": 19.4
+   },
+   {
+    "k_low": 2,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.831,
+    "below": 11,
+    "above": 4,
+    "mae": 20.4
+   },
+   {
+    "k_low": 2,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.82,
+    "below": 14,
+    "above": 2,
+    "mae": 22.3
+   },
+   {
+    "k_low": 2,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.809,
+    "below": 16,
+    "above": 1,
+    "mae": 25.2
+   },
+   {
+    "k_low": 2.5,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.742,
+    "below": 1,
+    "above": 22,
+    "mae": 22.2
+   },
+   {
+    "k_low": 2.5,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.809,
+    "below": 4,
+    "above": 13,
+    "mae": 20.3
+   },
+   {
+    "k_low": 2.5,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.843,
+    "below": 5,
+    "above": 9,
+    "mae": 19.5
+   },
+   {
+    "k_low": 2.5,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.899,
+    "below": 5,
+    "above": 4,
+    "mae": 19.9
+   },
+   {
+    "k_low": 2.5,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.91,
+    "below": 6,
+    "above": 2,
+    "mae": 21.6
+   },
+   {
+    "k_low": 2.5,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.876,
+    "below": 10,
+    "above": 1,
+    "mae": 23.9
+   },
+   {
+    "k_low": 3,
+    "k_high": 1,
+    "n": 89,
+    "coverage": 0.742,
+    "below": 1,
+    "above": 22,
+    "mae": 22.9
+   },
+   {
+    "k_low": 3,
+    "k_high": 1.2,
+    "n": 89,
+    "coverage": 0.843,
+    "below": 1,
+    "above": 13,
+    "mae": 20.7
+   },
+   {
+    "k_low": 3,
+    "k_high": 1.4,
+    "n": 89,
+    "coverage": 0.876,
+    "below": 2,
+    "above": 9,
+    "mae": 19.6
+   },
+   {
+    "k_low": 3,
+    "k_high": 1.6,
+    "n": 89,
+    "coverage": 0.899,
+    "below": 4,
+    "above": 5,
+    "mae": 19.6
+   },
+   {
+    "k_low": 3,
+    "k_high": 1.8,
+    "n": 89,
+    "coverage": 0.921,
+    "below": 5,
+    "above": 2,
+    "mae": 21
+   },
+   {
+    "k_low": 3,
+    "k_high": 2,
+    "n": 89,
+    "coverage": 0.921,
+    "below": 6,
+    "above": 1,
+    "mae": 23.1
+   }
+  ]
+ },
+ "rule": "holdout = every split=holdout row; D-number rule in data/leadtimes_SOURCES.md §5",
+ "data": {
+  "rows": 174,
+  "train": 119,
+  "holdout": 50,
+  "excluded": 5,
+  "publishers_train": 18,
+  "publishers_all": 31
+ },
+ "configs": {
+  "v1 data + v1 method (2026-12-04 table)": {
+   "n_holdout": 50,
+   "n_answered": 45,
+   "n_not_sure": 5,
+   "coverage": 0.511,
+   "hits": 23,
+   "wilson95": [
+    0.37,
+    0.65
+   ],
+   "two_sided": {
+    "n": 39,
+    "hits": 17
+   },
+   "misses_below_p10": 18,
+   "misses_above_p90": 4,
+   "mae_weeks": 23,
+   "n_mae": 39,
+   "median_abs_err_weeks": 23,
+   "mean_p10_p90_width_weeks": 45.4
+  },
+  "v2 data + v1 method": {
+   "n_holdout": 50,
+   "n_answered": 50,
+   "n_not_sure": 0,
+   "coverage": 0.54,
+   "hits": 27,
+   "wilson95": [
+    0.404,
+    0.67
+   ],
+   "two_sided": {
+    "n": 44,
+    "hits": 21
+   },
+   "misses_below_p10": 17,
+   "misses_above_p90": 6,
+   "mae_weeks": 23.6,
+   "n_mae": 44,
+   "median_abs_err_weeks": 23.5,
+   "mean_p10_p90_width_weeks": 51.6
+  },
+  "v2 data + v2 method (size rules, before calibration)": {
+   "n_holdout": 50,
+   "n_answered": 47,
+   "n_not_sure": 3,
+   "coverage": 0.596,
+   "hits": 28,
+   "wilson95": [
+    0.453,
+    0.724
+   ],
+   "two_sided": {
+    "n": 41,
+    "hits": 22
+   },
+   "misses_below_p10": 13,
+   "misses_above_p90": 6,
+   "mae_weeks": 21,
+   "n_mae": 41,
+   "median_abs_err_weeks": 21.5,
+   "mean_p10_p90_width_weeks": 48.9
+  },
+  "v2 data + v3 symmetric widening k=1.8 (first calibration attempt)": {
+   "n_holdout": 50,
+   "n_answered": 47,
+   "n_not_sure": 3,
+   "coverage": 0.723,
+   "hits": 34,
+   "wilson95": [
+    0.582,
+    0.831
+   ],
+   "two_sided": {
+    "n": 41,
+    "hits": 28
+   },
+   "misses_below_p10": 12,
+   "misses_above_p90": 1,
+   "mae_weeks": 19.8,
+   "n_mae": 41,
+   "median_abs_err_weeks": 23.5,
+   "mean_p10_p90_width_weeks": 84.9
+  },
+  "v2 data + v3 method (shipped: v2 + per-tail train-fitted widening)": {
+   "n_holdout": 50,
+   "n_answered": 47,
+   "n_not_sure": 3,
+   "coverage": 0.809,
+   "hits": 38,
+   "wilson95": [
+    0.675,
+    0.896
+   ],
+   "two_sided": {
+    "n": 41,
+    "hits": 32
+   },
+   "misses_below_p10": 7,
+   "misses_above_p90": 2,
+   "mae_weeks": 18.6,
+   "n_mae": 41,
+   "median_abs_err_weeks": 16.5,
+   "mean_p10_p90_width_weeks": 65.6
+  }
+ },
+ "shipped_by_type": {
+  "ats": {
+   "n_holdout": 7,
+   "n_answered": 6,
+   "n_not_sure": 1,
+   "coverage": 1,
+   "hits": 6,
+   "wilson95": [
+    0.61,
+    1
+   ],
+   "two_sided": {
+    "n": 5,
+    "hits": 5
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 3.2,
+   "n_mae": 5,
+   "median_abs_err_weeks": 3,
+   "mean_p10_p90_width_weeks": 31.8
+  },
+  "generator_diesel": {
+   "n_holdout": 11,
+   "n_answered": 10,
+   "n_not_sure": 1,
+   "coverage": 1,
+   "hits": 10,
+   "wilson95": [
+    0.722,
+    1
+   ],
+   "two_sided": {
+    "n": 8,
+    "hits": 8
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 23.2,
+   "n_mae": 8,
+   "median_abs_err_weeks": 19,
+   "mean_p10_p90_width_weeks": 81.1
+  },
+  "generator_gas": {
+   "n_holdout": 2,
+   "n_answered": 1,
+   "n_not_sure": 1,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 0,
+    "hits": 0
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": null,
+   "n_mae": 0,
+   "median_abs_err_weeks": null,
+   "mean_p10_p90_width_weeks": 119
+  },
+  "paralleling_gear": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 0,
+   "hits": 0,
+   "wilson95": [
+    0,
+    0.793
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 0
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 1,
+   "mae_weeks": 56,
+   "n_mae": 1,
+   "median_abs_err_weeks": 56,
+   "mean_p10_p90_width_weeks": 45
+  },
+  "switchboard_lv": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 16,
+   "n_mae": 1,
+   "median_abs_err_weeks": 16,
+   "mean_p10_p90_width_weeks": 35
+  },
+  "switchgear_lv": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 21,
+   "n_mae": 1,
+   "median_abs_err_weeks": 21,
+   "mean_p10_p90_width_weeks": 46
+  },
+  "switchgear_mv": {
+   "n_holdout": 5,
+   "n_answered": 5,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 5,
+   "wilson95": [
+    0.566,
+    1
+   ],
+   "two_sided": {
+    "n": 4,
+    "hits": 4
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 19.3,
+   "n_mae": 4,
+   "median_abs_err_weeks": 24,
+   "mean_p10_p90_width_weeks": 86
+  },
+  "transformer_padmount": {
+   "n_holdout": 20,
+   "n_answered": 20,
+   "n_not_sure": 0,
+   "coverage": 0.6,
+   "hits": 12,
+   "wilson95": [
+    0.387,
+    0.781
+   ],
+   "two_sided": {
+    "n": 19,
+    "hits": 11
+   },
+   "misses_below_p10": 7,
+   "misses_above_p90": 1,
+   "mae_weeks": 16.6,
+   "n_mae": 19,
+   "median_abs_err_weeks": 16.5,
+   "mean_p10_p90_width_weeks": 63
+  },
+  "transformer_substation": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 41,
+   "n_mae": 1,
+   "median_abs_err_weeks": 41,
+   "mean_p10_p90_width_weeks": 96
+  },
+  "ups": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 34,
+   "n_mae": 1,
+   "median_abs_err_weeks": 34,
+   "mean_p10_p90_width_weeks": 51
+  }
+ },
+ "shipped_by_source_group": {
+  "bisnow": {
+   "n_holdout": 3,
+   "n_answered": 3,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 3,
+   "wilson95": [
+    0.438,
+    1
+   ],
+   "two_sided": {
+    "n": 2,
+    "hits": 2
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 22.5,
+   "n_mae": 2,
+   "median_abs_err_weeks": 34,
+   "mean_p10_p90_width_weeks": 73.3
+  },
+  "capacity": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 48,
+   "n_mae": 1,
+   "median_abs_err_weeks": 48,
+   "mean_p10_p90_width_weeks": 82
+  },
+  "controlcom": {
+   "n_holdout": 5,
+   "n_answered": 5,
+   "n_not_sure": 0,
+   "coverage": 0.8,
+   "hits": 4,
+   "wilson95": [
+    0.376,
+    0.964
+   ],
+   "two_sided": {
+    "n": 5,
+    "hits": 4
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 1,
+   "mae_weeks": 27,
+   "n_mae": 5,
+   "median_abs_err_weeks": 21,
+   "mean_p10_p90_width_weeks": 62.8
+  },
+  "cummins": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 0,
+    "hits": 0
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": null,
+   "n_mae": 0,
+   "median_abs_err_weeks": null,
+   "mean_p10_p90_width_weeks": 83
+  },
+  "dpr": {
+   "n_holdout": 2,
+   "n_answered": 2,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 2,
+   "wilson95": [
+    0.342,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 16,
+   "n_mae": 1,
+   "median_abs_err_weeks": 16,
+   "mean_p10_p90_width_weeks": 59.5
+  },
+  "elmhurst_nreca": {
+   "n_holdout": 2,
+   "n_answered": 2,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 2,
+   "wilson95": [
+    0.342,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 41,
+   "n_mae": 1,
+   "median_abs_err_weeks": 41,
+   "mean_p10_p90_width_weeks": 82.5
+  },
+  "faypwc_2526016": {
+   "n_holdout": 16,
+   "n_answered": 16,
+   "n_not_sure": 0,
+   "coverage": 0.563,
+   "hits": 9,
+   "wilson95": [
+    0.332,
+    0.769
+   ],
+   "two_sided": {
+    "n": 16,
+    "hits": 9
+   },
+   "misses_below_p10": 7,
+   "misses_above_p90": 0,
+   "mae_weeks": 15.2,
+   "n_mae": 16,
+   "median_abs_err_weeks": 18,
+   "mean_p10_p90_width_weeks": 62
+  },
+  "generac": {
+   "n_holdout": 2,
+   "n_answered": 2,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 2,
+   "wilson95": [
+    0.342,
+    1
+   ],
+   "two_sided": {
+    "n": 2,
+    "hits": 2
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 16.3,
+   "n_mae": 2,
+   "median_abs_err_weeks": 19,
+   "mean_p10_p90_width_weeks": 83
+  },
+  "globalpowersupply": {
+   "n_holdout": 11,
+   "n_answered": 8,
+   "n_not_sure": 3,
+   "coverage": 1,
+   "hits": 8,
+   "wilson95": [
+    0.676,
+    1
+   ],
+   "two_sided": {
+    "n": 8,
+    "hits": 8
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 7.3,
+   "n_mae": 8,
+   "median_abs_err_weeks": 4,
+   "mean_p10_p90_width_weeks": 48.3
+  },
+  "linesight": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 46.5,
+   "n_mae": 1,
+   "median_abs_err_weeks": 46.5,
+   "mean_p10_p90_width_weeks": 83
+  },
+  "manwell": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 0,
+   "hits": 0,
+   "wilson95": [
+    0,
+    0.793
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 0
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 1,
+   "mae_weeks": 42,
+   "n_mae": 1,
+   "median_abs_err_weeks": 42,
+   "mean_p10_p90_width_weeks": 64
+  },
+  "megagrid": {
+   "n_holdout": 2,
+   "n_answered": 2,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 2,
+   "wilson95": [
+    0.342,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 24,
+   "n_mae": 1,
+   "median_abs_err_weeks": 24,
+   "mean_p10_p90_width_weeks": 78
+  },
+  "ngi_evercore": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 0,
+    "hits": 0
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": null,
+   "n_mae": 0,
+   "median_abs_err_weeks": null,
+   "mean_p10_p90_width_weeks": 119
+  },
+  "padmountsupply": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 16.5,
+   "n_mae": 1,
+   "median_abs_err_weeks": 16.5,
+   "mean_p10_p90_width_weeks": 72
+  },
+  "utilitydive": {
+   "n_holdout": 1,
+   "n_answered": 1,
+   "n_not_sure": 0,
+   "coverage": 1,
+   "hits": 1,
+   "wilson95": [
+    0.207,
+    1
+   ],
+   "two_sided": {
+    "n": 1,
+    "hits": 1
+   },
+   "misses_below_p10": 0,
+   "misses_above_p90": 0,
+   "mae_weeks": 13,
+   "n_mae": 1,
+   "median_abs_err_weeks": 13,
+   "mean_p10_p90_width_weeks": 64
+  }
+ },
+ "shipped_excluding_fayetteville_bid_tab": {
+  "n_holdout": 34,
+  "n_answered": 31,
+  "n_not_sure": 3,
+  "coverage": 0.935,
+  "hits": 29,
+  "wilson95": [
+   0.793,
+   0.982
+  ],
+  "two_sided": {
+   "n": 25,
+   "hits": 23
+  },
+  "misses_below_p10": 0,
+  "misses_above_p90": 2,
+  "mae_weeks": 20.7,
+  "n_mae": 25,
+  "median_abs_err_weeks": 16.5,
+  "mean_p10_p90_width_weeks": 67.5
+ },
+ "shipped_rows": [
+  {
+   "id": "HO-01",
+   "type": "generator_diesel",
+   "group": "capacity",
+   "bound": "point",
+   "value": 104,
+   "p10": 27,
+   "p50": 56,
+   "p90": 109,
+   "hit": true,
+   "abs_err": 48,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "HO-02",
+   "type": "generator_diesel",
+   "group": "bisnow",
+   "bound": "lower_bound",
+   "value": 52,
+   "p10": 26,
+   "p50": 56,
+   "p90": 109,
+   "hit": true,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "HO-03",
+   "type": "ups",
+   "group": "bisnow",
+   "bound": "range",
+   "value": 65,
+   "p10": 15,
+   "p50": 31,
+   "p90": 66,
+   "hit": true,
+   "abs_err": 34,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "HO-04",
+   "type": "switchgear_mv",
+   "group": "bisnow",
+   "bound": "range",
+   "value": 65,
+   "p10": 25,
+   "p50": 54,
+   "p90": 111,
+   "hit": true,
+   "abs_err": 11,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "HO-05",
+   "type": "ats",
+   "group": "dpr",
+   "bound": "upper_bound",
+   "value": 78,
+   "p10": 9,
+   "p50": 21,
+   "p90": 46,
+   "hit": true,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "HO-06",
+   "type": "transformer_padmount",
+   "group": "utilitydive",
+   "bound": "point",
+   "value": 52,
+   "p10": 15,
+   "p50": 39,
+   "p90": 79,
+   "hit": true,
+   "abs_err": 13,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "CU-01",
+   "type": "generator_diesel",
+   "group": "cummins",
+   "bound": "lower_bound",
+   "value": 100,
+   "p10": 26,
+   "p50": 56,
+   "p90": 109,
+   "hit": true,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "LS-02",
+   "type": "generator_diesel",
+   "group": "linesight",
+   "bound": "range",
+   "value": 102.5,
+   "p10": 26,
+   "p50": 56,
+   "p90": 109,
+   "hit": true,
+   "abs_err": 46.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "PM-01",
+   "type": "transformer_padmount",
+   "group": "padmountsupply",
+   "bound": "range",
+   "value": 25.5,
+   "p10": 16,
+   "p50": 42,
+   "p90": 88,
+   "hit": true,
+   "abs_err": 16.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "DP-05",
+   "type": "generator_diesel",
+   "group": "dpr",
+   "bound": "point",
+   "value": 40,
+   "p10": 27,
+   "p50": 56,
+   "p90": 109,
+   "hit": true,
+   "abs_err": 16,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GN-02",
+   "type": "generator_diesel",
+   "group": "generac",
+   "bound": "range",
+   "value": 42.5,
+   "p10": 26,
+   "p50": 56,
+   "p90": 109,
+   "hit": true,
+   "abs_err": 13.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GN-03",
+   "type": "generator_diesel",
+   "group": "generac",
+   "bound": "range",
+   "value": 75,
+   "p10": 26,
+   "p50": 56,
+   "p90": 109,
+   "hit": true,
+   "abs_err": 19,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "MG-01",
+   "type": "switchgear_mv",
+   "group": "megagrid",
+   "bound": "point",
+   "size": {
+    "value": 26.5,
+    "unit": "kV"
+   },
+   "value": 76,
+   "p10": 24,
+   "p50": 52,
+   "p90": 103,
+   "hit": true,
+   "abs_err": 24,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "MG-02",
+   "type": "switchgear_mv",
+   "group": "megagrid",
+   "bound": "lower_bound",
+   "size": {
+    "value": 32.5,
+    "unit": "kV"
+   },
+   "value": 80,
+   "p10": 23,
+   "p50": 50,
+   "p90": 100,
+   "hit": true,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "EM-01",
+   "type": "transformer_padmount",
+   "group": "elmhurst_nreca",
+   "bound": "lower_bound",
+   "value": 43,
+   "p10": 16,
+   "p50": 41,
+   "p90": 85,
+   "hit": true,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "EM-02",
+   "type": "transformer_substation",
+   "group": "elmhurst_nreca",
+   "bound": "range",
+   "value": 130,
+   "p10": 46,
+   "p50": 89,
+   "p90": 142,
+   "hit": true,
+   "abs_err": 41,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "MW-01",
+   "type": "transformer_padmount",
+   "group": "manwell",
+   "bound": "range",
+   "size": {
+    "value": 1287.5,
+    "unit": "kVA"
+   },
+   "value": 90,
+   "p10": 22,
+   "p50": 48,
+   "p90": 86,
+   "hit": false,
+   "abs_err": 42,
+   "side": "above_P90",
+   "answered": true
+  },
+  {
+   "id": "NG-01",
+   "type": "generator_gas",
+   "group": "ngi_evercore",
+   "bound": "lower_bound",
+   "value": 70,
+   "p10": 30,
+   "p50": 65,
+   "p90": 149,
+   "hit": true,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "CC-01",
+   "type": "switchgear_lv",
+   "group": "controlcom",
+   "bound": "range",
+   "value": 65,
+   "p10": 24,
+   "p50": 44,
+   "p90": 70,
+   "hit": true,
+   "abs_err": 21,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "CC-02",
+   "type": "switchboard_lv",
+   "group": "controlcom",
+   "bound": "range",
+   "value": 48,
+   "p10": 15,
+   "p50": 32,
+   "p90": 50,
+   "hit": true,
+   "abs_err": 16,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "CC-03",
+   "type": "switchgear_mv",
+   "group": "controlcom",
+   "bound": "range",
+   "value": 82.5,
+   "p10": 25,
+   "p50": 55,
+   "p90": 119,
+   "hit": true,
+   "abs_err": 27.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "CC-04",
+   "type": "switchgear_mv",
+   "group": "controlcom",
+   "bound": "range",
+   "value": 69.5,
+   "p10": 25,
+   "p50": 55,
+   "p90": 119,
+   "hit": true,
+   "abs_err": 14.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "CC-05",
+   "type": "paralleling_gear",
+   "group": "controlcom",
+   "bound": "range",
+   "value": 96,
+   "p10": 21,
+   "p50": 40,
+   "p90": 66,
+   "hit": false,
+   "abs_err": 56,
+   "side": "above_P90",
+   "answered": true
+  },
+  {
+   "id": "GP-01",
+   "type": "generator_diesel",
+   "group": "globalpowersupply",
+   "answered": false,
+   "reason": "no published lead time for generator_diesel at 212.5 kW: the smallest published size band starts at 250 kW (check the size or the equipment type)"
+  },
+  {
+   "id": "GP-02",
+   "type": "generator_diesel",
+   "group": "globalpowersupply",
+   "bound": "range",
+   "size": {
+    "value": 550,
+    "unit": "kW"
+   },
+   "value": 21,
+   "p10": 20,
+   "p50": 44,
+   "p90": 79,
+   "hit": true,
+   "abs_err": 23,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GP-03",
+   "type": "generator_diesel",
+   "group": "globalpowersupply",
+   "bound": "range",
+   "size": {
+    "value": 875,
+    "unit": "kW"
+   },
+   "value": 25.5,
+   "p10": 20,
+   "p50": 44,
+   "p90": 79,
+   "hit": true,
+   "abs_err": 18.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GP-04",
+   "type": "generator_diesel",
+   "group": "globalpowersupply",
+   "bound": "range",
+   "size": {
+    "value": 2250,
+    "unit": "kW"
+   },
+   "value": 61,
+   "p10": 26,
+   "p50": 62,
+   "p90": 140,
+   "hit": true,
+   "abs_err": 1,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GP-05",
+   "type": "generator_gas",
+   "group": "globalpowersupply",
+   "answered": false,
+   "reason": "no published lead time for generator_gas at 285 kW: the smallest published size band starts at 1000 kW (check the size or the equipment type)"
+  },
+  {
+   "id": "GP-06",
+   "type": "ats",
+   "group": "globalpowersupply",
+   "answered": false,
+   "reason": "no published lead time for ats at 325 A: the smallest published size band starts at 600 A (check the size or the equipment type)"
+  },
+  {
+   "id": "GP-07",
+   "type": "ats",
+   "group": "globalpowersupply",
+   "bound": "point",
+   "size": {
+    "value": 600,
+    "unit": "A"
+   },
+   "value": 10,
+   "p10": 5,
+   "p50": 10,
+   "p90": 31,
+   "hit": true,
+   "abs_err": 0,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GP-08",
+   "type": "ats",
+   "group": "globalpowersupply",
+   "bound": "point",
+   "size": {
+    "value": 1200,
+    "unit": "A"
+   },
+   "value": 14,
+   "p10": 5,
+   "p50": 10,
+   "p90": 31,
+   "hit": true,
+   "abs_err": 4,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GP-09",
+   "type": "ats",
+   "group": "globalpowersupply",
+   "bound": "point",
+   "size": {
+    "value": 2000,
+    "unit": "A"
+   },
+   "value": 20,
+   "p10": 10,
+   "p50": 20,
+   "p90": 44,
+   "hit": true,
+   "abs_err": 0,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GP-10",
+   "type": "ats",
+   "group": "globalpowersupply",
+   "bound": "point",
+   "size": {
+    "value": 3000,
+    "unit": "A"
+   },
+   "value": 23,
+   "p10": 10,
+   "p50": 20,
+   "p90": 44,
+   "hit": true,
+   "abs_err": 3,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "GP-11",
+   "type": "ats",
+   "group": "globalpowersupply",
+   "bound": "point",
+   "size": {
+    "value": 4000,
+    "unit": "A"
+   },
+   "value": 31,
+   "p10": 11,
+   "p50": 22,
+   "p90": 45,
+   "hit": true,
+   "abs_err": 9,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-01",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 17,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": false,
+   "abs_err": 19,
+   "side": "below_P10",
+   "answered": true
+  },
+  {
+   "id": "FP-02",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 15,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": false,
+   "abs_err": 21,
+   "side": "below_P10",
+   "answered": true
+  },
+  {
+   "id": "FP-03",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "point",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 17,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": false,
+   "abs_err": 19,
+   "side": "below_P10",
+   "answered": true
+  },
+  {
+   "id": "FP-04",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "point",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 24,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 12,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-05",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "point",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 10,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": false,
+   "abs_err": 26,
+   "side": "below_P10",
+   "answered": true
+  },
+  {
+   "id": "FP-06",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 20,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 16,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-07",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 17,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": false,
+   "abs_err": 19,
+   "side": "below_P10",
+   "answered": true
+  },
+  {
+   "id": "FP-08",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 21.5,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 14.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-09",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 15,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": false,
+   "abs_err": 21,
+   "side": "below_P10",
+   "answered": true
+  },
+  {
+   "id": "FP-10",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 29,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 7,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-11",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 17,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": false,
+   "abs_err": 19,
+   "side": "below_P10",
+   "answered": true
+  },
+  {
+   "id": "FP-12",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "point",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 28,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 8,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-13",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 21.5,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 14.5,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-14",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "point",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 18,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 18,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-15",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "range",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 33,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 3,
+   "side": "in",
+   "answered": true
+  },
+  {
+   "id": "FP-16",
+   "type": "transformer_padmount",
+   "group": "faypwc_2526016",
+   "bound": "point",
+   "size": {
+    "value": 1325,
+    "unit": "kVA"
+   },
+   "value": 30,
+   "p10": 18,
+   "p50": 36,
+   "p90": 80,
+   "hit": true,
+   "abs_err": 6,
+   "side": "in",
+   "answered": true
+  }
+ ]
+}

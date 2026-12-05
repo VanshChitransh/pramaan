@@ -1,0 +1,114 @@
+{
+ "system": "b1",
+ "case_id": "easy-equal-casework",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.13436925,
+ "latency_ms": 246503,
+ "meta": {
+  "tokens_in": 5014,
+  "tokens_out": 34829,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.4.A.1",
+   "attribute": "manufacturer",
+   "verdict": "NOT_SURE",
+   "required_value": "Accuride International, Inc.",
+   "spec_quote": "Basis of Design: Accuride International, Inc.",
+   "spec_page": 4,
+   "submitted_value": "Knape & Vogt",
+   "submittal_quote": "As with all Knape & Vogt drawer slides, the 8450FM is designed to meet or exceed ANSI performance standards as established by BIFMA, BHMA and KCMA.",
+   "submittal_page": 1,
+   "note": "Knape & Vogt is submitted instead of the basis of design manufacturer Accuride International, Inc., which is subject to substitution approval."
+  },
+  {
+   "article_ref": "2.4.A.2.a",
+   "attribute": "duty grade",
+   "verdict": "COMPLIES",
+   "required_value": "medium duty grade",
+   "spec_quote": "Rated medium duty grade for drawer size indicated.",
+   "spec_page": 4,
+   "submitted_value": "Medium-Duty",
+   "submittal_quote": "Medium-Duty",
+   "submittal_page": 1,
+   "note": "The submittal confirms the drawer slide is medium-duty grade."
+  },
+  {
+   "article_ref": "2.4.A.2.a.1",
+   "attribute": "load rating",
+   "verdict": "COMPLIES",
+   "required_value": "100 lbs. minimum",
+   "spec_quote": "Drawer slides rated for 100 lbs. minimum; soft-close feature available.",
+   "spec_page": 4,
+   "submitted_value": "100 lb.",
+   "submittal_quote": "Load: 100 lb. - 8450FM",
+   "submittal_page": 1,
+   "note": "The drawer slide has a rated load of 100 lb., meeting the 100 lbs. minimum requirement."
+  },
+  {
+   "article_ref": "2.4.A.2.a.1",
+   "attribute": "soft-close feature",
+   "verdict": "COMPLIES",
+   "required_value": "soft-close feature available",
+   "spec_quote": "Drawer slides rated for 100 lbs. minimum; soft-close feature available.",
+   "spec_page": 4,
+   "submitted_value": "Soft-Close",
+   "submittal_quote": "Module: Soft-Close",
+   "submittal_page": 1,
+   "note": "The submittal indicates that the soft-close feature is provided."
+  },
+  {
+   "article_ref": "2.4.A.2.b",
+   "attribute": "duty grade",
+   "verdict": "MISSING",
+   "required_value": "extra heavy duty grade",
+   "spec_quote": "Rated extra heavy duty grade for drawer size indicated.",
+   "spec_page": 4,
+   "note": "The submittal only includes medium-duty drawer slides; extra heavy duty slides are not included."
+  },
+  {
+   "article_ref": "2.4.A.2.b.1",
+   "attribute": "load rating",
+   "verdict": "MISSING",
+   "required_value": "250 lbs. minimum",
+   "spec_quote": "Drawer slides rated for 250 lbs. minimum; soft-close feature not available.",
+   "spec_page": 4,
+   "note": "The submittal does not provide drawer slides rated for 250 lbs. minimum."
+  },
+  {
+   "article_ref": "2.4.A.2.b.1",
+   "attribute": "soft-close feature",
+   "verdict": "MISSING",
+   "required_value": "soft-close feature not available",
+   "spec_quote": "Drawer slides rated for 250 lbs. minimum; soft-close feature not available.",
+   "spec_page": 4,
+   "note": "The submittal does not provide extra heavy duty drawer slides without soft-close feature."
+  },
+  {
+   "article_ref": "2.4.A.3.a",
+   "attribute": "extension type",
+   "verdict": "COMPLIES",
+   "required_value": "Full extension",
+   "spec_quote": "Full extension.",
+   "spec_page": 4,
+   "submitted_value": "Full Extension",
+   "submittal_quote": "Model: 8450FM Full Extension Soft-Closing Drawer Slide",
+   "submittal_page": 1,
+   "note": "The submittal confirms that the slide is full extension."
+  },
+  {
+   "article_ref": "2.4.A.3.b",
+   "attribute": "soft-close, stay-closed feature",
+   "verdict": "COMPLIES",
+   "required_value": "Soft-close, stay-closed feature where indicated above.",
+   "spec_quote": "Soft-close, stay-closed feature where indicated above.",
+   "spec_page": 4,
+   "submitted_value": "quietly bring a drawer to the closed position",
+   "submittal_quote": "The 8450FM Full Extension Drawer Slides are designed to quietly bring a drawer to the closed position.",
+   "submittal_page": 1,
+   "note": "The submittal confirms the soft-close feature quietly brings the drawer to the closed position."
+  }
+ ]
+}

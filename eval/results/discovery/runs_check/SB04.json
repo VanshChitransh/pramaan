@@ -1,0 +1,175 @@
+{
+  "case_id": "SB04",
+  "split": "dev",
+  "equipment_type": "Switchboards",
+  "makers": [
+    "Square D",
+    "Siemens Energy",
+    "Cutler Hammer or Eaton",
+    "General Electric"
+  ],
+  "or_equal": false,
+  "failing": [
+    "M meter manufacturer and model",
+    "R05 bus material",
+    "R06 bus insulation",
+    "R08 bus accessibility",
+    "R11 mimic bus",
+    "R12 main device mounting",
+    "R13 distribution section devices mounting",
+    "R14 future provisions / spare spaces",
+    "R17 main bus continuous rating"
+  ],
+  "before_query": "Switchboards 15 % 2000 A 600 V 120 V copper deadfront construction datasheet",
+  "before": [
+    "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf",
+    "https://library.e.abb.com/public/65459333cc46263d852577f800793319/2TDC290000C02R01.pdf",
+    "https://www.vertiv.com/49f69f/globalassets/shared/vertiv-powerboard-flex_guide-specifications_na-latam_english_sl-80534_rev0626.pdf"
+  ],
+  "queries": [
+    "Switchboards 2000 A 600 V 120 V 65 kA copper deadfront construction datasheet",
+    "Switchboards 2000 A 600 V 120 V product data sheet pdf [spec's named makers: Schneider Electric (Square D), Siemens, Eaton, GE Vernova (GE, Prolec GE)]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.larsonelectronics.com/images/product/Specsheet/322029.PDF",
+      "title": "2000A Switchboard w/ 2000A Main Circuit Breaker - 480Y/277 3PH, 4W, 60Hz - NEMA 3R",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://www.larsonelectronics.com/images/product/Specsheet/322029.PDF"
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+      "title": "Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 52 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Siemens",
+      "pages": 52
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/design-guides---consultant-audience/eaton-swbd-prlxd-design-guide-dg015003en.pdf",
+      "title": "PRLXD switchboard design guide",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 41 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 41
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/pow-r-line-distribution-switchboards-vol02.pdf",
+      "title": "Volume 2—Commercial Distribution V2-T4-1",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 41 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 41
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-switchboard-catalogue-ca015017en-en-gb-ca.pdf",
+      "title": "Low Voltage Switchboards and Switchgear",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 76
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf",
+      "title": "Pow-R-Line XD switchboard product aid",
+      "status": "rejected",
+      "reason": "does not verifiably meet PART 2.B.1 meter manufacturer and model (MISSING)",
+      "maker": "Eaton",
+      "pages": 4
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf",
+      "title": "Siemens · Data sheet · A4 portrait",
+      "status": "rejected",
+      "reason": "does not verifiably meet PART 2.B.1 meter manufacturer and model (NOT_SURE)",
+      "maker": "Siemens",
+      "pages": 2
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf",
+      "title": "Pow-R-Line Xpert panelboards and switchboards - Product guide book",
+      "status": "rejected",
+      "reason": "does not verifiably meet PART 2.B.1 meter manufacturer and model (DEVIATES)",
+      "maker": "Eaton",
+      "pages": 6
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.107094,
+  "gemini_usd": 0.107094,
+  "seconds": 145.4,
+  "sub_pages": 2,
+  "spec_pages": 4,
+  "checks": {
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/prl-xd-switchboard-pa015004en.pdf": {
+      "manufacturer": "Eaton",
+      "summary": {
+        "complies": 7,
+        "deviates": 1,
+        "missing": 11,
+        "not_sure": 3,
+        "coverage": 0.86
+      },
+      "usd": 0.04664925000000153,
+      "failing": {
+        "M meter manufacturer and model": "MISSING",
+        "R05 bus material": "COMPLIES",
+        "R06 bus insulation": "not checked",
+        "R08 bus accessibility": "NOT_SURE",
+        "R11 mimic bus": "MISSING",
+        "R12 main device mounting": "COMPLIES",
+        "R13 distribution section devices mounting": "COMPLIES",
+        "R14 future provisions / spare spaces": "MISSING",
+        "R17 main bus continuous rating": "COMPLIES"
+      }
+    },
+    "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf": {
+      "manufacturer": "Siemens Industry, Inc.",
+      "summary": {
+        "complies": 2,
+        "deviates": 2,
+        "missing": 8,
+        "not_sure": 5,
+        "coverage": 0.71
+      },
+      "usd": 0.03843674999999891,
+      "failing": {
+        "M meter manufacturer and model": "NOT_SURE",
+        "R05 bus material": "NOT_SURE",
+        "R06 bus insulation": "not checked",
+        "R08 bus accessibility": "DEVIATES",
+        "R11 mimic bus": "not checked",
+        "R12 main device mounting": "NOT_SURE",
+        "R13 distribution section devices mounting": "DEVIATES",
+        "R14 future provisions / spare spaces": "MISSING",
+        "R17 main bus continuous rating": "NOT_SURE"
+      }
+    },
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/canada/eaton-pow-r-line-xpert-panelboards-switchboards-product-guide-book-brochures-br014038en-ca.pdf": {
+      "manufacturer": "Eaton",
+      "summary": {
+        "complies": 7,
+        "deviates": 1,
+        "missing": 7,
+        "not_sure": 4,
+        "coverage": 0.79
+      },
+      "usd": 0.022007999999999583,
+      "failing": {
+        "M meter manufacturer and model": "DEVIATES",
+        "R05 bus material": "MISSING",
+        "R06 bus insulation": "not checked",
+        "R08 bus accessibility": "COMPLIES",
+        "R11 mimic bus": "MISSING",
+        "R12 main device mounting": "MISSING",
+        "R13 distribution section devices mounting": "MISSING",
+        "R14 future provisions / spare spaces": "not checked",
+        "R17 main bus continuous rating": "COMPLIES"
+      }
+    }
+  },
+  "submittal": {
+    "manufacturer": "Siemens SENTRON PAC3200"
+  },
+  "gemini_ledger_after": 22.043430249999975
+}

@@ -1,0 +1,657 @@
+{
+ "system": "v1_on_b1",
+ "case_id": "TX03",
+ "model": "b1 reading + checks",
+ "rows": [
+  {
+   "article_ref": "2.1.1",
+   "attribute": "primary bussing material",
+   "verdict": "MISSING",
+   "required_value": "copper",
+   "spec_quote": "15 KV primary copper bussing, minimum capacity 600 amps, 300 MVA bracing.",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "The submittal does not specify the primary bus bar material or ratings."
+  },
+  {
+   "article_ref": "2.1.1",
+   "attribute": "primary bussing capacity",
+   "verdict": "MISSING",
+   "required_value": "minimum 600 amps",
+   "spec_quote": "15 KV primary copper bussing, minimum capacity 600 amps, 300 MVA bracing.",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "The submittal does not provide the primary bus current capacity rating."
+  },
+  {
+   "article_ref": "2.1.1",
+   "attribute": "primary bussing bracing",
+   "verdict": "MISSING",
+   "required_value": "300 MVA bracing",
+   "spec_quote": "15 KV primary copper bussing, minimum capacity 600 amps, 300 MVA bracing.",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "Primary bus short-circuit bracing rating is not stated."
+  },
+  {
+   "article_ref": "2.2.1",
+   "attribute": "surge arrestors",
+   "verdict": "NOT_SURE",
+   "required_value": "three 15.3 kV MCOV distribution class surge arrestors",
+   "spec_quote": "Provide three 15.3 kV MCOV distribution class surge arrestors. Install immediately upstream of transformer primary connection.",
+   "spec_page": 1,
+   "submitted_value": "Lightning arrestors rated for system voltage (Station, Intermediate or Distribution)",
+   "submittal_quote": "Lightning arrestors rated for system voltage (Station, Intermediate or Distribution)",
+   "submittal_page": 2,
+   "confidence": 0,
+   "note": "Surge/lightning arrestors are listed only as an optional accessory with no specific quantity or 15.3 kV MCOV rating confirmed. | Surge/lightning arrestors are listed only as an optional accessory with no specific quantity or 15.3 kV MCOV rating confirmed."
+  },
+  {
+   "article_ref": "2.4.1",
+   "attribute": "transformer construction type",
+   "verdict": "COMPLIES",
+   "required_value": "cast coil type",
+   "spec_quote": "Substation transformer(s) to step down voltage from 12.48 KV to 347/600V or 120/208V shall be cast coil type, Class F insulation.",
+   "spec_page": 1,
+   "submitted_value": "Cast resin (cast coil), primary and secondary cast",
+   "submittal_quote": "Cast resin (cast coil), primary and secondary cast",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The transformer is specified and provided as cast coil construction."
+  },
+  {
+   "article_ref": "2.4.2",
+   "attribute": "fan cooling additional load capacity",
+   "verdict": "DEVIATES",
+   "required_value": "50",
+   "spec_quote": "Cast coil transformer with fan cooling to provide 50% additional load capacity.",
+   "spec_page": 1,
+   "submitted_value": "2000 kVA AF (+33%)",
+   "submittal_quote": "Fan-cooled rating 2000 kVA AF (+33%)",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "33 % ≠ 50 % required"
+  },
+  {
+   "article_ref": "2.4.3",
+   "attribute": "design standard - CSA",
+   "verdict": "COMPLIES",
+   "required_value": "CSA Standard C9",
+   "spec_quote": "The transformer shall be designed and built in accordance with the current issues of CSA Standard C9 and ANSI Standard C57.12.00.",
+   "spec_page": 1,
+   "submitted_value": "CSA C9-02",
+   "submittal_quote": "CSA C9-02, CSA C22.2 No. 47, UL 1562",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal complies with CSA C9-02 standard requirements."
+  },
+  {
+   "article_ref": "2.4.3",
+   "attribute": "design standard - ANSI",
+   "verdict": "NOT_SURE",
+   "required_value": "ANSI Standard C57.12.00",
+   "spec_quote": "The transformer shall be designed and built in accordance with the current issues of CSA Standard C9 and ANSI Standard C57.12.00.",
+   "spec_page": 1,
+   "submitted_value": "IEEE C57.12.01, C57.12.50, C57.12.51, C57.12.59,C57.12.70, C57.12.91, C57.12.96, C57.124",
+   "submittal_quote": "IEEE C57.12.01, C57.12.50, C57.12.51, C57.12.59,C57.12.70, C57.12.91, C57.12.96, C57.124",
+   "submittal_page": 3,
+   "confidence": 0,
+   "note": "The submittal lists IEEE C57 dry-type transformer standards but does not specifically list ANSI C57.12.00. | The submittal lists IEEE C57 dry-type transformer standards but does not specifically list ANSI C57.12.00."
+  },
+  {
+   "article_ref": "2.4.4",
+   "attribute": "no load losses (1500 kVA)",
+   "verdict": "COMPLIES",
+   "required_value": "maximum 3,800 Watts",
+   "spec_quote": "Losses shall be in compliance with or exceed CSA Standard C802 requirements. Transformer Size (KVA) 1500, No. Load Losses (Watts) 3,800",
+   "spec_page": 1,
+   "submitted_value": "3,240 W",
+   "submittal_quote": "No-load loss 3,240 W",
+   "submittal_page": 1,
+   "confidence": 0.52,
+   "note": "Submitted no-load loss of 3,240 W is lower and therefore complies with the maximum 3,800 W requirement."
+  },
+  {
+   "article_ref": "2.4.4",
+   "attribute": "load losses (1500 kVA)",
+   "verdict": "COMPLIES",
+   "required_value": "maximum 12,100 Watts",
+   "spec_quote": "Losses shall be in compliance with or exceed CSA Standard C802 requirements. Transformer Size (KVA) 1500, Load Losses (Watts) 12,100",
+   "spec_page": 1,
+   "submitted_value": "8,339 W at 75 °C reference",
+   "submittal_quote": "Full-load loss 8,339 W at 75 °C reference",
+   "submittal_page": 1,
+   "confidence": 0.52,
+   "note": "Submitted full-load loss of 8,339 W complies with the maximum limit of 12,100 W."
+  },
+  {
+   "article_ref": "2.4.5",
+   "attribute": "coil type and encapsulation",
+   "verdict": "COMPLIES",
+   "required_value": "both HV and LV coils shall be cast under a hard vacuum in steel moulds",
+   "spec_quote": "To provide 50% additional capacity both HV and LV coils shall be cast under a hard vacuum in steel moulds and the cores shall be mitered.",
+   "spec_page": 2,
+   "submitted_value": "Cast resin (cast coil), primary and secondary cast",
+   "submittal_quote": "Construction Cast resin (cast coil), primary and secondary cast",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal confirms both primary and secondary windings are cast coil."
+  },
+  {
+   "article_ref": "2.4.6",
+   "attribute": "insulation system class",
+   "verdict": "COMPLIES",
+   "required_value": "Class F (185 °C)",
+   "spec_quote": "Insulation system shall be Class F (185 °C) but the average winding temperature rise shall be 80 °C maximum, at rated voltage and full load.",
+   "spec_page": 2,
+   "submitted_value": "185 °C (Class F)",
+   "submittal_quote": "Insulation system 185 °C (Class F)",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal provides a 185 °C Class F insulation system."
+  },
+  {
+   "article_ref": "2.4.6",
+   "attribute": "average winding temperature rise",
+   "verdict": "COMPLIES",
+   "required_value": "80",
+   "spec_quote": "the average winding temperature rise shall be 80 °C maximum, at rated voltage and full load.",
+   "spec_page": 2,
+   "submitted_value": "80 °C",
+   "submittal_quote": "Average winding rise 80 °C",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "80 °C ≤ 80 °C required"
+  },
+  {
+   "article_ref": "2.4.7",
+   "attribute": "winding conductor material",
+   "verdict": "COMPLIES",
+   "required_value": "copper (aluminum shall not be used)",
+   "spec_quote": "Windings shall be copper. Aluminum shall not be used.",
+   "spec_page": 2,
+   "submitted_value": "Copper primary and secondary",
+   "submittal_quote": "Windings Copper primary and secondary",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Both primary and secondary windings are copper."
+  },
+  {
+   "article_ref": "2.4.8",
+   "attribute": "winding temperature sensors and relay contacts",
+   "verdict": "NOT_SURE",
+   "required_value": "embedded temperature sensors connected to temperature relay unit with dry contacts corresponding to 80%, 95%, and 105% of rated operating temperature",
+   "spec_quote": "Each LV winding shall be equipped with embedded temperature sensors connected to the detection system temperature relay unit with separate output dry contacts for fan operation, remote alarm and tripping corresponding to 80% and 95% and 105% of rated operating temperature.",
+   "spec_page": 2,
+   "submitted_value": "Thermal sensing & indication: Thermocouples, Thermometers (analog / digital), Thermostat alarm / trip (N.O. / N.C. contacts)",
+   "submittal_quote": "Thermal sensing & indication Thermocouples Thermometers (analog / digital) Thermostat alarm / trip (N.O. / N.C. contacts)",
+   "submittal_page": 2,
+   "confidence": 0,
+   "note": "Thermal sensing is listed as an optional accessory without specific setpoints or embedded sensor details provided. | Thermal sensing is listed as an optional accessory without specific setpoints or embedded sensor details provided."
+  },
+  {
+   "article_ref": "2.4.14",
+   "attribute": "core corrosion protection coating thickness",
+   "verdict": "MISSING",
+   "required_value": "epoxy resin not less than 1 mm thick",
+   "spec_quote": "The core shall be protected against corrosion by a coating of epoxy resin not less than 1 mm thick.",
+   "spec_page": 2,
+   "confidence": 0.83,
+   "note": "Core coating thickness is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.4.15.1",
+   "attribute": "continuous rated output",
+   "verdict": "COMPLIES",
+   "required_value": "1500000",
+   "spec_quote": ".1 Continuous 1500 KVA rated output.",
+   "spec_page": 2,
+   "submitted_value": "1500 kVA AN",
+   "submittal_quote": "Continuous rating 1500 kVA AN",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "1,500 kVA ≥ 1,500 kVA required"
+  },
+  {
+   "article_ref": "2.4.15.2",
+   "attribute": "fan cooled rated output",
+   "verdict": "DEVIATES",
+   "required_value": "2250000",
+   "spec_quote": ".2 2250 KVA fan cooled rated output.",
+   "spec_page": 2,
+   "submitted_value": "2000 kVA AF (+33%)",
+   "submittal_quote": "Fan-cooled rating 2000 kVA AF (+33%)",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "2,000 kVA < 2,250 kVA required"
+  },
+  {
+   "article_ref": "2.4.15.3",
+   "attribute": "maximum winding temperature insulation class",
+   "verdict": "COMPLIES",
+   "required_value": "185",
+   "spec_quote": ".3 Insulation Class - F 185 °C maximum winding temperature.",
+   "spec_page": 2,
+   "submitted_value": "185 °C (Class F)",
+   "submittal_quote": "Insulation system 185 °C (Class F)",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "185 °C ≤ 185 °C required"
+  },
+  {
+   "article_ref": "2.4.15.4",
+   "attribute": "temperature rise design",
+   "verdict": "COMPLIES",
+   "required_value": "80",
+   "spec_quote": ".4 Temperature Rise Design - 80 °C average winding temp rise.",
+   "spec_page": 2,
+   "submitted_value": "80 °C",
+   "submittal_quote": "Average winding rise 80 °C",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "80 °C ≤ 80 °C required"
+  },
+  {
+   "article_ref": "2.4.15.5",
+   "attribute": "frequency",
+   "verdict": "COMPLIES",
+   "required_value": "60",
+   "spec_quote": ".5 Frequency – 60 Hz.",
+   "spec_page": 2,
+   "submitted_value": "60 Hz",
+   "submittal_quote": "Frequency 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "60 Hz = 60 Hz required"
+  },
+  {
+   "article_ref": "2.4.15.6",
+   "attribute": "rated primary voltage",
+   "verdict": "COMPLIES",
+   "required_value": "12480",
+   "spec_quote": ".6 Rated Primary voltage – 12,480V.",
+   "spec_page": 2,
+   "submitted_value": "12,480 V delta",
+   "submittal_quote": "Primary 12,480 V delta",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "12,480 V = 12,480 V required"
+  },
+  {
+   "article_ref": "2.4.15.7",
+   "attribute": "rated secondary voltage",
+   "verdict": "COMPLIES",
+   "required_value": "600",
+   "spec_quote": ".7 Rated secondary voltage 347/600V.",
+   "spec_page": 2,
+   "submitted_value": "600Y/347 V",
+   "submittal_quote": "Secondary 600Y/347 V, grounded wye",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "600Y/347 V = 600 V required"
+  },
+  {
+   "article_ref": "2.4.15.8",
+   "attribute": "connections configuration",
+   "verdict": "COMPLIES",
+   "required_value": "delta / grounded Wye",
+   "spec_quote": ".8 Connections - delta / grounded Wye.",
+   "spec_page": 2,
+   "submitted_value": "delta / grounded wye",
+   "submittal_quote": "Primary 12,480 V delta; Secondary 600Y/347 V, grounded wye",
+   "submittal_page": 1,
+   "confidence": 0.68,
+   "note": "The primary is delta and secondary is grounded wye."
+  },
+  {
+   "article_ref": "2.4.15.9",
+   "attribute": "impedance",
+   "verdict": "COMPLIES",
+   "required_value": "{\"min\":5,\"max\":7}",
+   "spec_quote": ".9 Impedance 5% min. to 7% max.",
+   "spec_page": 2,
+   "submitted_value": "5.75%",
+   "submittal_quote": "Impedance 5.75%",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "5.75 % is within 5–7 %"
+  },
+  {
+   "article_ref": "2.4.15.10",
+   "attribute": "off load taps",
+   "verdict": "COMPLIES",
+   "required_value": "2.5",
+   "spec_quote": ".10 Off load taps - 4 - 2 1/2%, 2 FCAN, 2 FCBN.",
+   "spec_page": 2,
+   "submitted_value": "+/- 2 x 2.5% (2 FCAN, 2 FCBN), off load",
+   "submittal_quote": "Taps +/- 2 x 2.5% (2 FCAN, 2 FCBN), off load",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "2.5 % = 2.5 % required"
+  },
+  {
+   "article_ref": "2.4.15.11",
+   "attribute": "basic impulse level",
+   "verdict": "COMPLIES",
+   "required_value": "95000",
+   "spec_quote": ".11 Basic Impulse Level – 95 KV.",
+   "spec_page": 2,
+   "submitted_value": "95 kV BIL (primary)",
+   "submittal_quote": "Basic impulse level 95 kV BIL (primary)",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "95,000 V = 95,000 V required"
+  },
+  {
+   "article_ref": "2.4.15.12",
+   "attribute": "available fault current rating",
+   "verdict": "MISSING",
+   "required_value": "300 MVA sym.",
+   "spec_quote": ".12 Available fault current rating - 300 MVA sym.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "Available fault current rating is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.4.15.13",
+   "attribute": "number of phases",
+   "verdict": "COMPLIES",
+   "required_value": "three (3)",
+   "spec_quote": ".13 Number of phases is three (3).",
+   "spec_page": 2,
+   "submitted_value": "Three Phase",
+   "submittal_quote": "Three Phase: Typically 4-7%",
+   "submittal_page": 2,
+   "confidence": 0.75,
+   "note": "The unit is three phase."
+  },
+  {
+   "article_ref": "2.4.15.14",
+   "attribute": "maximum noise level",
+   "verdict": "NOT_SURE",
+   "required_value": "65 dBA at full load at one meter",
+   "spec_quote": ".14 Maximum noise level 65 dBA at full load at one meter.",
+   "spec_page": 2,
+   "submitted_value": "Meets IEEE C57.12.01 (optional low noise units available)",
+   "submittal_quote": "Sound Level: Meets IEEE C57.12.01 (optional low noise units available)",
+   "submittal_page": 2,
+   "confidence": 0,
+   "note": "The submittal references standard IEEE C57.12.01 without confirming the exact 65 dBA sound level at one meter. | The submittal references standard IEEE C57.12.01 without confirming the exact 65 dBA sound level at one meter."
+  },
+  {
+   "article_ref": "2.4.16",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "LG Industrial Systems, ABB Resibloc Cast Resin, LSIS, Jinpan International, Hammond EnduraCoil, or Rex Power Magnetics",
+   "spec_quote": ".16 Approved Manufacturers are: .1 LG Industrial Systems. .2 ABB Resibloc Cast Resin. .3 LSIS .4 Jinpan International .5 Hammond EnduraCoil .6 Rex Power Magnetics",
+   "spec_page": 3,
+   "submitted_value": "Hammond Power Solutions / HPS EnduraCoil",
+   "submittal_quote": "Manufacturer: Hammond Power Solutions Product: HPS EnduraCoil cast resin transformer",
+   "submittal_page": 1,
+   "confidence": 0.91,
+   "note": "Hammond Power Solutions / HPS EnduraCoil is a listed manufacturer (Hammond EnduraCoil)"
+  },
+  {
+   "article_ref": "2.8.1",
+   "attribute": "temperature relay contact settings",
+   "verdict": "MISSING",
+   "required_value": "80 °C Alert, 100 °C Alarm, 120 °C Trip",
+   "spec_quote": "Relay shall have three contact settings to be set at: .1 80 °C Alert. .2 100 °C Alarm. .3 120 °C Trip.",
+   "spec_page": 3,
+   "confidence": 0.83,
+   "note": "The submittal lists temperature sensing as an option but does not verify the required three contact settings (80 °C, 100 °C, 120 °C)."
+  },
+  {
+   "article_ref": "2.9.1",
+   "attribute": "revenue meter",
+   "verdict": "MISSING",
+   "required_value": "Schneider Electric PM8240 meter with i/o module",
+   "spec_quote": "Revenue meters shall be switchboard mounting, 3 element watt hour demand type, Schneider Electric PM8240 meter with i/o module.",
+   "spec_page": 4,
+   "confidence": 0.83,
+   "note": "No revenue meter is provided or referenced in the submittal."
+  },
+  {
+   "article_ref": "1.1.1",
+   "attribute": "1.1 Coordination Requirements\n.1 UBC Energy & Water Services",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "1.1 Coordination Requirements\n.1 UBC Energy & Water Services",
+   "spec_page": 1,
+   "note": "Administrative coordination requirement"
+  },
+  {
+   "article_ref": "1.1.2",
+   "attribute": ".2 UBC Facilities Electrical",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": ".2 UBC Facilities Electrical",
+   "spec_page": 1,
+   "note": "Administrative coordination requirement"
+  },
+  {
+   "article_ref": "2.4.11",
+   "attribute": "Connect tripping contacts to trip the primary vacuum breaker. Extend 1-NO and 1-",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Connect tripping contacts to trip the primary vacuum breaker. Extend 1-NO and 1-NC alarm contact to terminal blocks in a six inch outlet box on the roof of the transformer enclosure.",
+   "spec_page": 2,
+   "note": "Installation and field/enclosure control wiring connections"
+  },
+  {
+   "article_ref": "2.4.13",
+   "attribute": "Provide design data and shop drawings for all transformer characteristics for ap",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide design data and shop drawings for all transformer characteristics for approval by the consultant before proceeding with manufacture.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement prior to manufacturing"
+  },
+  {
+   "article_ref": "2.4.15",
+   "attribute": "The partial discharge shall not exceed 15 pico coulombs at a corona extinction v",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The partial discharge shall not exceed 15 pico coulombs at a corona extinction voltage of 120% of rated voltage when energized by induction from a three phase, 60 HZ or higher frequency source.",
+   "spec_page": 2,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.4.15",
+   "attribute": "A certificate issued by the Testing Engineer shall be provided verifying the res",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "A certificate issued by the Testing Engineer shall be provided verifying the results of all factory tests.",
+   "spec_page": 2,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.4.17.3.1",
+   "attribute": "All CSA C9 tests, including losses.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "All CSA C9 tests, including losses.",
+   "spec_page": 3,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.4.17.3.2",
+   "attribute": "Partial discharge test – Factory Test.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Partial discharge test – Factory Test.",
+   "spec_page": 3,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.4.17.3.3",
+   "attribute": "Sound level test – Factory Test.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Sound level test – Factory Test.",
+   "spec_page": 3,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "2.4.18",
+   "attribute": "Three copies of these results shall be forwarded to the Consultant for approval ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Three copies of these results shall be forwarded to the Consultant for approval prior to transformer shipment from the factory.",
+   "spec_page": 3,
+   "note": "Submittal and procedural administration requirement prior to shipment."
+  },
+  {
+   "article_ref": "2.5.2",
+   "attribute": "Connect grounding bus in transformer cubicle with ground bus in 12 KV switchgear",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Connect grounding bus in transformer cubicle with ground bus in 12 KV switchgear.",
+   "spec_page": 3,
+   "note": "Field interconnection / installation requirement between cubicle and switchgear."
+  },
+  {
+   "article_ref": "2.7.2.1",
+   "attribute": "Ground fault conductor shall trip main vacuum breaker.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Ground fault conductor shall trip main vacuum breaker.",
+   "spec_page": 3,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1",
+   "attribute": "The following monitor points and contacts shall be wired out to a terminal block",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The following monitor points and contacts shall be wired out to a terminal block located in a junction box on the unit substation roof for future connection to UBC BMS system",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.1",
+   "attribute": "Circuit breaker #1 status.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Circuit breaker #1 status.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.2",
+   "attribute": "Circuit breaker #2 status.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Circuit breaker #2 status.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.3",
+   "attribute": "SEL Relay health status.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "SEL Relay health status.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.4",
+   "attribute": "DC Battery System – AC power loss.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "DC Battery System – AC power loss.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.5",
+   "attribute": "DC Battery System – Charger failure.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "DC Battery System – Charger failure.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.6",
+   "attribute": "DC Battery System – DC power loss.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "DC Battery System – DC power loss.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.7",
+   "attribute": "Transformer fan on transformer temp ‘alert’.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Transformer fan on transformer temp ‘alert’.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.8",
+   "attribute": "Transformer temp ‘alarm’.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Transformer temp ‘alarm’.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.1.9",
+   "attribute": "Three (3) spare spaces.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Three (3) spare spaces.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.10.2",
+   "attribute": "Refer to Section 25 05 00 Building Management Systems (BMS) Design Guidelines fo",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Refer to Section 25 05 00 Building Management Systems (BMS) Design Guidelines for technical requirements of BMS.",
+   "spec_page": 4,
+   "note": "Cross-reference to Section 25 05 00 design guideline."
+  },
+  {
+   "article_ref": "2.12.1",
+   "attribute": "Particular attention shall be paid to the installation of the transformer to red",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Particular attention shall be paid to the installation of the transformer to reduce the noise level in the transformer room.",
+   "spec_page": 4,
+   "note": "General installation instruction; cannot be verified via product data."
+  },
+  {
+   "article_ref": "2.12.4.3",
+   "attribute": "size the members for a 140 Hz cantilever resonant frequency under the dead load ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "size the members for a 140 Hz cantilever resonant frequency under the dead load of the member (0.013 mm dead load cantilever deflection) and the spring stiffness.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.4.3",
+   "attribute": "(0.013 mm dead load cantilever deflection) and the spring stiffness.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "(0.013 mm dead load cantilever deflection) and the spring stiffness.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "2.12.4.5",
+   "attribute": "Within the electrical room, provide neoprene hangers with 0.1\" static deflection",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Within the electrical room, provide neoprene hangers with 0.1\" static deflection in threaded rod supports for all new conduit, cable trays, etc.",
+   "spec_page": 5,
+   "note": "Field installation and routing requirement for electrical room supports and conduit"
+  },
+  {
+   "article_ref": "2.12.4.5",
+   "attribute": "Avoid rigid connections to the structure.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Avoid rigid connections to the structure.",
+   "spec_page": 5,
+   "note": "Field installation instruction"
+  },
+  {
+   "article_ref": "2.12.4.5",
+   "attribute": "Avoid any contact of electrical equipment to drywall partitions where transforme",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Avoid any contact of electrical equipment to drywall partitions where transformer rooms are located adjacent to occupied spaces.",
+   "spec_page": 5,
+   "note": "Field installation layout instruction"
+  },
+  {
+   "article_ref": "2.12.5",
+   "attribute": "Submit shop drawings detailing proposed isolation.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Submit shop drawings detailing proposed isolation.",
+   "spec_page": 5,
+   "note": "Submittal administrative requirement"
+  }
+ ],
+ "cost_usd": 0.03168675,
+ "latency_ms": 49509
+}

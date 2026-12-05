@@ -1,0 +1,97 @@
+{
+  "case_id": "TX03",
+  "split": "dev",
+  "equipment_type": "substation transformers",
+  "makers": [
+    "LG Industrial Systems",
+    "ABB Resibloc Cast Resin",
+    "LSIS",
+    "Jinpan International",
+    "Hammond EnduraCoil",
+    "Rex Power Magnetics"
+  ],
+  "or_equal": false,
+  "failing": [
+    "R02 fan cooled rating"
+  ],
+  "before_query": "substation transformers 2250 kVA 1500 kVA 80 °C 12480 V Class F 185 °C 347/600 datasheet",
+  "before": [
+    "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/cooper-power-series-transformers/substation-transformers-unit-and-open-types-ca202001en.pdf",
+    "https://www.technicalguidelines.ubc.ca/guidelines/261200-Medium_Voltage_Transformers_UBCV.pdf",
+    "https://www.larsonelectronics.com/images/product/Specsheet/266424.PDF"
+  ],
+  "queries": [
+    "substation transformers 1500 kVA 2250 kVA 300 MVA 12480 V Class F 185 °C 347/600 datasheet",
+    "substation transformers 1500 kVA 2250 kVA 300 MVA product data sheet pdf [spec's named makers: ABB, Hammond Power Solutions]"
+  ],
+  "considered": [
+    {
+      "url": "https://library.e.abb.com/public/1f83d945612946f4b95a95f9e6b91a41/line%20card_pptr_new.pdf",
+      "title": "Transformers Global product offering",
+      "status": "rejected",
+      "reason": "screened out before any LLM: a distributor line card (list of offerings), not a product datasheet",
+      "maker": "ABB",
+      "pages": 5
+    },
+    {
+      "url": "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Catalog-Dry-Type-Medium-Voltage.pdf",
+      "title": "Dry-Type Medium Voltage™ Distribution (Power) Transformer",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: The operation was aborted due to timeout",
+      "maker": "Hammond Power Solutions"
+    },
+    {
+      "url": "https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Millennium-E-Brochure.pdf",
+      "title": "",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: The operation was aborted due to timeout",
+      "maker": "Hammond Power Solutions"
+    },
+    {
+      "url": "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Millennium-G-VPI-Brochure.pdf",
+      "title": "HPS SERIES MG",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Hammond Power Solutions",
+      "pages": 28
+    },
+    {
+      "url": "https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-European-Capabilities-Brochure-for-North-America.pdf",
+      "title": "",
+      "status": "rejected",
+      "reason": "passed the screen but ranked below the top 3 checked",
+      "maker": "Hammond Power Solutions",
+      "pages": 7
+    },
+    {
+      "url": "https://documents.hammondpowersolutions.com/documents/Literature/Catalog_and_HPS_Info/HPS-Standard-Product-Catalog-Medium-Voltage-Transformers-(Section-11-of-HTP-16).pdf",
+      "title": "GENERAL PURPOSE MEDIUM VOLTAGE DISTRIBUTION TRANSFORMERS",
+      "status": "unverified",
+      "reason": "passed the code screen (4 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Hammond Power Solutions",
+      "pages": 10
+    },
+    {
+      "url": "https://documents.hammondpowersolutions.com/documents/Documents/Literature/Catalog_and_HPS_Info/HPS-Millennium-G-VPI-Catalog.pdf",
+      "title": "",
+      "status": "unverified",
+      "reason": "passed the code screen (4 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Hammond Power Solutions",
+      "pages": 28
+    },
+    {
+      "url": "https://documents.hammondpowersolutions.com/documents/Literature/Medium_Voltage_Distribution_Transformers/HPS-Millennium-E-Medium-Voltage-VPI-up-to-34.5kV-Brochure.pdf",
+      "title": "HPS Millennium E VPI Brochure v21.indd",
+      "status": "unverified",
+      "reason": "passed the code screen (4 key rating(s) found in text); compliance NOT checked — not a suggestion.",
+      "maker": "Hammond Power Solutions",
+      "pages": 20
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.014,
+  "gemini_usd": 0,
+  "seconds": 31.6,
+  "sub_pages": 4,
+  "spec_pages": 5
+}

@@ -1,0 +1,153 @@
+{
+  "case_id": "SB01",
+  "split": "dev",
+  "equipment_type": "Switchboards",
+  "makers": [],
+  "or_equal": false,
+  "failing": [
+    "R06 switchboard short-circuit current rating",
+    "R12 bus bar material",
+    "R13 bus bar contact surfaces plating",
+    "R19 main breaker interrupting rating",
+    "R22 branch breaker interrupting rating",
+    "R25 arc energy reduction capability"
+  ],
+  "before_query": "Switchboards 65000 A 480 V 4 wire 2000 A copper NEMA PB 2 datasheet",
+  "before": [
+    "https://cache.industry.siemens.com/dl/files/468/109814468/att_1119246/v1/SIE_SS_SB_FrontConnected.pdf",
+    "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchboards/switchboards-low-voltage-TB01500003E-specification-guide.pdf",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:ac958a69-a1ee-45e7-95f6-152fe9153d31/s11-switchboards.pdf"
+  ],
+  "queries": [
+    "Switchboards 65 kA 480 V 2000 A 120 V copper NEMA PB 2 datasheet",
+    "Switchboards 65 kA 480 V 2000 A product data sheet pdf [OEM sites for switchboard]"
+  ],
+  "considered": [
+    {
+      "url": "https://www.larsonelectronics.com/images/product/Specsheet/323067.PDF",
+      "title": "Specification sheet",
+      "status": "rejected",
+      "reason": "could not retrieve a PDF: Download failed: HTTP 403 for https://www.larsonelectronics.com/images/product/Specsheet/323067.PDF"
+    },
+    {
+      "url": "https://library.e.abb.com/public/f642bb870a9d48498948b53947c8dee5/1VAL088301-TG_RevG_ReliaGearSB_TechGuide_UPDATED_DGT.pdf?x-sign=1uuHRndWnuQGdxIU%2Bu85fZjOsvdrkEBk091pWT7H5g2CzQe68uQ%2BjkasYvCn4Coa",
+      "title": "SB SWITCHBOARD",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 76 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "ABB",
+      "pages": 76
+    },
+    {
+      "url": "https://cache.industry.siemens.com/dl/files/467/109814467/att_1119245/v1/SIE_Selection_And_Application_Guide_Dist_Switchboards.pdf",
+      "title": "Switchboards",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 52 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Siemens",
+      "pages": 52
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/magnum-ds-switchgear-technical-data-td01901001e.pdf",
+      "title": "Magnum DS metal-enclosed-low-voltage switchgear technical data",
+      "status": "rejected",
+      "reason": "screened out before any LLM: does not mention switchboard on its first pages (wrong equipment type?)",
+      "maker": "Eaton",
+      "pages": 40
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/design-guides---consultant-audience/eaton-swbd-prlxpert-design-guide-dg015001en.pdf",
+      "title": "PRLXpert switchboard design guide",
+      "status": "rejected",
+      "reason": "screened out before any LLM: 43 pages: a catalogue or guide, not a product datasheet (limit 40)",
+      "maker": "Eaton",
+      "pages": 43
+    },
+    {
+      "url": "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=ZvxjPcQ0nSioe%2FUHPlgWH5mYfgDUkYFSdPVIsBY3psWHc9KjyBRTk%2FMuXQPOH23I",
+      "title": "— Switchboards",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.3.2.a main breaker interrupting rating (NOT_SURE)",
+      "maker": "ABB",
+      "pages": 14
+    },
+    {
+      "url": "https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/molded-case-circuit-breakers/power-defense-molded-case-circuit-breakers/eaton-power-defense-mccb-pd-nf-pd-sb-decision-tree-700-2500a-breakers-mz012028en-us.pdf",
+      "title": "Breaker comparison switchboards 700-2500 A - MZ012028EN",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.1.c switchboard short-circuit current rating (MISSING)",
+      "maker": "Eaton",
+      "pages": 2
+    },
+    {
+      "url": "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf",
+      "title": "Switchboard MaxSB",
+      "status": "rejected",
+      "reason": "does not verifiably meet 2.2.1.c switchboard short-circuit current rating (NOT_SURE)",
+      "maker": "ABB",
+      "pages": 12
+    }
+  ],
+  "alternatives": [],
+  "exa_usd": 0.20455299999999998,
+  "gemini_usd": 0.20455299999999998,
+  "seconds": 294.7,
+  "sub_pages": 4,
+  "spec_pages": 5,
+  "checks": {
+    "https://library.e.abb.com/public/701b2edab84840b289822d07060ec1c4/9AKK108467A9443_en_O_BuyLog%20Section%2012_%20Switchboards.pdf?x-sign=ZvxjPcQ0nSioe%2FUHPlgWH5mYfgDUkYFSdPVIsBY3psWHc9KjyBRTk%2FMuXQPOH23I": {
+      "summary": {
+        "complies": 19,
+        "deviates": 1,
+        "missing": 7,
+        "not_sure": 7,
+        "coverage": 0.79
+      },
+      "usd": 0.07621800000000079,
+      "failing": {
+        "R06 switchboard short-circuit current rating": "COMPLIES",
+        "R12 bus bar material": "COMPLIES",
+        "R13 bus bar contact surfaces plating": "COMPLIES",
+        "R19 main breaker interrupting rating": "NOT_SURE",
+        "R22 branch breaker interrupting rating": "COMPLIES",
+        "R25 arc energy reduction capability": "COMPLIES"
+      }
+    },
+    "https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/molded-case-circuit-breakers/power-defense-molded-case-circuit-breakers/eaton-power-defense-mccb-pd-nf-pd-sb-decision-tree-700-2500a-breakers-mz012028en-us.pdf": {
+      "summary": {
+        "complies": 1,
+        "deviates": 0,
+        "missing": 30,
+        "not_sure": 9,
+        "coverage": 0.78
+      },
+      "usd": 0.09739799999999832,
+      "failing": {
+        "R06 switchboard short-circuit current rating": "MISSING",
+        "R12 bus bar material": "MISSING",
+        "R13 bus bar contact surfaces plating": "MISSING",
+        "R19 main breaker interrupting rating": "NOT_SURE",
+        "R22 branch breaker interrupting rating": "NOT_SURE",
+        "R25 arc energy reduction capability": "COMPLIES"
+      }
+    },
+    "https://library.e.abb.com/public/3f7db8ae6fc7a447852575900064fc40/1SXU000138B0201.pdf": {
+      "summary": {
+        "complies": 6,
+        "deviates": 1,
+        "missing": 6,
+        "not_sure": 6,
+        "coverage": 0.68
+      },
+      "usd": 0.030936749999998625,
+      "failing": {
+        "R06 switchboard short-circuit current rating": "NOT_SURE",
+        "R12 bus bar material": "COMPLIES",
+        "R13 bus bar contact surfaces plating": "COMPLIES",
+        "R19 main breaker interrupting rating": "MISSING",
+        "R22 branch breaker interrupting rating": "not checked",
+        "R25 arc energy reduction capability": "not checked"
+      }
+    }
+  },
+  "submittal": {},
+  "gemini_ledger_after": 21.535435749999973
+}

@@ -1,0 +1,195 @@
+{
+ "system": "b1",
+ "case_id": "hard-rr-vrf",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.04112175,
+ "latency_ms": 51062,
+ "meta": {
+  "tokens_in": 25294,
+  "tokens_out": 5907,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.4.C",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Carrier",
+   "spec_quote": "C. Carrier",
+   "spec_page": 9,
+   "submitted_value": "Carrier",
+   "submittal_quote": "© 2021 Carrier. All rights reserved.",
+   "submittal_page": 1,
+   "note": "Carrier is an explicitly approved manufacturer in the specification."
+  },
+  {
+   "article_ref": "2.1.A",
+   "attribute": "compressor type",
+   "verdict": "DEVIATES",
+   "required_value": "multiple inverter-driven twin rotary compressors",
+   "spec_quote": "Contained within the unit enclosure shall be all factory wiring, piping, controls, and the multiple inverter-driven twin rotary compressors.",
+   "spec_page": 2,
+   "submitted_value": "INVERTER-driven Scroll Hermetic",
+   "submittal_quote": "COMPRESSOR\nType INVERTER-driven Scroll Hermetic",
+   "submittal_page": 4,
+   "note": "The submittal provides inverter-driven scroll compressors rather than inverter-driven twin rotary compressors."
+  },
+  {
+   "article_ref": "2.1.D.1",
+   "attribute": "compressor type and control accuracy",
+   "verdict": "DEVIATES",
+   "required_value": "two or three inverter-driven twin rotary compressors with full-range control to an accuracy of ±0.1 Hz",
+   "spec_quote": "Each outdoor unit module shall be equipped with two or three inverter-driven twin rotary compressors with full-range control to an accuracy of ±0.1 Hz.",
+   "spec_page": 3,
+   "submitted_value": "INVERTER-driven Scroll Hermetic",
+   "submittal_quote": "COMPRESSOR\nType INVERTER-driven Scroll Hermetic",
+   "submittal_page": 4,
+   "note": "The submitted units use scroll compressors instead of twin rotary compressors and do not show ±0.1 Hz control accuracy."
+  },
+  {
+   "article_ref": "2.1.A.4",
+   "attribute": "minimum cooling ambient operating temperature",
+   "verdict": "COMPLIES",
+   "required_value": "14 F dry bulb",
+   "spec_quote": "The outdoor unit shall be capable of operating in cooling mode down to 14 F dry bulb ambient air temperature and down to -4 F wet bulb ambient air temperature in heating.",
+   "spec_page": 2,
+   "submitted_value": "5~125 F db",
+   "submittal_quote": "OPERATION TEMPERATURE RANGE\nCooling (F db) 5~125",
+   "submittal_page": 4,
+   "note": "The unit operates in cooling mode down to 5°F dry bulb, which exceeds the required 14°F minimum."
+  },
+  {
+   "article_ref": "2.1.A.4",
+   "attribute": "minimum heating ambient operating temperature",
+   "verdict": "COMPLIES",
+   "required_value": "-4 F wet bulb",
+   "spec_quote": "down to -4 F wet bulb ambient air temperature in heating.",
+   "spec_page": 2,
+   "submitted_value": "-13~64 F wb",
+   "submittal_quote": "Heating (F wb) -13~64",
+   "submittal_page": 4,
+   "note": "The unit operates down to -13°F wet bulb in heating, exceeding the requirement of -4°F."
+  },
+  {
+   "article_ref": "2.1.B.5",
+   "attribute": "salt spray test resistance",
+   "verdict": "MISSING",
+   "required_value": "500-hour salt spray test per Federal Test Standard No. 141 (method 6061)",
+   "spec_quote": "Unit cabinet shall be capable of withstanding 500-hour salt spray test per Federal Test Standard No. 141 (method 6061).",
+   "spec_page": 2,
+   "note": "The submittal does not state compliance with the 500-hour salt spray test standard."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "fan discharge direction",
+   "verdict": "COMPLIES",
+   "required_value": "vertically",
+   "spec_quote": "Outdoor fan shall discharge air vertically and be driven by a DC-inverter variable-speed motor with 64 steps that is capable of running down to 60 rpm.",
+   "spec_page": 3,
+   "submitted_value": "Discharge Air (vertical)",
+   "submittal_quote": "Discharge Air",
+   "submittal_page": 10,
+   "note": "The unit dimension drawings indicate vertical upward discharge."
+  },
+  {
+   "article_ref": "2.1.C.1",
+   "attribute": "fan motor control steps",
+   "verdict": "MISSING",
+   "required_value": "64 steps",
+   "spec_quote": "be driven by a DC-inverter variable-speed motor with 64 steps that is capable of running down to 60 rpm.",
+   "spec_page": 3,
+   "note": "The submittal does not state the 64-step motor speed control specification."
+  },
+  {
+   "article_ref": "2.1.E.3",
+   "attribute": "coil fin protective finish",
+   "verdict": "MISSING",
+   "required_value": "factory-applied corrosion resistant blue-fin finish",
+   "spec_quote": "The coil fins shall have a factory-applied corrosion resistant blue-fin finish.",
+   "spec_page": 3,
+   "note": "The submittal lists condenser coil rows, FPI, and area, but does not state a blue-fin coating."
+  },
+  {
+   "article_ref": "2.1.G.1",
+   "attribute": "outdoor unit electrical power supply",
+   "verdict": "COMPLIES",
+   "required_value": "208/230-3-60 or 460-3-60 (V-Ph-Hz)",
+   "spec_quote": "All sizes shall utilize 208/230-3-60 or 460-3-60 (V-Ph-Hz) field power supply.",
+   "spec_page": 4,
+   "submitted_value": "208/230-3-60 or 460-3-60",
+   "submittal_quote": "POWER SUPPLY (V-Ph-Hz)* 208/230-3-60",
+   "submittal_page": 4,
+   "note": "Models are available in both required 208/230-3-60 and 460-3-60 options."
+  },
+  {
+   "article_ref": "2.1.G.3",
+   "attribute": "communication cable type",
+   "verdict": "COMPLIES",
+   "required_value": "Two-core, standard, shielded low voltage cable",
+   "spec_quote": "Two-core, standard, shielded low voltage cable shall be required for communication between outdoor and indoor unit.",
+   "spec_page": 4,
+   "submitted_value": "2-core stranded shielded cable",
+   "submittal_quote": "The communication cable must be a 2-core stranded shielded cable. The diameter of the wire should be AWG 18.",
+   "submittal_page": 30,
+   "note": "The submittal specifies a 2-core stranded shielded cable for outdoor/indoor communication."
+  },
+  {
+   "article_ref": "2.1.H.1",
+   "attribute": "piping connection orientation",
+   "verdict": "COMPLIES",
+   "required_value": "front or bottom of the unit",
+   "spec_quote": "Piping connections shall be from the front or the bottom of the unit.",
+   "spec_page": 4,
+   "submitted_value": "front or bottom",
+   "submittal_quote": "When piping from the bottom of the unit, the base height should be no less than 8 inches.",
+   "submittal_page": 16,
+   "note": "Piping connections are provided through the front and bottom."
+  },
+  {
+   "article_ref": "2.1.H.2",
+   "attribute": "maximum total connected refrigerant line length",
+   "verdict": "COMPLIES",
+   "required_value": "985 ft (actual)",
+   "spec_quote": "The unit shall be capable of operating with maximum connected refrigerant line lengths of 985 ft (actual).",
+   "spec_page": 4,
+   "submitted_value": "≤ 3280 ft",
+   "submittal_quote": "Total Extension of Pipe (Liquid Pipe) Actual Length ≤ 3280",
+   "submittal_page": 14,
+   "note": "The unit supports up to 3,280 ft total pipe extension, exceeding the 985 ft requirement."
+  },
+  {
+   "article_ref": "2.1.H.3",
+   "attribute": "maximum elevation difference between outdoor and indoor unit",
+   "verdict": "DEVIATES",
+   "required_value": "165 ft",
+   "spec_quote": "The outdoor unit shall have the ability to operate with a maximum height of 165 ft. between the outdoor and the lowest indoor unit.",
+   "spec_page": 4,
+   "submitted_value": "≤ 164 ft (Outdoor Unit Above) / ≤ 131 ft (Outdoor Unit Below)",
+   "submittal_quote": "Height Between Outdoor & Indoor Unit Outdoor Unit Above ≤ 164",
+   "submittal_page": 14,
+   "note": "The maximum allowable height difference is 164 ft when outdoor unit is above and 131 ft when below, which fails the 165 ft requirement."
+  },
+  {
+   "article_ref": "2.1.H.5",
+   "attribute": "maximum height difference between indoor units",
+   "verdict": "DEVIATES",
+   "required_value": "130 ft",
+   "spec_quote": "The system shall be capable of operating when the height difference between the upper and the lower fan coil is 130 ft.",
+   "spec_page": 4,
+   "submitted_value": "≤ 98 ft",
+   "submittal_quote": "Height Between Indoor Units ≤ 98***",
+   "submittal_page": 14,
+   "note": "The allowable height difference between indoor units is limited to 98 ft (or 64 ft), deviating from the required 130 ft."
+  },
+  {
+   "article_ref": "2.1.I.9",
+   "attribute": "flow selector box drain connection requirement",
+   "verdict": "MISSING",
+   "required_value": "shall not require a drain connection",
+   "spec_quote": "The flow selector box shall not require a drain connection.",
+   "spec_page": 5,
+   "note": "The submittal does not state whether the MDC / flow selector box requires a drain connection."
+  }
+ ]
+}

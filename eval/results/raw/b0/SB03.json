@@ -1,0 +1,95 @@
+{
+ "system": "b0",
+ "case_id": "SB03",
+ "model": "regex",
+ "rows": [
+  {
+   "article_ref": "1.2.C",
+   "attribute": "V",
+   "required_value": "600 VOLTS",
+   "spec_quote": "(600 VOLTS AND BELOW): Cables and wiring.",
+   "spec_page": 1,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.4.C.5",
+   "attribute": "ground applied potential",
+   "required_value": "500 volts",
+   "spec_quote": "to ground. Applied potential shall be 500 volts dc for 300-volt",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "1.4.C.5",
+   "attribute": "cable",
+   "required_value": "1000 volts",
+   "spec_quote": "rated cable and 1000 volts dc for 600-volt rated cable, or as",
+   "spec_page": 2,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.4.E",
+   "attribute": "listing standard",
+   "required_value": "UL 891",
+   "spec_quote": "copper equipment ground bus bar sized per UL 891 the length of the",
+   "spec_page": 6,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8.A",
+   "attribute": "listing standard",
+   "required_value": "UL 1449",
+   "spec_quote": "A. SPD shall be recognized, listed and tested in accordance with UL 1449.",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8.A",
+   "attribute": "listing standard",
+   "required_value": "UL 1283",
+   "spec_quote": "SPD shall also be UL 1283 listed.",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8.D",
+   "attribute": "design each mode fused",
+   "required_value": "200kAIC",
+   "spec_quote": "D. SPD shall be modular in design. Each mode shall be fused with a 200kAIC",
+   "spec_page": 8,
+   "verdict": "DEVIATES",
+   "submitted_value": "400 ampere",
+   "submittal_quote": "Whether the design is for a 240V AC, 400 ampere",
+   "submittal_page": 3
+  },
+  {
+   "article_ref": "2.8.G.1.a",
+   "attribute": "service entrance switchboard",
+   "required_value": "250 kA",
+   "spec_quote": "a. Service Entrance Switchboard 250 kA.",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8.G.1.b",
+   "attribute": "distribution panelboards",
+   "required_value": "160 kA",
+   "spec_quote": "b. Distribution Panelboards 160 kA",
+   "spec_page": 8,
+   "verdict": "MISSING"
+  },
+  {
+   "article_ref": "2.8.G.1.c",
+   "attribute": "branch panelboards",
+   "required_value": "160 kA",
+   "spec_quote": "c. Branch Panelboards 160 kA",
+   "spec_page": 8,
+   "verdict": "DEVIATES",
+   "submitted_value": "1200 Ampere",
+   "submittal_quote": "1200 Ampere Maximum Branch",
+   "submittal_page": 3
+  }
+ ],
+ "cost_usd": 0,
+ "latency_ms": 199
+}

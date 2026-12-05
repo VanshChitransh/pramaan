@@ -1,0 +1,165 @@
+{
+ "system": "b1",
+ "case_id": "hard-rejected-panelboard",
+ "model": "gemini-3.8-flash",
+ "cost_usd": 0.04570425,
+ "latency_ms": 79404,
+ "meta": {
+  "tokens_in": 7094,
+  "tokens_out": 10769,
+  "attempts": 1,
+  "prompt_file": "eval/baselines/PROMPT.md"
+ },
+ "rows": [
+  {
+   "article_ref": "2.4.A",
+   "attribute": "manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Square D; by Schneider Electric (or Eaton, General Electric, Siemens)",
+   "spec_quote": "3. SIEMENS Industry, Inc.; Energy Management Division.\n4. Square D; by Schneider Electric.",
+   "spec_page": 6,
+   "submitted_value": "SQUARE D by Schneider Electric",
+   "submittal_quote": "SQUARE D\nby Schneider Electric",
+   "submittal_page": 1,
+   "note": "Square D by Schneider Electric is an approved manufacturer listed in the specification."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "NRTL listing",
+   "verdict": "COMPLIES",
+   "required_value": "Listed and labeled as defined in NFPA 70, by a qualified testing agency",
+   "spec_quote": "Electrical Components, Devices, and Accessories: Listed and labeled as defined in NFPA 70, by a qualified testing agency, and marked for intended location and application.",
+   "spec_page": 3,
+   "submitted_value": "UL E-6294",
+   "submittal_quote": "Product certifications UL E-6294",
+   "submittal_page": 1,
+   "note": "The load center is UL listed under file E-6294."
+  },
+  {
+   "article_ref": "2.1.D",
+   "attribute": "governing standard",
+   "verdict": "MISSING",
+   "required_value": "NEMA PB 1",
+   "spec_quote": "Comply with NEMA PB 1.",
+   "spec_page": 4,
+   "note": "The submittal does not indicate compliance with NEMA PB 1."
+  },
+  {
+   "article_ref": "2.1.F.1.a",
+   "attribute": "indoor enclosure environmental rating",
+   "verdict": "COMPLIES",
+   "required_value": "NEMA 250, Type 1",
+   "spec_quote": "Indoor Dry and Clean Locations: NEMA 250, Type 1.",
+   "spec_page": 4,
+   "submitted_value": "NEMA 1 indoor",
+   "submittal_quote": "NEMA degree of protection NEMA 1 indoor",
+   "submittal_page": 1,
+   "note": "The enclosure has a NEMA 1 indoor environmental rating."
+  },
+  {
+   "article_ref": "2.1.F.7.a",
+   "attribute": "trim finish",
+   "verdict": "COMPLIES",
+   "required_value": "Steel, factory finished immediately after cleaning and pretreating with manufacturer's standard two-coat, baked-on finish consisting of prime coat and thermosetting topcoat",
+   "spec_quote": "Panels and Trim: Steel, factory finished immediately after cleaning and pretreating with manufacturer's standard two-coat, baked-on finish consisting of prime coat and thermosetting topcoat.",
+   "spec_page": 4,
+   "submitted_value": "Gray baked enamel",
+   "submittal_quote": "Cover finish Gray baked enamel",
+   "submittal_page": 1,
+   "note": "The cover is provided with a gray baked enamel finish."
+  },
+  {
+   "article_ref": "2.1.F.7.b",
+   "attribute": "back box material",
+   "verdict": "NOT_SURE",
+   "required_value": "Galvanized steel",
+   "spec_quote": "Back Boxes: Galvanized steel.",
+   "spec_page": 4,
+   "submitted_value": "Welded sheet steel",
+   "submittal_quote": "Enclosure material Welded sheet steel",
+   "submittal_page": 1,
+   "note": "The submittal indicates welded sheet steel but does not state whether it is galvanized."
+  },
+  {
+   "article_ref": "2.1.H.1",
+   "attribute": "bus material",
+   "verdict": "COMPLIES",
+   "required_value": "Tin-plated aluminum",
+   "spec_quote": "Phase, Neutral, and Ground Buses:\n\n1. Material: Tin-plated aluminum.",
+   "spec_page": 4,
+   "submitted_value": "Tin plated aluminium busbar",
+   "submittal_quote": "Material Tin plated aluminium busbar",
+   "submittal_page": 1,
+   "note": "The busbar material is tin-plated aluminum as required."
+  },
+  {
+   "article_ref": "2.1.L.1",
+   "attribute": "short-circuit current rating",
+   "verdict": "COMPLIES",
+   "required_value": "not less than 10,000 A rms symmetrical",
+   "spec_quote": "Panelboards and overcurrent protective devices rated 240 V or less shall have short-circuit ratings as shown on Drawings, but not less than 10,000 A rms symmetrical.",
+   "spec_page": 5,
+   "submitted_value": "22 kA",
+   "submittal_quote": "Short-circuit current 22 kA",
+   "submittal_page": 1,
+   "note": "The submittal provides a 22 kA short-circuit current rating, exceeding the minimum 10 kA required."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "surge suppression",
+   "verdict": "MISSING",
+   "required_value": "Factory installed as an integral part of indicated panelboards, complying with UL 1449 SPD Type 2",
+   "spec_quote": "Surge Suppression: Factory installed as an integral part of indicated panelboards, complying with UL 1449 SPD Type 2.",
+   "spec_page": 5,
+   "note": "The submittal does not indicate a factory-installed Type 2 surge protective device."
+  },
+  {
+   "article_ref": "2.4.B",
+   "attribute": "panelboard type",
+   "verdict": "DEVIATES",
+   "required_value": "NEMA PB 1, lighting and appliance branch-circuit type",
+   "spec_quote": "Panelboards: NEMA PB 1, lighting and appliance branch-circuit type.",
+   "spec_page": 6,
+   "submitted_value": "Load Center",
+   "submittal_quote": "Product or component type Load Center",
+   "submittal_page": 1,
+   "note": "The submitted unit is a residential load center rather than a NEMA PB 1 lighting and appliance branch-circuit panelboard."
+  },
+  {
+   "article_ref": "2.4.C",
+   "attribute": "mains type",
+   "verdict": "COMPLIES",
+   "required_value": "Circuit breaker or lugs only",
+   "spec_quote": "Mains: Circuit breaker or lugs only.",
+   "spec_page": 6,
+   "submitted_value": "Main breaker",
+   "submittal_quote": "Load center type Main breaker",
+   "submittal_page": 1,
+   "note": "The unit is configured with a main circuit breaker as permitted."
+  },
+  {
+   "article_ref": "2.4.D",
+   "attribute": "branch overcurrent protective devices mounting",
+   "verdict": "DEVIATES",
+   "required_value": "Bolt-on circuit breakers",
+   "spec_quote": "Branch Overcurrent Protective Devices: Bolt-on circuit breakers, replaceable without disturbing adjacent units.",
+   "spec_page": 6,
+   "submitted_value": "Homeline",
+   "submittal_quote": "Range of product Homeline",
+   "submittal_page": 1,
+   "note": "Square D Homeline load centers use plug-on circuit breakers and do not accept bolt-on branch circuit breakers."
+  },
+  {
+   "article_ref": "2.4.E",
+   "attribute": "door construction",
+   "verdict": "DEVIATES",
+   "required_value": "Door-in-door construction with concealed hinges; secured with multipoint latch with tumbler lock; keyed alike",
+   "spec_quote": "Doors: Door-in-door construction with concealed hinges; secured with multipoint latch with tumbler lock; keyed alike.",
+   "spec_page": 6,
+   "submitted_value": "Combination flush/surface cover",
+   "submittal_quote": "Cover type Combination flush/surface cover",
+   "submittal_page": 1,
+   "note": "The unit is supplied with a standard combination flush/surface cover without door-in-door construction or multipoint latch tumbler lock."
+  }
+ ]
+}
