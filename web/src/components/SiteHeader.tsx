@@ -1,5 +1,6 @@
-import { header, nav, site } from "../content";
+import { header, nav } from "../content";
 import { ThemeToggle } from "./ThemeToggle";
+import { Wordmark } from "./BrandMark";
 import { Link } from "./ui";
 
 export function SiteHeader({ path }: { path: string }) {
@@ -8,8 +9,7 @@ export function SiteHeader({ path }: { path: string }) {
       <a className="skip-link" href="#main">{header.skip}</a>
       <div className="container site-header__bar">
         <Link className="wordmark" href="/">
-          <img src="/brand-mark.svg" alt="" width="32" height="32" />
-          <span className="wordmark__name">{site.name}</span>
+          <Wordmark />
         </Link>
         <nav className="site-nav" aria-label={header.navigation}>
           <ul className="site-nav__list" role="list">

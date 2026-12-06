@@ -1,4 +1,5 @@
 import { footer, links, refs, site } from "../content";
+import { Wordmark } from "./BrandMark";
 import { Link } from "./ui";
 
 export function SiteFooter() {
@@ -6,8 +7,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container site-footer__grid">
         <Link className="wordmark" href="/">
-          <img src="/brand-mark.svg" alt="" width="32" height="32" />
-          <span className="wordmark__name">{site.name}</span>
+          <Wordmark />
         </Link>
         <p className="site-footer__links">
           {links.githubUrl ? <a href={links.githubUrl}>{footer.github}</a> : <span>{footer.githubSoon}</span>}
@@ -23,7 +23,7 @@ export function SiteFooter() {
         </div>
         <p className="site-footer__team">{site.team}</p>
       </div>
-      <p className="site-footer__signature" aria-hidden="true">{site.name}</p>
+      <p className="site-footer__signature" aria-hidden="true"><Wordmark /></p>
       <div className="border-band" aria-hidden="true" />
     </footer>
   );
