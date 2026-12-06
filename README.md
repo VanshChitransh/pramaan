@@ -229,7 +229,7 @@ The schedule math is tested against a textbook critical-path example and against
 | [`data/`](data/) | Test cases, answer keys, lead-time data and the sample schedule, each with its sources |
 | [`scripts/`](scripts/) | Command-line entry points |
 | [`deck/`](deck/) | The deck, as HTML and PDF |
-| [`docs/`](docs/) | Build notes and plain-English explainers for each module |
+| [`docs/images/`](docs/images/) | Screenshots used in this README |
 
 ## Team
 
