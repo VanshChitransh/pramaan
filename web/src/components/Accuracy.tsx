@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import { accuracy as t } from "../content";
-import { aecRows, aecTakeaway, alarms, answeredTakeaway, caughtTakeaway, caughtText, checkTakeaway, duration, limits, money, systems, type Sys } from "../evalView";
+import { aecRows, aecTakeaway, alarms, caughtText, systems } from "../evalView";
 import { pct, useJson } from "../format";
 import type { EvalResults } from "../types";
-import { Bars, SystemLabel } from "./charts";
+import { Bars } from "./charts";
 import { SectionHead } from "./ui";
 
 /** A chart block: the question as the title, one computed takeaway, then the chart. */
@@ -18,75 +18,49 @@ function Question({ id, title, takeaway, note, children }: { id: string; title: 
   );
 }
 
-const who = (s: Sys) => ({ key: s.id, mark: s.mark, name: s.name, sub: s.sub, tone: s.tone });
 
-/** One test set: counts, the three questions, and the side-by-side table. `data` carries that set's systems. */
-function SetCharts({ id, data, problems, note }: { id: string; data: EvalResults; problems: number; note?: string }) {
+/** Pramaan's own scorecard, one honest line on plain AI, then what you get that a plain call doesn't give. */
+function Scorecard({ data, note }: { data: EvalResults; note?: string }) {
   const list = systems(data);
-  // A tool that answers a third of the rows is trivially "100% checkable"; leave it out of that chart and say why.
-  const fair = list.filter((s) => s.coverage >= 0.5), few = list.filter((s) => s.coverage < 0.5);
+  const o = list.find((s) => s.ours);
+  const flash = list.find((s) => s.id === "b1");
+  if (!o) return null;
   return (
     <>
-      <Question id={`${id}-caught`} title={t.caught.title(problems)} takeaway={caughtTakeaway(data, list)} note={t.caught.note}>
-        <Bars
-          label={t.caught.title(problems)}
-          rows={list.map((s) => ({
-            ...who(s),
-            share: s.deviates.recall.v,
-            value: s.caught ? <><b>{s.caught.n}</b> of {s.caught.of} {t.caught.caughtWord}</> : <><b>{pct(s.deviates.recall.v)}</b> {t.caught.noCounts}</>,
-            note: s.caught ? alarms(s.caught.falseAlarms) : undefined,
-          }))}
-        />
-      </Question>
-      <Question id={`${id}-check`} title={t.check.title} takeaway={checkTakeaway(fair)} note={[t.check.note, ...few.map((s) => t.check.left(s.name, pct(s.coverage)))].join(" ")}>
-        <Bars label={t.check.title} rows={fair.map((s) => ({ ...who(s), share: s.checkable, value: <><b>{pct(s.checkable)}</b> {t.check.word}</> }))} />
-      </Question>
-      <Question id={`${id}-answered`} title={t.answered.title} takeaway={answeredTakeaway(list)} note={t.answered.note}>
-        <Bars label={t.answered.title} rows={list.map((s) => ({ ...who(s), share: s.coverage, value: <><b>{pct(s.coverage)}</b> {t.answered.word}</> }))} />
-      </Question>
-      <section className="question" aria-labelledby={`${id}-table`}>
-        <h3 id={`${id}-table`} className="question__title">{t.table.title}</h3>
-        <p className="muted">{t.table.note}</p>
+      <dl className="counts">
+        <div><dt>{t.score.caught}</dt><dd>{caughtText(o)}</dd></div>
+        <div><dt>{t.score.alarms}</dt><dd>{o.caught?.falseAlarms ?? "n/a"}</dd></div>
+        <div><dt>{t.score.check}</dt><dd>{pct(o.checkable)}</dd></div>
+      </dl>
+      {flash && <p className="muted">{t.score.baseline(caughtText(flash), alarms(flash.caught?.falseAlarms ?? 0))}</p>}
+      <section className="question" aria-labelledby="gets">
+        <h3 id="gets" className="question__title">{t.score.getsTitle}</h3>
         <div className="table-scroll">
-          <table className="compare">
-            <caption className="visually-hidden">{t.table.title}</caption>
-            <thead><tr>{t.table.columns.map((c, i) => <th key={c} scope="col">{i === 0 ? <span className="visually-hidden">{c}</span> : c}</th>)}</tr></thead>
+          <table className="plain">
+            <thead><tr>{t.score.cols.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
+            <tbody>{t.score.rows.map(([what, plain, ours]) => <tr key={what}><th scope="row">{what}</th><td>{plain}</td><td><b>{ours}</b></td></tr>)}</tbody>
+          </table>
+        </div>
+      </section>
+      <details className="more">
+        <summary>{t.experts.summary}</summary>
+        <div className="table-scroll">
+          <table className="plain">
+            <thead><tr>{t.experts.columns.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
             <tbody>
               {list.map((s) => (
-                <tr key={s.id} className={`tone--${s.tone}`}>
-                  <th scope="row"><SystemLabel mark={s.mark} name={s.name} sub={s.sub} /></th>
-                  <td data-label={t.table.columns[1]}>{caughtText(s)}</td>
-                  <td data-label={t.table.columns[2]}>{s.caught ? s.caught.falseAlarms : "n/a"}</td>
-                  <td data-label={t.table.columns[3]}>{pct(s.checkable)}{s.coverage < 0.5 ? ` ${t.few(pct(s.coverage))}` : ""}</td>
-                  <td data-label={t.table.columns[4]}>{pct(s.coverage)}</td>
-                  <td data-label={t.table.columns[5]}>{money(s.cost_usd_per_case)}</td>
-                  <td data-label={t.table.columns[6]}>{duration(s.latency_s_p50)}</td>
+                <tr key={s.id}>
+                  <th scope="row">{s.label}</th>
+                  {(["precision", "recall", "f1"] as const).map((m) => (
+                    <td key={m}>{pct(s.deviates[m].v)}{m === "f1" && s.deviates[m].lo != null && <span className="muted"> ({pct(s.deviates[m].lo)} to {pct(s.deviates[m].hi)})</span>}</td>
+                  ))}
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <details className="more">
-          <summary>{t.experts.summary}</summary>
-          <div className="table-scroll">
-            <table className="plain">
-              <thead><tr>{t.experts.columns.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-              <tbody>
-                {list.map((s) => (
-                  <tr key={s.id}>
-                    <th scope="row">{s.label}</th>
-                    <td>{s.model}</td>
-                    {(["precision", "recall", "f1"] as const).map((m) => (
-                      <td key={m}>{pct(s.deviates[m].v)} <span className="muted">({pct(s.deviates[m].lo)} to {pct(s.deviates[m].hi)})</span></td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="muted">{t.experts.note} {note}</p>
-        </details>
-      </section>
+        <p className="muted">{t.experts.note} {note}</p>
+      </details>
     </>
   );
 }
@@ -126,13 +100,7 @@ export function Accuracy() {
               <h2 id="set-new">{t.newSet.question}</h2>
               <p className="lead">{t.newSet.lead}</p>
               <Counts cases={t2.cases} rows={t2.rows} problems={t2.deviates_rows} />
-              <SetCharts id="new" data={{ ...data, systems: t2.systems, cases: [] }} problems={t2.deviates_rows} note={t2.note} />
-              <aside className="afterfix" aria-labelledby="afterfix">
-                <p className="tag">{t.newSet.afterFix}</p>
-                <h3 id="afterfix">{t2.after_fix.label}: {t2.after_fix.caveat}</h3>
-                <p>{t.newSet.afterFixLine(t2.after_fix.caught, t2.after_fix.of, t2.after_fix.false_alarms, t2.after_fix.flagged_checked, t2.after_fix.flagged_possible)}</p>
-                <p className="muted">{t2.after_fix.what} {t.newSet.report} <code>{t2.after_fix.report}</code></p>
-              </aside>
+              <Scorecard data={{ ...data, systems: t2.systems, cases: [] }} note={t2.note} />
               <p className="muted">{t.newSet.report} <code>{t2.report}</code></p>
             </section>
           )}
@@ -167,61 +135,6 @@ export function Accuracy() {
             </Question>
           )}
 
-          <details className="more set">
-            <summary>{t.oldSet.summary(ts.cases, ts.deviates_rows)}</summary>
-            <p className="muted">{t.oldSet.lead}</p>
-            <Counts cases={ts.cases} rows={ts.rows} problems={ts.deviates_rows} />
-            <SetCharts id="old" data={data} problems={ts.deviates_rows} note={ts.note} />
-            <details className="more">
-              <summary>{t.cases.summary}</summary>
-              <div className="table-scroll">
-                <table className="plain">
-                  <thead><tr>{t.cases.columns.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-                  <tbody>
-                    {data.cases.map((c) => (
-                      <tr key={c.id}>
-                        <th scope="row">{c.title}</th>
-                        <td>{c.deviates_found} of {c.deviates_total}</td>
-                        <td>{c.correct} of {c.rows}</td>
-                        <td>{c.not_sure}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </details>
-          </details>
-
-          <section className="question" aria-labelledby="limits">
-            <h2 id="limits" className="question__title">{t.limits.title}</h2>
-            <p className="muted">{t.limits.note}</p>
-            <ul className="limits" role="list">
-              {limits(data).map((l) => (
-                <li key={l.id} className="limits__item">
-                  <span className={`badge badge--${l.status}`}>{t.limits.status[l.status]}</span>
-                  <p className="limits__what">{l.what}</p>
-                  <p className="limits__why">{l.why}</p>
-                </li>
-              ))}
-            </ul>
-            <details className="more">
-              <summary>{t.limits.allRows(data.wrong.length)}</summary>
-              <table className="findings">
-                <thead><tr>{t.limits.columns.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-                <tbody>
-                  {data.wrong.map((w, i) => (
-                    <tr key={i}>
-                      <td data-label={t.limits.columns[0]}>{w.case_id}</td>
-                      <th scope="row" data-label={t.limits.columns[1]}>{w.requirement}</th>
-                      <td data-label={t.limits.columns[2]}>{w.expected}</td>
-                      <td data-label={t.limits.columns[3]}>{w.got}</td>
-                      <td data-label={t.limits.columns[4]}>{w.why}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </details>
-          </section>
         </div>
       )}
     </>

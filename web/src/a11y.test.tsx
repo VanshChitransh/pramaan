@@ -53,10 +53,9 @@ test("the sample shows the review decision, the Monte Carlo chance and why no al
 
 test("the accuracy page has no axe violations and its charts are titled as questions", async () => {
   at("/accuracy");
-  // Two test sets (new held-out first, older set collapsed), each with its own "caught" chart.
-  expect(await screen.findAllByRole("list", { name: /how many did each tool catch/ })).toHaveLength(2);
-  expect(screen.getAllByText(/caught the most/).length).toBeGreaterThan(0);
-  expect(screen.getByText(/not a fair test/)).toBeTruthy(); // the v3 replay is labelled as not held-out
+  // One Pramaan scorecard, then what it gives beyond a plain AI call.
+  expect(await screen.findByRole("heading", { name: /What you get from a plain AI call/ })).toBeTruthy();
+  expect(screen.queryByText(/Pramaan v\d/)).toBeNull();
   expect((await axe.run(document.body)).violations).toEqual([]);
 }, 30_000);
 

@@ -1,4 +1,5 @@
-import { hero, site } from "../content";
+import { hero } from "../content";
+import { Wordmark } from "./BrandMark";
 import { Link } from "./ui";
 
 export function Hero() {
@@ -7,7 +8,7 @@ export function Hero() {
       <div className="hero__copy">
         <p className="tag">{hero.tag}</p>
         <h1 id="hero-title" className="hero__title">
-          {site.name}
+          <Wordmark />
           <span className="visually-hidden">. {hero.headline}</span>
         </h1>
         <p className="hero__pitch" aria-hidden="true"><em>{hero.headline}</em></p>

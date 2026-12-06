@@ -69,6 +69,13 @@ export function CostOfDelay({ result }: { result: ShownResult }) {
 const MARK = { yes: "✓", no: "✗", unknown: "?" } as const;
 
 /** On the home page: what other tools do, one short mark per cell, each with its source. */
+const LOGO: Record<string, string> = {
+  "Trunk Tools": "/logos/trunk-tools.png",
+  Procore: "/logos/procore.png",
+  Autodesk: "/logos/autodesk.png",
+  Primepoint: "/logos/primepoint.png",
+};
+
 export function WhoDoesWhat() {
   return (
     <section id="compare" className="section who-section" aria-labelledby="who-title">
@@ -76,28 +83,42 @@ export function WhoDoesWhat() {
         <SectionHead id="who-title" tag={t.whoTag} heading={t.whoTitle}>
           <p className="muted">{t.whoNote}</p>
         </SectionHead>
+        <div className="table-scroll">
+          <table className="who">
+            <caption className="visually-hidden">{t.whoTitle}</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span className="visually-hidden">Feature</span></th>
+                {who.rows.map((row) => (
+                  <th key={row.name} scope="col" className={row.ours ? "who__ours" : undefined}>
+                    <span className="who__tool"><img src={LOGO[row.name] ?? "/brand-mark.svg"} alt="" width={28} height={28} />{row.name}</span>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {who.columns.slice(1).map((feature, i) => (
+                <tr key={feature}>
+                  <th scope="row">{feature}</th>
+                  {who.rows.map((row) => {
+                    const c = row.cells[i];
+                    return (
+                      <td key={row.name} className={row.ours ? "who__ours" : undefined}>
+                        <span className={`who__mark who__mark--${c.mark}`} aria-hidden="true">{MARK[c.mark]}</span>
+                        <span className="visually-hidden">{t.whoLegend[c.mark]}</span>
+                        {c.note && <span className="who__note"> {c.note}</span>}
+                        {c.ref && <Footnote source={c.ref} />}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <p className="who__legend" aria-hidden="true">
           {(["yes", "no", "unknown"] as const).map((m) => <span key={m}><span className={`who__mark who__mark--${m}`}>{MARK[m]}</span> {t.whoLegend[m]}</span>)}
         </p>
-        <table className="who">
-          <caption className="visually-hidden">{t.whoTitle}</caption>
-          <thead><tr>{who.columns.map((c, i) => <th key={i} scope="col">{c || <span className="visually-hidden">Company</span>}</th>)}</tr></thead>
-          <tbody>
-            {who.rows.map((row) => (
-              <tr key={row.name} className={row.ours ? "who__ours" : undefined}>
-                <th scope="row">{row.name}</th>
-                {row.cells.map((c, i) => (
-                  <td key={i} data-label={who.columns[i + 1]}>
-                    <span className={`who__mark who__mark--${c.mark}`} aria-hidden="true">{MARK[c.mark]}</span>
-                    <span className="visually-hidden">{t.whoLegend[c.mark]}</span>
-                    {c.note && <span className="who__note"> {c.note}</span>}
-                    {c.ref && <Footnote source={c.ref} />}
-                  </td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
       </div>
     </section>
   );

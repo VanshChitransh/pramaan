@@ -249,40 +249,74 @@
   .pdf-panel__foot { max-width: none; font-size: 0.875rem; color: var(--muted); }
 
   /* Copy boxes */
-  .copybox { display: grid; gap: var(--space-1); }
-  .copybox__label { font-size: var(--step--1); font-weight: var(--wght-bold); }
-  .copybox__row {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: start;
-    gap: var(--space-2);
-    padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius-control);
-    background: var(--card);
+  /* Code blocks (MCP setup): dark in both themes, like a terminal or editor. */
+  .code {
+    --code-bg: #15163a;
+    --code-bar: #1d1f4d;
+    --code-ink: #ecebf7;
+    overflow: hidden;
+    border: 1px solid #2c2e66;
+    border-radius: var(--radius-panel);
+    background: var(--code-bg);
+    color: var(--code-ink);
+    box-shadow: 0 10px 30px -18px rgb(21 22 58 / 0.6);
   }
-
-  .copybox code,
-  .copybox pre {
-    overflow-x: auto;
-    padding-block: 0.35rem;
-    font-family: var(--font-mono);
-    font-size: 0.875rem;
-    white-space: pre;
+  .code__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    min-height: 2.75rem;
+    padding: 0 0.5rem 0 1rem;
+    border-block-end: 1px solid #2c2e66;
+    background: var(--code-bar);
   }
-
-  .copybox__button {
-    min-height: 2.5rem;
-    padding: 0.3rem 0.9rem;
-    border: 1.5px solid var(--indigo);
-    border-radius: 999px;
-    background: transparent;
-    color: var(--indigo);
+  .code__file { color: #a9abd6; font: 500 0.8125rem var(--font-mono); }
+  .code__file--sub { padding: 0.75rem 1.25rem 0; }
+  .code__tabs { display: flex; flex-wrap: wrap; align-self: stretch; margin-inline-start: -0.5rem; }
+  .code__tabs button {
+    padding: 0 0.85rem;
+    border: 0;
+    border-block-end: 2px solid transparent;
+    background: none;
+    color: #a9abd6;
     font: inherit;
     font-size: var(--step--1);
-    font-weight: var(--wght-bold);
+    font-weight: var(--wght-medium);
     cursor: pointer;
   }
+  .code__tabs button:hover { color: var(--code-ink); }
+  .code__tabs button[aria-selected="true"] { border-block-end-color: #f2b38f; color: var(--code-ink); }
+  .code__copy {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2rem;
+    padding: 0.25rem 0.7rem;
+    border: 1px solid #3a3d7a;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: var(--code-ink);
+    font: inherit;
+    font-size: 0.8125rem;
+    font-weight: var(--wght-medium);
+    cursor: pointer;
+  }
+  .code__copy:hover { background: #2a2c63; }
+  .code pre {
+    overflow-x: auto;
+    margin: 0;
+    padding: 1rem 1.25rem 1.1rem;
+    font: 0.9375rem/1.6 var(--font-mono);
+    white-space: pre;
+  }
+  .code pre:focus-visible, .code__tabs button:focus-visible, .code__copy:focus-visible { outline: 2px solid #f2b38f; outline-offset: -2px; }
+  .tok-prompt { color: #7c80b8; user-select: none; }
+  .tok-cmd { color: #9fd8b4; }
+  .tok-flag { color: #a9b8ff; }
+  .tok-str { color: #f2b38f; }
+  .tok-key { color: #a9b8ff; }
+
 
   .field { display: grid; gap: var(--space-1); font-weight: var(--wght-medium); }
   .field input {
@@ -376,23 +410,19 @@
   .who__mark--no { color: var(--bad-ink); }
   .who__mark--unknown { color: var(--muted); }
   .who__note { color: var(--muted); font-size: 0.875rem; }
-  .who__legend { display: flex; flex-wrap: wrap; gap: var(--space-4); color: var(--muted); font-size: var(--step--1); }
+  .who__legend { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); max-width: none; margin-block-start: var(--space-4); color: var(--muted); font-size: var(--step--1); }
   .who__ours { background: var(--panel); color: var(--on-panel); }
   .who__ours th, .who__ours .who__mark--yes { color: var(--turmeric); }
   .who__ours .who__note { color: inherit; opacity: 0.8; }
 
-  @media (max-width: 52rem) {
-    .who thead { display: none; }
-    .who, .who tbody, .who tr, .who th, .who td { display: block; }
-    .who tr { padding: var(--space-3); border-block-end: 2px dashed var(--dash); border-radius: var(--radius-control); }
-    .who th, .who td { padding: var(--space-1) 0; border: 0; }
-    .who td::before { content: attr(data-label) ": "; opacity: 0.75; font-size: 0.875rem; }
-  }
+  .who__tool { display: inline-flex; flex-direction: column; align-items: flex-start; gap: var(--space-1); color: var(--ink); font-size: var(--step-0); }
+  .who__tool img { border-radius: 6px; background: #fff; }
+  .who__ours .who__tool { color: var(--turmeric); }
+  .who tbody th { white-space: normal; min-inline-size: 11rem; }
 
   .connect__setup > .more { margin-block-start: var(--space-2); }
-  .connect__grid { display: grid; gap: var(--space-6); margin-block-start: var(--space-4); }
+  .connect__tools { margin-block-start: var(--space-4); }
   .connect__setup { display: grid; gap: var(--space-4); align-content: start; min-inline-size: 0; }
-  @media (min-width: 60rem) { .connect__grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
   .tools { display: grid; gap: var(--space-3); }
   .tools dt code { font-family: var(--font-mono); font-size: 0.9375rem; color: var(--terra-ink); }
   .tools dd { margin: 0; font-size: var(--step--1); }
@@ -404,6 +434,8 @@
   .steps li::before { content: counter(step); color: var(--terra); font: 400 2.25rem/1 var(--font-display); }
   .steps b { color: var(--indigo); font-size: var(--step-1); line-height: 1.25; }
   .steps span { color: var(--muted); }
+  @media (min-width: 52rem) { .steps--chain { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-block: var(--space-5) var(--space-4); } }
+  .chain__hands { color: var(--terra); font-style: normal; font-weight: var(--wght-bold); font-size: var(--step--1); margin-block-start: auto; }
   .acc-card { display: grid; justify-items: start; gap: var(--space-4); max-width: 48rem; }
   .acc-card h2 { font-size: var(--step-2); }
   .acc-card__line { font-size: var(--step-1); line-height: 1.45; }

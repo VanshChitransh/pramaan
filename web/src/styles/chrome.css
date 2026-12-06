@@ -90,17 +90,27 @@
     text-decoration: none;
   }
 
-  .wordmark img {
-    width: clamp(1.75rem, 2.5vw, 2.1rem);
-    height: auto;
-  }
-
-  .wordmark__name {
-    padding-block-start: 0.15em; /* Yatra One sits high */
-    font-family: var(--font-accent);
-    font-size: clamp(1.6rem, 1.35rem + 0.8vw, 2rem);
+  /* Logo lockup: the Spark P is the first letter of "ramaan", sat on the baseline at cap height. */
+  .lockup {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.04em;
+    font-family: "Anek", var(--font-display);
+    font-weight: 700;
+    font-stretch: 88%;
+    letter-spacing: -0.01em;
     line-height: 1;
     white-space: nowrap;
+  }
+
+  .lockup svg {
+    flex: none;
+    width: auto;
+    height: 0.74em;
+  }
+
+  .wordmark .lockup {
+    font-size: clamp(1.6rem, 1.35rem + 0.8vw, 2rem);
   }
 
   .site-nav {
@@ -200,6 +210,8 @@
     line-height: 0.9;
   }
 
+  .hero__title { margin-block-end: 0.18em; }
+
   .hero__meaning {
     color: var(--muted);
     font-size: var(--step--1);
@@ -284,8 +296,8 @@
     max-width: none;
     margin-block: clamp(1.5rem, 5vw, 4rem) -0.12em;
     color: color-mix(in srgb, var(--indigo) 9%, transparent);
-    font: 400 clamp(6rem, 24vw, 22rem) / 0.9 var(--font-display);
-    letter-spacing: -0.03em;
+    font-size: clamp(6rem, 24vw, 22rem);
+    line-height: 0.9;
     text-align: center;
     white-space: nowrap;
     user-select: none;

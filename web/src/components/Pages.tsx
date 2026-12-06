@@ -1,5 +1,5 @@
 // The three pages. App.tsx picks one by path.
-import { accuracy, resultPage as t, tryIt } from "../content";
+import { accuracy, chain, resultPage as t, tryIt } from "../content";
 import { headline } from "../evalView";
 import { useJson } from "../format";
 import type { EvalResults, ShownResult } from "../types";
@@ -9,6 +9,29 @@ import { Results } from "./Results";
 import { TryIt, type Docs } from "./TryIt";
 import { CostOfDelay, WhoDoesWhat } from "./Value";
 import { Link, SectionHead } from "./ui";
+
+/** The four specialists as one chain: each hands its answer to the next. */
+function Chain() {
+  return (
+    <section className="section" aria-labelledby="chain-title">
+      <div className="container">
+        <SectionHead id="chain-title" tag={chain.tag} heading={chain.heading}>
+          <p className="lead">{chain.lead}</p>
+        </SectionHead>
+        <ol className="steps steps--chain">
+          {chain.steps.map((s) => (
+            <li key={s.name}>
+              <p className="tag">{s.name}</p>
+              <b>{s.question}</b>
+              <span>{s.does}</span>
+              <em className="chain__hands">→ {s.hands}</em>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
 
 /** One plain sentence about accuracy, computed from results.json, and a link to the evidence. */
 function AccuracyCard() {
@@ -31,6 +54,7 @@ export function Home({ onDone }: { onDone: (r: ShownResult, d: Docs) => void }) 
   return (
     <>
       <Hero />
+      <Chain />
       <TryIt onDone={onDone} />
       <AccuracyCard />
       <WhoDoesWhat />

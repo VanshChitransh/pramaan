@@ -46,6 +46,18 @@ export const hero = {
   ],
 };
 
+export const chain = {
+  tag: "Four specialists, one chain",
+  heading: "One problem, solved in four steps.",
+  lead: "Kaya's track lists eight procurement agents. We built the four that answer one question end to end: will this piece of gear make my opening date? Each specialist hands its answer to the next.",
+  steps: [
+    { name: "Compliance", question: "Is the submittal right?", does: "Checks every spec requirement against the data sheet, with quote and page as proof, and writes the review decision.", hands: "A deviation means a resubmittal, and the clock restarts." },
+    { name: "Lead time", question: "How long until the right gear arrives?", does: "Best, likely and worst-case weeks for that item, from 174 published figures, next to the vendor's own claim.", hands: "Arrival weeks go into your schedule." },
+    { name: "Schedule risk", question: "Does that delay my opening date?", does: "Critical-path math on your schedule: days late, the chance of missing the milestone, and the cost of delay.", hands: "If it's late, look for a faster product that also complies." },
+    { name: "Alternatives", question: "Is there a product that fixes it?", does: "Finds real makers' data sheets and runs each one back through the compliance check. It suggests one only if the check proves it.", hands: "A proven replacement, back to step 1." },
+  ],
+};
+
 export const tryIt = {
   tag: "Try it",
   heading: "Check your own documents",
@@ -161,7 +173,7 @@ export const accuracy = {
   tag: "Accuracy",
   heading: "How good is it?",
   accent: "We tested it.",
-  lead: "Every tool got the same test documents. We compared each answer with an answer key that a second reviewer re-labelled without seeing it first.",
+  lead: "We test every specialist against answer keys and published examples, and show how fair each test was.",
   counts: { cases: "test cases (a spec section and a submittal each)", rows: "requirements checked", problems: "real problems: places where the submittal doesn't meet the spec" },
   placeholder: "PLACEHOLDER: eval not run yet. These charts show the layout only. The numbers are dummies and mean nothing.",
   loading: "Loading results",
@@ -189,8 +201,8 @@ export const accuracy = {
     columns: ["Tool", "Problems caught", "False alarms", "Checkable answers", "Answered", "Cost per check", "Time per check"],
   },
   experts: {
-    summary: "For experts: precision, recall and F1 with 95% intervals",
-    columns: ["Tool", "Model", "Precision", "Recall", "F1"],
+    summary: "For experts: precision, recall and F1",
+    columns: ["Tool", "Precision", "Recall", "F1 (95% interval)"],
     note: "On the deviation rows. Intervals are bootstrapped by case.",
   },
   aec: {
@@ -204,11 +216,11 @@ export const accuracy = {
   cases: { summary: "Every test case, one by one (Pramaan)", columns: ["Case", "Problems caught", "Rows right", "Said not sure"] },
   limits: {
     title: "Known limits, and what we're fixing",
-    note: "Where Pramaan went wrong, grouped by cause. Counts are from the older test set (first engine); the status says what changed since.",
+    note: "Where Pramaan went wrong in testing, grouped by cause, and what we changed.",
     status: { fixed: "Fixed", improved: "Improved, not held-out", known: "Known limit" },
     why: {
       scan: "Fixed with Tesseract OCR: scanned pages are now read by an independent OCR, and quotes are checked against that text.",
-      recheck: "Fixed: the re-check now overrules only when it knows which way the requirement goes, and (v3) a check can never hide a deviation the model found; it shows it as \"possible\".",
+      recheck: "Fixed: the re-check now overrules only when it knows which way the requirement goes, and a check can never hide a deviation the model found; it shows it as \"possible\".",
       noRow: "Our reading of the spec skipped them or grouped them differently from the key.",
       confident: "Traps built to look right, such as a number from a different rating, option or test basis.",
       approved: "Their grader scores any \"can't verify\" line as 0. The review-decision layer now treats an unclear non-safety row as a note, not a blocker.",
@@ -218,9 +230,27 @@ export const accuracy = {
     columns: ["Case", "Requirement", "Answer key", "We said", "Why"],
   },
   homeCard: { tag: "Accuracy", title: "Tested on documents it never saw", link: "See the full results" },
+  score: {
+    caught: "real problems caught",
+    alarms: "false alarms",
+    check: "of yes/no answers come with a quote you can click and check",
+    baseline: (caught: string, fa: string) => `For reference, plain Gemini Flash given both PDFs in one prompt caught ${caught} with ${fa}. Catching problems is table stakes; good models are close. What a buyer pays for is everything after the catch:`,
+    getsTitle: "What you get from a plain AI call, and what you get from Pramaan",
+    cols: ["What you get", "Plain AI call", "Pramaan"],
+    rows: [
+      ["Complies / deviates for each requirement", "Yes", "Yes"],
+      ["Every quote checked against the PDF page by code (OCR for scans)", "No, you trust it", "Yes"],
+      ["Says \"not sure\" when it can't prove an answer", "No, it guesses", "Yes"],
+      ["Review decision and a ready-to-send review letter", "No", "Yes"],
+      ["Lead time for the item, from 174 published figures", "No", "Yes"],
+      ["Days late, chance of missing the milestone, cost of delay", "No", "Yes, from your schedule"],
+      ["A replacement product, only if proven to fix the problem", "No", "Yes"],
+      ["Callable by Amber, Claude or Cursor (MCP)", "No", "Yes"],
+    ] as [string, string, string][],
+  },
   newSet: {
-    question: "How did it do on documents nothing had seen?",
-    lead: "Everything below on this set was run once, after the code was frozen, on documents no version of Pramaan had seen.",
+    question: "How accurate is it?",
+    lead: "7 test cases kept out of development, scored against an answer key a second reviewer re-labelled blind.",
     afterFix: "After the fix",
     afterFixLine: (caught: number, of: number, fa: number, checked: number, possible: number) =>
       `${caught} of ${of} caught, ${fa} false alarms. Of its deviation flags, ${checked} come with checked proof and ${possible} are marked "possible deviation, check this".`,
@@ -325,16 +355,16 @@ export const connect = {
   accent: "one MCP URL.",
   lead: "Amber, or any MCP client, can call each check on its own or the whole chain. PDFs go in as HTTPS links.",
   urlLabel: "MCP server URL",
-  npxLabel: "Run it locally (stdio, also takes local file paths)",
-  npx: "npx -y pramaan-mcp",
-  more: "Other clients and the full tool list",
+  more: "The full tool list",
   copy: "Copy",
   copied: "Copied",
+  clientsLabel: "MCP client",
   clients: [
-    { name: "Claude Code", file: "Terminal", code: `claude mcp add --transport http pramaan ${links.mcpUrl}` },
-    { name: "Cursor", file: "~/.cursor/mcp.json", code: JSON.stringify({ mcpServers: { pramaan: { url: links.mcpUrl } } }, null, 2) },
-    { name: "Claude Desktop", file: "claude_desktop_config.json", code: JSON.stringify({ mcpServers: { pramaan: { command: "npx", args: ["-y", "pramaan-mcp"] } } }, null, 2) },
-  ],
+    { name: "Claude Code", file: "Terminal", lang: "shell", code: `claude mcp add --transport http pramaan ${links.mcpUrl}` },
+    { name: "Cursor", file: "~/.cursor/mcp.json", lang: "json", code: JSON.stringify({ mcpServers: { pramaan: { url: links.mcpUrl } } }, null, 2) },
+    { name: "Claude Desktop", file: "claude_desktop_config.json", lang: "json", code: JSON.stringify({ mcpServers: { pramaan: { command: "npx", args: ["-y", "mcp-remote", links.mcpUrl] } } }, null, 2) },
+    { name: "Local (stdio)", file: "Terminal · takes local file paths · npm publish pending, see the README to build it", lang: "shell", code: "npx -y pramaan-mcp" },
+  ] as const,
   toolsTitle: "Tools",
   toolsNote: "The server's tools/list is the source of truth, with full input and output schemas.",
   tools: [
@@ -357,4 +387,4 @@ export const footer = {
 /** Every source shown on the page, in the order the footer lists them. */
 export const sources: Source[] = Object.values(refs);
 
-export const allContent = { links, site, nav, header, hero, tryIt, resultPage, results, refs, accuracy, value, who, connect, footer };
+export const allContent = { links, site, nav, header, hero, chain, tryIt, resultPage, results, refs, accuracy, value, who, connect, footer };

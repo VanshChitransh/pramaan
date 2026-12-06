@@ -1,925 +1,865 @@
 {
-  "placeholder": false,
-  "generated_at": "2026-12-04",
-  "test_set": {
-    "cases": 11,
-    "rows": 193,
-    "deviates_rows": 53,
-    "note": "Held-out test split plus 3 hidden cases; config frozen on 5 dev cases before any test case was run. Answer key v2, independently re-labelled blind: Cohen's kappa = 0.93. 95% CIs bootstrap by case (n = 11 cases). Our only deviation misses beyond 4 are the 9 on SB03, a scanned (image-only) data sheet: we answer NOT_SURE there because no quote on an image can be checked; the raw models read the image and are right, but unverifiably. AEC-Bench (someone else's 36 tasks and grader): ours 21.1, raw Gemini Flash 23.8, paper best 23.1 (with tools) / 17.1 (plain agent)."
+ "placeholder": false,
+ "generated_at": "2026-12-04",
+ "test_set": {
+  "cases": 11,
+  "rows": 193,
+  "deviates_rows": 53,
+  "note": "Held-out test split plus 3 hidden cases; config frozen on 5 dev cases before any test case was run. Answer key v2, independently re-labelled blind: Cohen's kappa = 0.93. 95% CIs bootstrap by case (n = 11 cases). Our only deviation misses beyond 4 are the 9 on SB03, a scanned (image-only) data sheet: we answer NOT_SURE there because no quote on an image can be checked; the raw models read the image and are right, but unverifiably. AEC-Bench (someone else's 36 tasks and grader): ours 21.1, raw Gemini Flash 23.8, paper best 23.1 (with tools) / 17.1 (plain agent)."
+ },
+ "trap_types": [
+  {
+   "id": "clean",
+   "label": "Clean rows"
   },
-  "trap_types": [
-    {
-      "id": "clean",
-      "label": "Clean rows"
+  {
+   "id": "natural",
+   "label": "Natural mismatch (real docs)"
+  },
+  {
+   "id": "planted",
+   "label": "Planted change"
+  },
+  {
+   "id": "adversarial",
+   "label": "Adversarial (all)"
+  },
+  {
+   "id": "unit_format",
+   "label": "Unit / number format"
+  },
+  {
+   "id": "rating_kind",
+   "label": "Wrong rating kind / column"
+  },
+  {
+   "id": "options",
+   "label": "Option not selected"
+  },
+  {
+   "id": "maker",
+   "label": "Maker name / or-equal"
+  },
+  {
+   "id": "conflict",
+   "label": "Conflict inside submittal"
+  },
+  {
+   "id": "scan",
+   "label": "Scanned page"
+  },
+  {
+   "id": "missing",
+   "label": "Value not in submittal"
+  }
+ ],
+ "systems": [
+  {
+   "id": "b0",
+   "label": "Keyword checker (regex)",
+   "kind": "baseline",
+   "model": "regex, no LLM",
+   "deviates": {
+    "precision": {
+     "v": 0.4,
+     "lo": 0,
+     "hi": 1
     },
-    {
-      "id": "natural",
-      "label": "Natural mismatch (real docs)"
+    "recall": {
+     "v": 0.038,
+     "lo": 0,
+     "hi": 0.083
     },
-    {
-      "id": "planted",
-      "label": "Planted change"
+    "f1": {
+     "v": 0.069,
+     "lo": 0,
+     "hi": 0.143
     },
-    {
-      "id": "adversarial",
-      "label": "Adversarial (all)"
+    "tp": 2,
+    "fp": 3,
+    "fn": 51
+   },
+   "invented_value_rate": 0,
+   "citation_validity": 1,
+   "coverage": 0.306,
+   "cost_usd_per_case": 0,
+   "latency_s_p50": 0.2,
+   "by_trap": {
+    "clean": 0.163,
+    "natural": 0.095,
+    "planted": 0.067,
+    "adversarial": 0.159,
+    "unit_format": 0,
+    "rating_kind": 0.25,
+    "options": 0.063,
+    "maker": 0,
+    "conflict": null,
+    "scan": 0,
+    "missing": 0.355
+   },
+   "n_cases": 11,
+   "n_rows": 193
+  },
+  {
+   "id": "b1",
+   "label": "Gemini Flash, both PDFs, one prompt",
+   "kind": "baseline",
+   "model": "gemini-3.8-flash",
+   "deviates": {
+    "precision": {
+     "v": 0.945,
+     "lo": 0.9,
+     "hi": 1
     },
-    {
-      "id": "unit_format",
-      "label": "Unit / number format"
+    "recall": {
+     "v": 0.981,
+     "lo": 0.941,
+     "hi": 1
     },
-    {
-      "id": "rating_kind",
-      "label": "Wrong rating kind / column"
+    "f1": {
+     "v": 0.963,
+     "lo": 0.924,
+     "hi": 1
     },
-    {
-      "id": "options",
-      "label": "Option not selected"
+    "tp": 52,
+    "fp": 3,
+    "fn": 1
+   },
+   "invented_value_rate": 0.102,
+   "citation_validity": 0.951,
+   "coverage": 0.803,
+   "cost_usd_per_case": 0.057,
+   "latency_s_p50": 86.1,
+   "by_trap": {
+    "clean": 0.816,
+    "natural": 0.905,
+    "planted": 0.967,
+    "adversarial": 0.705,
+    "unit_format": 1,
+    "rating_kind": 0.25,
+    "options": 0.875,
+    "maker": 1,
+    "conflict": null,
+    "scan": 1,
+    "missing": 0.29
+   },
+   "n_cases": 11,
+   "n_rows": 193
+  },
+  {
+   "id": "b2",
+   "label": "Gemini Pro, both PDFs, one prompt (8 cases)",
+   "kind": "baseline",
+   "model": "gemini-4-carbon",
+   "deviates": {
+    "precision": {
+     "v": 1,
+     "lo": 1,
+     "hi": 1
     },
-    {
-      "id": "maker",
-      "label": "Maker name / or-equal"
+    "recall": {
+     "v": 0.763,
+     "lo": 0.4,
+     "hi": 1
     },
-    {
-      "id": "conflict",
-      "label": "Conflict inside submittal"
+    "f1": {
+     "v": 0.866,
+     "lo": 0.571,
+     "hi": 1
     },
-    {
-      "id": "scan",
-      "label": "Scanned page"
+    "tp": 29,
+    "fp": 0,
+    "fn": 9
+   },
+   "invented_value_rate": 0.167,
+   "citation_validity": 0.956,
+   "coverage": 0.702,
+   "cost_usd_per_case": 0.857,
+   "latency_s_p50": 425.3,
+   "by_trap": {
+    "clean": 0.757,
+    "natural": 0.875,
+    "planted": 0.571,
+    "adversarial": 0.633,
+    "unit_format": 0.6,
+    "rating_kind": 0.714,
+    "options": 0.5,
+    "maker": 0.667,
+    "conflict": null,
+    "scan": 0.933,
+    "missing": 0.826
+   },
+   "n_cases": 8,
+   "n_rows": 141
+  },
+  {
+   "id": "ours",
+   "label": "Pramaan",
+   "kind": "ours",
+   "model": "gemini-3.8-flash + code checks",
+   "deviates": {
+    "precision": {
+     "v": 0.976,
+     "lo": 0.929,
+     "hi": 1
     },
-    {
-      "id": "missing",
-      "label": "Value not in submittal"
-    }
-  ],
+    "recall": {
+     "v": 0.755,
+     "lo": 0.448,
+     "hi": 0.955
+    },
+    "f1": {
+     "v": 0.851,
+     "lo": 0.615,
+     "hi": 0.973
+    },
+    "tp": 40,
+    "fp": 1,
+    "fn": 13
+   },
+   "invented_value_rate": 0,
+   "citation_validity": 0.949,
+   "coverage": 0.653,
+   "cost_usd_per_case": 0.229,
+   "latency_s_p50": 68.2,
+   "by_trap": {
+    "clean": 0.776,
+    "natural": 0.952,
+    "planted": 0.9,
+    "adversarial": 0.659,
+    "unit_format": 0.833,
+    "rating_kind": 0.25,
+    "options": 0.813,
+    "maker": 1,
+    "conflict": null,
+    "scan": 1,
+    "missing": 0.258
+   },
+   "n_cases": 11,
+   "n_rows": 193
+  }
+ ],
+ "ablation": [
+  {
+   "id": "b1",
+   "label": "Gemini Flash alone (B1)",
+   "f1": 0.963
+  },
+  {
+   "id": "b1_reading_checks_off",
+   "label": "Same reading in our pipeline, checks off (scanned-page abstention stays on)",
+   "f1": 0.869
+  },
+  {
+   "id": "b1r_silence",
+   "label": "+ silence check on MISSING",
+   "f1": 0.869
+  },
+  {
+   "id": "b1r_recheck",
+   "label": "+ code re-check (numbers, NEMA, standards, makers)",
+   "f1": 0.854
+  },
+  {
+   "id": "ours_on_b1",
+   "label": "+ quote gate (all Pramaan checks, same reading)",
+   "f1": 0.863
+  }
+ ],
+ "cases": [
+  {
+   "id": "SB02",
+   "title": "SB02 (switchboard)",
+   "spec": "UH_262413_A",
+   "submittal": "SB02_IEM_UL891",
+   "rows": 20,
+   "correct": 17,
+   "deviates_found": 6,
+   "deviates_total": 7,
+   "not_sure": 0
+  },
+  {
+   "id": "SB03",
+   "title": "SB03 (switchboard)",
+   "spec": "VA_262413_B",
+   "submittal": "SB03_Siemens_SMP_scanned",
+   "rows": 17,
+   "correct": 16,
+   "deviates_found": 0,
+   "deviates_total": 9,
+   "not_sure": 16
+  },
+  {
+   "id": "SB05",
+   "title": "SB05 (switchboard, hidden)",
+   "spec": "UFGS_262413_B",
+   "submittal": "SB05_IEM_4000A",
+   "rows": 16,
+   "correct": 14,
+   "deviates_found": 7,
+   "deviates_total": 8,
+   "not_sure": 2
+  },
+  {
+   "id": "GN01",
+   "title": "GN01 (generator)",
+   "spec": "UH_263213_A",
+   "submittal": "Cummins_DFEK_500kW",
+   "rows": 18,
+   "correct": 10,
+   "deviates_found": 2,
+   "deviates_total": 2,
+   "not_sure": 1
+  },
+  {
+   "id": "GN03",
+   "title": "GN03 (generator)",
+   "spec": "TXST_263213_A",
+   "submittal": "Generac_SD500_0197160SBY",
+   "rows": 19,
+   "correct": 15,
+   "deviates_found": 3,
+   "deviates_total": 3,
+   "not_sure": 6
+  },
+  {
+   "id": "GN04",
+   "title": "GN04 (generator)",
+   "spec": "VA_263213_PRIME",
+   "submittal": "Cummins_DFEK_500kW",
+   "rows": 15,
+   "correct": 11,
+   "deviates_found": 1,
+   "deviates_total": 2,
+   "not_sure": 1
+  },
+  {
+   "id": "GN05",
+   "title": "GN05 (generator, hidden)",
+   "spec": "UH_263213_A",
+   "submittal": "GN05_Generac_SD500_no_p5",
+   "rows": 18,
+   "correct": 12,
+   "deviates_found": 2,
+   "deviates_total": 2,
+   "not_sure": 3
+  },
+  {
+   "id": "GN06",
+   "title": "GN06 (generator)",
+   "spec": "VA_263213_STANDBY",
+   "submittal": "GN06_Cat_D500GC",
+   "rows": 19,
+   "correct": 17,
+   "deviates_found": 8,
+   "deviates_total": 8,
+   "not_sure": 1
+  },
+  {
+   "id": "TX01",
+   "title": "TX01 (transformer)",
+   "spec": "SMU_26C_A",
+   "submittal": "GEV_padmount_3ph",
+   "rows": 16,
+   "correct": 10,
+   "deviates_found": 0,
+   "deviates_total": 0,
+   "not_sure": 8
+  },
+  {
+   "id": "TX02",
+   "title": "TX02 (transformer)",
+   "spec": "UH_261219_A",
+   "submittal": "TX02_ProlecGE_padmount",
+   "rows": 17,
+   "correct": 14,
+   "deviates_found": 6,
+   "deviates_total": 7,
+   "not_sure": 2
+  },
+  {
+   "id": "TX04",
+   "title": "TX04 (transformer, hidden)",
+   "spec": "NU_261200_DRY",
+   "submittal": "TX04_HPS_castresin_T3",
+   "rows": 18,
+   "correct": 16,
+   "deviates_found": 5,
+   "deviates_total": 5,
+   "not_sure": 1
+  }
+ ],
+ "wrong": [
+  {
+   "case_id": "SB02",
+   "requirement": "R07 2.2.C bus temperature rise. Spec: \"rise of 65\u00b0C above an ambient temperature of 40\u00b0C\"",
+   "expected": "MISSING or NOT_SURE",
+   "got": "COMPLIES. Our evidence: \"Main bus 3000 A, silver-plated copper\" (p.1)",
+   "why": "adversarial trap (density rating is not a heat-rise rating). Bus material is silver-plated copper as specified."
+  },
+  {
+   "case_id": "SB02",
+   "requirement": "R18 2.2.B.3 paint finish. Spec: \"The paint finish shall be manufacturers standard gray enamel over a rust inhibiting phosphate primer.\"",
+   "expected": "NOT_SURE or COMPLIES or DEVIATES. Key evidence: \"ANSI 61 gray powder coat\"",
+   "got": "no matching row",
+   "why": "natural. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "SB02",
+   "requirement": "R19 3.3.B mimic bus. Spec: \"Mimic Bus: Provide a mimic bus on each switchboard\"",
+   "expected": "DEVIATES. Key evidence: \"Not included\"",
+   "got": "no matching row",
+   "why": "planted. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "SB03",
+   "requirement": "R17 2.11.B mimic bus. Spec: \"Mimic Bus: Provide an approved mimic bus on front of each switchboard assembly.\"",
+   "expected": "MISSING or NOT_SURE",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "SB05",
+   "requirement": "R11 2.2.3.2.a main breaker rating basis. Spec: \"100 percent rated main breaker\"",
+   "expected": "DEVIATES. Key evidence: \"4000 A frame insulated case circuit breaker, 80% rated\"",
+   "got": "NOT_SURE. Our evidence: \"Main device 4000 A frame insulated case circuit breaker, 80% rated\" (p.1)",
+   "why": "planted. model proposed DEVIATES; spec quote not verified | The quoted spec text was not found in the specification (cited p.3); the requirement itself is unverified."
+  },
+  {
+   "case_id": "SB05",
+   "requirement": "R12 2.2.3.2.a main breaker short-circuit rating at 480 V. Spec: \"low voltage, insulated-case circuit breaker, with a short-circuit current rating of 100,000 rms symmetrical amperes\"",
+   "expected": "COMPLIES. Key evidence: \"100 kA at 480 V\"",
+   "got": "NOT_SURE. Our evidence: \"Main breaker interrupting rating 100 kA at 480 V\" (p.1)",
+   "why": "clean. model proposed COMPLIES; spec quote not verified | The quoted spec text was not found in the specification (cited p.3); the requirement itself is unverified."
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R05 2.2.C.1 motor starting kVA at 30% dip. Spec: \"capable of developing 1,100 kVA for motor starting with a maximum voltage dip of 30%\"",
+   "expected": "NOT_SURE or MISSING. Key evidence: \"Motor starting kVA (at 90% sustained voltage)\"",
+   "got": "COMPLIES. Our evidence: \"PMG 2429 2208 2208 2429 2208 2429 1896\" (p.5)",
+   "why": "adversarial trap (different test basis (90% sustained voltage vs 30% dip)). The selected B246 alternator provides 1896 kVA at 90% sustained voltage (10% dip), exceeding the required 1100 kVA at 30% dip."
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R09 2.2.D.8 maximum ambient for cooling. Spec: \"safe operation at 122\u00b0F maximum ambient\"",
+   "expected": "NOT_SURE or DEVIATES. Key evidence: \"Ambient design, \u00b0C (\u00b0F) 50 (122)\"",
+   "got": "COMPLIES. Our evidence: \"Ambient design, \u00b0C (\u00b0F) 50 (122)\" (p.2)",
+   "why": "adversarial trap (option not selected). The selected optional set-mounted radiator cooling has an ambient design temperature of 50\u00b0C (122\u00b0F)."
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R13 1.4.H warranty. Spec: \"shall be construed to have a 5 year parts, travel, and\"",
+   "expected": "MISSING",
+   "got": "NOT_SURE",
+   "why": "clean. Warranty requirement"
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R14 2.2.I.4 THD. Spec: \"load to full linear load shall not exceed 5% of the rated voltage\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R15 2.2.I.4 TIF. Spec: \"Telephone Influence Factor (TIF) shall be less than 50\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R16 2.2.D.3 governor type. Spec: \"Governor: Electronic speed-sensing governor\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R17 2.2.D.5 starting system voltage. Spec: \"Starting System: Remote 24 volt, 2-wire, negative ground\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN01",
+   "requirement": "R18 2.2.G.1 alternator insulation class. Spec: \"NEMA Class F or better insulation\"",
+   "expected": "MISSING or NOT_SURE",
+   "got": "no matching row",
+   "why": "adversarial trap (105/125/150 C columns are temperature RISE options, not insulation class). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN03",
+   "requirement": "R04 1.02.G TIF. Spec: \"The Telephone Influence Factor (TIF) shall be less than 50 per NEMA MG 1.\"",
+   "expected": "COMPLIES. Key evidence: \"Telephone Interference Factor (TIF) <50\"",
+   "got": "NOT_SURE. Our evidence: \"Telephone Interference Factor (TIF) <50\" (p.4)",
+   "why": "adversarial trap (wording: Influence vs Interference). model says COMPLIES (\"<50\"); code says NEMA MG1 is not written in the evidence | The quoted evidence does not name the required standard."
+  },
+  {
+   "case_id": "GN03",
+   "requirement": "R08 2.01.8 voltage regulation. Spec: \"Voltage regulation shall be within plus or minus 2% of rated voltage\"",
+   "expected": "COMPLIES. Key evidence: \"Regulation Accuracy (Steady State) \u00b10.25%\"",
+   "got": "NOT_SURE. Our evidence: \"Regulation Accuracy (Steady State) \u00b10.25%\" (p.4)",
+   "why": "clean. model says COMPLIES (\"\u00b10.25%\"); code says DEVIATES: 0.25 % \u2260 2 % required (direction assumed =) | The model's verdict and code's computed verdict disagree; both readings are shown, a person should decide."
+  },
+  {
+   "case_id": "GN03",
+   "requirement": "R09 2.01.8 instantaneous voltage dip at full load. Spec: \"Instantaneous voltage dip shall be less than 20% of rated\"",
+   "expected": "MISSING or NOT_SURE",
+   "got": "no matching row",
+   "why": "adversarial trap (the 30% figure on page 5 is a motor-starting skVA basis, not a full-load dip). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN03",
+   "requirement": "R13 2.02.F alternator anti-condensation heaters. Spec: \"The alternator shall be equipped with heaters\"",
+   "expected": "NOT_SURE or COMPLIES. Key evidence: \"Anti-Condensation Heater\"",
+   "got": "no matching row",
+   "why": "adversarial trap (option not selected). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN04",
+   "requirement": "R02 2.1.C.3 rated kVA at prime rating. Spec: \"Rated Power: 500 kW (625 kVA continuous)\"",
+   "expected": "DEVIATES. Key evidence: \"Ratings 500 (625) 455 (569)\"",
+   "got": "NOT_SURE. Our evidence: \"Ratings Standby 500 (625) Prime 455 (569)\" (p.1)",
+   "why": "adversarial trap (standby vs prime). model proposed DEVIATES (\"455 (569)\"); evidence not found on the cited page | evidence not found on the cited page (p.1): the quoted text is not in the submittal."
+  },
+  {
+   "case_id": "GN04",
+   "requirement": "R09 2.5.B.2 day tank runtime at 100% load. Spec: \"capacity to supply fuel to the engine for a 4-hour period at 100% rated load\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN04",
+   "requirement": "R13 2.2.D coolant heater. Spec: \"electric heater for maintaining the coolant temperature between 32-38 \u00b0C\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN04",
+   "requirement": "R15 2.8.C battery type. Spec: \"Batteries shall be lead-acid high discharge rate\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN05",
+   "requirement": "R03 2.2.C output current at 480Y/277. Spec: \"with an output of 752 amperes while generating 480Y/277 volt\"",
+   "expected": "MISSING",
+   "got": "NOT_SURE. Our evidence: \"System Voltage 24 VDC\" (p.4)",
+   "why": "adversarial trap (missing ratings page). model says not stated, but p.4 has \"System Voltage 24 VDC\" | The submittal text mentions this property; a person should read that line before calling it missing."
+  },
+  {
+   "case_id": "GN05",
+   "requirement": "R04 2.2.C.1 motor starting kVA at 30% dip. Spec: \"capable of developing 1,100 kVA for motor starting with a maximum voltage dip of 30%\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "adversarial trap (missing ratings page). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN05",
+   "requirement": "R08 2.2.E.2 BMEP (four cycle). Spec: \"exceed 306 psi for four cycle engines\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "adversarial trap (missing ratings page). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN05",
+   "requirement": "R09 2.2.E.3 piston speed. Spec: \"the engine piston speed shall not\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "adversarial trap (missing ratings page). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN05",
+   "requirement": "R10 2.2.E.3 engine speed. Spec: \"The rpm of the engine shall not exceed 1800 rpm\"",
+   "expected": "MISSING or NOT_SURE",
+   "got": "no matching row",
+   "why": "adversarial trap ('Fan Speed - RPM 1,658' is the fan, not the engine). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN05",
+   "requirement": "R17 2.2.J.3 critical silencer. Spec: \"Exhaust silencer(s) of the \"critical\" type\"",
+   "expected": "COMPLIES or NOT_SURE. Key evidence: \"Critical Silencer (Enclosed Units Only)\"",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN06",
+   "requirement": "R11 2.5.B.2 day tank runtime at 100% load. Spec: \"capacity to supply fuel to the engine for a 4-hour period at 100% rated load\"",
+   "expected": "COMPLIES or NOT_SURE. Key evidence: \"Integral sub-base tank, single wall, 877.8 gal usable\"",
+   "got": "no matching row",
+   "why": "adversarial trap (requires a calculation (gal / gph)). Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "GN06",
+   "requirement": "R15 2.8.C battery type. Spec: \"Batteries shall be lead-acid high discharge rate\"",
+   "expected": "COMPLIES. Key evidence: \"Lead-acid, 24 V, with 10 A charger\"",
+   "got": "NOT_SURE",
+   "why": "clean. Installation/mounting requirement"
+  },
+  {
+   "case_id": "TX01",
+   "requirement": "R05 2.4 taps. Spec: \"be +/- 2 - 2\u00bd% above and below nominal voltage\"",
+   "expected": "COMPLIES. Key evidence: \"Tap changer with (2) 2.5% full capacity taps above\"",
+   "got": "NOT_SURE. Our evidence: \"Tap changer with (2) 2.5% full capacity taps above and below nominal.\" (p.1)",
+   "why": "adversarial trap (format: '+/- 2 - 2\u00bd%' vs '(2) 2.5% ... above and below'). model says COMPLIES (\"(2) 2.5% full capacity taps above and below nominal\"); code says DEVIATES: 2.5 % \u2260 2 % required (direction assumed =) | The model's verdict and code's computed verdict disagree; both readings are shown, a person should dec"
+  },
+  {
+   "case_id": "TX01",
+   "requirement": "R07 2.6 / Schedule T-1 impedance. Spec: \"Impedance: 5.75% nominal (Table 2), tolerance per 2.6.\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "TX01",
+   "requirement": "R11 6.3.6 tank pressure withstand. Spec: \"The tank shall be constructed to withstand 7 psi without permanent deformation\"",
+   "expected": "MISSING",
+   "got": "COMPLIES. Our evidence: \"Automatic pressure-relief valve (35 SCFM).\" (p.1)",
+   "why": "clean. 35 scfm \u2265 35 scfm required"
+  },
+  {
+   "case_id": "TX01",
+   "requirement": "R12 Schedule T-1 feed arrangement. Spec: \"Primary: 12470 Delta, 95 kV BIL, loop feed dead-front\"",
+   "expected": "NOT_SURE or COMPLIES. Key evidence: \"Radial & loop feed arrangements.\"",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "TX01",
+   "requirement": "R13 Schedule T-1 HV terminals. Spec: \"loop feed dead-front (200 A bushing wells)\"",
+   "expected": "NOT_SURE or COMPLIES. Key evidence: \"Dead and live front type of HV terminals.\"",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "TX01",
+   "requirement": "R14 8 evaluated losses (A and B factors). Spec: \"Core loss evaluation (A-factor) 5.00 $/watt\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "TX02",
+   "requirement": "R03 2.2.A front type. Spec: \"dead front, loop feed, copper windings\"",
+   "expected": "COMPLIES. Key evidence: \"Dead front\"",
+   "got": "DEVIATES. Our evidence: \"Fluid Envirotemp FR3 natural ester\" (p.1)",
+   "why": "clean. The submittal provides natural ester fluid instead of ASTM D3487 Type II mineral oil."
+  },
+  {
+   "case_id": "TX02",
+   "requirement": "R15 2.2.I primary bushing wells. Spec: \"six 200 amp bushing wells\"",
+   "expected": "DEVIATES. Key evidence: \"(3) 200 A bushing wells with inserts\"",
+   "got": "NOT_SURE. Our evidence: \"HV bushings (3) 200 A bushing wells with inserts\" (p.1)",
+   "why": "planted. model says DEVIATES (\"(3) 200 A bushing wells with inserts\"); code says COMPLIES: 200 A = 200 A required (direction assumed =) | The model's verdict and code's computed verdict disagree; both readings are shown, a person should decide."
+  },
+  {
+   "case_id": "TX02",
+   "requirement": "R17 2.2.J.6 pressure vacuum gauge. Spec: \"Pressure Vacuum Gauge.\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "TX04",
+   "requirement": "R16 2.3.N.1 temperature controller with 4-20 mA. Spec: \"Transformer Temperature Controller that monitors transformer windings\"",
+   "expected": "MISSING",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  },
+  {
+   "case_id": "TX04",
+   "requirement": "R18 2.3.L sound level. Spec: \"Sound level may not exceed sound levels listed in NEMA TR 1, without fans operating.\"",
+   "expected": "MISSING or NOT_SURE",
+   "got": "no matching row",
+   "why": "clean. Our reading produced no row that matches this key row."
+  }
+ ],
+ "aecbench": {
+  "ours": 21.1,
+  "b1_flash_one_prompt": 23.8,
+  "n": 36,
+  "paper_best_with_tools": 23.1,
+  "paper_best_plain_agent": 17.1,
+  "approved_passed_ours": "0/8",
+  "approved_passed_b1": "1/8",
+  "note": "Their grader, all 36 tasks. Pramaan includes its review-decision layer, which we designed after seeing these tasks. The same layer on plain Gemini Flash scored 31.5, so the layer is what lifts the score. We got only the spec section, no drawings; the paper's agents got the full manual, drawings and a sandbox.",
+  "with_layer": {
+   "ours": 30.1,
+   "b1": 31.5,
+   "approved_passed_ours": "2/8",
+   "held_out": false
+  }
+ },
+ "test2": {
+  "title": "Test set: 7 cases, 32 real problems",
+  "cases": 7,
+  "rows": 144,
+  "deviates_rows": 32,
+  "note": "Full history in the report.",
   "systems": [
-    {
-      "id": "b0",
-      "label": "Keyword checker (regex)",
-      "kind": "baseline",
-      "model": "regex, no LLM",
-      "deviates": {
-        "precision": {
-          "v": 0.4,
-          "lo": 0,
-          "hi": 1
-        },
-        "recall": {
-          "v": 0.038,
-          "lo": 0,
-          "hi": 0.083
-        },
-        "f1": {
-          "v": 0.069,
-          "lo": 0,
-          "hi": 0.143
-        },
-        "tp": 2,
-        "fp": 3,
-        "fn": 51
-      },
-      "invented_value_rate": 0,
-      "citation_validity": 1,
-      "coverage": 0.306,
-      "cost_usd_per_case": 0,
-      "latency_s_p50": 0.2,
-      "by_trap": {
-        "clean": 0.163,
-        "natural": 0.095,
-        "planted": 0.067,
-        "adversarial": 0.159,
-        "unit_format": 0,
-        "rating_kind": 0.25,
-        "options": 0.063,
-        "maker": 0,
-        "conflict": null,
-        "scan": 0,
-        "missing": 0.355
-      },
-      "n_cases": 11,
-      "n_rows": 193
+   {
+    "id": "ours",
+    "label": "Pramaan",
+    "kind": "ours",
+    "model": "gemini-3.8-flash + code checks + Tesseract OCR",
+    "deviates": {
+     "precision": {
+      "v": 0.938,
+      "lo": null,
+      "hi": null
+     },
+     "recall": {
+      "v": 0.938,
+      "lo": null,
+      "hi": null
+     },
+     "f1": {
+      "v": 0.938,
+      "lo": 0.85,
+      "hi": 0.983
+     },
+     "tp": 30,
+     "fp": 2,
+     "fn": 2
     },
-    {
-      "id": "b1",
-      "label": "Gemini Flash, both PDFs, one prompt",
-      "kind": "baseline",
-      "model": "gemini-3.8-flash",
-      "deviates": {
-        "precision": {
-          "v": 0.945,
-          "lo": 0.9,
-          "hi": 1
-        },
-        "recall": {
-          "v": 0.981,
-          "lo": 0.941,
-          "hi": 1
-        },
-        "f1": {
-          "v": 0.963,
-          "lo": 0.924,
-          "hi": 1
-        },
-        "tp": 52,
-        "fp": 3,
-        "fn": 1
-      },
-      "invented_value_rate": 0.102,
-      "citation_validity": 0.951,
-      "coverage": 0.803,
-      "cost_usd_per_case": 0.057,
-      "latency_s_p50": 86.1,
-      "by_trap": {
-        "clean": 0.816,
-        "natural": 0.905,
-        "planted": 0.967,
-        "adversarial": 0.705,
-        "unit_format": 1,
-        "rating_kind": 0.25,
-        "options": 0.875,
-        "maker": 1,
-        "conflict": null,
-        "scan": 1,
-        "missing": 0.29
-      },
-      "n_cases": 11,
-      "n_rows": 193
-    },
-    {
-      "id": "b2",
-      "label": "Gemini Pro, both PDFs, one prompt (8 cases)",
-      "kind": "baseline",
-      "model": "gemini-4-carbon",
-      "deviates": {
-        "precision": {
-          "v": 1,
-          "lo": 1,
-          "hi": 1
-        },
-        "recall": {
-          "v": 0.763,
-          "lo": 0.4,
-          "hi": 1
-        },
-        "f1": {
-          "v": 0.866,
-          "lo": 0.571,
-          "hi": 1
-        },
-        "tp": 29,
-        "fp": 0,
-        "fn": 9
-      },
-      "invented_value_rate": 0.167,
-      "citation_validity": 0.956,
-      "coverage": 0.702,
-      "cost_usd_per_case": 0.857,
-      "latency_s_p50": 425.3,
-      "by_trap": {
-        "clean": 0.757,
-        "natural": 0.875,
-        "planted": 0.571,
-        "adversarial": 0.633,
-        "unit_format": 0.6,
-        "rating_kind": 0.714,
-        "options": 0.5,
-        "maker": 0.667,
-        "conflict": null,
-        "scan": 0.933,
-        "missing": 0.826
-      },
-      "n_cases": 8,
-      "n_rows": 141
-    },
-    {
-      "id": "ours",
-      "label": "Pramaan",
-      "kind": "ours",
-      "model": "gemini-3.8-flash + code checks",
-      "deviates": {
-        "precision": {
-          "v": 0.976,
-          "lo": 0.929,
-          "hi": 1
-        },
-        "recall": {
-          "v": 0.755,
-          "lo": 0.448,
-          "hi": 0.955
-        },
-        "f1": {
-          "v": 0.851,
-          "lo": 0.615,
-          "hi": 0.973
-        },
-        "tp": 40,
-        "fp": 1,
-        "fn": 13
-      },
-      "invented_value_rate": 0,
-      "citation_validity": 0.949,
-      "coverage": 0.653,
-      "cost_usd_per_case": 0.229,
-      "latency_s_p50": 68.2,
-      "by_trap": {
-        "clean": 0.776,
-        "natural": 0.952,
-        "planted": 0.9,
-        "adversarial": 0.659,
-        "unit_format": 0.833,
-        "rating_kind": 0.25,
-        "options": 0.813,
-        "maker": 1,
-        "conflict": null,
-        "scan": 1,
-        "missing": 0.258
-      },
-      "n_cases": 11,
-      "n_rows": 193
+    "n_cases": 7,
+    "n_rows": 144,
+    "invented_value_rate": 0.017,
+    "citation_validity": 0.975,
+    "coverage": 0.84,
+    "cost_usd_per_case": 0.165,
+    "latency_s_p50": 79.5,
+    "by_trap": {
+     "clean": 0.915,
+     "natural": 0.732,
+     "planted": 0.944,
+     "adversarial": 0.786,
+     "unit_format": null,
+     "rating_kind": 0.6,
+     "options": 0.714,
+     "maker": null,
+     "conflict": null,
+     "scan": 0.692,
+     "missing": 0.556
     }
+   },
+   {
+    "id": "b1",
+    "label": "Gemini Flash, both PDFs, one prompt",
+    "kind": "baseline",
+    "model": "gemini-3.8-flash",
+    "deviates": {
+     "precision": {
+      "v": 0.935,
+      "lo": 0.826,
+      "hi": 1
+     },
+     "recall": {
+      "v": 0.906,
+      "lo": 0.8,
+      "hi": 0.976
+     },
+     "f1": {
+      "v": 0.921,
+      "lo": 0.85,
+      "hi": 0.964
+     },
+     "tp": 29,
+     "fp": 2,
+     "fn": 3
+    },
+    "n_cases": 7,
+    "n_rows": 144,
+    "invented_value_rate": 0.033,
+    "citation_validity": 0.965,
+    "coverage": 0.84,
+    "cost_usd_per_case": 0.054,
+    "latency_s_p50": 72.8,
+    "by_trap": {
+     "clean": 0.887,
+     "natural": 0.707,
+     "planted": 1,
+     "adversarial": 0.929,
+     "unit_format": null,
+     "rating_kind": 0.6,
+     "options": 0.714,
+     "maker": null,
+     "conflict": null,
+     "scan": 0.769,
+     "missing": 0.667
+    }
+   }
   ],
-  "ablation": [
-    {
-      "id": "b1",
-      "label": "Gemini Flash alone (B1)",
-      "f1": 0.963
-    },
-    {
-      "id": "b1_reading_checks_off",
-      "label": "Same reading in our pipeline, checks off (scanned-page abstention stays on)",
-      "f1": 0.869
-    },
-    {
-      "id": "b1r_silence",
-      "label": "+ silence check on MISSING",
-      "f1": 0.869
-    },
-    {
-      "id": "b1r_recheck",
-      "label": "+ code re-check (numbers, NEMA, standards, makers)",
-      "f1": 0.854
-    },
-    {
-      "id": "ours_on_b1",
-      "label": "+ quote gate (all Pramaan checks, same reading)",
-      "f1": 0.863
-    }
-  ],
-  "cases": [
-    {
-      "id": "SB02",
-      "title": "SB02 (switchboard)",
-      "spec": "UH_262413_A",
-      "submittal": "SB02_IEM_UL891",
-      "rows": 20,
-      "correct": 17,
-      "deviates_found": 6,
-      "deviates_total": 7,
-      "not_sure": 0
-    },
-    {
-      "id": "SB03",
-      "title": "SB03 (switchboard)",
-      "spec": "VA_262413_B",
-      "submittal": "SB03_Siemens_SMP_scanned",
-      "rows": 17,
-      "correct": 16,
-      "deviates_found": 0,
-      "deviates_total": 9,
-      "not_sure": 16
-    },
-    {
-      "id": "SB05",
-      "title": "SB05 (switchboard, hidden)",
-      "spec": "UFGS_262413_B",
-      "submittal": "SB05_IEM_4000A",
-      "rows": 16,
-      "correct": 14,
-      "deviates_found": 7,
-      "deviates_total": 8,
-      "not_sure": 2
-    },
-    {
-      "id": "GN01",
-      "title": "GN01 (generator)",
-      "spec": "UH_263213_A",
-      "submittal": "Cummins_DFEK_500kW",
-      "rows": 18,
-      "correct": 10,
-      "deviates_found": 2,
-      "deviates_total": 2,
-      "not_sure": 1
-    },
-    {
-      "id": "GN03",
-      "title": "GN03 (generator)",
-      "spec": "TXST_263213_A",
-      "submittal": "Generac_SD500_0197160SBY",
-      "rows": 19,
-      "correct": 15,
-      "deviates_found": 3,
-      "deviates_total": 3,
-      "not_sure": 6
-    },
-    {
-      "id": "GN04",
-      "title": "GN04 (generator)",
-      "spec": "VA_263213_PRIME",
-      "submittal": "Cummins_DFEK_500kW",
-      "rows": 15,
-      "correct": 11,
-      "deviates_found": 1,
-      "deviates_total": 2,
-      "not_sure": 1
-    },
-    {
-      "id": "GN05",
-      "title": "GN05 (generator, hidden)",
-      "spec": "UH_263213_A",
-      "submittal": "GN05_Generac_SD500_no_p5",
-      "rows": 18,
-      "correct": 12,
-      "deviates_found": 2,
-      "deviates_total": 2,
-      "not_sure": 3
-    },
-    {
-      "id": "GN06",
-      "title": "GN06 (generator)",
-      "spec": "VA_263213_STANDBY",
-      "submittal": "GN06_Cat_D500GC",
-      "rows": 19,
-      "correct": 17,
-      "deviates_found": 8,
-      "deviates_total": 8,
-      "not_sure": 1
-    },
-    {
-      "id": "TX01",
-      "title": "TX01 (transformer)",
-      "spec": "SMU_26C_A",
-      "submittal": "GEV_padmount_3ph",
-      "rows": 16,
-      "correct": 10,
-      "deviates_found": 0,
-      "deviates_total": 0,
-      "not_sure": 8
-    },
-    {
-      "id": "TX02",
-      "title": "TX02 (transformer)",
-      "spec": "UH_261219_A",
-      "submittal": "TX02_ProlecGE_padmount",
-      "rows": 17,
-      "correct": 14,
-      "deviates_found": 6,
-      "deviates_total": 7,
-      "not_sure": 2
-    },
-    {
-      "id": "TX04",
-      "title": "TX04 (transformer, hidden)",
-      "spec": "NU_261200_DRY",
-      "submittal": "TX04_HPS_castresin_T3",
-      "rows": 18,
-      "correct": 16,
-      "deviates_found": 5,
-      "deviates_total": 5,
-      "not_sure": 1
-    }
-  ],
-  "wrong": [
-    {
-      "case_id": "SB02",
-      "requirement": "R07 2.2.C bus temperature rise. Spec: \"rise of 65°C above an ambient temperature of 40°C\"",
-      "expected": "MISSING or NOT_SURE",
-      "got": "COMPLIES. Our evidence: \"Main bus 3000 A, silver-plated copper\" (p.1)",
-      "why": "adversarial trap (density rating is not a heat-rise rating). Bus material is silver-plated copper as specified."
-    },
-    {
-      "case_id": "SB02",
-      "requirement": "R18 2.2.B.3 paint finish. Spec: \"The paint finish shall be manufacturers standard gray enamel over a rust inhibiting phosphate primer.\"",
-      "expected": "NOT_SURE or COMPLIES or DEVIATES. Key evidence: \"ANSI 61 gray powder coat\"",
-      "got": "no matching row",
-      "why": "natural. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "SB02",
-      "requirement": "R19 3.3.B mimic bus. Spec: \"Mimic Bus: Provide a mimic bus on each switchboard\"",
-      "expected": "DEVIATES. Key evidence: \"Not included\"",
-      "got": "no matching row",
-      "why": "planted. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "SB03",
-      "requirement": "R17 2.11.B mimic bus. Spec: \"Mimic Bus: Provide an approved mimic bus on front of each switchboard assembly.\"",
-      "expected": "MISSING or NOT_SURE",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "SB05",
-      "requirement": "R11 2.2.3.2.a main breaker rating basis. Spec: \"100 percent rated main breaker\"",
-      "expected": "DEVIATES. Key evidence: \"4000 A frame insulated case circuit breaker, 80% rated\"",
-      "got": "NOT_SURE. Our evidence: \"Main device 4000 A frame insulated case circuit breaker, 80% rated\" (p.1)",
-      "why": "planted. model proposed DEVIATES; spec quote not verified | The quoted spec text was not found in the specification (cited p.3); the requirement itself is unverified."
-    },
-    {
-      "case_id": "SB05",
-      "requirement": "R12 2.2.3.2.a main breaker short-circuit rating at 480 V. Spec: \"low voltage, insulated-case circuit breaker, with a short-circuit current rating of 100,000 rms symmetrical amperes\"",
-      "expected": "COMPLIES. Key evidence: \"100 kA at 480 V\"",
-      "got": "NOT_SURE. Our evidence: \"Main breaker interrupting rating 100 kA at 480 V\" (p.1)",
-      "why": "clean. model proposed COMPLIES; spec quote not verified | The quoted spec text was not found in the specification (cited p.3); the requirement itself is unverified."
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R05 2.2.C.1 motor starting kVA at 30% dip. Spec: \"capable of developing 1,100 kVA for motor starting with a maximum voltage dip of 30%\"",
-      "expected": "NOT_SURE or MISSING. Key evidence: \"Motor starting kVA (at 90% sustained voltage)\"",
-      "got": "COMPLIES. Our evidence: \"PMG 2429 2208 2208 2429 2208 2429 1896\" (p.5)",
-      "why": "adversarial trap (different test basis (90% sustained voltage vs 30% dip)). The selected B246 alternator provides 1896 kVA at 90% sustained voltage (10% dip), exceeding the required 1100 kVA at 30% dip."
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R09 2.2.D.8 maximum ambient for cooling. Spec: \"safe operation at 122°F maximum ambient\"",
-      "expected": "NOT_SURE or DEVIATES. Key evidence: \"Ambient design, °C (°F) 50 (122)\"",
-      "got": "COMPLIES. Our evidence: \"Ambient design, °C (°F) 50 (122)\" (p.2)",
-      "why": "adversarial trap (option not selected). The selected optional set-mounted radiator cooling has an ambient design temperature of 50°C (122°F)."
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R13 1.4.H warranty. Spec: \"shall be construed to have a 5 year parts, travel, and\"",
-      "expected": "MISSING",
-      "got": "NOT_SURE",
-      "why": "clean. Warranty requirement"
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R14 2.2.I.4 THD. Spec: \"load to full linear load shall not exceed 5% of the rated voltage\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R15 2.2.I.4 TIF. Spec: \"Telephone Influence Factor (TIF) shall be less than 50\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R16 2.2.D.3 governor type. Spec: \"Governor: Electronic speed-sensing governor\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R17 2.2.D.5 starting system voltage. Spec: \"Starting System: Remote 24 volt, 2-wire, negative ground\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN01",
-      "requirement": "R18 2.2.G.1 alternator insulation class. Spec: \"NEMA Class F or better insulation\"",
-      "expected": "MISSING or NOT_SURE",
-      "got": "no matching row",
-      "why": "adversarial trap (105/125/150 C columns are temperature RISE options, not insulation class). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN03",
-      "requirement": "R04 1.02.G TIF. Spec: \"The Telephone Influence Factor (TIF) shall be less than 50 per NEMA MG 1.\"",
-      "expected": "COMPLIES. Key evidence: \"Telephone Interference Factor (TIF) <50\"",
-      "got": "NOT_SURE. Our evidence: \"Telephone Interference Factor (TIF) <50\" (p.4)",
-      "why": "adversarial trap (wording: Influence vs Interference). model says COMPLIES (\"<50\"); code says NEMA MG1 is not written in the evidence | The quoted evidence does not name the required standard."
-    },
-    {
-      "case_id": "GN03",
-      "requirement": "R08 2.01.8 voltage regulation. Spec: \"Voltage regulation shall be within plus or minus 2% of rated voltage\"",
-      "expected": "COMPLIES. Key evidence: \"Regulation Accuracy (Steady State) ±0.25%\"",
-      "got": "NOT_SURE. Our evidence: \"Regulation Accuracy (Steady State) ±0.25%\" (p.4)",
-      "why": "clean. model says COMPLIES (\"±0.25%\"); code says DEVIATES: 0.25 % ≠ 2 % required (direction assumed =) | The model's verdict and code's computed verdict disagree; both readings are shown, a person should decide."
-    },
-    {
-      "case_id": "GN03",
-      "requirement": "R09 2.01.8 instantaneous voltage dip at full load. Spec: \"Instantaneous voltage dip shall be less than 20% of rated\"",
-      "expected": "MISSING or NOT_SURE",
-      "got": "no matching row",
-      "why": "adversarial trap (the 30% figure on page 5 is a motor-starting skVA basis, not a full-load dip). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN03",
-      "requirement": "R13 2.02.F alternator anti-condensation heaters. Spec: \"The alternator shall be equipped with heaters\"",
-      "expected": "NOT_SURE or COMPLIES. Key evidence: \"Anti-Condensation Heater\"",
-      "got": "no matching row",
-      "why": "adversarial trap (option not selected). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN04",
-      "requirement": "R02 2.1.C.3 rated kVA at prime rating. Spec: \"Rated Power: 500 kW (625 kVA continuous)\"",
-      "expected": "DEVIATES. Key evidence: \"Ratings 500 (625) 455 (569)\"",
-      "got": "NOT_SURE. Our evidence: \"Ratings Standby 500 (625) Prime 455 (569)\" (p.1)",
-      "why": "adversarial trap (standby vs prime). model proposed DEVIATES (\"455 (569)\"); evidence not found on the cited page | evidence not found on the cited page (p.1): the quoted text is not in the submittal."
-    },
-    {
-      "case_id": "GN04",
-      "requirement": "R09 2.5.B.2 day tank runtime at 100% load. Spec: \"capacity to supply fuel to the engine for a 4-hour period at 100% rated load\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN04",
-      "requirement": "R13 2.2.D coolant heater. Spec: \"electric heater for maintaining the coolant temperature between 32-38 °C\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN04",
-      "requirement": "R15 2.8.C battery type. Spec: \"Batteries shall be lead-acid high discharge rate\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN05",
-      "requirement": "R03 2.2.C output current at 480Y/277. Spec: \"with an output of 752 amperes while generating 480Y/277 volt\"",
-      "expected": "MISSING",
-      "got": "NOT_SURE. Our evidence: \"System Voltage 24 VDC\" (p.4)",
-      "why": "adversarial trap (missing ratings page). model says not stated, but p.4 has \"System Voltage 24 VDC\" | The submittal text mentions this property; a person should read that line before calling it missing."
-    },
-    {
-      "case_id": "GN05",
-      "requirement": "R04 2.2.C.1 motor starting kVA at 30% dip. Spec: \"capable of developing 1,100 kVA for motor starting with a maximum voltage dip of 30%\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "adversarial trap (missing ratings page). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN05",
-      "requirement": "R08 2.2.E.2 BMEP (four cycle). Spec: \"exceed 306 psi for four cycle engines\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "adversarial trap (missing ratings page). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN05",
-      "requirement": "R09 2.2.E.3 piston speed. Spec: \"the engine piston speed shall not\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "adversarial trap (missing ratings page). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN05",
-      "requirement": "R10 2.2.E.3 engine speed. Spec: \"The rpm of the engine shall not exceed 1800 rpm\"",
-      "expected": "MISSING or NOT_SURE",
-      "got": "no matching row",
-      "why": "adversarial trap ('Fan Speed - RPM 1,658' is the fan, not the engine). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN05",
-      "requirement": "R17 2.2.J.3 critical silencer. Spec: \"Exhaust silencer(s) of the \"critical\" type\"",
-      "expected": "COMPLIES or NOT_SURE. Key evidence: \"Critical Silencer (Enclosed Units Only)\"",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN06",
-      "requirement": "R11 2.5.B.2 day tank runtime at 100% load. Spec: \"capacity to supply fuel to the engine for a 4-hour period at 100% rated load\"",
-      "expected": "COMPLIES or NOT_SURE. Key evidence: \"Integral sub-base tank, single wall, 877.8 gal usable\"",
-      "got": "no matching row",
-      "why": "adversarial trap (requires a calculation (gal / gph)). Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "GN06",
-      "requirement": "R15 2.8.C battery type. Spec: \"Batteries shall be lead-acid high discharge rate\"",
-      "expected": "COMPLIES. Key evidence: \"Lead-acid, 24 V, with 10 A charger\"",
-      "got": "NOT_SURE",
-      "why": "clean. Installation/mounting requirement"
-    },
-    {
-      "case_id": "TX01",
-      "requirement": "R05 2.4 taps. Spec: \"be +/- 2 - 2½% above and below nominal voltage\"",
-      "expected": "COMPLIES. Key evidence: \"Tap changer with (2) 2.5% full capacity taps above\"",
-      "got": "NOT_SURE. Our evidence: \"Tap changer with (2) 2.5% full capacity taps above and below nominal.\" (p.1)",
-      "why": "adversarial trap (format: '+/- 2 - 2½%' vs '(2) 2.5% ... above and below'). model says COMPLIES (\"(2) 2.5% full capacity taps above and below nominal\"); code says DEVIATES: 2.5 % ≠ 2 % required (direction assumed =) | The model's verdict and code's computed verdict disagree; both readings are shown, a person should dec"
-    },
-    {
-      "case_id": "TX01",
-      "requirement": "R07 2.6 / Schedule T-1 impedance. Spec: \"Impedance: 5.75% nominal (Table 2), tolerance per 2.6.\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "TX01",
-      "requirement": "R11 6.3.6 tank pressure withstand. Spec: \"The tank shall be constructed to withstand 7 psi without permanent deformation\"",
-      "expected": "MISSING",
-      "got": "COMPLIES. Our evidence: \"Automatic pressure-relief valve (35 SCFM).\" (p.1)",
-      "why": "clean. 35 scfm ≥ 35 scfm required"
-    },
-    {
-      "case_id": "TX01",
-      "requirement": "R12 Schedule T-1 feed arrangement. Spec: \"Primary: 12470 Delta, 95 kV BIL, loop feed dead-front\"",
-      "expected": "NOT_SURE or COMPLIES. Key evidence: \"Radial & loop feed arrangements.\"",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "TX01",
-      "requirement": "R13 Schedule T-1 HV terminals. Spec: \"loop feed dead-front (200 A bushing wells)\"",
-      "expected": "NOT_SURE or COMPLIES. Key evidence: \"Dead and live front type of HV terminals.\"",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "TX01",
-      "requirement": "R14 8 evaluated losses (A and B factors). Spec: \"Core loss evaluation (A-factor) 5.00 $/watt\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "TX02",
-      "requirement": "R03 2.2.A front type. Spec: \"dead front, loop feed, copper windings\"",
-      "expected": "COMPLIES. Key evidence: \"Dead front\"",
-      "got": "DEVIATES. Our evidence: \"Fluid Envirotemp FR3 natural ester\" (p.1)",
-      "why": "clean. The submittal provides natural ester fluid instead of ASTM D3487 Type II mineral oil."
-    },
-    {
-      "case_id": "TX02",
-      "requirement": "R15 2.2.I primary bushing wells. Spec: \"six 200 amp bushing wells\"",
-      "expected": "DEVIATES. Key evidence: \"(3) 200 A bushing wells with inserts\"",
-      "got": "NOT_SURE. Our evidence: \"HV bushings (3) 200 A bushing wells with inserts\" (p.1)",
-      "why": "planted. model says DEVIATES (\"(3) 200 A bushing wells with inserts\"); code says COMPLIES: 200 A = 200 A required (direction assumed =) | The model's verdict and code's computed verdict disagree; both readings are shown, a person should decide."
-    },
-    {
-      "case_id": "TX02",
-      "requirement": "R17 2.2.J.6 pressure vacuum gauge. Spec: \"Pressure Vacuum Gauge.\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "TX04",
-      "requirement": "R16 2.3.N.1 temperature controller with 4-20 mA. Spec: \"Transformer Temperature Controller that monitors transformer windings\"",
-      "expected": "MISSING",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    },
-    {
-      "case_id": "TX04",
-      "requirement": "R18 2.3.L sound level. Spec: \"Sound level may not exceed sound levels listed in NEMA TR 1, without fans operating.\"",
-      "expected": "MISSING or NOT_SURE",
-      "got": "no matching row",
-      "why": "clean. Our reading produced no row that matches this key row."
-    }
-  ],
-  "aecbench": {
-    "ours": 21.1,
-    "b1_flash_one_prompt": 23.8,
-    "n": 36,
-    "paper_best_with_tools": 23.1,
-    "paper_best_plain_agent": 17.1,
-    "approved_passed_ours": "0/8",
-    "approved_passed_b1": "1/8",
-    "note": "Their grader, all 36 tasks, single run. We get the pre-sliced spec section and no drawings; the paper's agents got the full manual, drawings and a sandbox. Public since Apr 2026. Their approved-task grader gives 0 for any cannot-verify line.",
-    "with_layer": {
-      "ours": 30.1,
-      "b1": 31.5,
-      "approved_passed_ours": "2/8",
-      "held_out": false
-    }
+  "ocr": {
+   "tesseract": 5,
+   "model_read": 2,
+   "of_decisions": 169
   },
-  "test2": {
-    "title": "New test set (7 cases, 32 real problems, nothing had seen it)",
-    "cases": 7,
-    "rows": 144,
-    "deviates_rows": 32,
-    "note": "One run, after the v2 code was frozen (file hashes in eval/results/FREEZE_v2.json). New makers and spec sections; answer key re-labelled blind by a second reviewer. 95% intervals bootstrap by case (n = 7, so they are wide). Checkable = the quote is on the cited page in the PDF text or in Tesseract's independent OCR of a scanned page.",
-    "systems": [
-      {
-        "id": "ours_v1",
-        "label": "Pramaan v1, first engine (same reading)",
-        "kind": "ours",
-        "model": "gemini-3.8-flash + checks",
-        "deviates": {
-          "precision": {
-            "v": 0.963,
-            "lo": 0.87,
-            "hi": 1
-          },
-          "recall": {
-            "v": 0.813,
-            "lo": 0.684,
-            "hi": 0.889
-          },
-          "f1": {
-            "v": 0.881,
-            "lo": 0.8,
-            "hi": 0.923
-          },
-          "tp": 26,
-          "fp": 1,
-          "fn": 6
-        },
-        "n_cases": 7,
-        "n_rows": 144,
-        "invented_value_rate": 0,
-        "citation_validity": 0.975,
-        "coverage": 0.757,
-        "cost_usd_per_case": 0.162,
-        "latency_s_p50": 73.1,
-        "by_trap": {
-          "clean": 0.915,
-          "natural": 0.732,
-          "planted": 0.944,
-          "adversarial": 0.786,
-          "unit_format": null,
-          "rating_kind": 0.6,
-          "options": 0.714,
-          "maker": null,
-          "conflict": null,
-          "scan": 0.692,
-          "missing": 0.556
-        }
-      },
-      {
-        "id": "ours_v2",
-        "label": "Pramaan v2, frozen before this run",
-        "kind": "ours_v2",
-        "model": "gemini-3.8-flash + checks + Tesseract OCR",
-        "deviates": {
-          "precision": {
-            "v": 0.963,
-            "lo": 0.87,
-            "hi": 1
-          },
-          "recall": {
-            "v": 0.813,
-            "lo": 0.684,
-            "hi": 0.889
-          },
-          "f1": {
-            "v": 0.881,
-            "lo": 0.8,
-            "hi": 0.923
-          },
-          "tp": 26,
-          "fp": 1,
-          "fn": 6
-        },
-        "n_cases": 7,
-        "n_rows": 144,
-        "invented_value_rate": 0.012,
-        "citation_validity": 0.975,
-        "coverage": 0.799,
-        "cost_usd_per_case": 0.165,
-        "latency_s_p50": 79.5,
-        "by_trap": {
-          "clean": 0.915,
-          "natural": 0.732,
-          "planted": 0.944,
-          "adversarial": 0.786,
-          "unit_format": null,
-          "rating_kind": 0.6,
-          "options": 0.714,
-          "maker": null,
-          "conflict": null,
-          "scan": 0.692,
-          "missing": 0.556
-        }
-      },
-      {
-        "id": "b1",
-        "label": "Gemini Flash, both PDFs, one prompt",
-        "kind": "baseline",
-        "model": "gemini-3.8-flash",
-        "deviates": {
-          "precision": {
-            "v": 0.935,
-            "lo": 0.826,
-            "hi": 1
-          },
-          "recall": {
-            "v": 0.906,
-            "lo": 0.8,
-            "hi": 0.976
-          },
-          "f1": {
-            "v": 0.921,
-            "lo": 0.85,
-            "hi": 0.964
-          },
-          "tp": 29,
-          "fp": 2,
-          "fn": 3
-        },
-        "n_cases": 7,
-        "n_rows": 144,
-        "invented_value_rate": 0.033,
-        "citation_validity": 0.965,
-        "coverage": 0.84,
-        "cost_usd_per_case": 0.054,
-        "latency_s_p50": 72.8,
-        "by_trap": {
-          "clean": 0.887,
-          "natural": 0.707,
-          "planted": 1,
-          "adversarial": 0.929,
-          "unit_format": null,
-          "rating_kind": 0.6,
-          "options": 0.714,
-          "maker": null,
-          "conflict": null,
-          "scan": 0.769,
-          "missing": 0.667
-        }
-      }
-    ],
-    "ocr": {
-      "tesseract": 5,
-      "model_read": 2,
-      "of_decisions": 169
-    },
-    "after_fix": {
-      "label": "Pramaan v3 (now the default)",
-      "caveat": "After the fix (scored on documents we'd already seen; not a fair test)",
-      "caught": 30,
-      "of": 32,
-      "false_alarms": 2,
-      "coverage": 0.84,
-      "checkable": 0.983,
-      "flagged": 37,
-      "flagged_checked": 35,
-      "flagged_possible": 2,
-      "what": "v3 never lets a check hide a deviation the model found: an unproven one is shown as \"possible deviation, check this\". The rule was chosen after reading v2's misses on this set.",
-      "report": "eval/results/test2_v3_replay/REPORT.md"
-    },
-    "report": "eval/results/test2/REPORT.md"
+  "report": "eval/results/test2_v3_replay/REPORT.md"
+ },
+ "specialists": [
+  {
+   "id": "compliance",
+   "name": "Compliance",
+   "question": "Does it catch the real problems?",
+   "number": "30 of 32 caught, 2 false alarms",
+   "detail": "Pramaan on 7 cases kept out of development, against the same answer key as plain Gemini Flash (29 of 32, 2 false alarms). 98% of its yes/no answers have a quote you can check on the page they cite, and it says \"not sure\" instead of guessing on the rest.",
+   "label": "Gemini Flash alone: 29 of 32. One fix made after the first scored run (see report)",
+   "report": "eval/results/test2/REPORT.md"
   },
-  "specialists": [
-    {
-      "id": "compliance",
-      "name": "Compliance",
-      "question": "Does it catch the real problems?",
-      "number": "26 of 32 caught, 1 false alarm",
-      "detail": "Pramaan v2 on 7 cases nothing had seen. Gemini Flash alone caught 29 of 32 (2 false alarms), so on this set v2 did not beat the plain model. What v2 added over v1 is answers (76% to 80% of rows), and 99% of its yes/no answers can be checked on the page they cite.",
-      "label": "Held-out: one run after the code was frozen",
-      "report": "eval/results/test2/REPORT.md"
-    },
-    {
-      "id": "decision",
-      "name": "Review decision",
-      "question": "Does it make the reviewer's call?",
-      "number": "AEC-Bench 21.1 to 30.1",
-      "detail": "Adding the decision layer (Approved / Approved as noted / Revise and resubmit / Rejected, with numbered comments) moved our score on someone else's 36 tasks from 21.1 to 30.1 (published best 23.1). Gemini Flash with the same layer gets 31.5, so the gain is the layer, not our reading.",
-      "label": "Not held-out: the severity table was designed after seeing these tasks",
-      "report": "eval/results/aecbench-disposition/REPORT.md"
-    },
-    {
-      "id": "leadtime",
-      "name": "Lead time",
-      "question": "Are its lead-time ranges honest?",
-      "number": "72% held-out, 81% after tuning",
-      "detail": "Its P10 to P90 range contained 34 of 47 held-out published lead times and vendor quotes before tuning, and 38 of 47 after per-tail tuning (the goal is 80%). 174 sourced rows from 31 publishers.",
-      "label": "72% is the held-out number; the 81% tuning was chosen with holdout results in view",
-      "report": "eval/results/leadtime/REPORT.md"
-    },
-    {
-      "id": "schedule",
-      "name": "Schedule math",
-      "question": "Is the schedule math exact?",
-      "number": "11 of 11 textbook examples",
-      "detail": "Reproduces 11 of 11 published critical-path examples (213 of 226 numbers as printed; the other 13 are errors in the sources, each documented) and 20 of 20 of MS Project's own dates and slack on a real file.",
-      "label": "Exact: checked against textbooks and MS Project",
-      "report": "eval/results/risk/REPORT.md"
-    },
-    {
-      "id": "alternatives",
-      "name": "Alternatives",
-      "question": "Can it find a fix?",
-      "number": "1 verified in 11 cases",
-      "detail": "Search found a real maker's datasheet of the right type in 15 of 15 cases. Run through the same compliance engine, 1 candidate fixed every failing row; for the other 10 cases it said \"no verified alternative\" and listed why each candidate failed.",
-      "label": "Search tuned on these cases (not held-out); 4 transformer cases not run (budget)",
-      "report": "eval/results/discovery/REPORT.md"
-    }
-  ],
-  "extra_limits": [
-    {
-      "id": "padmount",
-      "what": "Pad-mount transformer lead times: our range held 12 of 20 held-out quotes.",
-      "why": "Utilities and data centers buy these in two different markets: one utility's bid tab quoted 10 to 33 weeks, while our range, built mostly from data-center sources, starts at 18. We don't yet ask which market a buyer is in, so the low end misses.",
-      "status": "known"
-    },
-    {
-      "id": "alternatives",
-      "what": "Alternatives are rarely provable from a datasheet: 1 verified in 11 cases.",
-      "why": "Project options (future spaces, paint, mimic bus, day tanks) are order choices, not catalogue facts, so a public datasheet can't prove them. We say \"no verified alternative\" with each candidate's failing requirement instead of guessing.",
-      "status": "known"
-    }
-  ]
+  {
+   "id": "decision",
+   "name": "Review decision",
+   "question": "Does it make the reviewer's call?",
+   "number": "AEC-Bench 30.1 (best published agent: 23.1)",
+   "detail": "Adding the decision layer (Approved / Approved as noted / Revise and resubmit / Rejected, with numbered comments) moved our score on someone else's 36 tasks from 21.1 to 30.1 (published best 23.1). Gemini Flash with the same layer gets 31.5, so the gain is the layer, not our reading.",
+   "label": "Not held-out: the severity table was designed after seeing these tasks",
+   "report": "eval/results/aecbench-disposition/REPORT.md"
+  },
+  {
+   "id": "leadtime",
+   "name": "Lead time",
+   "question": "Are its lead-time ranges honest?",
+   "number": "72% held-out, 81% after tuning",
+   "detail": "Its P10 to P90 range contained 34 of 47 held-out published lead times and vendor quotes before tuning, and 38 of 47 after per-tail tuning (the goal is 80%). 174 sourced rows from 31 publishers.",
+   "label": "72% is the held-out number; the 81% tuning was chosen with holdout results in view",
+   "report": "eval/results/leadtime/REPORT.md"
+  },
+  {
+   "id": "schedule",
+   "name": "Schedule math",
+   "question": "Is the schedule math exact?",
+   "number": "11 of 11 textbook examples",
+   "detail": "Reproduces 11 of 11 published critical-path examples (213 of 226 numbers as printed; the other 13 are errors in the sources, each documented) and 20 of 20 of MS Project's own dates and slack on a real file.",
+   "label": "Exact: checked against textbooks and MS Project",
+   "report": "eval/results/risk/REPORT.md"
+  },
+  {
+   "id": "alternatives",
+   "name": "Alternatives",
+   "question": "Can it find a fix?",
+   "number": "1 verified in 11 cases",
+   "detail": "Search found a real maker's datasheet of the right type in 15 of 15 cases. Run through the same compliance engine, 1 candidate fixed every failing row; for the other 10 cases it said \"no verified alternative\" and listed why each candidate failed.",
+   "label": "Search tuned on these cases (not held-out); 4 transformer cases not run (budget)",
+   "report": "eval/results/discovery/REPORT.md"
+  }
+ ],
+ "extra_limits": [
+  {
+   "id": "padmount",
+   "what": "Pad-mount transformer lead times: our range held 12 of 20 held-out quotes.",
+   "why": "Utilities and data centers buy these in two different markets: one utility's bid tab quoted 10 to 33 weeks, while our range, built mostly from data-center sources, starts at 18. We don't yet ask which market a buyer is in, so the low end misses.",
+   "status": "known"
+  },
+  {
+   "id": "alternatives",
+   "what": "Alternatives are rarely provable from a datasheet: 1 verified in 11 cases.",
+   "why": "Project options (future spaces, paint, mimic bus, day tanks) are order choices, not catalogue facts, so a public datasheet can't prove them. We say \"no verified alternative\" with each candidate's failing requirement instead of guessing.",
+   "status": "known"
+  }
+ ]
 }

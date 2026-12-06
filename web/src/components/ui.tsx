@@ -1,4 +1,4 @@
-import { useEffect, useState, type AnchorHTMLAttributes, type MouseEvent, type ReactNode } from "react";
+import { useEffect, useState, type AnchorHTMLAttributes, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from "react";
 import { refs, results, connect } from "../content";
 import { navigate } from "../nav";
 import type { Verdict } from "../types";
@@ -55,7 +55,21 @@ export function Confidence({ value }: { value: number }) {
   );
 }
 
-export function CopyBox({ label, text, multiline = false }: { label: string; text: string; multiline?: boolean }) {
+/** Light syntax colouring for the two languages we show: shell commands and JSON configs. */
+function highlight(code: string, lang: "shell" | "json" | "url"): ReactNode {
+  if (lang === "url") return <span className="tok-str">{code}</span>;
+  if (lang === "json") {
+    return code.split(/("(?:[^"\\]|\\.)*"\s*:?)/g).map((part, i) =>
+      part.startsWith('"') ? <span key={i} className={part.trimEnd().endsWith(":") ? "tok-key" : "tok-str"}>{part}</span> : part);
+  }
+  return code.split(/(\s+)/).map((w, i) =>
+    <span key={i} className={i === 0 ? "tok-cmd" : w.startsWith("-") ? "tok-flag" : /^https?:/.test(w) ? "tok-str" : undefined}>{w}</span>);
+}
+
+export type Snippet = { name: string; file: string; code: string; lang: "shell" | "json" | "url" };
+
+/** Copy button: clipboard icon, says "Copied" for a moment after a click. */
+function CopyButton({ text, label }: { text: string; label: string }) {
   const [copied, setCopied] = useState(false);
   useEffect(() => {
     if (!copied) return;
@@ -63,19 +77,45 @@ export function CopyBox({ label, text, multiline = false }: { label: string; tex
     return () => clearTimeout(t);
   }, [copied]);
   return (
-    <div className="copybox">
-      <span className="copybox__label">{label}</span>
-      <div className="copybox__row">
-        {multiline ? <pre><code>{text}</code></pre> : <code>{text}</code>}
-        <button
-          type="button"
-          className="copybox__button"
-          onClick={() => navigator.clipboard?.writeText(text).then(() => setCopied(true))}
-          aria-label={`${connect.copy}: ${label}`}
-        >
-          <span aria-live="polite">{copied ? connect.copied : connect.copy}</span>
-        </button>
+    <button type="button" className="code__copy" onClick={() => navigator.clipboard?.writeText(text).then(() => setCopied(true))} aria-label={`${connect.copy}: ${label}`}>
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        {copied ? <path d="M5 12l5 5L20 7" /> : <><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></>}
+      </svg>
+      <span aria-live="polite">{copied ? connect.copied : connect.copy}</span>
+    </button>
+  );
+}
+
+/** A dark code block with a file bar and a copy button. Shell lines get a "$" prompt that is not copied. */
+export function CodeBlock({ snippet, tabs, panel }: { snippet: Snippet; tabs?: ReactNode; panel?: HTMLAttributes<HTMLPreElement> }) {
+  return (
+    <div className="code">
+      <div className="code__bar">
+        {tabs ?? <span className="code__file">{snippet.file}</span>}
+        <CopyButton text={snippet.code} label={`${snippet.name}, ${snippet.file}`} />
       </div>
+      {tabs && <div className="code__file code__file--sub">{snippet.file}</div>}
+      <pre tabIndex={0} aria-label={`${snippet.name}: ${snippet.file}`} {...panel}><code>{snippet.lang === "shell" && <span className="tok-prompt" aria-hidden="true">$ </span>}{highlight(snippet.code, snippet.lang)}</code></pre>
     </div>
   );
+}
+
+/** One code block per MCP client, switched by tabs (arrow keys move between tabs). */
+export function CodeTabs({ label, snippets }: { label: string; snippets: Snippet[] }) {
+  const [active, setActive] = useState(0);
+  const move = (e: KeyboardEvent<HTMLDivElement>) => {
+    const step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (!step) return;
+    const next = (active + step + snippets.length) % snippets.length;
+    setActive(next);
+    (e.currentTarget.children[next] as HTMLElement).focus();
+  };
+  const tabs = (
+    <div className="code__tabs" role="tablist" aria-label={label} onKeyDown={move}>
+      {snippets.map((s, i) => (
+        <button key={s.name} type="button" role="tab" id={`client-tab-${i}`} aria-controls="client-panel" aria-selected={i === active} tabIndex={i === active ? 0 : -1} onClick={() => setActive(i)}>{s.name}</button>
+      ))}
+    </div>
+  );
+  return <CodeBlock snippet={snippets[active]} tabs={tabs} panel={{ role: "tabpanel", id: "client-panel", "aria-label": undefined, "aria-labelledby": `client-tab-${active}` }} />;
 }

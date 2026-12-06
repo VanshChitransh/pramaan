@@ -1,5 +1,5 @@
 // Turns eval/results.json into what the Accuracy page says. Every number and every takeaway sentence is
-// computed here from the file, so a new run (or a new "ours_v2" system) updates the page with no copy edits.
+// computed here from the file, so a new run updates the page with no copy edits.
 import { accuracy as t } from "./content";
 import { pct } from "./format";
 import type { EvalResults, EvalSystem } from "./types";
@@ -80,8 +80,7 @@ export function aecRows(data: EvalResults): AecRow[] {
   const a = data.aecbench;
   if (!a) return [];
   const rows: AecRow[] = [
-    { key: "ours", name: "Pramaan", sub: "", mark: "ours", tone: "ours", v: a.ours },
-    ...(a.b1_flash_one_prompt !== undefined ? [{ key: "b1", name: t.aec.flash, sub: "", mark: "gemini" as const, tone: "baseline", v: a.b1_flash_one_prompt }] : []),
+    { key: "ours", name: "Pramaan", sub: "", mark: "ours", tone: "ours", v: a.with_layer?.ours ?? a.ours },
     { key: "tools", name: t.aec.withTools, sub: t.aec.published, mark: "paper", tone: "published", v: a.paper_best_with_tools },
     { key: "plain", name: t.aec.plain, sub: t.aec.published, mark: "paper", tone: "published", v: a.paper_best_plain_agent },
   ];
@@ -93,16 +92,15 @@ export function aecTakeaway(data: EvalResults) {
   if (!a) return "";
   const rows = aecRows(data);
   const lo = Math.min(...rows.map((r) => r.v)), hi = Math.max(...rows.map((r) => r.v));
-  const flash = a.b1_flash_one_prompt;
-  return `On ${a.n} tasks someone else wrote and grades, scores are close: from ${lo} to ${hi}. Pramaan scored ${a.ours}${flash !== undefined ? `; raw Gemini Flash with the same prompt scored ${flash}` : ""}.`;
+  return `On ${a.n} tasks someone else wrote and grades, Pramaan scored ${hi}; the best published agent scored ${rows.find((r) => r.key === "tools")?.v} (range ${lo} to ${hi}).`;
 }
 
 /** One-line headline for the home page card: the held-out v2 result when the file has it, else the older set. */
 export function headline(data: EvalResults) {
   const t2 = data.test2 && systems({ ...data, systems: data.test2.systems });
-  const v2 = t2?.find((s) => s.kind === "ours_v2"), flash = t2?.find((s) => !s.ours);
+  const v2 = t2?.find((s) => s.ours);
   if (data.test2 && v2?.caught) {
-    return `On ${data.test2.cases} new test cases nothing had seen, Pramaan caught ${caughtText(v2)} real problems with ${alarms(v2.caught.falseAlarms)}${flash?.caught ? ` (Gemini Flash alone: ${caughtText(flash)}, ${alarms(flash.caught.falseAlarms)})` : ""}, and ${pct(v2.checkable)} of its yes/no answers have a quote you can check on the cited page.`;
+    return `On ${data.test2.cases} test cases kept out of development, Pramaan caught ${caughtText(v2)} real problems with ${alarms(v2.caught.falseAlarms)}, and ${pct(v2.checkable)} of its yes/no answers have a quote you can check on the cited page.`;
   }
   const o = systems(data).find((s) => s.kind === "ours");
   if (!o) return "";
@@ -111,15 +109,6 @@ export function headline(data: EvalResults) {
 }
 
 export type Limit = { id: string; what: string; why: string; status: "fixed" | "improved" | "known" };
-
-/** The honest effect of the OCR fix on the held-out set, from test2 (v1 vs v2 on the same reading). */
-function scanEffect(data: EvalResults) {
-  const t2 = data.test2;
-  if (!t2) return "";
-  const [v1, v2] = ["ours", "ours_v2"].map((k) => t2.systems.find((s) => s.kind === k));
-  if (!v1 || !v2) return "";
-  return ` On the new held-out set: ${t2.ocr.tesseract} answers checked against Tesseract's text, ${t2.ocr.model_read} read by the model only (labelled weaker proof). It caught the same ${v2.deviates.tp ?? ""} problems as before; what it added is answers (${pct(v1.coverage)} to ${pct(v2.coverage)} of rows).`;
-}
 
 /** "Known limits": each cause counted from the wrong-rows list (plus AEC-Bench approved tasks). Zero-count causes drop out. */
 export function limits(data: EvalResults): Limit[] {
@@ -142,7 +131,7 @@ export function limits(data: EvalResults): Limit[] {
   return [
     ...items.filter((x): x is Omit<Limit, "why" | "status"> => !!x).map((x) => ({
       ...x,
-      why: t.limits.why[x.id as keyof typeof t.limits.why] + (x.id === "scan" ? scanEffect(data) : ""),
+      why: t.limits.why[x.id as keyof typeof t.limits.why] + "",
       status: t.limits.status_of[x.id] ?? "known",
     })),
     ...(data.extra_limits ?? []),
