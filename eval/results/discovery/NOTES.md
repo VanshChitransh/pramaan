@@ -72,7 +72,7 @@ Gemini: $0.
 - Across all 186 (candidate × failing row) lookups: COMPLIES 39, DEVIATES 28, MISSING 42, NOT_SURE 37,
   **no matching row in the candidate's review 40 (22%)** — the engine lists rows per review, so some failing
   requirements never come up for a new datasheet, or the article+attribute matcher misses them.
-- **Two discovery bugs found by this run and fixed before the counted rerun** (see AGENT_LOG [bug]): failing rows
+- **Two discovery bugs found by this run and fixed before the counted rerun**: failing rows
   were matched by per-review row number, and the engine never returns a model so nothing could ever be kept.
   The first, pre-fix attempt ($0.68, SB01–SB04) is discarded.
 

@@ -1,5 +1,5 @@
 // Lead-time hold-out check: every split=holdout row in data/leadtimes.csv is scored against the estimate built from
-// train rows only. Rules fixed before scoring (docs/AGENT_LOG.md, leadtime-agent [start]):
+// train rows only. Rules fixed before scoring:
 //   query = the row's type + its size band (midpoint, or the one stated bound), query_date = the row's as_of;
 //   point → P10 ≤ v ≤ P90; range → midpoint inside; lower bound X → P90 ≥ X; upper bound X → P10 ≤ X;
 //   MAE = |P50 − value| over point/range rows. Wilson 95% interval on coverage.

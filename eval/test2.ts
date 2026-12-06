@@ -141,7 +141,7 @@ async function run() {
 }
 
 /** The first freeze (Gemini-only OCR) was superseded by Tesseract-first OCR before any test2 result was looked at
- *  (docs/AGENT_LOG [refreeze]). The model readings of that run are reused: same primary call, same B1. Only the decision
+ * . The model readings of that run are reused: same primary call, same B1. Only the decision
  *  code differs, so ours_v2 is re-decided from the saved readings. Cost = that reading + the Gemini OCR the run paid;
  *  latency adds the Tesseract time measured here. */
 async function replay2() {

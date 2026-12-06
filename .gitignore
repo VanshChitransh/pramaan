@@ -31,7 +31,6 @@ docs/VIDEO_SCRIPT.md
 docs/learn/
 eng.traineddata
 eval/results/raw_v1_old_engine/
-eval/results/v2_oldset/
 eval/results/FREEZE_v2_superseded_gemini_ocr.json
 eval/results/tune_dev.json
 eval/baselines/claude_manual.md

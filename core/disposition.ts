@@ -2,7 +2,7 @@
 //   per row:  severity = critical | major | minor   (keyword table below; unknown → major, the conservative default)
 //   per item: decision = Approved | Approved as noted | Revise and resubmit | Rejected, with numbered comments
 // Never changes the engine's verdicts: it only reads them (and their already-verified quotes) and decides what they mean
-// for the package. Rules are about attribute WORDS only: no document names, ids or values (see docs/learn/disposition.md).
+// for the package. Rules are about attribute WORDS only: no document names, ids or values.
 import type { ComplianceResult, Finding, Source } from "./schema.js";
 
 export type Severity = "critical" | "major" | "minor";

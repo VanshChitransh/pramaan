@@ -2,7 +2,7 @@
 // Row fields: a=article_ref, attr, op, v=req value, u=unit, sq=spec quote (verbatim from the instantiated spec),
 // ev=expected verdict, sv=expected submittal value, subq=submittal quote (verbatim; omitted for MISSING), sp=page override
 // (only for the rasterized page), trap=clean|natural|planted|adversarial, td=trap detail, amb=ambiguous, alt=other acceptable verdicts, n=notes.
-// Policy for brochures/families (applied consistently, see docs/learn/test-data.md):
+// Policy for brochures/families (applied consistently):
 //   requirement met only by an unselected option -> NOT_SURE;  closed manufacturer list + unlisted maker -> DEVIATES (NOT_SURE accepted);
 //   "or approved equal" + unlisted maker -> NOT_SURE;  value not in the submittal at all -> MISSING.
 import type { Operator, Value, Verdict } from "../../core/schema.ts";

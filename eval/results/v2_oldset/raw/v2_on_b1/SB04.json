@@ -1,0 +1,484 @@
+{
+ "system": "v2_on_b1",
+ "case_id": "SB04",
+ "model": "b1 reading + checks",
+ "rows": [
+  {
+   "article_ref": "2.A",
+   "attribute": "enclosure construction",
+   "verdict": "MISSING",
+   "required_value": "deadfront construction",
+   "spec_quote": "Switchboard shall be deadfront construction",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "The submittal does not explicitly state deadfront construction."
+  },
+  {
+   "article_ref": "2.A",
+   "attribute": "voltage rating",
+   "verdict": "COMPLIES",
+   "required_value": "600",
+   "spec_quote": "rated 600V",
+   "spec_page": 1,
+   "submitted_value": "600 V",
+   "submittal_quote": "Voltage rating 600 V",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "600 V = 600 V required"
+  },
+  {
+   "article_ref": "Drawing E-601",
+   "attribute": "system voltage",
+   "verdict": "COMPLIES",
+   "required_value": "277",
+   "spec_quote": "System: 480/277 volts, three-phase, 4-wire, solidly grounded wye, 60 Hz.",
+   "spec_page": 4,
+   "submitted_value": "480Y/277 V",
+   "submittal_quote": "system 480Y/277 V",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "System operating voltage complies with 480/277 V. [code's own reading, not used to overrule (the spec does not say whether more or less is acceptable): model says COMPLIES (\"480Y/277 V\"); code says DEVIATES: 480Y/277 V ≠ 277 V required (direction assumed =)]"
+  },
+  {
+   "article_ref": "Drawing E-601",
+   "attribute": "system phase and wiring",
+   "verdict": "COMPLIES",
+   "required_value": "4",
+   "spec_quote": "System: 480/277 volts, three-phase, 4-wire, solidly grounded wye, 60 Hz.",
+   "spec_page": 4,
+   "submitted_value": "3 phase, 4 wire",
+   "submittal_quote": "3 phase, 4 wire",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "4-wire = 4-wire required"
+  },
+  {
+   "article_ref": "Drawing E-601",
+   "attribute": "system frequency",
+   "verdict": "MISSING",
+   "required_value": "60 Hz",
+   "spec_quote": "System: 480/277 volts, three-phase, 4-wire, solidly grounded wye, 60 Hz.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "System operating frequency is not specified in the submittal."
+  },
+  {
+   "article_ref": "2.B.1",
+   "attribute": "metering",
+   "verdict": "DEVIATES",
+   "required_value": "Electro Industries Shark meter with MODBUS to BACnet gateway",
+   "spec_quote": "Must be approved Electro Industries Shark meter, with appropriate MODBUS to BACnet gateway.",
+   "spec_page": 1,
+   "submitted_value": "Siemens SENTRON PAC3200",
+   "submittal_quote": "Metering Siemens SENTRON PAC3200",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The submittal provides a Siemens SENTRON PAC3200 meter instead of the required Electro Industries Shark meter with gateway."
+  },
+  {
+   "article_ref": "Drawing E-601",
+   "attribute": "main bus continuous current rating",
+   "verdict": "DEVIATES",
+   "required_value": "2000",
+   "spec_quote": "Main bus: 2000 amperes, copper.",
+   "spec_page": 4,
+   "submitted_value": "1600 A",
+   "submittal_quote": "Main bus continuous rating 1600 A",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "1,600 A < 2,000 A required"
+  },
+  {
+   "article_ref": "2.C.1",
+   "attribute": "bus material",
+   "verdict": "DEVIATES",
+   "required_value": "copper",
+   "spec_quote": "The bus shall be insulated copper",
+   "spec_page": 1,
+   "submitted_value": "Tin-plated aluminum",
+   "submittal_quote": "Bus material Tin-plated aluminum",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The submitted bus material is aluminum rather than the specified copper."
+  },
+  {
+   "article_ref": "2.C.1",
+   "attribute": "bus current density",
+   "verdict": "MISSING",
+   "required_value": "1000A/ in 2",
+   "spec_quote": "with a current density of 1000A/ in 2.",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "Bus current density is not stated in the submittal."
+  },
+  {
+   "article_ref": "2.C.1",
+   "attribute": "bus insulation",
+   "verdict": "DEVIATES",
+   "required_value": "class B (130 degree C) rated material",
+   "spec_quote": "The insulation shall be class B (130 degree C) rated material.",
+   "spec_page": 1,
+   "submitted_value": "Bare (no insulation)",
+   "submittal_quote": "Bus insulation Bare (no insulation)",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The bus is uninsulated, deviating from the class B insulation requirement."
+  },
+  {
+   "article_ref": "2.C.1",
+   "attribute": "bus connections accessibility",
+   "verdict": "DEVIATES",
+   "required_value": "accessible from the rear of the switchboard",
+   "spec_quote": "Bus connections (including the tie bus) shall be accessible from the rear of the switchboard.",
+   "spec_page": 1,
+   "submitted_value": "Front accessible (front connected)",
+   "submittal_quote": "Bus connections Front accessible (front connected)",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "The bus connections are front accessible rather than rear accessible."
+  },
+  {
+   "article_ref": "Drawing E-601",
+   "attribute": "bus bracing / short-circuit rating",
+   "verdict": "COMPLIES",
+   "required_value": "65000",
+   "spec_quote": "Short circuit rating (maximum available fault current): 65,000 amperes RMS symmetrical.",
+   "spec_page": 4,
+   "submitted_value": "65 kA",
+   "submittal_quote": "Bus bracing 65 kA",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "65,000 A ≤ 65,000 A required"
+  },
+  {
+   "article_ref": "2.C.2",
+   "attribute": "ground bus",
+   "verdict": "COMPLIES",
+   "required_value": "ground bus through the length of each section",
+   "spec_quote": "Provide a ground bus through the length of each section of the switchboard.",
+   "spec_page": 1,
+   "submitted_value": "Copper, full length",
+   "submittal_quote": "Ground bus Copper, full length",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Ground bus is provided through the full length as required."
+  },
+  {
+   "article_ref": "2.D",
+   "attribute": "mimic bus",
+   "verdict": "DEVIATES",
+   "required_value": "mimic bus using black laminated plastic strips securely attached on the front panels",
+   "spec_quote": "Designer shall require the manufacturer to provide a mimic bus. Show bussing, connections and devices in single line form using black laminated plastic strips securely attached on the front panels of the switchboard.",
+   "spec_page": 2,
+   "submitted_value": "None",
+   "submittal_quote": "Mimic bus None",
+   "submittal_page": 1,
+   "confidence": 0.74,
+   "note": "No mimic bus is provided."
+  },
+  {
+   "article_ref": "Drawing E-601",
+   "attribute": "main device rating",
+   "verdict": "COMPLIES",
+   "required_value": "2000",
+   "spec_quote": "Main device: 2000 A circuit breaker, individually mounted.",
+   "spec_page": 4,
+   "submitted_value": "2000 A",
+   "submittal_quote": "Main device 2000 A LV power circuit breaker, fixed, panel mounted",
+   "submittal_page": 1,
+   "confidence": 0.95,
+   "note": "2,000 A = 2,000 A required"
+  },
+  {
+   "article_ref": "2.E",
+   "attribute": "main device mounting",
+   "verdict": "DEVIATES",
+   "required_value": "individually mounted and compartmented",
+   "spec_quote": "Main and Tie section devices shall be individually mounted and compartmented.",
+   "spec_page": 2,
+   "submitted_value": "panel mounted",
+   "submittal_quote": "Main device 2000 A LV power circuit breaker, fixed, panel mounted",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "The main device is panel mounted rather than individually mounted and compartmented."
+  },
+  {
+   "article_ref": "2.F",
+   "attribute": "distribution section devices mounting",
+   "verdict": "DEVIATES",
+   "required_value": "individually mounted and compartmented",
+   "spec_quote": "Distribution section devices shall be individually mounted and compartmented.",
+   "spec_page": 2,
+   "submitted_value": "Panel mounted molded case breakers",
+   "submittal_quote": "Branch devices Panel mounted molded case breakers",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "Branch devices are panel mounted instead of individually mounted and compartmented."
+  },
+  {
+   "article_ref": "2.I",
+   "attribute": "future provisions spaces",
+   "verdict": "DEVIATES",
+   "required_value": "15",
+   "spec_quote": "Switchboard shall be designed with future spaces (15% minimum) equipped with breakers and such that the future additions may be readily made in the field.",
+   "spec_page": 2,
+   "submitted_value": "10% equipped spaces",
+   "submittal_quote": "Spaces 10% equipped spaces",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "10 % < 15 % required"
+  },
+  {
+   "article_ref": "3.01.E",
+   "attribute": "breaker manufacturer",
+   "verdict": "COMPLIES",
+   "required_value": "Square D, Siemens Energy, Cutler Hammer or Eaton, or General Electric",
+   "spec_quote": "Acceptable breaker element manufacturers:\n\n 1. Square D\n\n 2. Siemens Energy\n\n 3. Cutler Hammer or Eaton\n\n 4. General Electric",
+   "spec_page": 2,
+   "submitted_value": "Siemens (Sentron)",
+   "submittal_quote": "Breaker manufacturer Siemens (Sentron)",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "Siemens (Sentron) is a listed manufacturer (Siemens Energy)"
+  },
+  {
+   "article_ref": "3.01.G",
+   "attribute": "neutral bus rating",
+   "verdict": "COMPLIES",
+   "required_value": "full capacity rated",
+   "spec_quote": "Neutral bars shall be full capacity rated.",
+   "spec_page": 2,
+   "submitted_value": "100% rated",
+   "submittal_quote": "Neutral 100% rated",
+   "submittal_page": 1,
+   "confidence": 0.75,
+   "note": "100% neutral rating satisfies the full capacity requirement."
+  },
+  {
+   "article_ref": "2.B",
+   "attribute": "The electrical engineer shall use discretion in application of fuses or circuit ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The electrical engineer shall use discretion in application of fuses or circuit breakers in the switchboard.",
+   "spec_page": 1,
+   "note": "Design instruction to the electrical engineer"
+  },
+  {
+   "article_ref": "2.B",
+   "attribute": "Coordinate location of metering requirements with Texas State University staff.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Coordinate location of metering requirements with Texas State University staff.",
+   "spec_page": 1,
+   "note": "Administrative coordination requirement"
+  },
+  {
+   "article_ref": "2.H",
+   "attribute": "Mount switchboard on 4” housekeeping pad",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Mount switchboard on 4” housekeeping pad",
+   "spec_page": 2,
+   "note": "Field installation requirement"
+  },
+  {
+   "article_ref": "3.01.A",
+   "attribute": "Electrical Engineer shall show equipment room layout, drawn to scale, indicating",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Electrical Engineer shall show equipment room layout, drawn to scale, indicating location of equipment and busway routing for interconnection.",
+   "spec_page": 2,
+   "note": "Design/drawing execution requirement for Engineer"
+  },
+  {
+   "article_ref": "3.01.B",
+   "attribute": "Engineer shall label the switchboard consistently on the single-line diagram and",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Engineer shall label the switchboard consistently on the single-line diagram and the room layout indicative of Texas State University-San Marcos’ labeling scheme.",
+   "spec_page": 2,
+   "note": "Design/drawing requirement for Engineer"
+  },
+  {
+   "article_ref": "3.01.C",
+   "attribute": "Single-line diagram shall indicate board size and required short circuit rating.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Single-line diagram shall indicate board size and required short circuit rating.",
+   "spec_page": 2,
+   "note": "Design/drawing requirement for Engineer"
+  },
+  {
+   "article_ref": "3.01.D",
+   "attribute": "Engineer shall furnish a detailed specification indicating detailed control wiri",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Engineer shall furnish a detailed specification indicating detailed control wiring, meter requirements and special construction requirements not outlined in the design standard.",
+   "spec_page": 2,
+   "note": "Design standard direction to Engineer"
+  },
+  {
+   "article_ref": "3.01.F",
+   "attribute": "The insulation shall be class B (130 degree C) rated material.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The insulation shall be class B (130 degree C) rated material.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.F",
+   "attribute": "The insulation shall be class B (130 degree C) rated material.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "The insulation shall be class B (130 degree C) rated material.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.F",
+   "attribute": "Bus connections (including the tie bus) shall be accessible from the rear of the",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Bus connections (including the tie bus) shall be accessible from the rear of the switchboard.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.F",
+   "attribute": "All busing shall be braced for the maximum available fault current.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "All busing shall be braced for the maximum available fault current.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.G.1",
+   "attribute": "Provide a ground bus through the length of each section of the switchboard.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide a ground bus through the length of each section of the switchboard.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.H",
+   "attribute": "Designer shall require the manufacturer to provide a mimic bus.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Designer shall require the manufacturer to provide a mimic bus.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.H",
+   "attribute": "Show bussing, connections and devices in single line form using black laminated ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Show bussing, connections and devices in single line form using black laminated plastic strips securely attached on the front panels of the switchboard.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.I",
+   "attribute": "Main and Tie section devices shall be individually mounted and compartmented.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Main and Tie section devices shall be individually mounted and compartmented.",
+   "spec_page": 2,
+   "note": "PART 3 execution clause"
+  },
+  {
+   "article_ref": "3.01.J",
+   "attribute": "Distribution section devices shall be individually mounted and compartmented.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Distribution section devices shall be individually mounted and compartmented.",
+   "spec_page": 3,
+   "note": "PART 3 execution/design requirement clause"
+  },
+  {
+   "article_ref": "3.01.K",
+   "attribute": "Auxiliary section devices shall be individually mounted and compartmented.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Auxiliary section devices shall be individually mounted and compartmented.",
+   "spec_page": 3,
+   "note": "PART 3 execution/design requirement clause"
+  },
+  {
+   "article_ref": "3.01.L",
+   "attribute": "Mount switchboard on 4” housekeeping pad with suitable angle iron embedded in co",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Mount switchboard on 4” housekeeping pad with suitable angle iron embedded in concrete to allow for proper alignment and anchoring as recommended by the manufacturer.",
+   "spec_page": 3,
+   "note": "PART 3 installation/field work requirement"
+  },
+  {
+   "article_ref": "3.01.L",
+   "attribute": "Mount switchboard on 4” housekeeping pad with suitable angle iron embedded in co",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Mount switchboard on 4” housekeeping pad with suitable angle iron embedded in concrete to allow for proper alignment and anchoring as recommended by the manufacturer.",
+   "spec_page": 3,
+   "note": "PART 3 installation/field work requirement"
+  },
+  {
+   "article_ref": "3.01.M",
+   "attribute": "Future provisions: Switchboard shall be designed with future spaces (15% minimum",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Future provisions: Switchboard shall be designed with future spaces (15% minimum) equipped with breakers and such that the future additions may be readily made in the field.",
+   "spec_page": 3,
+   "note": "PART 3 execution/design requirement clause"
+  },
+  {
+   "article_ref": "3.01.N",
+   "attribute": "Electrical Engineer shall show equipment room layout, drawn to scale, indicating",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Electrical Engineer shall show equipment room layout, drawn to scale, indicating location of equipment and bus way routing for interconnection.",
+   "spec_page": 3,
+   "note": "Engineer design instruction; not checkable on equipment submittal"
+  },
+  {
+   "article_ref": "3.01.O",
+   "attribute": "Engineer shall label the switchboard consistently on the single-line diagram and",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Engineer shall label the switchboard consistently on the single-line diagram and the room layout indicative of Texas State University-San Marcos’ labeling scheme.",
+   "spec_page": 3,
+   "note": "Engineer design instruction; not checkable on equipment submittal"
+  },
+  {
+   "article_ref": "3.01.P",
+   "attribute": "Single-line diagram shall indicate board size and required short circuit rating.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Single-line diagram shall indicate board size and required short circuit rating.",
+   "spec_page": 3,
+   "note": "Engineer design instruction; not checkable on equipment submittal"
+  },
+  {
+   "article_ref": "3.01.Q",
+   "attribute": "Engineer shall furnish a detailed specification indicating detailed control wiri",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Engineer shall furnish a detailed specification indicating detailed control wiring, meter requirements and special construction requirements not outlined in the design standard.",
+   "spec_page": 3,
+   "note": "Engineer design instruction; not checkable on equipment submittal"
+  },
+  {
+   "article_ref": "E-601",
+   "attribute": "Tag: MDS-1 (main distribution switchboard)",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Tag: MDS-1 (main distribution switchboard)",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "E-601",
+   "attribute": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped wi",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped with breakers.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "E-601",
+   "attribute": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped wi",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped with breakers.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  },
+  {
+   "article_ref": "E-601",
+   "attribute": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped wi",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Distribution: (3) 400 A, (6) 225 A circuit breakers, plus 15% spaces\nequipped with breakers.",
+   "spec_page": 4,
+   "note": "needs shop drawings, not a product data sheet"
+  }
+ ],
+ "cost_usd": 0.04724175,
+ "latency_ms": 75754
+}

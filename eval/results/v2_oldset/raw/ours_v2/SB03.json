@@ -1,0 +1,518 @@
+{
+ "system": "ours_v2",
+ "case_id": "SB03",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "2.2.A",
+   "attribute": "accessibility",
+   "verdict": "DEVIATES",
+   "required_value": "rear accessible",
+   "spec_quote": "Type II: Switchboard shall be rear accessible with the following features:",
+   "spec_page": 5,
+   "submitted_value": "Front accessible only",
+   "submittal_quote": "Accessibility\nFront accessible only",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "The specification requires a rear-accessible Type II switchboard, but the submittal specifies front accessible only. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.2.A.1.b",
+   "attribute": "feeder breaker mounting",
+   "verdict": "DEVIATES",
+   "required_value": "Individually mounted and compartmented",
+   "spec_quote": "Feeder breakers: Individually mounted and compartmented.",
+   "spec_page": 5,
+   "submitted_value": "Panel mounted MCCBs",
+   "submittal_quote": "Feeder devices\nPanel mounted MCCBs",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "Feeder circuit breakers are submitted as panel-mounted rather than individually mounted and compartmented. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.3.A",
+   "attribute": "enclosure support type",
+   "verdict": "DEVIATES",
+   "required_value": "free standing",
+   "spec_quote": "Provide a completely enclosed, free standing, steel enclosure not less than the gage required by UL standards.",
+   "spec_page": 5,
+   "submitted_value": "floor mounted, wall supported",
+   "submittal_quote": "Assembly\nSentron SMP, floor mounted, wall supported",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "The specification requires a free-standing enclosure, whereas the submitted switchboard is wall-supported. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.3.C",
+   "attribute": "finish color",
+   "verdict": "COMPLIES",
+   "required_value": "manufacturers standard gray",
+   "spec_quote": "Final finish coat to be the manufacturers standard gray.",
+   "spec_page": 6,
+   "submitted_value": "ANSI 61 gray",
+   "submittal_quote": "Finish\nANSI 61 gray",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "The submitted finish is standard ANSI 61 gray, complying with the requirement for manufacturer standard gray. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.4.A",
+   "attribute": "bus arrangement",
+   "verdict": "COMPLIES",
+   "required_value": "3",
+   "spec_quote": "Buses shall be arranged for 3-phase, 4-wire distribution.",
+   "spec_page": 6,
+   "submitted_value": "3 phase, 4 wire",
+   "submittal_quote": "System\n480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "3-phase = 3-phase required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.4.A",
+   "attribute": "neutral bus capacity",
+   "verdict": "COMPLIES",
+   "required_value": "100",
+   "spec_quote": "Main phase buses (through bus), full size neutral bus, and ground bus shall be full capacity the entire length of the switchboard.",
+   "spec_page": 6,
+   "submitted_value": "100% rated",
+   "submittal_quote": "Neutral\n100% rated",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "100 % = 100 % required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.4.B",
+   "attribute": "bus material",
+   "verdict": "DEVIATES",
+   "required_value": "copper",
+   "spec_quote": "Buses and connections shall be copper.",
+   "spec_page": 6,
+   "submitted_value": "Tin-plated aluminum",
+   "submittal_quote": "Bus material\nTin-plated aluminum",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "The specification mandates copper buses and connections, but tin-plated aluminum is submitted. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.4.E",
+   "attribute": "equipment ground bus bar size",
+   "verdict": "DEVIATES",
+   "required_value": "6 mm by 50 mm (1/4 inch by 2 inch)",
+   "spec_quote": "Provide an uninsulated 6 mm by 50 mm (1/4 inch by 2 inch) copper equipment ground bus bar sized per UL 891 the length of the switchboard and secure at each section.",
+   "spec_page": 6,
+   "submitted_value": "1/4 x 1 in",
+   "submittal_quote": "Ground bus\n1/4 x 1 in copper",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "The submitted copper ground bus is 1 inch wide, failing the required 2-inch width. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.5.A.1",
+   "attribute": "main circuit breaker trip type",
+   "verdict": "DEVIATES",
+   "required_value": "solid-state adjustable trip",
+   "spec_quote": "Circuit breakers shall be the solid-state adjustable trip type.",
+   "spec_page": 6,
+   "submitted_value": "Thermal-magnetic",
+   "submittal_quote": "Main trip unit\nThermal-magnetic",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "The main circuit breaker trip unit is submitted as thermal-magnetic instead of solid-state adjustable trip. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.8.A",
+   "attribute": "SPD standard listing",
+   "verdict": "COMPLIES",
+   "required_value": "UL 1449",
+   "spec_quote": "SPD shall be recognized, listed and tested in accordance with UL 1449.",
+   "spec_page": 8,
+   "submitted_value": "UL 1449 4th Edition",
+   "submittal_quote": "SPD\nIntegral, 160 kA per phase, UL 1449 4th Edition",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "UL 1449 stated in the evidence (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.8.E",
+   "attribute": "SPD mounting",
+   "verdict": "COMPLIES",
+   "required_value": "integrally mounted to the bus bars",
+   "spec_quote": "SPD shall be integrally mounted to the bus bars of the switchboard.",
+   "spec_page": 8,
+   "submitted_value": "Integral",
+   "submittal_quote": "SPD\nIntegral, 160 kA per phase, UL 1449 4th Edition",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "The SPD is submitted as integrally mounted. (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.8.G.1.a",
+   "attribute": "SPD surge current capability per phase",
+   "verdict": "DEVIATES",
+   "required_value": "250000",
+   "spec_quote": "Service Entrance Switchboard 250 kA.",
+   "spec_page": 8,
+   "submitted_value": "160 kA per phase",
+   "submittal_quote": "SPD\nIntegral, 160 kA per phase, UL 1449 4th Edition",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "160,000 A ≠ 250,000 A required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "2.10.A",
+   "attribute": "control wiring wire size and voltage rating",
+   "verdict": "COMPLIES",
+   "required_value": "14",
+   "spec_quote": "Switchboard control wires shall not be less than No. 14 AWG copper 600 volt rated.",
+   "spec_page": 9,
+   "submitted_value": "No. 14 AWG copper, 600 V",
+   "submittal_quote": "Control wiring\nNo. 14 AWG copper, 600 V",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "14 awg ≤ 14 awg required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "system voltage",
+   "verdict": "COMPLIES",
+   "required_value": "480",
+   "spec_quote": "System: 480Y/277 volts, 3-phase, 4-wire, 60 Hz.",
+   "spec_page": 11,
+   "submitted_value": "480Y/277 V",
+   "submittal_quote": "System\n480Y/277 V, 3 phase, 4 wire, 60 Hz",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "480Y/277 V = 480Y/277 V required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "main bus ampere rating",
+   "verdict": "DEVIATES",
+   "required_value": "1600",
+   "spec_quote": "Main bus: 1600 amperes, copper, full-length.",
+   "spec_page": 11,
+   "submitted_value": "1200 A",
+   "submittal_quote": "Main bus rating\n1200 A",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "1,200 A < 1,600 A required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "short-circuit current rating",
+   "verdict": "COMPLIES",
+   "required_value": "65000",
+   "spec_quote": "Short circuit rating: 65,000 amperes RMS symmetrical (available fault current at this location: 58,000 A).",
+   "spec_page": 11,
+   "submitted_value": "65 kA rms symmetrical",
+   "submittal_quote": "Short-circuit rating\n65 kA rms symmetrical",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "65,000 A ≥ 65,000 A required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "main circuit breaker frame rating",
+   "verdict": "DEVIATES",
+   "required_value": "1600",
+   "spec_quote": "Main breaker: 1600 A frame, solid-state adjustable trip.",
+   "spec_page": 11,
+   "submitted_value": "1200 A frame",
+   "submittal_quote": "Main device\n1200 A frame MCCB, individually mounted",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "1,200 A < 1,600 A required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "Schedule",
+   "attribute": "enclosure NEMA rating",
+   "verdict": "COMPLIES",
+   "required_value": "NEMA 1",
+   "spec_quote": "Enclosure: NEMA 1, indoor, free standing.",
+   "spec_page": 11,
+   "submitted_value": "NEMA 1 (EEMAC 1), indoor",
+   "submittal_quote": "Enclosure\nNEMA 1 (EEMAC 1), indoor",
+   "submittal_page": 1,
+   "confidence": 0.6,
+   "note": "NEMA 1 = NEMA 1 required (read from a scanned page: quote checked against independent OCR (Tesseract) of p.1)"
+  },
+  {
+   "article_ref": "1.1.A",
+   "attribute": "This section specifies the furnishing, installation, and connection of\nthe distr",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "This section specifies the furnishing, installation, and connection of\nthe distribution switchboards.",
+   "spec_page": 1,
+   "note": "General scope and execution description; not verifiable on product data"
+  },
+  {
+   "article_ref": "1.3.A",
+   "attribute": "Quality assurance shall be in accordance with Paragraph, QUALIFICATIONS\n(PRODUCT",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Quality assurance shall be in accordance with Paragraph, QUALIFICATIONS\n(PRODUCTS AND SERVICES), in Section 26 05 11, REQUIREMENTS FOR\nELECTRICAL INSTALLATIONS.",
+   "spec_page": 1,
+   "note": "Administrative qualifications requirement referencing another section"
+  },
+  {
+   "article_ref": "1.4.A",
+   "attribute": "Factory Tests shall be required.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Factory Tests shall be required.",
+   "spec_page": 1,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "Factory Tests shall be in accordance with Paragraph, MANUFACTURED\nPRODUCTS in Se",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Factory Tests shall be in accordance with Paragraph, MANUFACTURED\nPRODUCTS in Section 26 05 11, REQUIREMENTS FOR ELECTRICAL\nINSTALLATIONS",
+   "spec_page": 1,
+   "note": "General administrative reference to standard in Section 26 05 11"
+  },
+  {
+   "article_ref": "1.4.C.1",
+   "attribute": "Verify that circuit breaker sizes and types correspond to drawings\nand coordinat",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Verify that circuit breaker sizes and types correspond to drawings\nand coordination study.",
+   "spec_page": 1,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "1.4.C.2",
+   "attribute": "Verify tightness of bolted electrical connections by calibrated\ntorque-wrench me",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Verify tightness of bolted electrical connections by calibrated\ntorque-wrench method in accordance with manufacturer’s published\ndata.",
+   "spec_page": 1,
+   "note": "needs a test report, not a product data sheet"
+  },
+  {
+   "article_ref": "1.4.C.3",
+   "attribute": "Exercise all active components.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Exercise all active components.",
+   "spec_page": 2,
+   "note": "Factory test procedure"
+  },
+  {
+   "article_ref": "1.4.C.4",
+   "attribute": "Perform a dielectric withstand voltage test on each bus section, each phase-to-g",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Perform a dielectric withstand voltage test on each bus section, each phase-to-ground with phases not under test grounded, in accordance with manufacturer’s published data.",
+   "spec_page": 2,
+   "note": "Factory test procedure"
+  },
+  {
+   "article_ref": "1.4.C.5",
+   "attribute": "Perform insulation-resistance tests on control wiring with respect to ground. Ap",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Perform insulation-resistance tests on control wiring with respect to ground. Applied potential shall be 500 volts dc for 300-volt rated cable and 1000 volts dc for 600-volt rated cable",
+   "spec_page": 2,
+   "note": "Factory test procedure"
+  },
+  {
+   "article_ref": "1.4.C.5",
+   "attribute": "Applied potential shall be 500 volts dc for 300-volt rated cable and 1000 volts ",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Applied potential shall be 500 volts dc for 300-volt rated cable and 1000 volts dc for 600-volt rated cable, or as required if solid-state components or control devices cannot tolerate the applied voltage.",
+   "spec_page": 2,
+   "note": "Factory test procedure"
+  },
+  {
+   "article_ref": "1.4.C.6",
+   "attribute": "If applicable, verify correct function of control transfer relays located in the",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "If applicable, verify correct function of control transfer relays located in the switchboard with multiple control power sources.",
+   "spec_page": 2,
+   "note": "Conditional factory test procedure"
+  },
+  {
+   "article_ref": "1.4.C.7",
+   "attribute": "Perform phasing checks on double-ended or dual-source switchboards to insure cor",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Perform phasing checks on double-ended or dual-source switchboards to insure correct bus phasing from each source.",
+   "spec_page": 2,
+   "note": "Factory test procedure"
+  },
+  {
+   "article_ref": "1.5.A.1.a",
+   "attribute": "Sufficient information, clearly presented, shall be included to determine compli",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Sufficient information, clearly presented, shall be included to determine compliance with drawings and specifications.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement"
+  },
+  {
+   "article_ref": "1.5.A.1.b",
+   "attribute": "Include electrical ratings, dimensions, mounting details, materials, required cl",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Include electrical ratings, dimensions, mounting details, materials, required clearances, terminations, weight, temperature rise, wiring and connection diagrams, plan, front, side, and rear elevations, sectional views, bus work, circuit breaker frame sizes, trip and short-circuit rating",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement"
+  },
+  {
+   "article_ref": "1.5.A.1.c",
+   "attribute": "Show the size, ampere-rating, number of bars per phase and neutral in each bus r",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Show the size, ampere-rating, number of bars per phase and neutral in each bus run (horizontal and vertical), bus spacing, equipment ground bus, and bus material.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement"
+  },
+  {
+   "article_ref": "1.5.A.2.a",
+   "attribute": "Submit, simultaneously with the shop drawings, companion copies of complete main",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Submit, simultaneously with the shop drawings, companion copies of complete maintenance and operating manuals including technical data sheets, wiring diagrams, and information for ordering replacement parts.",
+   "spec_page": 2,
+   "note": "Submittal procedural requirement"
+  },
+  {
+   "article_ref": "1.5.A.2.a.1",
+   "attribute": "Wiring diagrams shall have their terminals identified to facilitate installation",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Wiring diagrams shall have their terminals identified to facilitate installation, maintenance, and operation.",
+   "spec_page": 2,
+   "note": "Manual submittal requirement"
+  },
+  {
+   "article_ref": "1.5.A.2.a.2",
+   "attribute": "Wiring diagrams shall indicate internal wiring for each item of equipment and th",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Wiring diagrams shall indicate internal wiring for each item of equipment and the interconnection between the items of equipment.",
+   "spec_page": 3,
+   "note": "Submittal procedure/manual requirement; administrative documentation."
+  },
+  {
+   "article_ref": "1.5.A.2.a.3",
+   "attribute": "Provide a clear and concise description of operation, which gives, in detail, th",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide a clear and concise description of operation, which gives, in detail, the information required to properly operate the equipment.",
+   "spec_page": 3,
+   "note": "Submittal procedure/manual requirement; administrative documentation."
+  },
+  {
+   "article_ref": "1.5.A.2.b",
+   "attribute": "Two weeks prior to final inspection, deliver four copies of the final updated ma",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Two weeks prior to final inspection, deliver four copies of the final updated maintenance and operating manuals to the Resident Engineer/COR.",
+   "spec_page": 3,
+   "note": "Administrative procedure / manual delivery requirement."
+  },
+  {
+   "article_ref": "1.5.A.2.b.6",
+   "attribute": "Furnish manuals in loose-leaf binder or manufacturer's standard binder.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Furnish manuals in loose-leaf binder or manufacturer's standard binder.",
+   "spec_page": 3,
+   "note": "Administrative manual packaging requirement."
+  },
+  {
+   "article_ref": "1.5.A.3.a.1",
+   "attribute": "Certification by the Contractor that the assemblies have been properly installed",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certification by the Contractor that the assemblies have been properly installed, adjusted and tested, including circuit breakers settings.",
+   "spec_page": 3,
+   "note": "Field execution and testing certification requirement."
+  },
+  {
+   "article_ref": "1.5.A.3.a.2",
+   "attribute": "Certified copies of all of the factory design and production tests, field test d",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Certified copies of all of the factory design and production tests, field test data sheets and reports for the assemblies.",
+   "spec_page": 3,
+   "note": "Administrative submittal of test records."
+  },
+  {
+   "article_ref": "1.6.C",
+   "attribute": "PB 2.1-13...............Instructions for Proper Handling, Installation,\nOperatio",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "PB 2.1-13...............Instructions for Proper Handling, Installation,\nOperation, and Maintenance of Switchboards",
+   "spec_page": 4,
+   "note": "needs warranty / administrative documents, not a product data sheet"
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "Switchboards ratings shall not be less than shown on the drawings.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Switchboards ratings shall not be less than shown on the drawings.",
+   "spec_page": 4,
+   "note": "Value defined only as shown on the drawings."
+  },
+  {
+   "article_ref": "2.1.C",
+   "attribute": "Short circuit ratings shall not be less than the available fault\ncurrent.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Short circuit ratings shall not be less than the available fault\ncurrent.",
+   "spec_page": 4,
+   "note": "Available fault current not quantified in specification text on this page."
+  },
+  {
+   "article_ref": "2.1.E",
+   "attribute": "Switchboard dimensions shall not exceed the dimensions shown on the\ndrawings.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Switchboard dimensions shall not exceed the dimensions shown on the\ndrawings.",
+   "spec_page": 4,
+   "note": "Value defined only on the drawings."
+  },
+  {
+   "article_ref": "2.2.A.2",
+   "attribute": "Section alignment: As shown on drawings.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Section alignment: As shown on drawings.",
+   "spec_page": 5,
+   "note": "Value is only as shown on drawings."
+  },
+  {
+   "article_ref": "2.4.C",
+   "attribute": "Torque bolts to the manufacturer's recommended values.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Torque bolts to the manufacturer's recommended values.",
+   "spec_page": 6,
+   "note": "Installation/assembly procedure"
+  },
+  {
+   "article_ref": "2.5.A.1.b",
+   "attribute": "Trip settings shall be as indicated on the drawings.",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Trip settings shall be as indicated on the drawings.",
+   "spec_page": 6,
+   "note": "Value is as indicated on drawings and coordination study"
+  },
+  {
+   "article_ref": "2.6.B.3",
+   "attribute": "Trip settings shall be as indicated on the drawings. Final settings shall be sho",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Trip settings shall be as indicated on the drawings. Final settings shall be shown on the electrical system protective device coordination study.",
+   "spec_page": 8,
+   "note": "Value is as indicated on the drawings and coordination study."
+  },
+  {
+   "article_ref": "2.11.A",
+   "attribute": "Nameplates shall indicate equipment served, spaces, or spares in accordance with",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Nameplates shall indicate equipment served, spaces, or spares in accordance with one line diagram shown on drawings.",
+   "spec_page": 10,
+   "note": "Designations and equipment served are as shown on one line diagram on drawings."
+  },
+  {
+   "article_ref": "2.12.A",
+   "attribute": "Provide buses for the ampere rating as shown on the drawings for the future devi",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Provide buses for the ampere rating as shown on the drawings for the future device.",
+   "spec_page": 10,
+   "note": "Value is only as shown on the drawings for the future device."
+  }
+ ],
+ "cost_usd": 0.054438,
+ "latency_ms": 85768,
+ "meta": {
+  "spec_usd": 0.172662,
+  "summary": {
+   "complies": 9,
+   "deviates": 9,
+   "missing": 0,
+   "not_sure": 0,
+   "coverage": 1
+  },
+  "replay_ms": 53
+ }
+}

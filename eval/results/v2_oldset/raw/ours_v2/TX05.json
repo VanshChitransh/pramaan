@@ -1,0 +1,496 @@
+{
+ "system": "ours_v2",
+ "case_id": "TX05",
+ "model": "gemini-3.8-flash",
+ "rows": [
+  {
+   "article_ref": "1.3.A.1",
+   "attribute": "applicable standard - ANSI C33.4",
+   "verdict": "MISSING",
+   "required_value": "ANSI C33.4",
+   "spec_quote": "1. ANSI C33.4",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "The submittal does not reference compliance with ANSI C33.4."
+  },
+  {
+   "article_ref": "1.3.A.2",
+   "attribute": "applicable standard - ANSI C57.12",
+   "verdict": "MISSING",
+   "required_value": "ANSI C57.12",
+   "spec_quote": "2. ANSI C57.12",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "The submittal does not reference compliance with ANSI C57.12."
+  },
+  {
+   "article_ref": "1.3.A.3",
+   "attribute": "applicable standard - ANSI C89.2",
+   "verdict": "MISSING",
+   "required_value": "ANSI C89.2",
+   "spec_quote": "3. ANSI C89.2",
+   "spec_page": 1,
+   "confidence": 0.85,
+   "note": "The submittal does not reference compliance with ANSI C89.2."
+  },
+  {
+   "article_ref": "1.4.A",
+   "attribute": "manufacturer",
+   "verdict": "DEVIATES",
+   "required_value": "Cooper Power, General Electric Company, or Square D Company",
+   "spec_quote": "Manufacturers: Provide products complying with these Specifications and produced by one of the following:\n1. Cooper Power\n2. General Electric Company\n3. Square D Company",
+   "spec_page": 1,
+   "submitted_value": "ABB",
+   "submittal_quote": "ABB is a major transformer manufacturer throughout the world and offers both liquid-filled and dry-type transformers",
+   "submittal_page": 1,
+   "confidence": 0.93,
+   "note": "ABB is not among the listed manufacturers (Cooper Power, General Electric Company, Square D Company) and the spec allows no equal"
+  },
+  {
+   "article_ref": "1.4.B",
+   "attribute": "UL listing",
+   "verdict": "MISSING",
+   "required_value": "UL labeled",
+   "spec_quote": "UL Label: All transformers shall be UL labeled.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not state that the transformer is UL labeled."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "transformer type",
+   "verdict": "COMPLIES",
+   "required_value": "oil-filled pad mounted transformer",
+   "spec_quote": "Provide an oil-filled pad mounted transformer, dead front, loop feed, copper windings for building service.",
+   "spec_page": 2,
+   "submitted_value": "Medium distribution transformer (Liquid Filled, MDT, Pole-mounted, Ground-mounted, pad-mounted, substation)",
+   "submittal_quote": "Medium distribution transformer (Liquid Filled, MDT, Pole-mounted, Ground-mounted, pad-mounted, substation)",
+   "submittal_page": 4,
+   "confidence": 0.72,
+   "note": "The submittal product line includes liquid-filled pad-mounted distribution transformers."
+  },
+  {
+   "article_ref": "2.2.A",
+   "attribute": "front construction",
+   "verdict": "MISSING",
+   "required_value": "dead front",
+   "spec_quote": "Provide an oil-filled pad mounted transformer, dead front, loop feed, copper windings for building service.",
+   "spec_page": 2,
+   "confidence": 0.83,
+   "note": "The submittal does not state that the transformer is constructed as dead front."
+  },
+  {
+   "article_ref": "2.2.A.1",
+   "attribute": "phase",
+   "verdict": "COMPLIES",
+   "required_value": "3",
+   "spec_quote": "1. Three phase.",
+   "spec_page": 2,
+   "submitted_value": "three-phase",
+   "submittal_quote": "The transformers are three-phase, oil-immersed hermetically sealed, adaptable for pole-mounting or assembly in substations.",
+   "submittal_page": 4,
+   "confidence": 0.93,
+   "note": "3-phase = 3-phase required"
+  },
+  {
+   "article_ref": "2.2.A.2",
+   "attribute": "cooling class",
+   "verdict": "NOT_SURE",
+   "required_value": "Oil-immersed, self-cooled",
+   "spec_quote": "2. Oil-immersed, self-cooled.",
+   "spec_page": 2,
+   "submitted_value": "oil-immersed hermetically sealed",
+   "submittal_quote": "The transformers are three-phase, oil-immersed hermetically sealed, adaptable for pole-mounting or assembly in substations.",
+   "submittal_page": 4,
+   "confidence": 0,
+   "note": "The catalog states oil-immersed but does not confirm self-cooled rating details. | The catalog states oil-immersed but does not confirm self-cooled rating details."
+  },
+  {
+   "article_ref": "2.2.A.3",
+   "attribute": "frequency",
+   "verdict": "MISSING",
+   "required_value": "60 Hz",
+   "spec_quote": "3. 60 Hz.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not state the operating frequency."
+  },
+  {
+   "article_ref": "2.2.A.4",
+   "attribute": "temperature rise",
+   "verdict": "MISSING",
+   "required_value": "65 deg C rise",
+   "spec_quote": "4. 65o C rise.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not state the temperature rise rating."
+  },
+  {
+   "article_ref": "2.2.A.5",
+   "attribute": "power rating",
+   "verdict": "NOT_SURE",
+   "required_value": "1500 kVA",
+   "spec_quote": "5. Refer to riser for transformer kVA ratings (1500 kVA, see schedule).",
+   "spec_page": 2,
+   "submitted_value": "range from 316 up to 2499 kVA",
+   "submittal_quote": "Primary voltage Up to 36 kV; range from 316 up to 2499 kVA",
+   "submittal_page": 4,
+   "confidence": 0,
+   "note": "The catalog shows a broad range from 316 up to 2499 kVA without specifying or confirming the specific 1500 kVA rating required. | The catalog shows a broad range from 316 up to 2499 kVA without specifying or confirming the specific 1500 kVA rating required."
+  },
+  {
+   "article_ref": "2.2.A.6",
+   "attribute": "primary voltage",
+   "verdict": "NOT_SURE",
+   "required_value": "12,500 volts, delta",
+   "spec_quote": "6. Voltage 12,500 volts, delta primary (verify campus distribution voltage prior to ordering).",
+   "spec_page": 2,
+   "submitted_value": "Primary voltage Up to 36 kV",
+   "submittal_quote": "Primary voltage Up to 36 kV; range from 316 up to 2499 kVA",
+   "submittal_page": 4,
+   "confidence": 0,
+   "note": "The catalog lists primary voltage up to 36 kV as a range but does not indicate the required 12,500 V delta configuration. | The catalog lists primary voltage up to 36 kV as a range but does not indicate the required 12,500 V delta configuration."
+  },
+  {
+   "article_ref": "2.2.A.7",
+   "attribute": "feed configuration",
+   "verdict": "MISSING",
+   "required_value": "Loop feed",
+   "spec_quote": "7. Loop feed.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not state that the transformer is loop feed."
+  },
+  {
+   "article_ref": "2.2.A.8",
+   "attribute": "tap configuration",
+   "verdict": "MISSING",
+   "required_value": "Two 2-1/2% taps above and two 2-1/2% taps below rated voltage",
+   "spec_quote": "8. Two 2-1/2% taps above and two 2-1/2% taps below rated voltage.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not indicate the required 2-1/2% tap arrangement."
+  },
+  {
+   "article_ref": "2.2.A.9",
+   "attribute": "secondary voltage",
+   "verdict": "NOT_SURE",
+   "required_value": "277/480 volts wye",
+   "spec_quote": "9. 277/480 volts wye secondary.",
+   "spec_page": 2,
+   "submitted_value": "low voltage for energy distribution",
+   "submittal_quote": "Medium distribution transformers are used to step down three-phase high voltage to low voltage for energy distribution",
+   "submittal_page": 4,
+   "confidence": 0,
+   "note": "The submittal mentions stepping down to low voltage but does not state the 277/480 V wye rating. | The submittal mentions stepping down to low voltage but does not state the 277/480 V wye rating."
+  },
+  {
+   "article_ref": "2.2.A.10",
+   "attribute": "winding material",
+   "verdict": "MISSING",
+   "required_value": "Copper",
+   "spec_quote": "10. Copper windings.",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not specify copper windings for the liquid-filled pad-mounted transformer."
+  },
+  {
+   "article_ref": "2.2.A.11",
+   "attribute": "primary basic impulse insulation level (BIL)",
+   "verdict": "MISSING",
+   "required_value": "95 kV BIL",
+   "spec_quote": "11. 95 KV BIL primary",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not provide the primary BIL rating."
+  },
+  {
+   "article_ref": "2.2.A.12",
+   "attribute": "secondary basic impulse insulation level (BIL)",
+   "verdict": "MISSING",
+   "required_value": "30 kV BIL",
+   "spec_quote": "12. 30 KV BIL secondary",
+   "spec_page": 2,
+   "confidence": 0.85,
+   "note": "The submittal does not provide the secondary BIL rating."
+  },
+  {
+   "article_ref": "2.2.A.13",
+   "attribute": "insulating fluid standard",
+   "verdict": "MISSING",
+   "required_value": "ASTM D3487, Type II virgin hydrocarbon mineral oil",
+   "spec_quote": "13. Mineral Oil. The transformer tank shall be filled with new virgin hydrocarbon\nspecifically manufactured for electrical insulating oil that has been tested and\ncertified to meet ASTM D3487, Type II.",
+   "spec_page": 3,
+   "confidence": 0.85,
+   "note": "The submittal states oil-immersed but does not provide certification to ASTM D3487 Type II."
+  },
+  {
+   "article_ref": "2.2.A.15",
+   "attribute": "insulation system class",
+   "verdict": "MISSING",
+   "required_value": "120 Degrees Insulation class 65 deg C rise over 30 deg AVG - 40 deg C max ambient",
+   "spec_quote": "15. 120 Degrees Insulation class 65o C rise over 30o AVG – 40o C max ambient",
+   "spec_page": 3,
+   "confidence": 0.85,
+   "note": "The submittal does not state the insulation class or rated ambient temperature."
+  },
+  {
+   "article_ref": "2.2.A.16",
+   "attribute": "lightning arrestor rating",
+   "verdict": "MISSING",
+   "required_value": "10 kV",
+   "spec_quote": "16. Lightning Arrestors: Provide transformers with 10 KV primary side lightning\narrestors.",
+   "spec_page": 3,
+   "confidence": 0.85,
+   "note": "The submittal does not indicate provision of 10 kV primary lightning arrestors."
+  },
+  {
+   "article_ref": "2.2.B",
+   "attribute": "applicable standard - ANSI C57.12.26",
+   "verdict": "MISSING",
+   "required_value": "ANSI Standard C57.12.26",
+   "spec_quote": "Standards: Units shall be constructed in accordance with ANSI Standard C57.12.26 (dead\nfront) (latest revision).",
+   "spec_page": 3,
+   "confidence": 0.85,
+   "note": "The submittal does not reference compliance with ANSI C57.12.26."
+  },
+  {
+   "article_ref": "2.2.B.3",
+   "attribute": "applicable test standard - ANSI C57.12.90",
+   "verdict": "MISSING",
+   "required_value": "C57.12.90 (IEEE Standard 262)",
+   "spec_quote": "3. Test Code, C57.12.90 (IEEE Standard 262) (latest revision).",
+   "spec_page": 3,
+   "confidence": 0.85,
+   "note": "The submittal does not reference testing to ANSI C57.12.90."
+  },
+  {
+   "article_ref": "2.2.G",
+   "attribute": "tank construction",
+   "verdict": "NOT_SURE",
+   "required_value": "Sealed-tank construction with welded main cover and bolted tamper-resistant handhole",
+   "spec_quote": "Transformer tank shall be sealed-tank construction with a welded main cover. A bolted\ntamper-resistant handhole shall be provided in the tank cover for access to internal\nconnections.",
+   "spec_page": 3,
+   "submitted_value": "hermetically sealed",
+   "submittal_quote": "The transformers are three-phase, oil-immersed hermetically sealed, adaptable for pole-mounting or assembly in substations.",
+   "submittal_page": 4,
+   "confidence": 0,
+   "note": "The submittal notes hermetically sealed units but does not confirm welded cover or bolted tamper-resistant handhole. | The submittal notes hermetically sealed units but does not confirm welded cover or bolted tamper-resistant handhole."
+  },
+  {
+   "article_ref": "2.2.G",
+   "attribute": "tank ground connections",
+   "verdict": "MISSING",
+   "required_value": "Two transformer tank ground connections designed to allow a NEMA two-hole pad to be attached",
+   "spec_quote": "There shall be two transformer tank ground connections\ndesigned to allow a NEMA two-hole pad to be attached.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not mention the tank ground connections or NEMA two-hole pads."
+  },
+  {
+   "article_ref": "2.2.H",
+   "attribute": "low-voltage bushings",
+   "verdict": "DEVIATES",
+   "required_value": "Tin plated copper, spade-type with 9/16 inch holes spaced on 1-3/4 inch centers",
+   "spec_quote": "Low-voltage bushings hall be tinned plated copper, spade-type with 9/16 inch holes\nspaced on 1-3/4 inch centers in accordance with the Latest Revisions of ANSI.",
+   "spec_page": 4,
+   "submitted_value": "standard threaded connection",
+   "submittal_quote": "The ABB low voltage bushings are designed for use on pad or surface mounted distribution transformers. They serve to terminate the transformer’s internal low voltage leads at the tank wall and to provide a standard threaded connection",
+   "submittal_page": 2,
+   "confidence": 0.74,
+   "note": "The submittal states the low voltage bushings provide a threaded connection rather than tin plated copper spade-type bushings with 9/16 inch holes on 1-3/4 inch centers."
+  },
+  {
+   "article_ref": "2.2.I",
+   "attribute": "primary bushing wells standard",
+   "verdict": "NOT_SURE",
+   "required_value": "Six 200 amp bushing wells in accordance with ANSI Standard 386",
+   "spec_quote": "The incoming primary section shall be equipped with six 200 amp bushing wells in\naccordance with ANSI Standard 386 (dead front). Bushing wells shall be provided with\nparking stands.",
+   "spec_page": 4,
+   "submitted_value": "ANSI/IEEE 386-1995 Standards",
+   "submittal_quote": "The ABB High Voltage Bushing Well is designed for use in pad or surface mounted transformers. It is designed to terminate the leads from the primary winding at the tank wall and to mate with all bushing inserts meeting the applicable ANSI/IEEE 386-1995",
+   "submittal_page": 2,
+   "confidence": 0,
+   "note": "Bushing wells meet ANSI/IEEE 386, but quantity of six, 200 A rating, and parking stands are not confirmed. | Bushing wells meet ANSI/IEEE 386, but quantity of six, 200 A rating, and parking stands are not confirmed."
+  },
+  {
+   "article_ref": "2.2.J.1",
+   "attribute": "filling provision",
+   "verdict": "MISSING",
+   "required_value": "One inch (1 inch) filling provision",
+   "spec_quote": "1. One inch (1 inch) filling provision.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not state a 1-inch filling provision."
+  },
+  {
+   "article_ref": "2.2.J.2",
+   "attribute": "drain provision",
+   "verdict": "MISSING",
+   "required_value": "One inch (1 inch) drain provision",
+   "spec_quote": "2. One inch (1 inch) drain provision.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not state a 1-inch drain provision."
+  },
+  {
+   "article_ref": "2.2.J.3",
+   "attribute": "liquid-level indicator",
+   "verdict": "MISSING",
+   "required_value": "Liquid-level indication",
+   "spec_quote": "3. Liquid-level indication.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not state a liquid-level indicator."
+  },
+  {
+   "article_ref": "2.2.J.4",
+   "attribute": "thermometer",
+   "verdict": "MISSING",
+   "required_value": "Dial Type Thermometer",
+   "spec_quote": "4. Dial Type Thermometer.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not indicate a dial type thermometer."
+  },
+  {
+   "article_ref": "2.2.J.5",
+   "attribute": "pressure relief valve",
+   "verdict": "MISSING",
+   "required_value": "Pressure Relief valve",
+   "spec_quote": "5. Pressure Relief valve.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not mention a pressure relief valve."
+  },
+  {
+   "article_ref": "2.2.J.6",
+   "attribute": "pressure vacuum gauge",
+   "verdict": "MISSING",
+   "required_value": "Pressure Vacuum Gauge",
+   "spec_quote": "6. Pressure Vacuum Gauge.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not mention a pressure vacuum gauge."
+  },
+  {
+   "article_ref": "2.2.J.7",
+   "attribute": "undercoating",
+   "verdict": "MISSING",
+   "required_value": "Protective Undercoating",
+   "spec_quote": "7. Protective Undercoating.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal mentions optional hot dip zinc coating but does not mention protective undercoating."
+  },
+  {
+   "article_ref": "2.2.J.8",
+   "attribute": "compartment hardware",
+   "verdict": "MISSING",
+   "required_value": "LV/HV pentahead bolts",
+   "spec_quote": "8. LV/HV pentahead bolts.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not mention LV/HV pentahead bolts."
+  },
+  {
+   "article_ref": "2.2.J.9",
+   "attribute": "nitrogen port",
+   "verdict": "MISSING",
+   "required_value": "Port for nitrogen addition while transformer is still energized",
+   "spec_quote": "9. Port for nitrogen addition while transformer is still energized.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not mention a port for nitrogen addition."
+  },
+  {
+   "article_ref": "2.2.J.10",
+   "attribute": "oil sample valves",
+   "verdict": "MISSING",
+   "required_value": "Tubing and transformer oil sample valves to allow sample without opening or de-energizing",
+   "spec_quote": "10. Tubing and transformer oil sample valves shall be provided to allow for a\ntransformer oil sample to be taken without opening or de-energizing the pad mount\ntransformer.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not indicate oil sample valves and tubing for sampling without de-energizing."
+  },
+  {
+   "article_ref": "2.2.K",
+   "attribute": "tap changer operation",
+   "verdict": "NOT_SURE",
+   "required_value": "De-energized operation, externally operable with hot stick requiring at least two operator actions",
+   "spec_quote": "The tap changer control is for de-energized operation only and must be\nexternally operable with a hot stick and required at least two operator actions to\nchange\ntaps.",
+   "spec_page": 4,
+   "submitted_value": "de-energised tap-changers",
+   "submittal_quote": "On-load tap changers and motor-drive mechanisms, de-energised tap-changers",
+   "submittal_page": 2,
+   "confidence": 0,
+   "note": "The catalog lists de-energised tap-changers but does not specify hot stick operability or the requirement for two operator actions. | The catalog lists de-energised tap-changers but does not specify hot stick operability or the requirement for two operator actions."
+  },
+  {
+   "article_ref": "2.2.L",
+   "attribute": "lightning arrestor connection",
+   "verdict": "MISSING",
+   "required_value": "Connected with load break elbows to outgoing bushings",
+   "spec_quote": "Provide transformers with 10 KV primary side lightning arrestors\nconnected with load break elbows to the outgoing bushings.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not mention lightning arrestors connected with load break elbows."
+  },
+  {
+   "article_ref": "2.2.M",
+   "attribute": "factory testing",
+   "verdict": "MISSING",
+   "required_value": "Factory-tested in accordance with ANSI Test Code C57.12.90",
+   "spec_quote": "Pad-mounted transformers shall be factory-tested in accordance with ANSI Test\nCode C57.12.90, latest edition.",
+   "spec_page": 4,
+   "confidence": 0.85,
+   "note": "The submittal does not specify factory testing to ANSI C57.12.90."
+  },
+  {
+   "article_ref": "1.2.A",
+   "attribute": "Work Included: Provide transformer work as shown, scheduled, indicated, and as s",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Work Included: Provide transformer work as shown, scheduled, indicated, and as specified.",
+   "spec_page": 1,
+   "note": "General scope provision referring to drawings/schedules"
+  },
+  {
+   "article_ref": "1.5.A",
+   "attribute": "Shop Drawing submittals shall include, but not be limited to, the following:",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Shop Drawing submittals shall include, but not be limited to, the following:",
+   "spec_page": 2,
+   "note": "Submittal procedure / administrative requirement"
+  },
+  {
+   "article_ref": "1.6.A",
+   "attribute": "Store transformers in a clean and dry space and protect from weather. Handle tra",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Store transformers in a clean and dry space and protect from weather. Handle transformers carefully to avoid damage to material components, enclosure and finish.",
+   "spec_page": 2,
+   "note": "Storage, delivery, and handling requirement"
+  },
+  {
+   "article_ref": "2.2.A.14",
+   "attribute": "Transformer overcurrent protection shall be reviewed and approved by Engineer; o",
+   "verdict": "NOT_CHECKABLE",
+   "spec_quote": "Transformer overcurrent protection shall be reviewed and approved by Engineer; option selection for a fused or non-fused to be decided during Project design.",
+   "spec_page": 3,
+   "note": "Design decision to be decided during Project design and approved by Engineer."
+  }
+ ],
+ "cost_usd": 0.034458,
+ "latency_ms": 56743,
+ "meta": {
+  "spec_usd": 0.08042625,
+  "summary": {
+   "complies": 2,
+   "deviates": 2,
+   "missing": 30,
+   "not_sure": 7,
+   "coverage": 0.83
+  },
+  "manufacturer": "ABB",
+  "replay_ms": 34
+ }
+}

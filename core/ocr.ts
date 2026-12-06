@@ -41,7 +41,7 @@ async function tesseractPages(pdf: LoadedPdf, pages: number[]): Promise<Map<numb
       const imgs = await extractImages(doc, p);
       const big = imgs.sort((a, b) => b.width * b.height - a.width * a.height)[0];
       if (!big) continue;
-      // Tesseract wants ~300 dpi; low-res scans (100-150 dpi) read far better upscaled 2x (measured: docs/AGENT_LOG [ocr])
+      // Tesseract wants ~300 dpi; low-res scans (100-150 dpi) read far better upscaled 2x (measured on our scanned test cases)
       const dpi = big.width / Math.max(1, big.bounds.width / 72);
       out.set(p, (await worker.recognize(grayPng(big.data, big.width, big.height, dpi < 200 ? 2 : 1))).data.text);
     }

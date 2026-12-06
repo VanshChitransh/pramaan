@@ -6,7 +6,7 @@ Goal: run the Pramaan compliance engine on AEC-Bench submittal-review instances 
 
 Already built: `data/aecbench/load.ts`, which provides `listInstances()`, `loadGt()`, `parseJsonl()` and `scoreTheirs()` (a line-by-line TS port of both `tests/test.sh` variants), plus `load.test.ts`. Triage and per-instance evidence are in `TRIAGE.md`, `selected.json` and `notes/<id>.md`.
 
-## 0. Rules (from BUILD_CONTEXT, applied here)
+## 0. Rules
 - **Never run their `test.sh`, Dockerfiles or Python.** Use `scoreTheirs()`. If you doubt the port, read `raw/.../tests/test.sh` and add a case to `load.test.ts`.
 - **AEC-Bench is a held-out test set.** Do not tune prompts, rules or unit tables while looking at these instances' outputs. Develop on our own cases (`data/cases/`). Run AEC-Bench once per engine version, and log every run (engine git SHA, model id, date, cost) in `eval/results/aecbench-<date>.json`. If you change the engine after looking at failures, say so in the results file and the README. This is exactly what Triora-style judges will ask about.
 - **No per-instance code paths.** No hardcoded clause numbers, keyword lists or product names. The adapter must not read `gt.json` before producing output.

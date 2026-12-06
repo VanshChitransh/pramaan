@@ -15,7 +15,7 @@ export interface LedgerEntry {
   tokens_out: number;  // for Gemini this includes thinking tokens (billed as output)
 }
 
-/** Hard caps in USD. Only Vansh can raise these (BUILD_CONTEXT §8). */
+/** Hard caps in USD. Only Vansh can raise these. */
 export const CAPS: Record<Provider, number> = { gemini: 25.0, exa: 3.0 };
 
 // ponytail: on Vercel the filesystem is read-only except /tmp, and /tmp is per-instance and ephemeral,

@@ -6,7 +6,7 @@ import { apiKey } from "./keys.js";
 import { assertBudget, BudgetExceededError, geminiCost, record } from "./spend.js";
 
 /**
- * Default model ids (chosen 2026-12-04 from the live models.list + pricing page; see docs/AGENT_LOG.md).
+ * Default model ids (chosen 2026-12-04 from the live models.list + pricing page).
  * flash = pipeline: "most intelligent Flash model", $0.75/$3.75 per 1M through 2026-12-31.
  * pro   = baseline: "most capable reasoning model", $4/$20 per 1M — used only for the comparison runs.
  */

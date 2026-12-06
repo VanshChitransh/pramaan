@@ -1,5 +1,5 @@
 // Eval core: one row format for every system, the key↔row matching rule, metrics, bootstrap CIs.
-// Every system (ours, regex, raw Gemini, raw Claude) is scored by THIS file with the same rules (docs/learn/eval.md).
+// Every system (ours, regex, raw Gemini, raw Claude) is scored by THIS file with the same rules.
 import { existsSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";

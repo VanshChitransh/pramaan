@@ -1,5 +1,5 @@
 // Compliance engine: spec PDF + submittal PDF → one Finding per atomic requirement.
-// Principle: THE MODEL PROPOSES, CODE VERIFIES AND CAN VETO (docs/learn/compliance-engine.md).
+// Principle: THE MODEL PROPOSES, CODE VERIFIES AND CAN VETO.
 //   1. primary reading: one model pass sees both PDFs and proposes a verdict per requirement, with quotes + pages
 //   2. quote gate: every spec and submittal quote must be on its page; a C/D whose evidence is not there → NOT_SURE
 //   3. code re-check: when both values parse as the same quantity, code computes the verdict; disagreement → NOT_SURE
@@ -419,7 +419,7 @@ export async function checkCompliance(input: CheckInput): Promise<ComplianceResu
   const t0 = performance.now();
   const o = input.options ?? {};
   const tau = o.notSureBelow ?? TAU_DEFAULT;
-  const asym = o.asymmetricVeto ?? true; // v3 default (replay evidence: docs/AGENT_LOG [v3]); false = v2 behaviour
+  const asym = o.asymmetricVeto ?? true; // v3 default (replay evidence: eval/results/test2_v3_replay); false = v2 behaviour
   const cost: Cost = { usd: 0 };
 
   const [spec0, sub0] = await Promise.all([

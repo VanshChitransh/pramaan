@@ -1,6 +1,5 @@
-// Shared data format for every Pramaan module (source of truth; mirrors BUILD_CONTEXT §6).
+// Shared data format for every Pramaan module (source of truth).
 // Each zod schema validates at trust boundaries (API input, LLM output, files); the TS type is inferred from it.
-// Refinements vs §6 are listed in docs/AGENT_LOG.md under "Schema changes".
 import { z } from "zod";
 
 // ---------- building blocks ----------

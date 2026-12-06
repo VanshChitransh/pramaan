@@ -186,7 +186,7 @@ New source-type weights (judgment, same for every item): `manufacturer_rep 0.9, 
 
 Train publishers per type now: switchgear_mv 10, generator_diesel 9, transformer_padmount 7, ups 6, switchgear_lv 5, transformer_drytype 5, transformer_power 5, ats 4, generator_gas 4, switchboard_lv 3, transformer_substation 3, busway 2, paralleling_gear 2, sts 2 (but different amp bands), panelboard 1, ups_rotary 1.
 
-### 7.2 Holdout rule (logged in docs/AGENT_LOG.md before any fetch)
+### 7.2 Holdout rule (fixed before any fetch)
 
 - New documents are numbered D1, D2, … in the order their quote was verified. **Even D-number → all its rows are `holdout`; odd → `train`.** New rows from a document already in the table (Terrapin) → train. The six original HO-* rows stay holdout.
 - Scoring: query = the row's type + its size band (midpoint, or the one stated bound); query_date = the row's `as_of`. point → P10 ≤ v ≤ P90; range → midpoint inside; "more than X" → P90 ≥ X; "up to X" → P10 ≤ X. MAE on point/range rows only. Wilson 95% interval.

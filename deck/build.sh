@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds deck/pramaan-deck.pdf from deck.html, plus one PNG per slide in deck/png/ for checking.
+# Builds deck/pramaan-deck.pdf from deck.html, plus one PNG per slide in deck/png/ for checking (not committed).
 #   sh deck/build.sh           render PDF + PNGs
 #   sh deck/build.sh --shots   first retake the demo screenshot from the live site (needs agent-browser)
 set -e

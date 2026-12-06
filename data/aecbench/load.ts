@@ -1,5 +1,5 @@
 // AEC-Bench submittal-review loader + faithful TS port of its two verifiers (tests/test.sh).
-// We port instead of running test.sh because downloaded code is never executed (BUILD_CONTEXT §8).
+// We port instead of running test.sh because downloaded code is never executed.
 // Source: github.com/nomic-ai/aec-bench @ 3f50ae80516422138ea643236cf145f978245cbb (Apache-2.0, Nomic AI).
 import { readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";

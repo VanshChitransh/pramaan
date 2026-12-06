@@ -98,7 +98,7 @@ async function main() {
     }
     return;
   }
-  if (cmd === "import-claude") { // B3: JSON files written by a separate Claude agent (eval/baselines/claude_manual.md)
+  if (cmd === "import-claude") { // B3: JSON files written by a separate Claude agent
     const { OutSchema } = await import("./baselines/raw_llm.js");
     for (const c of casesFor(b ?? "test")) {
       const f = join(a, `${c.case_id}.json`);
