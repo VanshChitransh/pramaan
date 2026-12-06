@@ -1,3 +1,5 @@
+<img src="web/public/brand-p.svg" alt="Pramaan logo: a P with a four-point spark cut into it" height="72">
+
 # Pramaan
 
 **Checks a construction submittal against the spec, then tells you what a miss costs in days and dollars. Every answer comes with a quote and a page you can check.**
@@ -12,9 +14,9 @@ Pramaan means "proof" in Sanskrit.
 
 ### Try it in 30 seconds
 
-1. Open https://usepramaan.vercel.app and click **Use the sample**. It loads a saved real run, so it is instant and free.
-2. Click any quote in the table. The PDF opens at the cited page, and the panel says whether our quote check found that text there.
-3. Scroll to **Accuracy** for the eval and the full list of rows we got wrong.
+1. Open https://usepramaan.vercel.app and click **Try a sample**. It loads a saved real run, so it is instant and free.
+2. Read the review decision at the top (Approved / Approved as noted / Revise and resubmit / Rejected, with numbered comments), then click any quote in the table. The PDF opens at the cited page, and the panel says whether our quote check found that text there.
+3. Open the **Accuracy** page (`/accuracy`) for the eval and the full list of rows we got wrong.
 4. Or upload your own spec section and data sheet (PDF, up to 20 MB and 60 pages each). A run takes 1 to 3 minutes.
 
 ---
@@ -33,7 +35,8 @@ spec PDF + submittal PDF
                                         arrival vs need date, days the milestone slips, cost of that slip
   4. ALTERNATIVES find_alternatives     when something fails or is too slow: search for real datasheets,
                                         run each one through the SAME compliance check. Not verified, not shown
-  all four        run_pipeline
+  all four        run_pipeline         + a review decision (Approved / Approved as noted /
+                                        Revise and resubmit / Rejected, numbered comments; code only)
 ```
 
 The point of the chain: a "deviates" on its own is just a red cell. Pramaan follows it through. One failed submittal means a resubmittal (we use 21 days, the median review time in one integrator's logs [5]). That pushes the arrival date. CPM says whether float absorbs it or the energization milestone moves. Only days the milestone actually moves are priced.
@@ -101,7 +104,7 @@ All LLM baselines get the same PDFs, the same prompt (`eval/baselines/PROMPT.md`
 - Most of our gap is the scanned case. Leave out SB03 and we catch 40 of 44 deviations with 1 false alarm; the plain model catches 43 of 44 with 3.
 - Where our checks overruled the plain model's reading, it was right 23 times and wrong 4 times. Causes: no OCR on the scanned page (15), our code re-check assuming the requirement was "=" when it was a max or min (5), paraphrased quotes (2), our maker and standard rules (1). Those are the v2 fixes.
 
-**Where we're wrong.** Every one of our 41 wrong rows is listed on the site (Accuracy section, "Where we're wrong") and in `web/public/eval/results.json`, with what we said and why.
+**Where we're wrong.** Every one of our 41 wrong rows is listed on the site (Accuracy page, grouped by cause) and in `web/public/eval/results.json`, with what we said and why.
 
 **AEC-Bench (someone else's exam).** AEC-Bench (Nomic AI, Apache-2.0) has 36 real submittal reviews with its own answer key and grader. With their grader (our TypeScript port of their script), on all 36 tasks, comparable to the paper, single run:
 
@@ -157,7 +160,7 @@ Only numbers we re-opened at the primary source (`data/value_numbers.md`, rows m
 
 What that means for a procurement manager: the check that takes a person close to an hour (45 to 60+ minutes per first-pass review, vendor-reported by Trunk Tools [8]) comes back in 1 to 3 minutes with a quote and page for every yes/no answer, and the same run tells them whether the miss actually moves energization.
 
-Who else does this: Trunk Tools, Procore, Autodesk, Primepoint and Helonic check submittals and cite sources. We could not find any of them publishing measured accuracy, or linking a deviation to lead time and schedule cost. The table with a source for every cell is on the site (Value section).
+Who else does this: Trunk Tools, Procore, Autodesk, Primepoint and Helonic check submittals and cite sources. We could not find any of them publishing measured accuracy, or linking a deviation to lead time and schedule cost. The table with a source for every cell is on the site (home page, "Who does what").
 
 ## Connect to Amber (MCP)
 
@@ -173,7 +176,7 @@ Cursor (`~/.cursor/mcp.json`) and other clients that take a URL:
 { "mcpServers": { "pramaan": { "url": "https://usepramaan.vercel.app/api/mcp" } } }
 ```
 
-Claude Desktop (Settings, Connectors, add a custom connector with the URL above), or through the `mcp-remote` bridge in `claude_desktop_config.json`:
+Claude Desktop (Settings, Connectors, add a custom connector with the URL above), or through the `mcp-remote` bridge in `claude_desktop_config.json`. The website shows the same snippets in tabs, each with a copy button:
 ```json
 { "mcpServers": { "pramaan": { "command": "npx", "args": ["-y", "mcp-remote", "https://usepramaan.vercel.app/api/mcp"] } } }
 ```
@@ -187,6 +190,8 @@ Quick check from a terminal:
 ```bash
 npx @modelcontextprotocol/inspector --cli https://usepramaan.vercel.app/api/mcp --transport http --method tools/list
 ```
+
+Your own schedule: `assess_delivery_risk` takes `schedule_file` (CSV or Microsoft Project XML, inline or an https URL) with calendar or working days (`core/schedule_import.ts`, `core/calendar.ts`). Missing dates, loops or dangling predecessors come back as issues, never silent defaults. With no schedule it uses the fictional sample and says so.
 
 Notes: a cold `check_submittal` takes about a minute, and some MCP clients time out at 60 s. We send progress notifications when the client asks for them, and results are cached, so a retry comes back in seconds. The sample pair is cached on the server and free.
 
@@ -246,7 +251,9 @@ Model: `gemini-3.8-flash` ($0.75 / $3.75 per 1M tokens in / out). For comparison
    (core/units.ts,       < 2 publishers →      (data/schedule.json)
     core/compare.ts)     NOT_SURE
    → silence re-check
- core/pdf.ts    unpdf, text per page = ground truth for the quote gate
+ core/pdf.ts    unpdf, text per page = ground truth for the quote gate · core/ocr.ts Tesseract for scanned pages
+ core/disposition.ts review decision (code only) · core/montecarlo.ts seeded Monte Carlo over the whole network
+ core/schedule_import.ts CSV / MS Project XML → schedule · core/calendar.ts calendar or working days
  core/llm.ts    Gemini calls, retries, cost per call · core/spend.ts hard caps · core/cache.ts content-hash cache
 ```
 
@@ -260,6 +267,7 @@ web/          the website (Vite + React)
 eval/         eval harness, baselines (eval/baselines/), results (eval/results/)
 data/
   cases/      16 test cases: specs, submittals, answer key (key.jsonl, v2)
+  cases2/     7 fresh held-out cases (the 32-problem test set), key re-labelled blind
   review/     blind re-label of the key, agreement (κ = 0.93)
   aecbench/   AEC-Bench adapter, triage notes, vendored tasks (Apache-2.0)
   leadtimes.csv, leadtimes_SOURCES.md, schedule.json, value_numbers.md, SOURCES.md
@@ -291,8 +299,8 @@ What they cover: CPM against the Hillier and Lieberman "Reliable Construction" t
 - **Alternatives are rarely provable from a datasheet.** 1 verified in 11 cases. Project options (future spaces, paint, day tanks) are order choices, not catalogue facts, so we say "no verified alternative" with each candidate's failing requirement.
 - **Word properties** (materials, features) keep the model's verdict when the quotes verify, at lower confidence. Code can only fully re-check numbers.
 - **Lead-time data is thin.** Some types have one publisher or none (panelboards, busway, static transfer switches), so they come back NOT_SURE. Ranges held 72% of held-out quotes before tuning (the goal is 80%).
-- **The schedule is a sample.** Risk for an upload runs against our fictional 60 MW schedule, and an uploaded item may not match any activity in it (a switchboard data sheet does not match the schedule's LV switchgear line). Then the risk step says NOT_SURE and why.
-- **CPM uses calendar days.** No working-day calendars. A resubmittal is counted as review time only (21 days), which under-states it.
+- **The schedule is a sample on the website.** Through MCP you can send your own schedule (CSV or MS Project XML; Primavera XER not supported). The website upload still runs risk against our fictional 60 MW schedule, and an uploaded item may not match any activity in it (a switchboard data sheet does not match the schedule's LV switchgear line). Then the risk step says NOT_SURE and why.
+- **Resubmittal = review time only.** A failed submittal adds 21 days of review; the vendor's rework time is not added, which under-states it. Working-day calendars are supported for imported schedules; the sample uses calendar days.
 - **$ per day is an upper end** ("as much as $14.2M a month").
 - **Slow cold runs.** About a minute for a check, longer with alternatives. Each alternative costs about $0.24 to verify, so the live site checks 1 candidate.
 - **One model vendor.** Gemini only, for now.

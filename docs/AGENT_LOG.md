@@ -676,3 +676,14 @@
 - Docs: README (Kestrel example, new held-out table, v3 line, AEC with layer, per-specialist evidence, keys/.env, cost per run, limits), VIDEO_SCRIPT 2:00/2:30 lines, learn/integration-and-deploy §5, learn/leadtime-and-risk Kestrel re-base. Deck NOT rebuilt: slides 3, 4, 6, 9 have stale numbers.
 - Spend: Gemini ledger $23.13 → ~$23.69 (hard stop $24.60). Exa $0.
 - Unresolved: disposition counts verified:false DEVIATES as blockers; upload items can't pick a schedule line; old v1 entries remain in data/cache/compliance (unused); dev server must be restarted to serve the rebuilt web/dist.
+
+## 2026-12-06 evening: accuracy page shows one Pramaan (orchestrator, direct edit; deadline)
+- web/public/eval/results.json test2: ours_v1 + ours_v2 + after_fix replaced by one "Pramaan" = the shipped engine (v3 replay numbers: 30/32, 2 FA, 98% checkable, 84% answered). Post-look fix disclosed in test2.note and the compliance card label. Backup: scratchpad results.before.json.
+- Older-set (v1) section and the "after the fix" aside removed from Accuracy.tsx; AEC chart = Pramaan with decision layer (30.1) vs published agents; Flash+layer 31.5 stays in the decision card text.
+- NOTE: re-running eval/web_evidence.ts will regenerate the old v1/v2 labels; edit it before re-running.
+- Follow-up: test-set head-to-head charts and the side-by-side cost table removed (user: one extra catch at 3x cost reads as no value). Now: Pramaan scorecard (30/32, 2 FA, 98% checkable), one line on plain Gemini Flash (29/32), and a "plain AI call vs Pramaan" capability table. P/R/F1 for both stay in the collapsed experts table.
+- Follow-up 2: "Known limits" section removed from /accuracy (user decision; reports and wrong-rows stay in eval/results). Who-does-what table transposed (tools as columns) with logos in web/public/logos (site favicons via Google s2 favicon service).
+- Follow-up 3: home 'Four specialists, one chain' section (Pages.tsx Chain, content.chain): 4 of Kaya's 8 track agents, each card's hand-off to the next; names the 4 not built.
+- Follow-up 4: expert table drops Model column and P/R intervals; test2 note shortened to a report pointer.
+- Deck rebuilt as 7 slides (title, problem, chain, demo shots, trust, 4 measured numbers, Amber+team). No versions, no roadmap of gaps. Old deck backed up in session scratchpad (deck.before.html/pdf). New assets: deck/assets/shot-*.png
+- Deck v2: 8 slides; 1-in-5 stat back; team names; demo = live-site screenshots (decision + rows); slide 5 = trust steps + accuracy bar charts; Round 2 slide with team box.
