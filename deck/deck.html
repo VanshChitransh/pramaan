@@ -50,9 +50,9 @@ ul.tight li::before { content: ""; position: absolute; left: 0; top: 10px; width
 code, .mono { font-family: var(--mono); font-size: .86em; }
 
 /* title */
-.brand { display: flex; align-items: center; gap: 14px; }
-.brand img { width: 54px; height: 54px; }
-.brand span { font-family: var(--serif); font-size: 40px; }
+.brand { display: flex; align-items: baseline; gap: 2px; }
+.brand img { width: auto; height: 33px; }
+.brand span { font-family: var(--num); font-weight: 700; font-stretch: 88%; letter-spacing: -0.5px; font-size: 44px; color: #22235a; }
 
 /* tables */
 table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--card); border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; }
@@ -96,230 +96,187 @@ tr.us td { background: var(--yel-100); font-weight: 600; }
 .todo { position: absolute; top: 14px; right: 14px; background: var(--red); color: #fff; font-weight: 700; font-size: 13px; padding: 6px 10px; border-radius: 8px; z-index: 5; }
 .term { background: #1b1c3f; color: #e9e4d8; border-radius: 14px; padding: 16px 18px; font-family: var(--mono); font-size: 13.5px; line-height: 1.55; white-space: pre; }
 .term .c { color: #e0a030; }
+
+/* v-next: fewer words, bigger signals */
+.slide { padding: 56px 72px 60px; }
+h1 { font-size: 56px; margin-bottom: 30px; max-width: 1040px; }
+.lede { font-size: 22px; color: var(--muted); max-width: 820px; line-height: 1.4; }
+.stat { text-align: left; }
+.stat .big { font-size: 84px; }
+.stat .big small { font-size: 34px; }
+.stat p { font-size: 18px; color: var(--muted); margin-top: 10px; max-width: 300px; }
+.chain { display: flex; align-items: flex-start; justify-content: space-between; margin-top: 14px; }
+.node { width: 230px; text-align: center; }
+.node .dot { width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 50%; background: var(--char); color: var(--yel);
+  display: grid; place-items: center; font-family: var(--num); font-stretch: 75%; font-weight: 760; font-size: 52px; }
+.node h3 { font-size: 22px; margin-bottom: 4px; }
+.node p { font-size: 16px; color: var(--muted); line-height: 1.35; }
+.arrow { flex: 1; text-align: center; color: var(--rose); font-size: 13px; font-weight: 650; letter-spacing: .02em; line-height: 1.3; padding: 0 4px; margin-top: 40px; white-space: nowrap; }
+.arrow::after { content: ""; display: block; height: 3px; background: var(--rose); margin: 8px 6px 0; border-radius: 2px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+.loop { margin: 26px auto 0; width: 900px; border: 3px dashed var(--rose); border-top: 0; border-radius: 0 0 40px 40px; height: 30px; position: relative; }
+.loop span { position: absolute; left: 50%; bottom: -14px; transform: translateX(-50%); background: var(--kagaz); padding: 0 14px; color: var(--rose); font-weight: 650; font-size: 15px; }
+.vs { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 44px; }
+.vs .card { padding: 22px 26px; }
+.vs .big { font-size: 64px; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 10px; }
+.tile { background: var(--card); border: 1px solid var(--rule); border-radius: 18px; padding: 30px 24px; min-height: 290px; }
+.tile .k { font-size: 13px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--rose); }
+.tile .big { font-size: 88px; margin: 14px 0 10px; }
+.tile .big small { font-size: 30px; }
+.tile p { font-size: 16px; color: var(--muted); line-height: 1.35; }
+.steps3 { display: grid; grid-template-columns: 1fr 50px 1fr 50px 1fr; align-items: center; margin-top: 10px; }
+.steps3 .card { padding: 22px 24px; min-height: 150px; }
+.steps3 .card h3 { font-size: 22px; }
+.steps3 .card p { font-size: 16px; color: var(--muted); }
+.center { display: flex; flex-direction: column; justify-content: center; }
+.center h1 { margin-bottom: 44px; }
+.vsteps { display: grid; gap: 14px; }
+.vsteps .card { padding: 18px 22px; }
+.vsteps h3 { font-size: 20px; }
+.vsteps p { font-size: 16px; color: var(--muted); }
+.bar { grid-template-columns: 210px 1fr 70px; }
+.cap { font-size: 22px; line-height: 1.35; font-weight: 650; color: var(--char); margin-bottom: 10px; }
+.steps3 .ar { text-align: center; color: var(--rose); font-size: 34px; font-weight: 700; }
 </style>
 </head>
 <body>
 
-<!-- 1 HOOK -->
-<section class="slide" style="padding:56px 72px 64px">
-  <div class="brand"><img src="assets/brand-mark.svg" alt=""><span>Pramaan</span></div>
-  <div class="kick" style="margin-top:34px">Kaya AI Grand Challenge &middot; Track 03, Vertical Agents &middot; Students</div>
-  <h1 style="font-size:70px; max-width:760px; margin-top:6px; line-height:1">Find the problem in a submittal. <em>Say what it costs. Prove every answer.</em></h1>
-  <div class="grid g2" style="position:absolute; right:72px; top:96px; width:330px; gap:14px; grid-template-columns:1fr">
-    <div class="card"><div class="big">1 in 5</div><p style="font-size:16px; margin-top:6px">submittals approved as first submitted, in one published case study<span class="src">[1]</span></p></div>
-    <div class="card"><div class="big">$467K<small> /day</small></div><p style="font-size:16px; margin-top:6px">cost of delay for a typical 60 MW US data center, upper end<span class="src">[2]</span></p></div>
-  </div>
-  <p style="font-size:21px; max-width:720px; color:var(--muted)">Pramaan reads the spec and the data sheet, checks every requirement with a quote and a page, then follows a failure through lead time and the schedule to days and dollars.</p>
-  <p style="position:absolute; left:72px; bottom:58px; font-size:17px"><b>Team Helios</b> &middot; Vansh Chitransh &middot; usepramaan.vercel.app &middot; MCP: usepramaan.vercel.app/api/mcp</p>
-  <div class="foot"><span>[1] Alves, Pestana, Gilbert, Hamzeh, ASCE 2016, one case-study project. [2] STL Partners 2025: "as much as" $14.2M a month for a 60 MW US data center; $14.2M &times; 12 / 365 = $466,849 a day.</span></div>
+<!-- 1 TITLE -->
+<section class="slide">
+  <div class="brand"><img src="assets/brand-mark.svg" alt=""><span>pramaan</span></div>
+  <div class="kick" style="margin-top:40px">Kaya AI Grand Challenge &middot; Track 03, Vertical Agents</div>
+  <h1 style="font-size:76px; max-width:900px; line-height:1.02">Find the problem in a submittal. <em>Say what it costs.</em> Prove every answer.</h1>
+  <p class="lede">Four procurement specialists, chained into one run, for data centers and hospitals.</p>
+  <p style="position:absolute; left:72px; bottom:64px; font-size:18px"><b>Team Helios</b> &middot; Vansh Chitransh, Piyush Goyka, Nishant Bhaleem &middot; usepramaan.vercel.app</p>
+  <div class="foot"><span>Pramaan means &ldquo;proof&rdquo; in Sanskrit.</span></div>
 </section>
 
 <!-- 2 PROBLEM -->
 <section class="slide">
   <div class="kick">The problem</div>
-  <h1>A switchboard submittal lands. <em>Nobody can say what a miss costs.</em></h1>
-  <div class="grid" style="grid-template-columns: 1.1fr 1fr; gap: 36px">
-    <div>
-      <p>A procurement manager gets a data sheet for a 2,000 A switchboard. The spec section can have over a hundred requirements. Someone checks them by hand.</p>
-      <p style="margin-top:14px">If one is wrong, the submittal goes back. That costs weeks. Whether those weeks matter depends on the schedule: on the critical path, every day is money. With float, it's free.</p>
-      <p style="margin-top:14px"><b>Today these are separate jobs, in separate tools.</b> The compliance check stops at "not compliant". The schedule doesn't know about the submittal.</p>
-    </div>
-    <div class="grid" style="gap:12px">
-      <div class="card" style="display:flex; gap:18px; align-items:center"><div class="big" style="font-size:56px; min-width:150px">21 days</div><p style="font-size:16px">median submittal review; 1 in 4 came back for resubmittal (one integrator's 13 logs)<span class="src">[1]</span></p></div>
-      <div class="card" style="display:flex; gap:18px; align-items:center"><div class="big" style="font-size:56px; min-width:150px">33 wk</div><p style="font-size:16px">average equipment lead time, globally, up 50% on pre-2020<span class="src">[2]</span></p></div>
-      <div class="card" style="display:flex; gap:18px; align-items:center"><div class="big" style="font-size:56px; min-width:150px">&gt; half</div><p style="font-size:16px">of data center projects in 2025 slipped three months or more<span class="src">[2]</span></p></div>
-    </div>
+  <h1>One wrong line in a submittal <em>can move a data center's opening date.</em></h1>
+  <div class="grid g4" style="gap:30px; margin-top:40px">
+    <div class="stat"><div class="big">1<small> in </small>5</div><p>submittals approved as first submitted, in one published case study<span class="src">[1]</span></p></div>
+    <div class="stat"><div class="big">21<small> days</small></div><p>median review before a submittal comes back<span class="src">[2]</span></p></div>
+    <div class="stat"><div class="big">33<small> wk</small></div><p>average equipment lead time, up 50% since 2020<span class="src">[3]</span></p></div>
+    <div class="stat"><div class="big">$467K</div><p>a day: what a delay can cost a 60 MW data center, at the upper end<span class="src">[4]</span></p></div>
   </div>
-  <div class="card" style="margin-top:22px; background:var(--char); color:#fff; border:0; padding:18px 24px">
-    <p style="font-size:19px">Pramaan does all three in one run: <b style="color:var(--yel)">finds the problem, says what it costs, and hands you the fix.</b> Every answer has a quote and a page you can check.</p>
-  </div>
-  <div class="foot"><span>[1] SubmittalKit, Oct 2026, a convenience sample, not an industry benchmark. [2] JLL 2026 Global Data Center Outlook, Jan 2026.</span></div>
+  <p class="lede" style="margin-top:48px">Compliance tools stop at &ldquo;not compliant&rdquo;. Nobody connects that red cell to the schedule and the money.</p>
+  <div class="foot"><span>[1] Alves, Pestana, Gilbert, Hamzeh, ASCE 2016. [2] SubmittalKit, Oct 2026. [3] JLL 2026 Global Data Center Outlook. [4] STL Partners 2025, &ldquo;as much as&rdquo; $14.2M a month.</span></div>
 </section>
 
-<!-- 3 WHY A PLAIN LLM ISN'T ENOUGH -->
+<!-- 3 THE CHAIN -->
 <section class="slide">
-  <div class="kick">Why not just ask a model</div>
-  <h1>A good model reads well. <em>Its answers are hard to audit.</em></h1>
-  <div class="grid g3" style="gap:16px">
-    <div class="card">
-      <span class="pill p-grn">It reads well</span>
-      <div class="big" style="margin-top:12px">20<small> / 21</small></div>
-      <p style="font-size:16px; margin-top:8px">real deviations caught on our 5 dev cases by one plain Gemini Flash call with both PDFs. Our first rules-only engine caught 2. So we kept the model's reading.</p>
-    </div>
-    <div class="card" style="background:var(--grn-100); border-color:#cfe0c4">
-      <span class="pill p-grn">Ours: checkable by clicking</span>
-      <div class="big" style="margin-top:12px; color:var(--grn)">0.0%</div>
-      <p style="font-size:16px; margin-top:8px">of our yes/no answers have a quote we couldn't find on the cited page. Plain Flash: 10.2%, mostly on one scanned sheet, and mostly <b>right</b>. It's about checking, not correctness.</p>
-    </div>
-    <div class="card">
-      <span class="pill p-yel">The price today</span>
-      <div class="big" style="margin-top:12px">0.85<small> vs 0.96</small></div>
-      <p style="font-size:16px; margin-top:8px">deviation F1, ours vs plain Flash, held out. Most of the gap is that scanned sheet (no OCR yet). Without it: we catch 40/44 with 1 false alarm, Flash 43/44 with 3.</p>
-    </div>
+  <div class="kick">Four specialists, one chain</div>
+  <h1>Each one hands its answer <em>to the next.</em></h1>
+  <div class="chain">
+    <div class="node"><div class="dot">1</div><h3>Compliance</h3><p>Is the submittal right?</p></div>
+    <div class="arrow">a deviation</div>
+    <div class="node"><div class="dot">2</div><h3>Lead time</h3><p>When will the right gear arrive?</p></div>
+    <div class="arrow">arrival weeks</div>
+    <div class="node"><div class="dot">3</div><h3>Schedule risk</h3><p>Does my opening date slip? What does it cost?</p></div>
+    <div class="arrow">if it's late</div>
+    <div class="node"><div class="dot">4</div><h3>Alternatives</h3><p>Is there a product that fixes it?</p></div>
   </div>
-  <div class="card" style="margin-top:18px; background:var(--char); color:#fff; border:0; padding:18px 24px">
-    <p style="font-size:19px"><b style="color:var(--yel)">The model proposes. Code checks, and can veto.</b> Every yes/no answer comes with its quote, its page, and the math. Anything code can't check becomes NOT SURE, with the reason.</p>
+  <div class="loop"><span>a proven replacement goes back through step 1</span></div>
+  <div class="vs">
+    <div class="card" style="border-top:5px solid var(--red)"><span class="pill p-red">Same deviation, critical path</span><div class="big" style="margin-top:12px">up to $9.8M</div><p style="font-size:17px; color:var(--muted)">MV switchgear, 0 days of float: the milestone slips 21 days.</p></div>
+    <div class="card" style="border-top:5px solid var(--grn)"><span class="pill p-grn">Same deviation, with float</span><div class="big" style="margin-top:12px; color:var(--grn)">$0</div><p style="font-size:17px; color:var(--muted)">LV switchgear, 169 days of float: the milestone holds.</p></div>
   </div>
-  <div class="flow" style="grid-template-columns: repeat(5, 1fr); margin-top:18px">
-    <div class="step" style="padding:12px 14px"><h3 style="font-size:16px">Gemini reads</h3><p style="font-size:13.5px">both PDFs, proposes a verdict + quotes per requirement</p></div>
-    <div class="step" style="padding:12px 14px"><h3 style="font-size:16px">Quote check</h3><p style="font-size:13.5px">each quote in its page's text, number inside its quote</p></div>
-    <div class="step" style="padding:12px 14px"><h3 style="font-size:16px">Number re-check</h3><p style="font-size:13.5px">code computes the verdict; disagree &rarr; not sure</p></div>
-    <div class="step" style="padding:12px 14px"><h3 style="font-size:16px">Silence re-check</h3><p style="font-size:13.5px">"missing" only if code can't find it either</p></div>
-    <div class="step" style="padding:12px 14px; background:var(--yel-100)"><h3 style="font-size:16px">Answer or NOT SURE</h3><p style="font-size:13.5px">with the reason, never a guess</p></div>
-  </div>
-  <div class="foot"><span>Same PDFs, prompt (eval/baselines/PROMPT.md), scorer and key for every system. Held out = 8 test + 3 hidden cases. Audit of every overruled answer: eval/results/gate_audit.json. Dev numbers from the 5 tuning cases.</span></div>
+  <div class="foot"><span>Sample project schedule (fictional 60 MW data hall); a 21-day resubmittal. All dates and dollars computed in code, not by the model.</span></div>
 </section>
 
-<!-- 4 THE CHAIN -->
+<!-- 4 DEMO -->
 <section class="slide">
-  <div class="kick">The chain</div>
-  <h1>From a red cell <em>to days and dollars.</em></h1>
-  <div class="flow">
-    <div class="step"><div class="n">1</div><h3>Compliance</h3><p>Every requirement: complies, deviates, missing or not sure. Spec quote and data sheet quote, with pages.</p><span class="tool">check_submittal</span></div>
-    <div class="step"><div class="n">2</div><h3>Lead time</h3><p>P10, P50, P90 weeks from published figures (9 publishers). Fewer than 2: not sure.</p><span class="tool">predict_lead_time</span></div>
-    <div class="step"><div class="n">3</div><h3>Schedule risk</h3><p>CPM: need-on-site date, float, arrival vs need date, days the milestone slips, and the cost.</p><span class="tool">assess_delivery_risk</span></div>
-    <div class="step"><div class="n">4</div><h3>Alternatives</h3><p>Real data sheets found on the web, run through the same check. Not verified, not shown.</p><span class="tool">find_alternatives</span></div>
-  </div>
-  <div class="grid g3" style="margin-top:22px; gap:14px">
-    <div class="card" style="border-top:5px solid var(--red)"><span class="pill p-red">MV switchgear, critical path</span><p style="font-size:16px; margin-top:10px">0 days float. A failed submittal adds 21 days: energization slips <b>105 days</b> instead of 84 at P50. Those 21 days: <b>about $9.8M</b>, upper end.</p></div>
-    <div class="card" style="border-top:5px solid var(--grn)"><span class="pill p-grn">LV switchgear, 114 days float</span><p style="font-size:16px; margin-top:10px">Same 21-day resubmittal. Float absorbs it. Milestone holds. <b>$0.</b> Same red cell, very different problem.</p></div>
-    <div class="card" style="border-top:5px solid var(--yel)"><span class="pill p-yel">UPS, late but safe</span><p style="font-size:16px; margin-top:10px">Arrives 49 days after its need date at P50. Float covers it, so the milestone holds, but follow-on work moves.</p></div>
-  </div>
-  <div class="card" style="margin-top:16px; padding:14px 22px; display:flex; gap:22px; align-items:center">
-    <div class="big" style="font-size:44px; min-width:210px">56 vs 100+</div>
-    <p style="font-size:16px">weeks for large generators: DPR's estimate vs Skanska's (both Nov 2026). Sources disagree this much, so we never show one number. We show P10, P50, P90 and every source behind them.</p>
-  </div>
-  <div class="foot"><span>Output of <code>npx tsx scripts/risk.ts --deviates=MVS</code> on our sample schedule (fictional 60 MW project, data/schedule.json). 21 days = median review, SubmittalKit 2026. Lead times: DPR Q4-2026 report, Skanska Fall 2026 report. $466,849/day = STL Partners "as much as" figure. All dates and money computed in code.</span></div>
+  <div class="kick">It works today &middot; usepramaan.vercel.app</div>
+  <h1 style="font-size:50px">Every answer has a quote and a page. <em>Click it, the PDF opens.</em></h1>
+  <div class="shot" style="position:absolute; left:72px; top:168px; width:700px"><img src="assets/shot-decision.png" alt="Review decision: Revise and resubmit, 9 comments, copy or download the letter; counts of complies, deviates, missing, not sure"></div>
+  <p class="cap" style="position:absolute; left:800px; top:190px; width:400px">1 &middot; A review decision and a letter, <b style="color:var(--rose)">ready to send.</b></p>
+  <div class="shot" style="position:absolute; right:72px; top:395px; width:700px; z-index:2"><img src="assets/shot-rows.png" alt="Result rows: deviates, missing, complies and not sure, each with spec and submittal quotes and page numbers"></div>
+  <p class="cap" style="position:absolute; left:72px; top:520px; width:320px">2 &middot; Every row: verdict, both quotes, the page, and <b style="color:var(--rose)">why.</b></p>
+  <div class="foot"><span>The sample: a public UFGS switchboard spec against a Siemens data sheet with values changed on purpose.</span></div>
 </section>
 
-<!-- 5 DEMO -->
+<!-- 5 TRUST + ACCURACY -->
 <section class="slide">
-  <div class="kick">It works today</div>
-  <h1>Click a quote. <em>The PDF opens at that page.</em></h1>
-  <div class="grid" style="grid-template-columns: 1fr 300px; gap: 26px; align-items:start">
-    <div class="shot" style="height:440px; position:relative">
-      <img src="assets/demo-sample.png" alt="Pramaan results table: requirement, verdict, spec quote with page, submittal quote with page, why, confidence">
+  <div class="kick">Why trust it &middot; how accurate it is</div>
+  <h1>The model reads. <em>Code checks every answer.</em></h1>
+  <div class="grid" style="grid-template-columns: 1fr 1.25fr; gap: 40px; align-items:start">
+    <div class="vsteps">
+      <div class="card"><h3>1 &middot; Gemini reads</h3><p>both PDFs and proposes an answer for each requirement, with quotes.</p></div>
+      <div class="card"><h3>2 &middot; Code checks</h3><p>the quote is really on that page (OCR for scans), and redoes the numbers.</p></div>
+      <div class="card" style="background:var(--yel-100); border-color:#efd9a6"><h3>3 &middot; Answer, or &ldquo;not sure&rdquo;</h3><p>with the reason. Never a guess. Dates and dollars never come from the model.</p></div>
     </div>
-    <div class="grid" style="gap:12px">
-      <div class="card" style="padding:14px 18px"><h3 style="font-size:17px">Upload or use the sample</h3><p style="font-size:15px">Spec section + data sheet, PDF, up to 20 MB each. 1 to 3 minutes.</p></div>
-      <div class="card" style="padding:14px 18px"><h3 style="font-size:17px">Every row shows its evidence</h3><p style="font-size:15px">Spec quote and page, submittal quote and page, the comparison code ran, and confidence.</p></div>
-      <div class="card" style="padding:14px 18px"><h3 style="font-size:17px">Not sure says why</h3><p style="font-size:15px">"Evidence not found on the cited page", "options not marked", or both readings when model and code disagree.</p></div>
-      <div class="card" style="padding:14px 18px; background:var(--yel-100); border-color:#efd9a6"><p style="font-size:15px"><b>usepramaan.vercel.app</b><br>Cost and seconds shown on every run.</p></div>
-    </div>
-  </div>
-  <div class="foot"><span>Sample: UFGS 26 24 13 (public domain, options filled in) against a Siemens FCII data sheet with some values changed on purpose. Both PDFs are marked SYNTHETIC-ALTERED.</span></div>
-</section>
-
-<!-- 6 ACCURACY -->
-<section class="slide">
-  <div class="kick">Accuracy</div>
-  <h1>We measured it, <em>and we show where it's wrong.</em></h1>
-  <div class="grid" style="grid-template-columns: 1.45fr 1fr; gap: 26px">
-    <div>
-      <h3 style="font-size:16px; margin-bottom:12px">Catching deviations, F1 with 95% CI &middot; 8 test + 3 hidden cases, 193 rows, 53 real deviations</h3>
+    <div class="card" style="padding:24px 28px">
+      <h3 style="font-size:18px; margin-bottom:16px">On our test set: 7 cases, 144 requirements, 32 real problems</h3>
       <div class="bars">
-        <div class="bar"><div class="lab"><b>Pramaan</b><small>Flash + code checks</small></div><div class="track"><div class="fill us" style="width:85%"></div><div class="ci" style="left:62%; width:36%"></div></div><div class="val">0.85<small>can't check 0.0%</small></div></div>
-        <div class="bar"><div class="lab">Gemini Flash<small>both PDFs, one prompt</small></div><div class="track"><div class="fill" style="width:96%"></div><div class="ci" style="left:92%; width:8%"></div></div><div class="val">0.96<small>can't check 10.2%</small></div></div>
-        <div class="bar"><div class="lab">Gemini Pro<small>same prompt, 8 cases</small></div><div class="track"><div class="fill" style="width:87%"></div><div class="ci" style="left:57%; width:43%"></div></div><div class="val">0.87<small>can't check 16.7%</small></div></div>
-        <div class="bar"><div class="lab">Claude<small>same prompt, manual run</small></div><div class="track"><div class="fill" style="width:0%"></div><div class="ci" style="left:0%; width:0%"></div></div><div class="val">not run<small>can't check not run</small></div></div>
-        <div class="bar"><div class="lab">Keyword checker<small>regex, no LLM</small></div><div class="track"><div class="fill" style="width:7%"></div><div class="ci" style="left:0%; width:14%"></div></div><div class="val">0.07<small>can't check 0.0%</small></div></div>
+        <div class="bar"><div class="lab"><b>Problems caught</b><small>30 of 32</small></div><div class="track"><div class="fill us" style="width:94%"></div></div><div class="val">94%</div></div>
+        <div class="bar"><div class="lab"><b>Flags that were real</b><small>2 false alarms</small></div><div class="track"><div class="fill us" style="width:94%"></div></div><div class="val">94%</div></div>
+        <div class="bar"><div class="lab"><b>Answers you can check</b><small>quote found on the cited page</small></div><div class="track"><div class="fill us" style="width:98%"></div></div><div class="val">98%</div></div>
       </div>
-      <p style="font-size:13.5px; margin-top:12px" class="muted">"Can't check" = yes/no answers whose quote we couldn't find on the cited page; checkability, not correctness. <b style="color:var(--ink)">Said plainly:</b> plain Flash catches more (recall 0.98 vs 0.76), mostly from a scanned sheet we can't read yet. Hidden cases alone: ours 0.97, Flash 0.94. Key re-labelled blind, &kappa; = 0.93. All 41 wrong rows are on the site.</p>
-    </div>
-    <div class="card">
-      <span class="pill p-char">AEC-Bench &middot; someone else's exam</span>
-      <p style="font-size:15px; margin-top:10px">36 real submittal reviews, their key, their grader (Nomic AI, Apache-2.0).</p>
-      <div class="bars" style="margin-top:14px; gap:10px">
-        <div class="bar" style="grid-template-columns:120px 1fr 56px"><div class="lab"><b>Pramaan</b></div><div class="track"><div class="fill us" style="width:21%"></div></div><div class="val">21.1</div></div>
-        <div class="bar" style="grid-template-columns:120px 1fr 56px"><div class="lab">Plain Flash<small>same prompt, our run</small></div><div class="track"><div class="fill" style="width:24%"></div></div><div class="val">23.8</div></div>
-        <div class="bar" style="grid-template-columns:120px 1fr 56px"><div class="lab">Best agent<small>paper, with tools</small></div><div class="track"><div class="fill" style="width:23.1%"></div></div><div class="val">23.1</div></div>
-        <div class="bar" style="grid-template-columns:120px 1fr 56px"><div class="lab">Best plain agent<small>paper</small></div><div class="track"><div class="fill" style="width:17.1%"></div></div><div class="val">17.1</div></div>
+      <h3 style="font-size:18px; margin:26px 0 14px">AEC-Bench: 36 review tasks, graded by others</h3>
+      <div class="bars">
+        <div class="bar"><div class="lab"><b>Pramaan</b></div><div class="track"><div class="fill us" style="width:85%"></div></div><div class="val">30.1</div></div>
+        <div class="bar"><div class="lab">Best published agent<small>with tools</small></div><div class="track"><div class="fill" style="width:65%"></div></div><div class="val">23.1</div></div>
+        <div class="bar"><div class="lab">Best plain agent<small>published</small></div><div class="track"><div class="fill" style="width:48%"></div></div><div class="val">17.1</div></div>
       </div>
-      <ul class="tight" style="margin-top:14px">
-        <li style="font-size:13.5px; margin-bottom:4px">Scored on all 36 tasks, comparable to the paper.</li>
-        <li style="font-size:13.5px; margin-bottom:4px">We get the spec section's pages; they searched a 1,000-page manual. We don't read drawings.</li>
-        <li style="font-size:13.5px; margin-bottom:4px">Same score as Flash on the 28 tasks with findings. We lose on "approved" tasks (0/8): one "can't verify" zeroes a task, and we keep NOT SURE anyway.</li>
-        <li style="font-size:13.5px">Public since Apr 2026: a model may have seen it.</li>
-      </ul>
     </div>
   </div>
-  <div class="foot"><span>16 cases from real public specs (UFGS, VA, UH, TXST, SMU, UBC, NU) and real data sheets; 5 dev / 8 test / 3 hidden; config frozen before test. CIs bootstrap by case. AEC-Bench: arXiv 2603.29199. Everything in eval/ and web/public/eval/results.json.</span></div>
+  <div class="foot"><span>Test-set answer key re-labelled blind by a second reviewer. AEC-Bench: arXiv 2603.29199; published scores from the paper. Full reports: usepramaan.vercel.app/accuracy.</span></div>
 </section>
 
-<!-- 7 TRUST -->
-<section class="slide">
-  <div class="kick">Trust design</div>
-  <h1>The model proposes. <em>Code verifies, and can veto.</em></h1>
-  <div class="grid g2" style="gap:16px">
-    <div class="card rule" style="padding:22px 24px"><div class="ic" style="background:var(--char); color:#fff">&ldquo;&rdquo;</div><div><h3>Quote check</h3><p>Every quote must be in the text of its cited page. The number must sit inside its own quote, with its unit. If not: NOT SURE, "evidence not found on the cited page".</p></div></div>
-    <div class="card rule" style="padding:22px 24px"><div class="ic" style="background:var(--yel-100); color:var(--yel-700)">=</div><div><h3>Code re-checks the numbers</h3><p>65,000 A vs 50 kA, kW vs kVA, NEMA 4X vs 4: code computes the verdict. If it disagrees with the model: NOT SURE, both shown.</p></div></div>
-    <div class="card rule" style="padding:22px 24px"><div class="ic" style="background:var(--red-100); color:var(--red)">&deg;</div><div><h3>Traps handled in code</h3><p>Degree sign variants (another team's tool read 115 &deg;C as 1150 &deg;C and approved a failing part), "or approved equal", kAIC is not SCCR.</p></div></div>
-    <div class="card rule" style="padding:22px 24px"><div class="ic" style="background:var(--grn-100); color:var(--grn)">?</div><div><h3>"Missing" is double-checked</h3><p>Before saying MISSING, code searches the submittal. Found a line that names the property: NOT SURE, with that line.</p></div></div>
-    <div class="card rule" style="padding:22px 24px"><div class="ic" style="background:var(--grn-100); color:var(--grn)">0</div><div><h3>Nothing from model memory</h3><p>No lead time, price, product or source comes from what the model remembers. Alternatives must be real PDFs that pass the same check.</p></div></div>
-    <div class="card rule" style="padding:22px 24px"><div class="ic" style="background:var(--yel-100); color:var(--yel-700)">%</div><div><h3>Coverage next to accuracy</h3><p>"Not sure" to everything is safe and useless. We report how many rows got a real answer, so it can't hide.</p></div></div>
+<!-- 6 RESULTS -->
+<section class="slide center">
+  <div class="kick">Tested</div>
+  <h1>Every specialist is measured.</h1>
+  <div class="tiles">
+    <div class="tile"><div class="k">Compliance</div><div class="big">30<small>/32</small></div><p>real problems caught, 2 false alarms</p></div>
+    <div class="tile"><div class="k">Review decision</div><div class="big">30.1</div><p>on AEC-Bench, 36 tasks graded by others. Best published agent: 23.1</p></div>
+    <div class="tile"><div class="k">Schedule math</div><div class="big">11<small>/11</small></div><p>textbook critical-path examples, exact. Matches MS Project.</p></div>
+    <div class="tile"><div class="k">Lead time</div><div class="big">174</div><p>published lead-time figures from 31 publishers, each one sourced</p></div>
   </div>
-  <p style="font-size:15px; margin-top:14px" class="muted">Confidence comes from evidence (quote match, code agreement), never from the model rating itself. Dates, CPM and money are all code.</p>
-  <div class="foot"><span>core/quote.ts, core/units.ts, core/compare.ts, core/engine.ts. The 115 &deg;C lesson is from another team's public repo (read for lessons only).</span></div>
+  <div class="foot"><span>Compliance: 7 test cases, answer key re-labelled blind. AEC-Bench: arXiv 2603.29199. Full reports: eval/results/ and usepramaan.vercel.app/accuracy.</span></div>
 </section>
 
-<!-- 8 AMBER -->
-<section class="slide">
+<!-- 7 AMBER, COST, TEAM -->
+<section class="slide center">
   <div class="kick">Fits Amber</div>
-  <h1>Four specialists, <em>one MCP URL.</em></h1>
-  <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 26px">
-    <div>
-      <div class="term"><span class="c"># Claude Code. Any MCP client just takes the URL.</span>
+  <h1>One URL. <em>Amber calls it.</em></h1>
+  <div class="grid" style="grid-template-columns: 1.1fr 1fr; gap: 30px; align-items:start">
+    <div class="term"><span class="c"># any MCP client</span>
 claude mcp add --transport http pramaan \
   https://usepramaan.vercel.app/api/mcp
 
-<span class="c"># tools/list</span>
-check_submittal        spec_url, submittal_url
-predict_lead_time      item (type, size)
-assess_delivery_risk   schedule, items, deviates
-find_alternatives      spec_url, submittal_url
-run_pipeline           all four, in order</div>
-      <p style="font-size:15px; margin-top:12px" class="muted">Local stdio package <code>pramaan-mcp</code> too (takes file paths). npm publish pending.</p>
-      <div class="card" style="margin-top:14px; padding:14px 18px"><h3 style="font-size:17px">One codebase, three doors</h3><p style="font-size:15px">Website, HTTP MCP endpoint and stdio package all call the same <code>registerTools()</code> and the same engine. Same guard on spend for the website and MCP.</p></div>
-    </div>
-    <div class="grid" style="gap:12px">
-      <div class="card" style="padding:14px 18px"><h3 style="font-size:17px">No fake integration</h3><p style="font-size:15px">Amber passes PDFs as HTTPS links, the same way the website does. Same code path, same answers.</p></div>
-      <div class="card" style="padding:14px 18px"><h3 style="font-size:17px">Typed output, shared format</h3><p style="font-size:15px">Every tool returns JSON with a published schema: verdict, quotes, pages, confidence, P10/P50/P90, float, slip days. Amber's code can parse it without guessing.</p></div>
-      <div class="card" style="padding:14px 18px"><h3 style="font-size:17px">Each tool stands alone</h3><p style="font-size:15px">Amber can call just the lead time, or just the risk on its own schedule, or the whole chain.</p></div>
-      <div class="card" style="padding:14px 18px; background:var(--yel-100); border-color:#efd9a6"><h3 style="font-size:17px">Next: Amber's supplier calls as a source</h3><p style="font-size:15px">A confirmed ship date from a supplier is better evidence than any index. It slots in as one more sourced row.</p></div>
+<span class="c"># 5 tools: each specialist, or the whole chain</span>
+check_submittal   predict_lead_time
+assess_delivery_risk   find_alternatives
+run_pipeline</div>
+    <div class="grid g2" style="gap:16px">
+      <div class="tile" style="padding:22px; min-height:0"><div class="big" style="font-size:56px; margin:0 0 8px">$0.17</div><p>per compliance check</p></div>
+      <div class="tile" style="padding:22px; min-height:0"><div class="big" style="font-size:56px; margin:0 0 8px">$0</div><p>lead time and schedule risk: pure code, under a second</p></div>
     </div>
   </div>
-  <div class="foot"><span>Schema: core/schema.ts. Tools: core/tools.ts (one registerTools() for HTTP and stdio). Live MCP: https://usepramaan.vercel.app/api/mcp</span></div>
+  <div class="foot"><span>Website, MCP endpoint and local package all run the same engine.</span></div>
 </section>
 
-<!-- 9 COST, ROADMAP, TEAM -->
-<section class="slide">
-  <div class="kick">Cost, Round 2, team</div>
-  <h1>Cents per check. <em>Here's what's next.</em></h1>
-  <div class="grid" style="grid-template-columns: 330px 1fr; gap: 26px">
-    <div class="grid" style="gap:12px">
-      <div class="card"><div class="big" style="font-size:56px">$0.229</div><p style="font-size:15px; margin-top:4px">per compliance check in the eval (Gemini Flash). Pro baseline: $0.857.</p></div>
-      <div class="card"><div class="big" style="font-size:56px">68.2 s</div><p style="font-size:15px; margin-top:4px">median per check. Lead time and CPM risk: code only, $0, under a second.</p></div>
-      <div class="card" style="padding:14px 18px"><p style="font-size:15px">A manual first-pass review takes 45 to 60+ minutes (vendor-reported by Trunk Tools).</p></div>
-    </div>
-    <div>
-      <h3>Round 2 plan</h3>
-      <ul class="tight" style="margin-top:8px">
-        <li>v2: OCR for scanned pages, and re-check numbers only when the requirement's direction is known. Measured on a fresh held-out set we never tuned on</li>
-        <li>A licensed electrical engineer reviews the 13 disputed key rows and our wrong rows</li>
-        <li>More equipment: UPS, ATS, MV switchgear, busway; more real (not planted) mismatches</li>
-        <li>Read drawing schedules, not just data sheets</li>
-        <li>Use Amber's supplier confirmations as lead-time sources; working-day calendars in CPM</li>
-        <li>Job ids for long MCP calls, so clients with a 60 s timeout never lose a run</li>
-        <li>Publish <code>pramaan-mcp</code> on npm</li>
-      </ul>
-      <div class="card" style="margin-top:16px; background:var(--char); color:#fff; border:0">
-        <h3 style="color:var(--yel)">Team Helios</h3>
-        <p style="font-size:16px">Vansh Chitransh, plus one teammate (to be confirmed). Students division.</p>
-        <p style="font-size:14px; color:#d9d3c4; margin-top:6px">usepramaan.vercel.app &middot; https://github.com/VanshChitransh/pramaan</p>
-      </div>
-    </div>
+<!-- 8 NEXT + TEAM -->
+<section class="slide center">
+  <div class="kick">Round 2</div>
+  <h1>Next: from one submittal <em>to the whole project.</em></h1>
+  <div class="grid g3" style="gap:18px">
+    <div class="card"><h3>Read every document</h3><p style="font-size:16px; color:var(--muted)">Drawings and equipment schedules, not just data sheets.</p></div>
+    <div class="card"><h3>More equipment</h3><p style="font-size:16px; color:var(--muted)">UPS, generators, busway and chillers: the rest of a data hall.</p></div>
+    <div class="card"><h3>Live lead times</h3><p style="font-size:16px; color:var(--muted)">Supplier confirmations from Amber's calls, as one more sourced figure.</p></div>
+    <div class="card"><h3>Engineer-signed tests</h3><p style="font-size:16px; color:var(--muted)">A licensed electrical engineer co-signs our answer keys.</p></div>
+    <div class="card"><h3>A bigger blind test</h3><p style="font-size:16px; color:var(--muted)">New makers and specs, published with every release.</p></div>
+    <div class="card"><h3>Private documents</h3><p style="font-size:16px; color:var(--muted)">The local MCP package runs on a company's own files.</p></div>
   </div>
-  <div class="foot"><span>Cost and time from eval/results/summary.json (8 test + 3 hidden cases). Trunk Tools, TrunkSubmittal product page (vendor claim). Every number in this deck: README.md, Sources.</span></div>
+  <div class="card" style="margin-top:26px; background:var(--char); color:#fff; border:0; padding:22px 28px; display:flex; justify-content:space-between; align-items:center">
+    <div><h3 style="color:var(--yel); font-size:26px; margin:0">Team Helios</h3><p style="font-size:17px; margin-top:4px">Vansh Chitransh &middot; Piyush Goyka &middot; Nishant Bhaleem</p></div>
+    <p style="font-size:17px; text-align:right">usepramaan.vercel.app<br>github.com/VanshChitransh/pramaan</p>
+  </div>
+  <div class="foot"><span>Pramaan: every answer comes with proof.</span></div>
 </section>
 
 </body>
