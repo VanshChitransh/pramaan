@@ -87,7 +87,7 @@ tr.us td { background: var(--yel-100); font-weight: 600; }
 
 /* rules */
 .rule { display: flex; gap: 14px; align-items: flex-start; }
-.rule .ic { flex: none; width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; font-family: var(--num); font-weight: 760; font-size: 18px; }
+.rule .ic { flex: none; width: 30px; height: 30px; border-radius: 11px; display: grid; place-items: center; font-family: var(--num); font-weight: 760; font-size: 18px; }
 .rule h3 { font-size: 19px; margin-bottom: 5px; }
 .rule p { font-size: 16px; line-height: 1.45; }
 
@@ -138,145 +138,436 @@ h1 { font-size: 56px; margin-bottom: 30px; max-width: 1040px; }
 .bar { grid-template-columns: 210px 1fr 70px; }
 .cap { font-size: 22px; line-height: 1.35; font-weight: 650; color: var(--char); margin-bottom: 10px; }
 .steps3 .ar { text-align: center; color: var(--rose); font-size: 34px; font-weight: 700; }
+/* ===== v3: Sahay-style density (headline + one visual per slide) ===== */
+.slide { padding: 0; }
+.hd { position: absolute; left: 72px; right: 72px; top: 44px; }
+.hd .kick { font-size: 12.5px; margin-bottom: 8px; }
+.hd h1 { font-size: 44px; margin: 0; max-width: none; line-height: 1.06; }
+.foot { left: 72px; right: 72px; bottom: 22px; }
+.foot .who { font-family: var(--num); font-weight: 700; color: var(--char); font-stretch: 88%; white-space: nowrap; }
+.band { position: absolute; left: 0; right: 0; bottom: 0; height: 8px;
+  background: linear-gradient(45deg,transparent 35%,var(--yel) 35% 65%,transparent 65%) 0 0/16px 8px,
+              linear-gradient(-45deg,transparent 35%,var(--yel) 35% 65%,transparent 65%) 0 0/16px 8px, var(--char); }
+.dash { border-top: 2px dashed rgba(158,68,38,.35); }
+.lbl { font-size: 11.5px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--rose); }
+
+/* 1 title */
+.t-left { position: absolute; left: 72px; top: 60px; width: 660px; }
+.t-left h1 { font-size: 66px; line-height: 1.0; margin: 26px 0 22px; max-width: none; }
+.t-left .lede { font-size: 21px; color: var(--ink); max-width: 600px; }
+.t-team { position: absolute; left: 72px; width: 660px; bottom: 64px; border-top: 2px dashed rgba(158,68,38,.35); padding-top: 14px; font-size: 15px; color: var(--muted); line-height: 1.6; }
+.t-team b { font-family: var(--num); font-stretch: 88%; font-size: 19px; color: var(--char); margin-right: 10px; }
+.t-team .links { color: var(--char); font-weight: 650; }
+.t-right { position: absolute; right: 0; top: 0; bottom: 0; width: 470px; background: var(--char); color: var(--kagaz); padding: 60px 44px 64px; display: flex; flex-direction: column; }
+.t-right::before { content: ""; position: absolute; inset: 0; opacity: .08; background-image: radial-gradient(circle at 12px 12px, var(--yel) 2px, transparent 2.5px); background-size: 24px 24px; }
+.t-right > * { position: relative; }
+.t-right .lbl { color: var(--yel); margin-bottom: 26px; display: block; }
+.run { list-style: none; display: grid; gap: 0; }
+.run { flex: 1; display: grid; grid-template-rows: repeat(4, 1fr); }
+.run li { position: relative; padding: 0 0 0 46px; }
+.run li::before { content: attr(data-n); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--yel); color: var(--char); font-family: var(--num); font-weight: 760; font-size: 16px; display: grid; place-items: center; }
+.run li:not(:last-child)::after { content: ""; position: absolute; left: 14px; top: 38px; bottom: 4px; border-left: 2px dashed rgba(224,160,48,.6); }
+.run .q { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(251,246,236,.6); }
+.run .a { font-family: var(--serif); font-size: 26px; line-height: 1.15; margin-top: 3px; }
+.run .a em { color: var(--yel); }
+.run .s { font-size: 13px; color: rgba(251,246,236,.72); margin-top: 3px; }
+.run .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 99px; background: #f3c9c4; color: var(--red); margin-right: 6px; vertical-align: 3px; }
+
+/* 2 problem */
+.pgrid { position: absolute; left: 72px; right: 72px; top: 180px; display: grid; grid-template-columns: 1.05fr 1fr 1.1fr 1.05fr; }
+.pc { padding: 0 24px; border-left: 2px dashed rgba(158,68,38,.35); }
+.pc:first-child { padding-left: 0; border-left: 0; }
+.pc .big { font-size: 92px; }
+.pc .big small { font-size: 34px; color: var(--muted); }
+.pc p { font-size: 16px; line-height: 1.4; margin-top: 12px; }
+.docs { display: flex; gap: 8px; margin-top: 20px; }
+.doc { width: 30px; height: 38px; border-radius: 4px; background: rgba(34,35,90,.14); position: relative; }
+.doc::after { content: ""; position: absolute; left: 6px; right: 6px; top: 9px; height: 14px; background: repeating-linear-gradient(transparent 0 3px, rgba(255,255,255,.7) 3px 5px); }
+.doc.ok { background: var(--grn); }
+.doc.no { background: var(--rose); opacity: .8; }
+.hb { display: flex; align-items: center; gap: 10px; margin-top: 9px; font-size: 13px; font-weight: 650; color: var(--muted); }
+.hb i { display: block; height: 22px; border-radius: 3px; }
+.hb .y { width: 40px; }
+.hb .v { font-family: var(--num); font-weight: 700; font-size: 18px; color: var(--ink); }
+.cal { display: grid; grid-template-columns: repeat(7, 18px); gap: 4px; margin-top: 18px; }
+.cal i { height: 18px; border-radius: 3px; background: var(--yel); }
+.money { margin-top: 18px; font-family: var(--num); font-weight: 700; color: var(--rose); font-size: 15px; line-height: 1.5; }
+.money b { font-size: 26px; color: var(--red); }
+.pq { position: absolute; left: 72px; right: 72px; top: 490px; display: flex; align-items: center; gap: 22px; }
+.pq .q { font-family: var(--serif); font-style: italic; font-size: 32px; color: var(--rose); white-space: nowrap; }
+.pq .line { flex: 1; border-top: 2px dashed rgba(158,68,38,.45); }
+.pq p { font-size: 16px; color: var(--muted); max-width: 400px; line-height: 1.4; }
+
+/* 3 who + compare */
+.who3 { position: absolute; left: 72px; right: 72px; top: 476px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.pcard { background: #f3ead9; border-radius: 14px; padding: 15px 20px; border-top: 4px solid var(--char); }
+.pcard.c2 { border-top-color: var(--rose); } .pcard.c3 { border-top-color: var(--grn); }
+.pcard h3 { font-family: var(--serif); font-weight: 400; font-size: 25px; color: var(--char); margin: 0; }
+.pcard .sub { font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--rose); margin-top: 4px; }
+.pcard p { font-size: 15px; line-height: 1.38; margin-top: 7px; }
+table.cmp { position: absolute; left: 72px; top: 352px; width: 1136px; background: none; border: 0; border-radius: 0; }
+.cmp th { background: none; font-size: 11.5px; padding: 0 12px 8px; vertical-align: bottom; }
+.cmp td { padding: 9px 12px; border-bottom: 0; border-top: 1.5px dashed rgba(158,68,38,.35); font-size: 15px; }
+.cmp td:first-child { font-weight: 700; color: var(--char); width: 220px; }
+.cmp td:first-child img { width: 20px; height: 20px; vertical-align: -4px; margin-right: 10px; border-radius: 4px; }
+.cmp .y::before, .cmp .n::before, .cmp .u::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: 0; }
+.cmp .y::before { background: var(--grn); }
+.cmp .n::before { border: 2px solid var(--red); width: 7px; height: 7px; }
+.cmp .u { color: var(--muted); }
+.cmp .u::before { border: 1.5px solid var(--muted); width: 7px; height: 7px; }
+.cmp tr.us td { box-shadow: 2px 0 0 var(--char); background: var(--char); color: var(--kagaz); border-top: 0; font-weight: 600; padding-top: 12px; padding-bottom: 12px; }
+.cmp tr.us td:first-child { color: var(--yel); font-family: var(--num); font-stretch: 88%; font-size: 21px; border-radius: 10px 0 0 10px; }
+.cmp tr.us td:last-child { border-radius: 0 10px 10px 0; }
+.cmp tr.us .y::before { background: var(--yel); }
+
+/* 4 chain */
+.ch { position: absolute; left: 72px; right: 72px; top: 158px; display: grid; grid-template-columns: repeat(4, 1fr); }
+.ch::before { content: ""; position: absolute; left: 40px; right: 240px; top: 30px; border-top: 2px dashed var(--rose); opacity: .6; }
+.cs { position: relative; padding-right: 22px; display: flex; flex-direction: column; }
+.cs:last-child { padding-right: 0; }
+.cs .n { width: 62px; height: 62px; border-radius: 50%; background: var(--char); color: var(--yel); font-family: var(--num); font-weight: 760; font-size: 30px; display: grid; place-items: center; }
+.cs h3 { font-family: var(--serif); font-weight: 400; font-size: 27px; color: var(--char); margin: 12px 0 2px; }
+.cs .qq { font-size: 15px; color: var(--muted); }
+.cs .out { min-height: 128px; margin-top: 12px; background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--yel); border-radius: 10px; padding: 10px 12px; font-size: 14px; line-height: 1.4; }
+.cs .out b { display: block; font-family: var(--num); font-size: 21px; color: var(--char); }
+.cs .hand { margin-top: 10px; font-size: 12.5px; font-weight: 700; color: var(--rose); letter-spacing: .02em; }
+.vs2 { position: absolute; left: 72px; right: 72px; top: 476px; display: grid; grid-template-columns: 1fr 1fr 1.1fr; gap: 18px; }
+.vs2 .card { padding: 16px 22px; }
+.vs2 .big { font-size: 54px; margin-top: 8px; }
+.vs2 p { font-size: 15px; color: var(--muted); }
+.loopc { border: 1.5px dashed var(--grn); background: rgba(63,104,49,.07); border-radius: 18px; padding: 16px 22px; }
+.loopc h3 { color: var(--grn); font-size: 19px; }
+.loopc p { font-size: 15px; color: var(--ink); line-height: 1.4; }
+
+/* 6 architecture */
+.arch { position: absolute; left: 72px; top: 150px; width: 1136px; height: 300px; }
+.arch svg { position: absolute; inset: 0; overflow: visible; }
+.box { position: absolute; border-radius: 14px; padding: 14px 18px; }
+.box .k { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 6px; }
+.box h3 { font-family: var(--serif); font-weight: 400; font-size: 24px; margin: 0; }
+.box ul { list-style: none; margin-top: 8px; }
+.box li { font-size: 14.5px; line-height: 1.5; }
+.box li::before { content: "·"; font-weight: 800; margin-right: 7px; color: var(--yel); }
+.bx-in { left: 0; top: 40px; width: 230px; height: 220px; background: #f3ead9; border: 1.5px dashed var(--rose); }
+.bx-in .k { color: var(--rose); } .bx-in li::before { color: var(--rose); }
+.bx-core { left: 300px; top: 0; width: 470px; height: 300px; background: var(--char); color: var(--kagaz); }
+.bx-core .k { color: var(--yel); }
+.bx-core .two { display: grid; grid-template-columns: 1fr 1.25fr; gap: 16px; margin-top: 8px; }
+.bx-core .two > div { background: rgba(255,255,255,.07); border-radius: 10px; padding: 10px 12px; }
+.bx-core .two h4 { font-size: 13px; font-weight: 700; color: var(--yel); letter-spacing: .04em; }
+.bx-core .note { position: absolute; left: 18px; right: 18px; bottom: 12px; font-size: 12.5px; color: rgba(251,246,236,.7); }
+.svc { left: 840px; width: 296px; height: 58px; background: var(--kagaz); border: 1.5px dashed var(--grn); display: flex; align-items: center; gap: 12px; padding: 0 16px; }
+.svc .k { margin: 0; color: var(--grn); width: 64px; flex: none; }
+.svc span { font-size: 14.5px; line-height: 1.25; }
+.svc span b { color: var(--char); }
+.svc.am { background: var(--grn); border: 0; }
+.svc.am .k, .svc.am span, .svc.am span b { color: #fff; }
+.proof { position: absolute; left: 72px; right: 72px; top: 482px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 24px; padding-top: 18px; border-top: 2px dashed rgba(158,68,38,.35); }
+.proof .num { font-family: var(--num); font-stretch: 75%; font-weight: 760; font-size: 50px; color: var(--char); line-height: 1; }
+.proof .num small { font-size: 22px; color: var(--rose); margin-left: 3px; }
+.proof p { font-size: 14.5px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
+
+/* 8 amber */
+.toolt { width: 100%; }
+.toolt td { font-size: 14.5px; padding: 9px 14px; }
+.toolt td:first-child { font-family: var(--mono); font-size: 13.5px; color: var(--char); font-weight: 700; white-space: nowrap; }
+
+.flowx { position: absolute; left: 72px; right: 72px; top: 470px; display: grid; grid-template-columns: 1fr 40px 1.3fr 40px 1fr; align-items: stretch; }
+.flowx > div { background: #f3ead9; border-radius: 14px; padding: 16px 20px; border-top: 4px solid var(--char); }
+.flowx > div.last { background: var(--grn); border-top-color: var(--grn); }
+.flowx > div.last .lbl, .flowx > div.last p { color: #fff; }
+.flowx p { font-size: 17px; line-height: 1.35; margin-top: 6px; }
+.flowx p b { color: var(--red); }
+.flowx i { font-style: normal; display: grid; place-items: center; color: var(--rose); font-size: 28px; font-weight: 700; }
+.callouts { display: grid; gap: 12px; }
+.co { display: flex; gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 12px 18px; }
+.co .cn { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--char); color: var(--yel); font-family: var(--num); font-weight: 760; font-size: 18px; display: grid; place-items: center; }
+.co b { font-size: 20px; color: var(--char); }
+.co p { font-size: 15.5px; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+table.cmp2 { position: absolute; left: 72px; top: 146px; width: 1136px; background: none; border: 0; border-radius: 0; table-layout: fixed; }
+.cmp2 th { background: none; font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--char); font-weight: 700; padding: 10px 12px; vertical-align: middle; }
+.cmp2 th:first-child { width: 205px; }
+.cmp2 th img { width: 22px; height: 22px; vertical-align: -5px; margin-right: 9px; border-radius: 5px; }
+.cmp2 th.us { background: var(--char); color: var(--yel); font-family: var(--num); font-stretch: 88%; font-size: 22px; border-radius: 12px 12px 0 0; }
+.cmp2 td { padding: 13px 12px; border-bottom: 0; border-top: 1.5px dashed rgba(158,68,38,.35); font-size: 15px; }
+.cmp2 td:first-child { font-weight: 700; color: var(--char); }
+.cmp2 td.us { background: var(--char); color: var(--kagaz); font-weight: 650; border-top: 1px solid rgba(255,255,255,.12); }
+.cmp2 tr.last td.us { border-radius: 0 0 12px 12px; }
+.cmp2 .y::before, .cmp2 .n::before, .cmp2 .u::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; }
+.cmp2 .y::before { background: var(--grn); }
+.cmp2 td.us.y::before { background: var(--yel); }
+.cmp2 .n::before { border: 2px solid var(--red); width: 7px; height: 7px; }
+.cmp2 .u { color: var(--muted); }
+.cmp2 td.n { font-size: 13.5px; white-space: nowrap; }
+.cmp2 .u::before { border: 1.5px solid var(--muted); width: 7px; height: 7px; }
+.lk { display: inline-flex; align-items: baseline; gap: .04em; font-family: var(--num); font-weight: 700; font-stretch: 88%; letter-spacing: -.01em; white-space: nowrap; }
+.lk svg { flex: none; width: auto; height: .74em; }
+.brand .lk { font-size: 44px; color: #22235a; }
+/* 9 roadmap */
+.road { position: absolute; left: 72px; right: 72px; top: 156px; display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 0; }
+.road > div { padding: 0 24px; border-left: 2px dashed rgba(158,68,38,.35); }
+.road > div:first-child { padding-left: 0; border-left: 0; }
+.road h3 { font-family: var(--serif); font-weight: 400; font-size: 30px; color: var(--char); margin: 0 0 10px; }
+.road h3 small { font-family: var(--sans); font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--grn); margin-left: 8px; vertical-align: 6px; }
+.road ul { list-style: none; }
+.road li { font-size: 15.5px; line-height: 1.35; padding: 8px 0; border-top: 1.5px dashed rgba(158,68,38,.25); }
+.road li b { color: var(--char); }
+.road .now li::before { content: "●"; color: var(--grn); margin-right: 8px; font-size: 11px; vertical-align: 2px; }
+.closer { position: absolute; left: 72px; right: 72px; top: 470px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 28px; align-items: center; }
+.closer .teamc { background: var(--char); color: #fff; border-radius: 16px; padding: 20px 26px; }
+.closer .teamc h3 { color: var(--yel); font-family: var(--num); font-stretch: 88%; font-size: 26px; margin: 0; }
+.closer .teamc p { font-size: 15.5px; margin-top: 4px; line-height: 1.5; }
+.closer .qt { font-family: var(--serif); font-size: 30px; line-height: 1.2; color: var(--char); }
+.closer .qt em { color: var(--rose); }
+
+/* 10 references */
+.refs { position: absolute; left: 72px; right: 72px; top: 140px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; list-style: none; counter-reset: r; grid-template-rows: repeat(6, auto); grid-auto-flow: column; }
+.refs li { counter-increment: r; display: grid; grid-template-columns: 34px 1fr; padding: 9px 0; border-top: 1.5px dashed rgba(158,68,38,.3); font-size: 14.5px; line-height: 1.35; }
+.refs li::before { content: counter(r); font-family: var(--num); font-weight: 760; font-size: 22px; color: var(--rose); line-height: 1; }
+.refs li span { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--muted); margin-top: 3px; word-break: break-all; }
 </style>
 </head>
 <body>
 
 <!-- 1 TITLE -->
 <section class="slide">
-  <div class="brand"><img src="assets/brand-mark.svg" alt=""><span>pramaan</span></div>
-  <div class="kick" style="margin-top:40px">Kaya AI Grand Challenge &middot; Track 03, Vertical Agents</div>
-  <h1 style="font-size:76px; max-width:900px; line-height:1.02">Find the problem in a submittal. <em>Say what it costs.</em> Prove every answer.</h1>
-  <p class="lede">Four procurement specialists, chained into one run, for data centers and hospitals.</p>
-  <p style="position:absolute; left:72px; bottom:64px; font-size:18px"><b>Team Helios</b> &middot; Vansh Chitransh, Piyush Goyka, Nishant Bhaleem &middot; usepramaan.vercel.app</p>
-  <div class="foot"><span>Pramaan means &ldquo;proof&rdquo; in Sanskrit.</span></div>
+  <div class="t-left">
+    <div class="brand"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></div>
+    <div class="kick" style="margin-top:34px">Kaya AI Grand Challenge &middot; Track 03, Vertical Agents</div>
+    <h1>Find the problem in a submittal. <em>Say what it costs.</em> Prove every answer.</h1>
+    <p class="lede">Four procurement specialists in one chain, built for data centers and hospitals. Each answer comes with a quote, a page number and a dollar figure.</p>
+  </div>
+  <div class="t-team"><b>Team Helios</b>Vansh Chitransh &middot; Piyush Goenka &middot; Nishant Bhaleem<br><span class="links">usepramaan.vercel.app &nbsp;/&nbsp; github.com/VanshChitransh/pramaan</span></div>
+  <div class="t-right">
+    <span class="lbl">One run, on the sample switchboard</span>
+    <ol class="run">
+      <li data-n="1"><div class="q">Is the submittal right?</div><div class="a"><span class="tag">Deviates</span>50 kA offered, <em>65 kA required</em></div><div class="s">Spec quote, p.2 &middot; submittal quote, p.1</div></li>
+      <li data-n="2"><div class="q">When does the right gear arrive?</div><div class="a">Switchboard: <em>32 weeks</em></div><div class="s">P50; range 15 to 49 weeks, 3 published sources</div></li>
+      <li data-n="3"><div class="q">Does the opening date move?</div><div class="a">On the critical path: <em>up to $9.8M</em></div><div class="s">With 169 days of float: $0</div></li>
+      <li data-n="4"><div class="q">Is there a product that fixes it?</div><div class="a">Real data sheets, <em>re-checked by step 1</em></div><div class="s">Only a product that passes is suggested</div></li>
+    </ol>
+  </div>
+  <div class="foot" style="right:542px"><span><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span> means &ldquo;proof&rdquo; in Sanskrit.</span></div>
 </section>
 
 <!-- 2 PROBLEM -->
 <section class="slide">
-  <div class="kick">The problem</div>
-  <h1>One wrong line in a submittal <em>can move a data center's opening date.</em></h1>
-  <div class="grid g4" style="gap:30px; margin-top:40px">
-    <div class="stat"><div class="big">1<small> in </small>5</div><p>submittals approved as first submitted, in one published case study<span class="src">[1]</span></p></div>
-    <div class="stat"><div class="big">21<small> days</small></div><p>median review before a submittal comes back<span class="src">[2]</span></p></div>
-    <div class="stat"><div class="big">33<small> wk</small></div><p>average equipment lead time, up 50% since 2020<span class="src">[3]</span></p></div>
-    <div class="stat"><div class="big">$467K</div><p>a day: what a delay can cost a 60 MW data center, at the upper end<span class="src">[4]</span></p></div>
+  <div class="hd"><div class="kick">The problem, in numbers</div>
+    <h1>One wrong line in a submittal <em>can move a data center's opening date.</em></h1></div>
+  <div class="pgrid">
+    <div class="pc"><div class="big">1<small> in </small>5</div>
+      <p>submittals approved as first submitted, in one published case study<span class="src">[1]</span></p>
+      <div class="docs"><i class="doc ok"></i><i class="doc no"></i><i class="doc no"></i><i class="doc no"></i><i class="doc no"></i></div></div>
+    <div class="pc"><div class="big">21<small> days</small></div>
+      <p>median review before a submittal comes back. Every resubmittal adds it again<span class="src">[2]</span></p>
+      <div class="cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="pc"><div class="big">33<small> wk</small></div>
+      <p>average lead time for data center equipment, up 50% since 2020<span class="src">[3]</span></p>
+      <div class="hb"><span class="y">2020</span><i style="width:88px; background:var(--yel)"></i><span class="v">~22 wk</span></div>
+      <div class="hb"><span class="y">2026</span><i style="width:132px; background:var(--rose)"></i><span class="v">33 wk</span></div></div>
+    <div class="pc"><div class="big">$467K</div>
+      <p>a day: what a delay can cost a 60 MW data center, at the upper end<span class="src">[4]</span></p>
+      <div class="money">a 21-day slip &asymp; <b>$9.8M</b></div></div>
   </div>
-  <p class="lede" style="margin-top:48px">Compliance tools stop at &ldquo;not compliant&rdquo;. Nobody connects that red cell to the schedule and the money.</p>
-  <div class="foot"><span>[1] Alves, Pestana, Gilbert, Hamzeh, ASCE 2016. [2] SubmittalKit, Oct 2026. [3] JLL 2026 Global Data Center Outlook. [4] STL Partners 2025, &ldquo;as much as&rdquo; $14.2M a month.</span></div>
+  <div class="pq"><span class="q">&ldquo;Not compliant.&rdquo; And then what?</span><span class="line"></span>
+    <p>Review tools stop at the red cell. Nobody connects it to the schedule and the money.</p></div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; [1] Alves et al., ASCE 2016 &middot; [2] SubmittalKit 2026 &middot; [3] JLL 2026 Global Data Center Outlook &middot; [4] STL Partners 2025. Full list on slide 10.</span></div>
 </section>
 
-<!-- 3 THE CHAIN -->
+<!-- 3 WHO + COMPARE -->
 <section class="slide">
-  <div class="kick">Four specialists, one chain</div>
-  <h1>Each one hands its answer <em>to the next.</em></h1>
-  <div class="chain">
-    <div class="node"><div class="dot">1</div><h3>Compliance</h3><p>Is the submittal right?</p></div>
-    <div class="arrow">a deviation</div>
-    <div class="node"><div class="dot">2</div><h3>Lead time</h3><p>When will the right gear arrive?</p></div>
-    <div class="arrow">arrival weeks</div>
-    <div class="node"><div class="dot">3</div><h3>Schedule risk</h3><p>Does my opening date slip? What does it cost?</p></div>
-    <div class="arrow">if it's late</div>
-    <div class="node"><div class="dot">4</div><h3>Alternatives</h3><p>Is there a product that fixes it?</p></div>
+  <div class="hd"><div class="kick">Who else is here, and who it's for</div>
+    <h1>Others check the submittal. <em><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span> prices the risk.</em></h1></div>
+  <table class="cmp2">
+    <thead><tr><th></th><th><img src="assets/trunk-tools.png" alt="">Trunk Tools</th><th><img src="assets/procore.png" alt="">Procore</th><th><img src="assets/autodesk.png" alt="">Autodesk</th><th><img src="assets/primepoint.png" alt="">Primepoint</th><th class="us"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></th></tr></thead>
+    <tbody>
+      <tr><td>Checks against spec</td><td class="y">Yes</td><td class="y">Draft for a human</td><td class="y">Yes, beta</td><td class="y">Yes</td><td class="us y">Yes</td></tr>
+      <tr><td>Quote and page</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="us y">Yes, one click</td></tr>
+      <tr><td>Published accuracy</td><td class="u">Not found</td><td class="u">Not found</td><td class="n">&ldquo;May not be accurate&rdquo;</td><td class="u">Not found</td><td class="us y">Yes, every test</td></tr>
+      <tr><td>Lead time + delay cost</td><td class="u">Not found</td><td class="u">Not found</td><td class="u">Not found</td><td class="u">Not found</td><td class="us y">Yes, in dollars</td></tr>
+      <tr class="last"><td>Finds alternatives</td><td class="u">Not found</td><td class="u">Not found</td><td class="u">Not found</td><td class="u">Not found</td><td class="us y">Yes, re-checked</td></tr>
+    </tbody>
+  </table>
+  <div class="who3">
+    <div class="pcard"><h3>Submittal reviewer</h3><div class="sub">Engineer of record</div><p>Gets every row with both quotes and the page.</p></div>
+    <div class="pcard c2"><h3>Procurement lead</h3><div class="sub">General contractor</div><p>Gets the arrival week and the slip.</p></div>
+    <div class="pcard c3"><h3>Owner's rep</h3><div class="sub">Data center or hospital</div><p>Gets the cost of delay, in dollars.</p></div>
   </div>
-  <div class="loop"><span>a proven replacement goes back through step 1</span></div>
-  <div class="vs">
-    <div class="card" style="border-top:5px solid var(--red)"><span class="pill p-red">Same deviation, critical path</span><div class="big" style="margin-top:12px">up to $9.8M</div><p style="font-size:17px; color:var(--muted)">MV switchgear, 0 days of float: the milestone slips 21 days.</p></div>
-    <div class="card" style="border-top:5px solid var(--grn)"><span class="pill p-grn">Same deviation, with float</span><div class="big" style="margin-top:12px; color:var(--grn)">$0</div><p style="font-size:17px; color:var(--muted)">LV switchgear, 169 days of float: the milestone holds.</p></div>
-  </div>
-  <div class="foot"><span>Sample project schedule (fictional 60 MW data hall); a 21-day resubmittal. All dates and dollars computed in code, not by the model.</span></div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; From each company's public pages, checked 4 December 2026. &ldquo;Not found&rdquo; means we looked and didn't see it.</span></div>
 </section>
 
-<!-- 4 DEMO -->
+<!-- 4 CHAIN -->
 <section class="slide">
-  <div class="kick">It works today &middot; usepramaan.vercel.app</div>
-  <h1 style="font-size:50px">Every answer has a quote and a page. <em>Click it, the PDF opens.</em></h1>
-  <div class="shot" style="position:absolute; left:72px; top:168px; width:700px"><img src="assets/shot-decision.png" alt="Review decision: Revise and resubmit, 9 comments, copy or download the letter; counts of complies, deviates, missing, not sure"></div>
-  <p class="cap" style="position:absolute; left:800px; top:190px; width:400px">1 &middot; A review decision and a letter, <b style="color:var(--rose)">ready to send.</b></p>
-  <div class="shot" style="position:absolute; right:72px; top:395px; width:700px; z-index:2"><img src="assets/shot-rows.png" alt="Result rows: deviates, missing, complies and not sure, each with spec and submittal quotes and page numbers"></div>
-  <p class="cap" style="position:absolute; left:72px; top:520px; width:320px">2 &middot; Every row: verdict, both quotes, the page, and <b style="color:var(--rose)">why.</b></p>
-  <div class="foot"><span>The sample: a public UFGS switchboard spec against a Siemens data sheet with values changed on purpose.</span></div>
+  <div class="hd"><div class="kick">The solution: four specialists, one chain</div>
+    <h1>Each specialist hands its answer <em>to the next.</em></h1></div>
+  <div class="ch">
+    <div class="cs"><div class="n">1</div><h3>Compliance</h3><div class="qq">Is the submittal right?</div>
+      <div class="out"><b>Deviates</b>Short-circuit rating 50 kA, spec asks 65 kA. Both quotes, both pages.</div><div class="hand">&rarr; hands on: a deviation, 21 days to fix</div></div>
+    <div class="cs"><div class="n">2</div><h3>Lead time</h3><div class="qq">When will the right gear arrive?</div>
+      <div class="out"><b>15 / 32 / 49 wk</b>P10, P50 and P90, from 174 published figures. Each one sourced.</div><div class="hand">&rarr; hands on: the arrival week</div></div>
+    <div class="cs"><div class="n">3</div><h3>Schedule risk</h3><div class="qq">Does the opening date slip?</div>
+      <div class="out"><b>21 days &middot; up to $9.8M</b>Critical path from the real schedule, then 2,000 draws.</div><div class="hand">&rarr; hands on: the items that hurt</div></div>
+    <div class="cs"><div class="n">4</div><h3>Alternatives</h3><div class="qq">Is there a product that fixes it?</div>
+      <div class="out"><b>Re-checked by step 1</b>Finds real data sheets online and checks each against the same spec.</div><div class="hand" style="color:var(--grn)">&#8635; a pass goes back to step 1</div></div>
+  </div>
+  <div class="vs2">
+    <div class="card" style="border-top:5px solid var(--red)"><span class="pill p-red">Same deviation, on the critical path</span><div class="big">up to $9.8M</div><p>MV switchgear, 0 days of float: the milestone slips 21 days.</p></div>
+    <div class="card" style="border-top:5px solid var(--grn)"><span class="pill p-grn">Same deviation, with float</span><div class="big" style="color:var(--grn)">$0</div><p>LV switchgear, 169 days of float: the milestone holds.</p></div>
+    <div class="loopc"><h3>Why the chain matters</h3><p>A compliance tool would flag both the same way. <span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span> tells you <b>which one to fight for today</b>, and what it costs to wait.</p><p style="margin-top:8px; font-weight:650; color:var(--char)">One call: <code>run_pipeline</code></p></div>
+  </div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; Sample project: a fictional 60 MW data hall schedule. All dates and dollars are computed in code, not by the model.</span></div>
 </section>
 
-<!-- 5 TRUST + ACCURACY -->
+<!-- 5 DEMO -->
 <section class="slide">
-  <div class="kick">Why trust it &middot; how accurate it is</div>
-  <h1>The model reads. <em>Code checks every answer.</em></h1>
-  <div class="grid" style="grid-template-columns: 1fr 1.25fr; gap: 40px; align-items:start">
+  <div class="hd"><div class="kick">It works today &middot; usepramaan.vercel.app</div>
+    <h1>Every answer has a quote and a page. <em>Click it, the PDF opens.</em></h1></div>
+  <div class="shot" style="position:absolute; left:72px; top:150px; width:600px; box-shadow:none"><img src="assets/shot-decision.png" alt="Review decision: Revise and resubmit, with the review letter"></div>
+  <div class="callouts" style="position:absolute; left:706px; top:150px; width:502px">
+    <div class="co"><span class="cn">1</span><div><b>Review decision + letter</b><p>Copy it, send it.</p></div></div>
+    <div class="co"><span class="cn">2</span><div><b>Every requirement, one row</b><p>Verdict, both quotes, the page, the reason.</p></div></div>
+  </div>
+  <div class="shot" style="position:absolute; left:72px; top:368px; width:1136px; box-shadow:none"><img src="assets/shot-rows.png" alt="Two result rows with spec and submittal quotes and page numbers"></div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; The sample: a public UFGS switchboard spec against a Siemens data sheet with values changed on purpose.</span></div>
+</section>
+
+<!-- 6 TRUST + ACCURACY -->
+<section class="slide">
+  <div class="hd"><div class="kick">Why trust it &middot; how accurate it is</div>
+    <h1>The model reads. <em>Code checks every answer.</em></h1></div>
+  <div class="grid" style="position:absolute; left:72px; right:72px; top:150px; grid-template-columns: 1fr 1.25fr; gap: 36px; align-items:start">
     <div class="vsteps">
-      <div class="card"><h3>1 &middot; Gemini reads</h3><p>both PDFs and proposes an answer for each requirement, with quotes.</p></div>
-      <div class="card"><h3>2 &middot; Code checks</h3><p>the quote is really on that page (OCR for scans), and redoes the numbers.</p></div>
+      <div class="card"><h3>1 &middot; The model reads</h3><p>both PDFs and proposes an answer for each requirement, with quotes.</p></div>
+      <div class="card"><h3>2 &middot; Code checks</h3><p>the quote is really on that page (OCR for scans), and redoes the unit math.</p></div>
       <div class="card" style="background:var(--yel-100); border-color:#efd9a6"><h3>3 &middot; Answer, or &ldquo;not sure&rdquo;</h3><p>with the reason. Never a guess. Dates and dollars never come from the model.</p></div>
     </div>
-    <div class="card" style="padding:24px 28px">
-      <h3 style="font-size:18px; margin-bottom:16px">On our test set: 7 cases, 144 requirements, 32 real problems</h3>
+    <div class="card" style="padding:22px 28px">
+      <h3 style="font-size:17px; margin-bottom:14px">Our test set: 7 cases, 144 requirements, 32 real problems</h3>
       <div class="bars">
         <div class="bar"><div class="lab"><b>Problems caught</b><small>30 of 32</small></div><div class="track"><div class="fill us" style="width:94%"></div></div><div class="val">94%</div></div>
         <div class="bar"><div class="lab"><b>Flags that were real</b><small>2 false alarms</small></div><div class="track"><div class="fill us" style="width:94%"></div></div><div class="val">94%</div></div>
         <div class="bar"><div class="lab"><b>Answers you can check</b><small>quote found on the cited page</small></div><div class="track"><div class="fill us" style="width:98%"></div></div><div class="val">98%</div></div>
       </div>
-      <h3 style="font-size:18px; margin:26px 0 14px">AEC-Bench: 36 review tasks, graded by others</h3>
+      <h3 style="font-size:17px; margin:22px 0 12px">AEC-Bench: 36 review tasks, graded by others</h3>
       <div class="bars">
-        <div class="bar"><div class="lab"><b>Pramaan</b></div><div class="track"><div class="fill us" style="width:85%"></div></div><div class="val">30.1</div></div>
+        <div class="bar"><div class="lab"><b><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></b></div><div class="track"><div class="fill us" style="width:85%"></div></div><div class="val">30.1</div></div>
         <div class="bar"><div class="lab">Best published agent<small>with tools</small></div><div class="track"><div class="fill" style="width:65%"></div></div><div class="val">23.1</div></div>
         <div class="bar"><div class="lab">Best plain agent<small>published</small></div><div class="track"><div class="fill" style="width:48%"></div></div><div class="val">17.1</div></div>
       </div>
     </div>
   </div>
-  <div class="foot"><span>Test-set answer key re-labelled blind by a second reviewer. AEC-Bench: arXiv 2603.29199; published scores from the paper. Full reports: usepramaan.vercel.app/accuracy.</span></div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; Answer key re-labelled blind by a second reviewer. AEC-Bench: arXiv 2603.29199, published scores from the paper. Full reports: usepramaan.vercel.app/accuracy.</span></div>
 </section>
 
-<!-- 6 RESULTS -->
-<section class="slide center">
-  <div class="kick">Tested</div>
-  <h1>Every specialist is measured.</h1>
-  <div class="tiles">
-    <div class="tile"><div class="k">Compliance</div><div class="big">30<small>/32</small></div><p>real problems caught, 2 false alarms</p></div>
-    <div class="tile"><div class="k">Review decision</div><div class="big">30.1</div><p>on AEC-Bench, 36 tasks graded by others. Best published agent: 23.1</p></div>
-    <div class="tile"><div class="k">Schedule math</div><div class="big">11<small>/11</small></div><p>textbook critical-path examples, exact. Matches MS Project.</p></div>
-    <div class="tile"><div class="k">Lead time</div><div class="big">174</div><p>published lead-time figures from 31 publishers, each one sourced</p></div>
+<!-- 7 UNDER THE HOOD -->
+<section class="slide">
+  <div class="hd"><div class="kick">Under the hood</div>
+    <h1>The model only reads. <em>Code does the rest.</em></h1></div>
+  <div class="arch">
+    <svg viewBox="0 0 1136 300" preserveAspectRatio="none" aria-hidden="true">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9e4426"/></marker></defs>
+      <path d="M232 150 H296" stroke="#9e4426" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#ah)"/>
+      <path d="M772 150 C805 150 805 29 836 29" stroke="#9e4426" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#ah)"/>
+      <path d="M772 150 C805 150 805 109 836 109" stroke="#9e4426" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#ah)"/>
+      <path d="M772 150 C805 150 805 189 836 189" stroke="#9e4426" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#ah)"/>
+      <path d="M772 150 C805 150 805 269 836 269" stroke="#9e4426" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#ah)"/>
+    </svg>
+    <div class="box bx-in"><div class="k">What you bring</div><h3 style="color:var(--char)">Your documents</h3>
+      <ul><li>Spec section (PDF)</li><li>Submittal or data sheet (PDF, scans OK)</li><li>Schedule: CSV or MS Project XML</li><li>Your cost of delay, per day</li></ul></div>
+    <div class="box bx-core"><div class="k">The engine &middot; TypeScript</div><h3>Four specialists, one engine</h3>
+      <div class="two">
+        <div><h4>Model reads</h4><ul><li>Gemini, both PDFs</li><li>Proposes answers and quotes</li></ul></div>
+        <div><h4>Code decides</h4><ul><li>Quote on the page, OCR for scans</li><li>Unit math, verdict rules</li><li>Critical path + Monte Carlo</li><li>Lead times from sourced data</li></ul></div>
+      </div>
+      <div class="note">No number on the screen comes from the model's own arithmetic.</div></div>
+    <div class="box svc" style="top:0"><div class="k">Web</div><span><b>usepramaan.vercel.app</b>: upload two PDFs</span></div>
+    <div class="box svc" style="top:80px"><div class="k">MCP</div><span><b>5 tools</b> over HTTPS, one URL</span></div>
+    <div class="box svc" style="top:160px"><div class="k">Local</div><span><b>stdio package</b>: reads local files</span></div>
+    <div class="box svc am" style="top:240px"><div class="k">Amber</div><span><b>Kaya's agent</b> calls any tool, or all four</span></div>
   </div>
-  <div class="foot"><span>Compliance: 7 test cases, answer key re-labelled blind. AEC-Bench: arXiv 2603.29199. Full reports: eval/results/ and usepramaan.vercel.app/accuracy.</span></div>
+  <div class="proof">
+    <div><div class="num">176</div><p>automated tests passing</p></div>
+    <div><div class="num">11<small>/11</small></div><p>textbook critical-path examples, exact. Matches MS Project</p></div>
+    <div><div class="num">174</div><p>published lead-time figures from 31 publishers, each one sourced</p></div>
+    <div><div class="num">2,000</div><p>Monte Carlo draws per schedule, so late items that merge are caught</p></div>
+  </div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; Website, MCP endpoint and local package all run the same engine.</span></div>
 </section>
 
-<!-- 7 AMBER, COST, TEAM -->
-<section class="slide center">
-  <div class="kick">Fits Amber</div>
-  <h1>One URL. <em>Amber calls it.</em></h1>
-  <div class="grid" style="grid-template-columns: 1.1fr 1fr; gap: 30px; align-items:start">
-    <div class="term"><span class="c"># any MCP client</span>
+<!-- 8 AMBER -->
+<section class="slide">
+  <div class="hd"><div class="kick">Fits Amber</div>
+    <h1>One URL. <em>Amber calls it.</em></h1></div>
+  <div class="grid" style="position:absolute; left:72px; right:72px; top:150px; grid-template-columns: 1fr 1.2fr; gap: 28px; align-items:start">
+    <div>
+      <div class="term"><span class="c"># any MCP client</span>
 claude mcp add --transport http pramaan \
-  https://usepramaan.vercel.app/api/mcp
-
-<span class="c"># 5 tools: each specialist, or the whole chain</span>
-check_submittal   predict_lead_time
-assess_delivery_risk   find_alternatives
-run_pipeline</div>
-    <div class="grid g2" style="gap:16px">
-      <div class="tile" style="padding:22px; min-height:0"><div class="big" style="font-size:56px; margin:0 0 8px">$0.17</div><p>per compliance check</p></div>
-      <div class="tile" style="padding:22px; min-height:0"><div class="big" style="font-size:56px; margin:0 0 8px">$0</div><p>lead time and schedule risk: pure code, under a second</p></div>
+  https://usepramaan.vercel.app/api/mcp</div>
+      <div class="grid g2" style="gap:14px; margin-top:16px">
+        <div class="tile" style="padding:18px 20px; min-height:0"><div class="k">Compliance check</div><div class="big" style="font-size:54px; margin:8px 0 4px">$0.17</div><p>about 80 seconds per check</p></div>
+        <div class="tile" style="padding:18px 20px; min-height:0"><div class="k">Lead time + risk</div><div class="big" style="font-size:54px; margin:8px 0 4px">$0</div><p>pure code, under a second</p></div>
+      </div>
     </div>
+    <table class="toolt">
+      <thead><tr><th>Tool</th><th>In &rarr; out</th></tr></thead>
+      <tbody>
+        <tr><td>check_submittal</td><td>Spec + submittal PDF &rarr; one row per requirement: verdict, both quotes, pages</td></tr>
+        <tr><td>predict_lead_time</td><td>Equipment type and size &rarr; P10, P50, P90 weeks, each with sources</td></tr>
+        <tr><td>assess_delivery_risk</td><td>Schedule &rarr; arrival vs need date, float, slip, cost of delay</td></tr>
+        <tr><td>find_alternatives</td><td>A deviation &rarr; real data sheets, each run through check_submittal</td></tr>
+        <tr class="us"><td>run_pipeline</td><td>All four in order: the full chain in one call</td></tr>
+      </tbody>
+    </table>
   </div>
-  <div class="foot"><span>Website, MCP endpoint and local package all run the same engine.</span></div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; Kaya's eight vertical agents: <span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span> covers four of them, chained, behind one endpoint.</span></div>
 </section>
 
-<!-- 8 NEXT + TEAM -->
-<section class="slide center">
-  <div class="kick">Round 2</div>
-  <h1>Next: from one submittal <em>to the whole project.</em></h1>
-  <div class="grid g3" style="gap:18px">
-    <div class="card"><h3>Read every document</h3><p style="font-size:16px; color:var(--muted)">Drawings and equipment schedules, not just data sheets.</p></div>
-    <div class="card"><h3>More equipment</h3><p style="font-size:16px; color:var(--muted)">UPS, generators, busway and chillers: the rest of a data hall.</p></div>
-    <div class="card"><h3>Live lead times</h3><p style="font-size:16px; color:var(--muted)">Supplier confirmations from Amber's calls, as one more sourced figure.</p></div>
-    <div class="card"><h3>Engineer-signed tests</h3><p style="font-size:16px; color:var(--muted)">A licensed electrical engineer co-signs our answer keys.</p></div>
-    <div class="card"><h3>A bigger blind test</h3><p style="font-size:16px; color:var(--muted)">New makers and specs, published with every release.</p></div>
-    <div class="card"><h3>Private documents</h3><p style="font-size:16px; color:var(--muted)">The local MCP package runs on a company's own files.</p></div>
+<!-- 9 ROADMAP -->
+<section class="slide">
+  <div class="hd"><div class="kick">Round 2 and beyond</div>
+    <h1>From one submittal <em>to the whole project.</em></h1></div>
+  <div class="road">
+    <div class="now"><h3>Now<small>Live</small></h3><ul>
+      <li><b>Compliance</b> with quote and page, plus a review letter</li>
+      <li><b>Lead time</b> from 174 sourced figures</li>
+      <li><b>Schedule risk</b>: critical path, slip and cost</li>
+      <li><b>Alternatives</b>, each re-checked</li>
+      <li><b>Website + MCP</b>, 5 tools, ready for Amber</li></ul></div>
+    <div><h3>Next</h3><ul>
+      <li><b>Read every document</b>: drawings and equipment schedules</li>
+      <li><b>More equipment</b>: UPS, generators, busway, chillers</li>
+      <li><b>Live lead times</b> from Amber's supplier calls</li></ul></div>
+    <div><h3>Later</h3><ul>
+      <li><b>Engineer-signed</b> answer keys</li>
+      <li><b>A bigger blind test</b>, published with every release</li>
+      <li><b>Private documents</b> on a company's own machines</li></ul></div>
   </div>
-  <div class="card" style="margin-top:26px; background:var(--char); color:#fff; border:0; padding:22px 28px; display:flex; justify-content:space-between; align-items:center">
-    <div><h3 style="color:var(--yel); font-size:26px; margin:0">Team Helios</h3><p style="font-size:17px; margin-top:4px">Vansh Chitransh &middot; Piyush Goyka &middot; Nishant Bhaleem</p></div>
-    <p style="font-size:17px; text-align:right">usepramaan.vercel.app<br>github.com/VanshChitransh/pramaan</p>
+  <div class="closer">
+    <div class="qt">&ldquo;A red cell is a fact. <em>A red cell with a date and a dollar figure is a decision.</em>&rdquo;</div>
+    <div class="teamc"><h3>Team Helios</h3><p>Vansh Chitransh &middot; Piyush Goenka &middot; Nishant Bhaleem</p><p style="color:var(--yel)">usepramaan.vercel.app &nbsp;&middot;&nbsp; github.com/VanshChitransh/pramaan</p></div>
   </div>
-  <div class="foot"><span>Pramaan: every answer comes with proof.</span></div>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; Every answer comes with proof.</span></div>
+</section>
+
+<!-- 10 REFERENCES -->
+<section class="slide">
+  <div class="hd"><div class="kick">References</div><h1>Every number has a source.</h1></div>
+  <ol class="refs">
+    <li><div>Alves, Pestana, Gilbert, Hamzeh, ASCE 2016. About 1 in 5 submittals approved as first submitted, in one case study<span>doi.org/10.1061/(ASCE)EI.1943-5541.0000285</span></div></li>
+    <li><div>SubmittalKit, submittal resubmittal rates. Median review: 21 days<span>submittalkit.com/learn/submittal-resubmittal-rates</span></div></li>
+    <li><div>JLL, 2026 Global Data Center Outlook. Equipment lead times average 33 weeks, up 50% since 2020<span>jll.com (research report)</span></div></li>
+    <li><div>STL Partners, delays in data centre construction. &ldquo;As much as&rdquo; $14.2M a month for 60 MW, about $467K a day<span>stlpartners.com/press/delays-in-data-centre-construction</span></div></li>
+    <li><div>AEC-Bench, 36 submittal review tasks and published agent scores<span>arxiv.org/abs/2603.29199</span></div></li>
+    <li><div>UFGS 26 24 13 Switchboards, the public spec the sample is built from<span>wbdg.org/FFC/DOD/UFGS/UFGS%2026%2024%2013.pdf</span></div></li>
+    <li><div>Schneider Electric, Lead Time Guide, November 2026 (one of 31 lead-time publishers)<span>se.com/us/en/download/document/Monthly_Lead</span></div></li>
+    <li><div>DPR Construction, Q4 2026 Market Conditions Report<span>dpr.com/view/q4-2026-market-conditions-report</span></div></li>
+    <li><div>Trunk Tools, TrunkSubmittal review FAQ and product page<span>trunktools.com/tools/trunksubmittal</span></div></li>
+    <li><div>Procore, AI Submittal Review Agent<span>procore.com/ai/agents/submittal-review</span></div></li>
+    <li><div>Autodesk, AU 2026 Forma highlights and Assistant in ACC FAQ<span>help.autodesk.com/cloudhelp/ENU/Assistant-ACC</span></div></li>
+    <li><div>Primepoint, submittal review<span>primepoint.ai/submittal-review</span></div></li>
+  </ol>
+  <div class="foot"><span><span class="who"><span class="lk"><svg viewBox="22 12 58 76" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M22 12H54A26 26 0 0 1 54 64H44V88H22ZM55 23Q56.6 36.4 70 38Q56.6 39.6 55 53Q53.4 39.6 40 38Q53.4 36.4 55 23Z"/></svg>ramaan</span></span> &nbsp; Team Helios &middot; usepramaan.vercel.app</span></div>
+  <div class="band"></div>
 </section>
 
 </body>

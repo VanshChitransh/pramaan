@@ -53,4 +53,3 @@ export async function runPipeline(spec_url: string, submittal_url: string, signa
   }
 }
 
-export const getJson = <T,>(path: string) => fetch(path).then((r) => json<T>(r));

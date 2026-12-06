@@ -42,38 +42,9 @@ export const caughtText = (s: Sys) => (s.caught ? `${s.caught.n} of ${s.caught.o
 export const money = (n: number) => (n === 0 ? "$0" : n < 0.01 ? "under 1 cent" : `$${n.toFixed(2)}`);
 export const duration = (s: number) => (s < 1 ? "under 1 s" : s < 90 ? `${Math.round(s)} s` : `${Math.round(s / 60)} min`);
 
-const top = (list: Sys[], by: (s: Sys) => number) => list.reduce((a, b) => (by(b) > by(a) ? b : a));
-const join = (parts: string[]) => parts.join(" ");
 
 /** The case whose submittal is a scanned (image-only) sheet, if the test set has one. */
 const scannedCase = (data: EvalResults) => data.cases.find((c) => /scan/i.test(c.submittal));
-
-export function caughtTakeaway(data: EvalResults, list: Sys[]) {
-  const best = top(list, (s) => s.deviates.recall.v);
-  const ours = list.filter((s) => s.ours);
-  const out = [best.ours ? `${best.name} caught the most: ${caughtText(best)}.` : `${best.name} caught the most (${caughtText(best)}).`];
-  for (const o of ours) if (o !== best) out.push(`${o.name} caught ${caughtText(o)}${o.caught ? `, with ${alarms(o.caught.falseAlarms)}` : ""}.`);
-  const sc = scannedCase(data);
-  const misses = data.cases.reduce((n, c) => n + c.deviates_total - c.deviates_found, 0);
-  if (sc && sc.deviates_total > sc.deviates_found && ours.some((o) => o.kind === "ours" && o !== best))
-    out.push(`${sc.deviates_total - sc.deviates_found} of the first engine's ${misses} misses are on one scanned data sheet it couldn't read (fixed since with OCR; see Known limits).`);
-  return join(out);
-}
-
-export function checkTakeaway(list: Sys[]) {
-  const ours = list.filter((s) => s.ours);
-  const others = list.filter((s) => !s.ours && s.checkable < 1);
-  const out = ours.map((o) => (o.checkable >= 0.995 ? `Every yes/no answer from ${o.name} has its quote on the page it cites.` : `${pct(o.checkable)} of ${o.name}'s yes/no answers have their quote on the page they cite.`));
-  if (others.length) out.push(`For the others: ${others.map((s) => `${s.name} ${pct(s.checkable)}`).join(", ")}.`);
-  return join(out);
-}
-
-export function answeredTakeaway(list: Sys[]) {
-  const best = top(list, (s) => s.coverage);
-  const out = list.filter((s) => s.ours).map((o) => `${o.name} answered ${pct(o.coverage)} of requirements and said "not sure" or left the rest.`);
-  if (!best.ours) out.push(`${best.name} answered the most: ${pct(best.coverage)}.`);
-  return join(out);
-}
 
 export type AecRow = { key: string; name: string; sub: string; mark: Mark; tone: string; v: number };
 export function aecRows(data: EvalResults): AecRow[] {
