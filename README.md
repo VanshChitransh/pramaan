@@ -236,6 +236,8 @@ The schedule math is tested against a textbook critical-path example and against
 Team Helios:
 
 - Vansh Chitransh
+- Piyush Goenka
+- Nishant Bhaleem
 
 ## Credits
 
