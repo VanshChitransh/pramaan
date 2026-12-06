@@ -145,9 +145,9 @@ export function decide(c: Pick<ComplianceResult, "findings"> & Partial<Complianc
     .sort((a, b) => Number(b.blocking) - Number(a.blocking) || rank[a.severity] - rank[b.severity])
     .map((x, i) => ({ n: i + 1, ...x }));
   const blockers = comments.filter((x) => x.blocking).length;
-  const decision: Decision = rejected ? "Rejected" : blockers ? "Revise and resubmit" : comments.length ? "Approved as noted" : "Approved";
+  const decision: Decision = !c.findings.length ? "Revise and resubmit" : rejected ? "Rejected" : blockers ? "Revise and resubmit" : comments.length ? "Approved as noted" : "Approved";
   const k = counts;
-  const reason = decision === "Rejected" ? "The submitted product itself is not what the spec allows (manufacturer or product type)."
+  const reason = !c.findings.length ? "No requirement could be read from these documents, so nothing was checked." : decision === "Rejected" ? "The submitted product itself is not what the spec allows (manufacturer or product type)."
     : decision === "Revise and resubmit" ? `${blockers} blocking item(s): ${k.critical.deviates} critical deviation(s), ${k.critical.unverified} critical row(s) not shown or unclear, ${k.major.deviates} performance deviation(s).`
     : decision === "Approved as noted" ? `No blocking items; ${comments.length} note(s) on performance, finish, accessory or documentation rows.`
     : "Every checked requirement complies.";

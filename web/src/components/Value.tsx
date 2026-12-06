@@ -7,6 +7,7 @@ import { Footnote, SectionHead } from "./ui";
 /** The sample's chain, every number read from the result file (never typed into the copy). */
 function Chain({ r }: { r: ShownResult }) {
   const dev = r.compliance?.findings.find((f) => f.verdict === "DEVIATES");
+  const nDev = r.compliance?.findings.filter((f) => f.verdict === "DEVIATES").length ?? 0;
   const risk = r.risk;
   const days = r.compliance?.expected_resubmit_days;
   if (!dev || !risk?.expected_arrival) return null;
@@ -14,7 +15,7 @@ function Chain({ r }: { r: ShownResult }) {
   const ms = (risk as typeof risk & { milestone_slip_days?: { p50: number; p90: number } }).milestone_slip_days;
   const late = Math.round((Date.parse(risk.expected_arrival.p50) - Date.parse(risk.required_on_site)) / 864e5);
   const steps = [
-    { big: "1 deviation", body: <>{dev.req.attribute} ({dev.req.article_ref}): {dev.comparison_text}</> },
+    { big: nDev > 1 ? `${nDev} deviations` : "1 deviation", body: <>{nDev > 1 ? "First: " : ""}{dev.req.attribute} ({dev.req.article_ref}): {dev.comparison_text}</> },
     days !== undefined && { big: `${days} days`, body: <>for a resubmittal. That's the median review time across 13 submittal logs. <Footnote source="submittalkit" /></> },
     { big: day(risk.expected_arrival.p50), body: <>P50 arrival, {late > 0 ? `${late} days after` : `${-late} days before`} the {day(risk.required_on_site)} need date.</> },
     ms && { big: `${ms.p50} days`, body: <>of milestone slip once the float is used up (P90: {ms.p90} days).</> },
@@ -59,7 +60,7 @@ export function CostOfDelay({ result }: { result: ShownResult }) {
         </SectionHead>
         <div className="value__grid">
           <Chain r={result} />
-          <Calculator defaultDays={(result.risk as { milestone_slip_days?: { p50: number } }).milestone_slip_days?.p50 || 30} />
+          <Calculator defaultDays={(result.risk as { milestone_slip_days?: { p50: number } }).milestone_slip_days?.p50 ?? 30} />
         </div>
       </div>
     </section>

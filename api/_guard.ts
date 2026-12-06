@@ -21,7 +21,7 @@ process.env.PRAMAAN_MAX_PAGES ??= String(MAX_PAGES_PER_PDF);
 process.env.PRAMAAN_MAX_RUN_PAGES ??= String(MAX_PAGES_PER_RUN);
 
 export const BUDGET_MESSAGE =
-  "The demo budget for this live site is used up. Click \"Use the sample\" to see a saved real run, or run Pramaan locally with your own key (see the README).";
+  "The demo budget for this live site is used up. Click \"Try a sample\" to see a saved real run, or run Pramaan locally with your own key (see the README).";
 
 export function clientIp(req: Request): string {
   const raw = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.headers.get("x-real-ip") || "unknown";
@@ -48,7 +48,7 @@ async function tally(ip: string) {
     for (const b of r.blobs) {
       const rec = parseRecord(b.pathname);
       total += rec.usd;
-      if (rec.ip === ip && rec.ms > hourAgo && rec.usd > 0) recentForIp++; // only paid runs count (cache hits and early failures are free)
+      if (rec.ip === ip && rec.ms > hourAgo && rec.usd > 0) recentForIp++; // each run's reservation counts once (settle records are ≤ 0 unless a run cost more than the reserve)
     }
     cursor = r.hasMore ? r.cursor : undefined;
   } while (cursor);
@@ -68,17 +68,26 @@ const ledgerUsd = () => readLedger().reduce((s, e) => s + e.usd, 0);
  * which also catches money spent by calls that later threw. Two concurrent requests on one instance both see each
  * other's spend, so this over-counts, never under-counts: the safe direction for a budget.
  */
+const record = (ip: string, usd: number) =>
+  put(`${PREFIX}${Date.now()}_${ip}_${usd.toFixed(6)}.txt`, String(usd), { access: "public", addRandomSuffix: true });
+
 export async function guarded<T>(ip: string, fn: () => Promise<T>): Promise<T> {
   inFlight.set(ip, (inFlight.get(ip) ?? 0) + 1);
   const before = ledgerUsd();
+  // Reserve the worst case BEFORE spending: if Vercel kills the function at maxDuration, `finally` never runs,
+  // and without this the money already paid would never reach the durable total or the per-IP count.
+  let reserved = 0;
+  if (process.env.BLOB_READ_WRITE_TOKEN) {
+    await record(ip, RESERVE_USD).then(() => { reserved = RESERVE_USD; }).catch((e) => console.error("spend reservation failed", e));
+  }
   try {
     return await fn();
   } finally {
     inFlight.set(ip, (inFlight.get(ip) ?? 1) - 1);
     const usd = Math.max(0, ledgerUsd() - before);
     if (process.env.BLOB_READ_WRITE_TOKEN) {
-      await put(`${PREFIX}${Date.now()}_${ip}_${usd.toFixed(6)}.txt`, String(usd), { access: "public", addRandomSuffix: true })
-        .catch((e) => console.error("spend record failed", e)); // ponytail: a lost record under-counts one run
+      // Settle: the reservation plus this (possibly negative) record = what the run really spent.
+      await record(ip, usd - reserved).catch((e) => console.error("spend record failed", e)); // ponytail: a lost settle over-counts (safe side)
     }
   }
 }

@@ -102,6 +102,6 @@ test("the accuracy page reads any number of our versions from the file, ours fir
   expect(list.slice(0, 2).map((s) => s.id)).toEqual(["ours", "ours_v2"]);
   expect(list[1].tone).toBe("ours_v2");
   expect(list.filter((s) => !s.ours).map((s) => s.id)).toEqual(e.systems.filter((s) => s.kind === "baseline").map((s) => s.id));
-  expect(headline(e)).toMatch(/caught (\d+ of \d+|\d+%) real problems/);
+  expect(headline(e)).toMatch(/caught (\d+ of \d+|\d+%) (real|known) problems/);
   for (const l of limits(e)) expect(l.why, l.id).toBeTruthy();
 });

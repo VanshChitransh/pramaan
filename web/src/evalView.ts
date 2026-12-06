@@ -71,7 +71,7 @@ export function headline(data: EvalResults) {
   const t2 = data.test2 && systems({ ...data, systems: data.test2.systems });
   const v2 = t2?.find((s) => s.ours);
   if (data.test2 && v2?.caught) {
-    return `On ${data.test2.cases} test cases kept out of development, Pramaan caught ${caughtText(v2)} real problems with ${alarms(v2.caught.falseAlarms)}, and ${pct(v2.checkable)} of its yes/no answers have a quote you can check on the cited page.`;
+    return `On ${data.test2.cases} test cases that development had not seen, Pramaan caught ${caughtText(v2)} known problems (after one fix from its first scored run) with ${alarms(v2.caught.falseAlarms)}, and ${pct(v2.checkable)} of its yes/no answers have a quote you can check on the cited page.`;
   }
   const o = systems(data).find((s) => s.kind === "ours");
   if (!o) return "";

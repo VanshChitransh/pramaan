@@ -198,7 +198,7 @@ export async function extractRequirements(spec: LoadedPdf, o: { model?: string }
   const withMakers = reads.find((r) => r.manufacturers.length) ?? reads[0];
   const head = reads.find((r) => r.section_number.trim()) ?? reads[0];
   const seen = new Set<string>();
-  const requirements = reads.flatMap((r, i) => r.requirements.filter((q) => !slices[i] || (q.page >= slices[i].from && q.page <= slices[i].to)))
+  const requirements = reads.flatMap((r, i) => r.requirements.filter((q) => { const sl = (scanned ? [null] : slices)[i]; return !sl || (q.page >= sl.from && q.page <= sl.to); }))
     .filter((q) => { const k = `${q.article_ref}|${normalize(q.attribute)}|${normalize(q.value_text)}`; return seen.has(k) ? false : (seen.add(k), true); });
   return {
     ...head,
@@ -268,6 +268,8 @@ function inferOp(p: PrimaryRow, r: Quantity): { op: Operator; explicit: boolean 
 const TOL = /±\s*(\d*\.?\d+)\s*%/;
 const sameDim = (a: Quantity, b: Quantity) => a.dim === b.dim && (a.dim !== "other" || a.unit === b.unit);
 const MAKER = /\b(manufacturer|manufacturers|maker|make)\b/;
+// The product's own maker row (id "M"), not a component's ("meter manufacturer"), which must not reject the whole submittal.
+const MAKER_ROW = /^(acceptable |approved |listed |named )?(manufacturer|maker|make|brand)s?$/;
 const LISTING = /\b(listed|listing|labell?ed|certified|certification|complies|comply|compliance|conforms?|conformance|meets?|built to|manufactured to|designed to|tested to|approved|rated)\b/;
 const OR_EQUAL = /\b(or (?:approved )?equal|approved equal|equivalent|substitut\w*|comparable product)\b/;
 
@@ -439,7 +441,7 @@ export async function checkCompliance(input: CheckInput): Promise<ComplianceResu
   if (o.replay && !o.replay.primary) throw new Error("saved readings have no primary reading (old engine format); re-run without replay");
   const primary = o.replay ? o.replay.primary! : await primaryRead(spec, sub, cost, o.model, o.product);
   const readings: Readings = { primary };
-  const allRows: Row[] = primary.requirements.map((p, i) => ({ id: MAKER.test(normalize(p.attribute)) ? "M" : `R${String(i + 1).padStart(2, "0")}`, p }));
+  const allRows: Row[] = primary.requirements.map((p, i) => ({ id: MAKER_ROW.test(normalize(p.attribute)) ? "M" : `R${String(i + 1).padStart(2, "0")}`, p }));
   const rows = o.requirementIds ? allRows.filter((x) => o.requirementIds!.includes(x.id)) : allRows;
   const makers = sr?.manufacturers ?? [];
 

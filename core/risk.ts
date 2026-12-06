@@ -241,15 +241,22 @@ export function assessRisk(ctx: RiskContext, item: ProcuredItem, lt: LeadTime, b
 export function combinedSlip(ctx: RiskContext, items: ProcuredItem[], leads: Map<string, LeadTime>, results: RiskResult[], base: CpmResult = cpm(ctx.activities)) {
   const out = {} as Record<"p50" | "p90", number>;
   const kept = results.filter((r) => r.status === "NOT_SURE").map((r) => r.item_id);
+  const cal = calOf(ctx);
   for (const k of ["p50", "p90"] as const) {
     const acts = ctx.activities.map((a) => {
       const it = items.find((i) => i.fab_activity === a.id);
       const res = it && results.find((r) => r.item_id === it.item_id);
-      if (!it || !res?.lead_days) return a;
-      const f = fabFor(ctx, base, it, leads.get(it.item_id)!.clock_start === "ARO" ? "ARO" : "after_approval");
-      return { ...a, duration: f.duration(res.lead_days[k]), preds: [f.pred] };
+      if (it && res?.lead_days) {
+        const f = fabFor(ctx, base, it, leads.get(it.item_id)!.clock_start === "ARO" ? "ARO" : "after_approval");
+        return { ...a, duration: f.duration(res.lead_days[k]), preds: [f.pred] };
+      }
+      // No fabrication activity (e.g. a CSV import): the delivery holds the install activity's earliest start, as montecarlo.ts does.
+      const direct = items.find((i) => !i.fab_activity && i.activity_id === a.id);
+      const r2 = direct && results.find((r) => r.item_id === direct.item_id);
+      const clockDate = direct && (leads.get(direct.item_id)?.clock_start === "ARO" ? direct.order_date : direct.approval_date);
+      if (!direct || !r2?.lead_days || !clockDate) return a;
+      return { ...a, earliest_start: Math.max(a.earliest_start ?? 0, cal.toOffsetCeil(addDays(clockDate, r2.lead_days[k])) + (direct.install_buffer_days ?? 0)) };
     });
-    const cal = calOf(ctx);
     out[k] = Math.max(0, daysBetween(cal.toDate(base.acts[ctx.milestone_id].EF), cal.toDate(cpm(acts).acts[ctx.milestone_id].EF)));
   }
   return { milestone_slip_days: out, items_at_schedule_assumption: kept };

@@ -54,6 +54,10 @@ describe("units", () => {
   });
   it("voltages: wye, thousands separator, kV, max rating", () => {
     expect(parseQuantity("480Y/277V")).toMatchObject({ dim: "voltage", value: 480, ln: 277 });
+    expect(parseQuantity("480/277 V")).toMatchObject({ dim: "voltage", value: 480, ln: 277 });
+    expect(parseQuantity("120/240 V")?.ln).toBeUndefined(); // split phase, not wye
+    expect(parseQuantity("-40°C to 50°C")).toMatchObject({ dim: "temperature", min: -40, max: 50 });
+    expect(parseQuantity("20-40°C")).toMatchObject({ min: 20, max: 40 });
     expect(parseQuantity("4,160 V")).toMatchObject({ value: 4160 });
     expect(parseQuantity("12.47 kV")).toMatchObject({ value: 12470 });
     expect(parseQuantity("Up to 600VAC")).toMatchObject({ value: 600, isMaxRating: true });

@@ -13,7 +13,8 @@ export function checkPdf(file: File): "ok" | "notPdf" | "tooBig" {
 /** Browser → Vercel Blob directly (the file never passes through our 4.5 MB function body limit). */
 export async function uploadPdf(file: File, onProgress: (pct: number) => void): Promise<string> {
   const { upload } = await import("@vercel/blob/client"); // loaded only when someone uploads
-  const safe = file.name.replace(/[^\w.-]+/g, "_").slice(-80);
+  let safe = file.name.replace(/[^\w.-]+/g, "_").slice(-80);
+  if (!/\.pdf$/i.test(safe)) safe += ".pdf"; // api/upload.ts only accepts names ending in .pdf
   const blob = await upload(`uploads/${safe}`, file, {
     access: "public",
     handleUploadUrl: "/api/upload",
@@ -44,8 +45,9 @@ export async function runPipeline(spec_url: string, submittal_url: string, signa
   const { id } = await json<{ id: string }>(start);
   for (;;) {
     await new Promise((ok, fail) => {
-      const t = setTimeout(ok, 3000);
-      all.addEventListener("abort", () => { clearTimeout(t); fail(all.reason); }, { once: true });
+      const stop = () => { clearTimeout(t); fail(all.reason?.name === "TimeoutError" ? new Error("The run took longer than 5 minutes, so we stopped waiting. Try again, or try the sample.") : all.reason); };
+      const t = setTimeout(() => { all.removeEventListener("abort", stop); ok(undefined); }, 3000);
+      all.addEventListener("abort", stop, { once: true });
     });
     // A dropped poll is harmless (the run continues server-side): retry on the next tick unless the user cancelled.
     const res = await fetch(`/api/run?id=${encodeURIComponent(id)}`, { signal: all }).catch((e) => { if (all.aborted) throw e; return null; });

@@ -119,6 +119,7 @@
   }
 
   .table-scroll {
+    position: relative; /* keeps visually-hidden text inside the scroll box (else it widens the page on phones) */
     max-width: 100%;
     overflow-x: auto;
   }

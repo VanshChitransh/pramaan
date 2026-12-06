@@ -186,13 +186,17 @@ export function parseAll(text: string, context = ""): Quantity[] {
   const re = new RegExp(`(${NUM})`, "g");
   let m: RegExpExecArray | null;
   while ((m = re.exec(t))) {
-    const start = m.index, a = num(m[1]);
+    const start = m.index;
+    let a = num(m[1]);
     let end = start + m[1].length;
     let rest = t.slice(end);
 
-    // Wye system voltage: 480Y/277, 208Y/120 V, 13.2Y/7.62 kV
-    const wye = rest.match(new RegExp(`^\\s*y\\s*/\\s*(${NUM})\\s*(k?v)?`));
-    if (wye) {
+    // A minus sign written right before a temperature ("-40°C", "-40 to 50°C"): keep it. Elsewhere "-" is a range dash.
+    if (t[start - 1] === "-" && (start === 1 || /[\s(:]/.test(t[start - 2])) && /^[\s\d.,]*(?:(?:-|to|through|thru)[\s\d.,]*)?°[cf]/.test(rest)) a = -a;
+
+    // Wye system voltage: 480Y/277, 208Y/120 V, 13.2Y/7.62 kV; also "480/277 V" when the second is the line-to-neutral (÷√3)
+    const wye = rest.match(new RegExp(`^\\s*y\\s*/\\s*(${NUM})\\s*(k?v)?`)) ?? rest.match(new RegExp(`^\\s*/\\s*(${NUM})\\s*(k?v)\\b`));
+    if (wye && (/^\s*y/.test(rest) || Math.abs(a / num(wye[1]) - Math.sqrt(3)) < 0.03)) {
       const f = wye[2] === "kv" ? 1e3 : 1;
       out.push({ dim: "voltage", value: a * f, ln: num(wye[1]) * f, unit: "V" });
       re.lastIndex = end + wye[0].length;

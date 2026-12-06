@@ -198,7 +198,7 @@ export async function runPipeline(i: PipelineInput): Promise<PipelineOut> {
   const stated = compareStated(lead_time, a.sub.pages, a.sub.source);
   if (stated) lead_time = { ...lead_time, vendor_stated: stated };
 
-  const unsure = compliance.summary.not_sure > 0 || lead_time.status === "NOT_SURE" || risk?.status === "NOT_SURE" || notes.length > 0;
+  const unsure = compliance.summary.not_sure > 0 || compliance.findings.length === 0 || lead_time.status === "NOT_SURE" || risk?.status === "NOT_SURE" || notes.length > 0;
   const { alternatives, ...discovery } = disc ?? ({} as Partial<DiscoveryResult>);
   return done({
     compliance: withDisposition(compliance), lead_time, risk,

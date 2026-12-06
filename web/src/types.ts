@@ -75,7 +75,7 @@ export type EvalResults = {
     title: string; cases: number; rows: number; deviates_rows: number; note: string; report: string;
     systems: EvalSystem[];
     ocr: { tesseract: number; model_read: number; of_decisions: number };
-    after_fix: { label: string; caveat: string; caught: number; of: number; false_alarms: number; coverage: number; checkable: number; flagged: number; flagged_checked: number; flagged_possible: number; what: string; report: string };
+    after_fix?: { label: string; caveat: string; caught: number; of: number; false_alarms: number; coverage: number; checkable: number; flagged: number; flagged_checked: number; flagged_possible: number; what: string; report: string };
   };
   specialists?: { id: string; name: string; question: string; number: string; detail: string; label: string; report: string }[];
   extra_limits?: { id: string; what: string; why: string; status: "fixed" | "improved" | "known" }[];

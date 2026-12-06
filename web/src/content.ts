@@ -250,7 +250,7 @@ export const accuracy = {
   },
   newSet: {
     question: "How accurate is it?",
-    lead: "7 test cases kept out of development, scored against an answer key a second reviewer re-labelled blind.",
+    lead: "7 test cases that development had not seen, scored against an answer key a second reviewer re-labelled blind. One fix was made after the first scored run.",
     afterFix: "After the fix",
     afterFixLine: (caught: number, of: number, fa: number, checked: number, possible: number) =>
       `${caught} of ${of} caught, ${fa} false alarms. Of its deviation flags, ${checked} come with checked proof and ${possible} are marked "possible deviation, check this".`,

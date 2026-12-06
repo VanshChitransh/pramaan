@@ -1,6 +1,6 @@
 # Customer-value numbers: verified against primary text
 
-Checked 2026-12-04. I re-opened every number from the numbers bank in `research2/B_competitors.md §3` at its source.
+Checked 2026-12-04. Every number below was re-opened at its primary source.
 **Only rows marked VERIFIED may appear on the site, in the deck, or in the video.** Use the quote as given and keep the caveat with it.
 
 Legend:

@@ -28,7 +28,7 @@ Needs env `BLOB_READ_WRITE_TOKEN` (create a Blob store in the Vercel project). E
 
 ## 2. `POST /api/run` then `GET /api/run?id=` (as built by integration)
 
-**Implemented as start + poll** (api/run.ts): `POST` validates, applies the spend guards (api/_guard.ts), starts the run in the background (`waitUntil`) and returns **202 `{id}`**. The browser polls `GET /api/run?id=<id>` every 3 s: **202 `{pending:true}`** until done, then **200 PipelineResult**. Reason: in the live test, browser connections to a single 1-3 min response were cut after 35-75 s. Guard refusals: **402** (demo budget used up, `budget_used_up: true`) or **429** (a run already going / per-IP hourly limit), each `{error}`. The original single-request design is kept below for reference.
+**Implemented as start + poll** (api/run.ts): `POST` validates, applies the spend guards (api/_guard.ts), starts the run in the background (`waitUntil`) and returns **202 `{id}`**. The browser polls `GET /api/run?id=<id>` every 3 s: **202 `{pending:true}`** until done, then **200 PipelineResult**. Reason: in the live test, browser connections to a single 1-3 min response were cut after 35-75 s. Guard refusals: **402** (demo budget used up, `budget_used_up: true`) or **429** (a run already going / per-IP hourly limit), each `{error}`.
 
 
 Request (JSON, tiny, well under the 4.5 MB body limit):
@@ -36,7 +36,7 @@ Request (JSON, tiny, well under the 4.5 MB body limit):
 { "spec_url": "https://<store>.public.blob.vercel-storage.com/uploads/spec-abc.pdf",
   "submittal_url": "https://<store>.public.blob.vercel-storage.com/uploads/sub-def.pdf" }
 ```
-Optional fields the UI does not send yet (fine to ignore): `item_id`, `need_date`, `schedule`.
+Optional: `schedule_item_id` (max 40 chars). The risk step uses the bundled sample schedule (`data/schedule.json`).
 
 Response 200: a `PipelineResult` (core/schema.ts), exactly as `run_pipeline` returns it.
 - `status: "OK" | "NOT_SURE" | "ERROR"`. Send ERROR results with **200** and `error` set when the pipeline itself decided it can't answer (the UI shows the partial result). Use 4xx/5xx with `{ "error": "..." }` only for bad input or crashes.
@@ -53,7 +53,7 @@ Errors the UI handles: non-JSON body, 4xx/5xx with `{error}`, network failure, u
 
 | File | Written by | Shape |
 |---|---|---|
-| `web/public/sample/result.json` | integration (a real run on the sample pair) | `PipelineResult` (+ optional `_placeholder`). Remove `_placeholder` when real. PDFs it cites live in `web/public/sample/` (spec.pdf = UH 26 24 13, submittal.pdf = IEM UL 891, alt-siemens-s11.pdf). |
+| `web/public/sample/result.json` | integration (a real run on the sample pair) | `PipelineResult` (+ optional `_placeholder`). Remove `_placeholder` when real. PDFs it cites live in `web/public/sample/` (spec.pdf = UFGS 26 24 13 option A, submittal.pdf = SB01 Siemens FCII, both altered test copies; rebuilt by `scripts/sample.ts`). |
 | `web/public/eval/results.json` | eval harness | `EvalResults` in `web/src/types.ts`. Set `"placeholder": false` (or drop it) to remove the big banner. |
 
 `EvalResults` in short: `test_set {cases, rows, deviates_rows}`, `trap_types [{id,label}]`, `systems [{id, label, kind: "ours"|"baseline", model, deviates {precision,recall,f1: {v,lo,hi}}, invented_value_rate, citation_validity, coverage, cost_usd_per_case, latency_s_p50, by_trap {<trap id>: number|null}}]`, `ablation [{id,label,f1}]`, `cases [{id,title,spec,submittal,rows,correct,deviates_found,deviates_total,not_sure}]`, `wrong [{case_id, requirement, expected, got, why}]`. All rates are 0..1. `npm test` in web/ checks exactly one `ours` system and that every trap id is present.

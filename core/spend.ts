@@ -48,7 +48,7 @@ export function assertBudget(provider: Provider, estimateUsd = 0): void {
   const spent = totalSpent(provider);
   if (spent + estimateUsd >= CAPS[provider]) {
     throw new BudgetExceededError(
-      `${provider} budget stop: spent $${spent.toFixed(4)} + est $${estimateUsd.toFixed(4)} ≥ cap $${CAPS[provider].toFixed(2)}. Ask Vansh to raise it.`,
+      `${provider} budget stop: spent $${spent.toFixed(4)} + est $${estimateUsd.toFixed(4)} ≥ cap $${CAPS[provider].toFixed(2)}. Raise the cap in core/spend.ts if this is intended.`,
     );
   }
 }

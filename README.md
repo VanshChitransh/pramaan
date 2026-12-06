@@ -1,4 +1,4 @@
-<img src="web/public/brand-p.svg" alt="Pramaan logo: a P with a four-point spark cut into it" height="64">
+<img src="web/public/brand-mark.svg" alt="Pramaan logo: a P with a four-point spark cut into it" height="64">
 
 # Pramaan
 
@@ -8,7 +8,7 @@ Pramaan checks a construction submittal against the project spec. You give it th
   <tr>
     <td><img src="docs/images/home.png" width="270" alt="Pramaan home page"></td>
     <td><img src="docs/images/sample.png" width="270" alt="A saved run: review decision Revise and resubmit, with counts of complies, deviates, missing and not sure"></td>
-    <td><img src="docs/images/accuracy.png" width="270" alt="Accuracy page: 30 of 32 real problems caught, 2 false alarms"></td>
+    <td><img src="docs/images/accuracy.png" width="270" alt="Accuracy page: 30 of 32 known problems caught, 2 false alarms"></td>
   </tr>
   <tr>
     <td>The home page</td>
@@ -17,7 +17,7 @@ Pramaan checks a construction submittal against the project spec. You give it th
   </tr>
 </table>
 
-Live site: [usepramaan.vercel.app](https://usepramaan.vercel.app) · MCP server: `https://usepramaan.vercel.app/api/mcp` · Video: {{VIDEO_URL}} · Deck: [deck/pramaan-deck.pdf](deck/pramaan-deck.pdf)
+Live site: [usepramaan.vercel.app](https://usepramaan.vercel.app) · MCP server: `https://usepramaan.vercel.app/api/mcp` · Deck: [deck/pramaan-deck.pdf](deck/pramaan-deck.pdf)
 
 Built for the **Kaya AI Grand Challenge**, Track 03 (Vertical Agents), Students division, by **Team Helios**.
 
@@ -134,14 +134,14 @@ These rules are in code, outside the model, so no prompt can get past them.
 
 ## How accurate it is
 
-We tested it on 7 cases kept out of development: real public specs and real manufacturer data sheets, with 32 real problems. A second reviewer re-labelled the answer key blind.
+We tested it on 7 cases that development had not seen: real public specs and manufacturer data sheets, some with values changed on purpose, holding 32 known problems. A second reviewer re-labelled the answer key blind.
 
 | | Caught (of 32) | False alarms |
 |---|---|---|
 | Pramaan | 30 | 2 |
 | Gemini Flash, both PDFs, one prompt | 29 | 2 |
 
-98% of Pramaan's yes/no answers come with a quote you can find on the cited page. The first run on these cases caught 26. We then added the "never hide a possible problem" rule and replayed the same run, which gave 30. On [AEC-Bench](https://github.com/nomic-ai/aec-bench), a public set of 36 real submittal reviews, Pramaan scores 30.1 with the benchmark's own grader, against 23.1 for the best agent in the paper.
+98% of Pramaan's yes/no answers come with a quote you can find on the cited page. The first run on these cases, with frozen code, caught 26 with 1 false alarm. After reading its misses we changed two rules (a possible problem is never hidden, and the number check looks only at the figure the verdict rests on) and replayed the same saved readings, which gave 30. On [AEC-Bench](https://github.com/nomic-ai/aec-bench), a public set of 36 real submittal reviews, Pramaan with its review-decision layer scores 30.1 with the benchmark's own grader, against 23.1 for the best agent in the paper.
 
 Every report is in [`eval/results/`](eval/results/), and every row we got wrong is listed on the site's Accuracy page with the reason.
 
@@ -173,7 +173,7 @@ Claude Desktop (`claude_desktop_config.json`), through the `mcp-remote` bridge:
 | `find_alternatives` | Searches for real data sheets of other products and runs each through `check_submittal` |
 | `run_pipeline` | All four in order, the same chain the website runs |
 
-Inputs are HTTPS links to PDFs. A cold `check_submittal` takes about a minute; results are cached, so a retry comes back in seconds.
+Inputs are HTTPS links to PDFs. A cold `check_submittal` takes about 80 seconds; results are cached, so a retry comes back in seconds.
 
 ## Run it
 
@@ -197,8 +197,7 @@ npm ci
 npx tsx scripts/check.ts <spec.pdf> <submittal.pdf>   # prints the requirement table
 npx tsx scripts/sample.ts                             # the full chain on the sample
 npx tsx mcp/serve-http.ts                             # MCP server at http://localhost:3333/api/mcp
-npm --prefix web ci && npm --prefix web run dev       # the website
-npx tsx eval/run.ts score                             # re-score every saved run, $0
+npm --prefix web ci && npm --prefix web run dev       # the website (live runs need `vercel dev` for /api)
 ```
 
 | Step | Cost | Time |
@@ -215,7 +214,7 @@ npm --prefix web test    # website, including accessibility (axe)
 npx tsc --noEmit         # types
 ```
 
-The schedule math is tested against a textbook critical-path example and against Microsoft Project's own dates and slack.
+The schedule math is tested against 11 published critical-path examples and against Microsoft Project's own dates and slack.
 
 ## Repository map
 
@@ -243,7 +242,7 @@ Team Helios:
 
 - Pramaan uses Gemini for reading, Tesseract for OCR, Exa for search, and Vercel for hosting.
 - The specs and data sheets in `data/` belong to their owners and are used only as test documents. US federal specs (UFGS, VA) are public domain. AEC-Bench is Apache-2.0 (Nomic AI). Every file's source is in [`data/SOURCES.md`](data/SOURCES.md).
-- The website uses Anek, Mukta, Tiro Devanagari Hindi and Yatra One, all under the SIL Open Font License.
+- The website uses Anek, Mukta and Tiro Devanagari Hindi, all under the SIL Open Font License.
 - Built with [Claude Code](https://claude.com/claude-code).
 
 Code is MIT licensed (see [`LICENSE`](LICENSE)).
